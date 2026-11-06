@@ -21,14 +21,31 @@ const BODY = encodeURIComponent(
     "If it's a bug, which grid date and which square?\n\n",
 );
 
-export default function SiteFooter({ current }: { current?: "today" | "archive" | "credits" }) {
+export default function SiteFooter({
+  current,
+  compact = false,
+}: {
+  current?: "today" | "archive" | "credits";
+  /**
+   * Tightens the vertical spacing for the game board, which has to fit one
+   * screen exactly. `mt-10 … pb-8` costs around 6rem, enough on its own to
+   * push the board into scrolling. The archive and credits pages scroll by
+   * nature — they list 745 dates and 1,121 attributions — so they keep the
+   * roomier spacing.
+   */
+  compact?: boolean;
+}) {
   const link = "text-ink-faint transition-colors hover:text-hazard-400";
   const here = "text-hazard-400";
 
   return (
-    <footer className="mt-10 w-full">
+    <footer className={`w-full shrink-0 ${compact ? "mt-3" : "mt-10"}`}>
       <div className="checker-rule mx-auto max-w-md" />
-      <nav className="mt-4 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 pb-8 text-xs font-medium">
+      <nav
+        className={`flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-xs font-medium ${
+          compact ? "mt-2 pb-1" : "mt-4 pb-8"
+        }`}
+      >
         <Link href="/" className={current === "today" ? here : link}>
           Today&apos;s grid
         </Link>
