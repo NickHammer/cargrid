@@ -13111,5 +13111,534 @@
       "https://commons.wikimedia.org/wiki/File:Ferrari_Testarossa_(1984)_-_Rallye_des_Princesses_2014_2.jpg"
     ],
     "verified": true
+  },
+  "chrysler-200-g1": {
+    "file": "/cars/chrysler-200-g1.webp",
+    "article": "Commons search: Chrysler 200 2011",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Tabercil",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Chrysler_200_Limited_front.jpg",
+    "verified": true
+  },
+  "chrysler-200-g2": {
+    "file": "/cars/chrysler-200-g2.webp",
+    "article": "Commons search: Chrysler 200 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Chrysler_200_Limited,_front_left,_08-08-2024.jpg",
+    "verified": true
+  },
+  "chrysler-300-g1": {
+    "file": "/cars/chrysler-300-g1.webp",
+    "article": "Commons search: Chrysler 300 LX",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "OWS Photography",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_300_SRT8_(LX)_Washington_DC_Metro_Area,_USA.jpg",
+    "verified": true
+  },
+  "chrysler-300-g2": {
+    "file": "/cars/chrysler-300-g2.webp",
+    "article": "Commons search: Chrysler LD",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:CHRYSLER_300C_(LD)_China.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chrysler_300_Limousine_LD_Bright_White_(6).jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-300-letter-series-g1": {
+    "file": "/cars/chrysler-300-letter-series-g1.webp",
+    "article": "Commons search: Chrysler 300 Letter Series 1955",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1955_Chrysler_300_Letter_Series.jpg",
+    "verified": true
+  },
+  "chrysler-300-non-letter-g1": {
+    "file": "/cars/chrysler-300-non-letter-g1.webp",
+    "article": "Commons search: Chrysler 300 (non-letter) 1964",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Chrysler_300_Convertible_(20900973863).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1962_Chrysler_300_4_door_Hardtop_(11120503845).jpg",
+      "https://commons.wikimedia.org/wiki/File:1964_Chrysler_300_Convertible_(20900973863).jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-300m-g1": {
+    "file": "/cars/chrysler-300m-g1.webp",
+    "article": "Commons search: Chrysler 300M 1999",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "CZmarlin  — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Chrysler_300M_in_Albany_NY_by_CZ.jpg",
+    "verified": true
+  },
+  "chrysler-airflow-g1": {
+    "file": "/cars/chrysler-airflow-g1.webp",
+    "article": "Commons search: Chrysler Airflow 1936",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1936_Chrysler_Imperial_Airflow_Sedan_(10603474555).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1934_DeSoto_Series_SE_Airflow,_front_view.jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-aspen-g1": {
+    "file": "/cars/chrysler-aspen-g1.webp",
+    "article": "Commons search: Chrysler Aspen 2007",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Chrysler_Aspen_Limited,_front_right,_05-19-2025.jpg",
+    "verified": true
+  },
+  "chrysler-cirrus-g1": {
+    "file": "/cars/chrysler-cirrus-g1.webp",
+    "article": "Commons search: Chrysler Cirrus 1995",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1995-1998_Chrysler_Cirrus.jpg",
+    "verified": true
+  },
+  "chrysler-concorde-g1": {
+    "file": "/cars/chrysler-concorde-g1.webp",
+    "article": "Commons search: Chrysler Concorde 1993",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Chrysler_Concorde_Base_in_Light_Driftwood_Satin_Glow,_front_left,_09-24-2022.jpg",
+    "verified": true
+  },
+  "chrysler-concorde-g2": {
+    "file": "/cars/chrysler-concorde-g2.webp",
+    "article": "Commons search: Chrysler Concorde 1998",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1998-2001_Chrysler_Concorde,_front_right.jpg",
+    "verified": true
+  },
+  "chrysler-conquest-g1": {
+    "file": "/cars/chrysler-conquest-g1.webp",
+    "article": "Commons search: Chrysler Conquest 1987",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Chrysler_Conquest_TSi_in_White,_front_right.jpg",
+    "verified": true
+  },
+  "chrysler-cordoba-g1": {
+    "file": "/cars/chrysler-cordoba-g1.webp",
+    "article": "Commons search: Chrysler Cordoba 1977",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mutasim0hourani",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_Chrysler_Cordoba.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1975_Chrysler_Cordoba,_front_left,_06-01-2024.jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-cordoba-g2": {
+    "file": "/cars/chrysler-cordoba-g2.webp",
+    "article": "Commons search: Chrysler Cordoba 1980",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2780-%2781_Chrysler_Cordoba_(Orange_Julep_%2710).jpg",
+    "verified": true
+  },
+  "chrysler-crossfire-g1": {
+    "file": "/cars/chrysler-crossfire-g1.webp",
+    "article": "Commons search: Chrysler Crossfire 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Chrysler_Crossfire_coupe,_front_right,_08-06-2023.jpg",
+    "verified": true
+  },
+  "chrysler-fifth-avenue-g1": {
+    "file": "/cars/chrysler-fifth-avenue-g1.webp",
+    "article": "Commons search: Chrysler Fifth Avenue M-body",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Oleg Yunakov",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Chrysler_Fifth_Avenue_-_02.jpg",
+    "verified": true
+  },
+  "chrysler-fifth-avenue-g2": {
+    "file": "/cars/chrysler-fifth-avenue-g2.webp",
+    "article": "Commons search: Chrysler Fifth Avenue 1990",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:Fifth_Avenue_2nd_Gen.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1992-1993_Chrysler_New_Yorker.png",
+      "https://commons.wikimedia.org/wiki/File:Fifth_Avenue_2nd_Gen.JPG"
+    ],
+    "rejected": true
+  },
+  "chrysler-imperial-g1": {
+    "file": "/cars/chrysler-imperial-g1.webp",
+    "article": "Commons search: Chrysler Imperial Y-body",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Chrysler_Imperial,_front_left,_11-08-2022.jpg",
+    "verified": true
+  },
+  "chrysler-laser-g1": {
+    "file": "/cars/chrysler-laser-g1.webp",
+    "article": "Commons search: Chrysler Laser 1986",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CZmarlin — Christopher Ziemnowicz — a photo credit is required if this image is used anywhere other than Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Chrysler_Laser_2_door_hatchback_at_2015_Rockville_show_3of6.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1983_Dodge_Daytona_Advertisement_(6088440142).jpg",
+      "https://commons.wikimedia.org/wiki/File:1986_Chrysler_Laser_2_door_hatchback_at_2015_Rockville_show_3of6.jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-lebaron-g1": {
+    "file": "/cars/chrysler-lebaron-g1.webp",
+    "article": "Commons search: Chrysler M-body",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "ThatMoparGuy at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Chrysler_LeBaron_wagon.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Chrysler_LeBaron_Town_%26_Country_Wagon,_front_left.jpg",
+      "https://commons.wikimedia.org/wiki/File:1980_Chrysler_LeBaron_wagon.jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-lebaron-g2": {
+    "file": "/cars/chrysler-lebaron-g2.webp",
+    "article": "Commons search: Chrysler LeBaron 1982",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Chrysler_LeBaron_Medallion_in_Pearl_White,_Front_Left,_05-29-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985_Chrysler_LeBaron_Convertible,_front_right,_06-04-2023.jpg",
+      "https://commons.wikimedia.org/wiki/File:1982_Chrysler_LeBaron_Medallion_in_Pearl_White,_Front_Left,_05-29-2022.jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-lebaron-g3": {
+    "file": "/cars/chrysler-lebaron-g3.webp",
+    "article": "Commons search: Chrysler LeBaron 1989",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1989_Chrysler_LeBaron_Highline_convertible,_front_right,_09-30-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1987_Chrysler_LeBaron_sedan_in_Twilight_Blue,_front_right.jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-lhs-g1": {
+    "file": "/cars/chrysler-lhs-g1.webp",
+    "article": "Commons search: Chrysler LHS 1996",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Chrysler_Concorde_(14647971085).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1994_Chrysler_LHS_(6254988407).jpg",
+      "https://commons.wikimedia.org/wiki/File:1996_Chrysler_Concorde_(14647971085).jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-lhs-g2": {
+    "file": "/cars/chrysler-lhs-g2.webp",
+    "article": "Commons search: Chrysler LHS 2001",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2001_Chrysler_LHS_--_10-04-2010.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Chrysler_LHS_%26_2011_Chevrolet_Impala_(9335819793).jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-new-yorker-g1": {
+    "file": "/cars/chrysler-new-yorker-g1.webp",
+    "article": "Commons search: Chrysler New Yorker 1942",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "SG2012",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_(1942).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1940_Chrysler_New_Yorker_Highlander_convertible.jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-new-yorker-g2": {
+    "file": "/cars/chrysler-new-yorker-g2.webp",
+    "article": "Commons search: Chrysler New Yorker R-body",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Chrysler_New_Yorker_in_White,_front_right.jpg",
+    "verified": true
+  },
+  "chrysler-new-yorker-g3": {
+    "file": "/cars/chrysler-new-yorker-g3.webp",
+    "article": "Commons search: Chrysler New Yorker 1983",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Accord14",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Chrysler_New_Yorker_5th_Avenue_front.jpg",
+    "verified": true
+  },
+  "chrysler-new-yorker-g4": {
+    "file": "/cars/chrysler-new-yorker-g4.webp",
+    "article": "Commons search: Chrysler New Yorker C-body",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Chrysler_New_Yorker_Landau_in_Black_Cherry,_Front_Left,_06-17-2022.jpg",
+    "verified": true
+  },
+  "chrysler-new-yorker-g5": {
+    "file": "/cars/chrysler-new-yorker-g5.webp",
+    "article": "Commons search: Chrysler New Yorker 1994",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_New_Yorker_LH.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1996_Chrysler_New_Yorker_(7250925986).jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-newport-g1": {
+    "file": "/cars/chrysler-newport-g1.webp",
+    "article": "Commons search: Chrysler Newport 1961",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Chrysler_Newport_Sedan_(12650617854).jpg",
+    "verified": true
+  },
+  "chrysler-pacifica-g1": {
+    "file": "/cars/chrysler-pacifica-g1.webp",
+    "article": "Commons search: Chrysler Pacifica CS",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2004-2006_Chrysler_Pacifica_Touring.jpg",
+    "verified": true
+  },
+  "chrysler-pacifica-g2": {
+    "file": "/cars/chrysler-pacifica-g2.webp",
+    "article": "Commons search: Chrysler Pacifica RU",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Pacifica_RU_001_China_2019-03-28.jpg",
+    "verified": true
+  },
+  "chrysler-prowler-g1": {
+    "file": "/cars/chrysler-prowler-g1.webp",
+    "article": "Commons search: Chrysler Prowler 2001",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Bernard Spragg. NZ from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:Plymouth_Prowler_2001_(8168717833).jpg",
+    "verified": true
+  },
+  "chrysler-pt-cruiser-g1": {
+    "file": "/cars/chrysler-pt-cruiser-g1.webp",
+    "article": "Commons search: Chrysler PT Cruiser 2001",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Chrysler_PT_Cruiser_in_Inferno_Red,_front_left,_09-20-2025.jpg",
+    "verified": true
+  },
+  "chrysler-sebring-g1": {
+    "file": "/cars/chrysler-sebring-g1.webp",
+    "article": "Commons search: Chrysler Sebring 1997",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CZmarlin — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Chrysler_Sebring_convertible_in_2025_top_down_4of4.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995-1996_Chrysler_Sebring_LX_coupe.jpg",
+      "https://commons.wikimedia.org/wiki/File:1997_Chrysler_Sebring_convertible_in_2025_top_down_4of4.jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-sebring-g2": {
+    "file": "/cars/chrysler-sebring-g2.webp",
+    "article": "Commons search: Chrysler Sebring 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Chrysler_Sebring_JXi_in_Deep_Amethyst_Pearl,_Front_Left,_07-23-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1996_Chrysler_Sebring.jpg"
+    ],
+    "verified": true
+  },
+  "chrysler-sebring-g3": {
+    "file": "/cars/chrysler-sebring-g3.webp",
+    "article": "Commons search: Chrysler Sebring JR",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Chrysler_Sebring_TSi,_front_right,_07-13-2023.jpg",
+    "verified": true
+  },
+  "chrysler-sebring-g4": {
+    "file": "/cars/chrysler-sebring-g4.webp",
+    "article": "Commons search: Chrysler Sebring JS",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Chrysler_Sebring_Touring,_front_right,_07-14-2024.jpg",
+    "verified": true
+  },
+  "chrysler-tc-by-maserati-g1": {
+    "file": "/cars/chrysler-tc-by-maserati-g1.webp",
+    "article": "Commons search: Chrysler TC by Maserati 1989",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1989_Chrysler_TC_by_Maserati_in_Black_Cherry_Pearl_Coat,_front_right,_2026-06-29.jpg",
+    "verified": true
+  },
+  "chrysler-town-and-country-g1": {
+    "file": "/cars/chrysler-town-and-country-g1.webp",
+    "article": "Commons search: Chrysler AS",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GerdeeX",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Stratus_Cabriolet_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chrysler_Town_%26_Country.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chrysler_Stratus_Cabriolet_front.jpg"
+    ],
+    "rejected": true
+  },
+  "chrysler-town-and-country-g2": {
+    "file": "/cars/chrysler-town-and-country-g2.webp",
+    "article": "Commons search: Chrysler Town & Country NS",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Chrysler_Town_%26_Country_Limited_in_Bright_Silver_Metallic,_Front_Right,_06-28-2022.jpg",
+    "verified": true
+  },
+  "chrysler-town-and-country-g3": {
+    "file": "/cars/chrysler-town-and-country-g3.webp",
+    "article": "Commons search: Chrysler Town & Country RS",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Sfoskett",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Chrysler_Town_and_Country_front.jpg",
+    "verified": true
+  },
+  "chrysler-town-and-country-g4": {
+    "file": "/cars/chrysler-town-and-country-g4.webp",
+    "article": "Commons search: Chrysler Town & Country RT",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Chrysler_Town_%26_Country_Touring,_front_right,_03-24-2023.jpg",
+    "verified": true
+  },
+  "chrysler-town-and-country-wagon-g1": {
+    "file": "/cars/chrysler-town-and-country-wagon-g1.webp",
+    "article": "Commons search: Chrysler Town & Country (wagon) 1941",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Joe Ross from Lansing, Michigan",
+    "source": "https://commons.wikimedia.org/wiki/File:1942_Chrysler_Town_and_Country_Station_Wagon_(32461797).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1942_Chrysler_Town_and_Country_Station_Wagon_(32461797).jpg"
+    ]
+  },
+  "chrysler-voyager-g1": {
+    "file": "/cars/chrysler-voyager-g1.webp",
+    "article": "Commons search: Chrysler Voyager RS",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2001-2003_Chrysler_Voyager_--_04-10-2011.jpg",
+    "verified": true
+  },
+  "chrysler-voyager-g2": {
+    "file": "/cars/chrysler-voyager-g2.webp",
+    "article": "Commons search: Chrysler Voyager RU",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Chrysler_Voyager_LXI_in_Velvet_Red_Pearlcoat,_front_right,_12-31-2021.jpg",
+    "verified": true
   }
 }
