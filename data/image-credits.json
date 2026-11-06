@@ -13640,5 +13640,930 @@
     "artist": "Cutlass",
     "source": "https://commons.wikimedia.org/wiki/File:2020_Chrysler_Voyager_LXI_in_Velvet_Red_Pearlcoat,_front_right,_12-31-2021.jpg",
     "verified": true
+  },
+  "volkswagen-amarok-g1": {
+    "file": "/cars/volkswagen-amarok-g1.webp",
+    "article": "Commons search: Volkswagen Amarok 2010",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "papurojugarpool",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Amarok_2.0_TDi_4Motion_Highline_2010.jpg",
+    "verified": true
+  },
+  "volkswagen-amarok-g2": {
+    "file": "/cars/volkswagen-amarok-g2.webp",
+    "article": "Commons search: Volkswagen Amarok 2022",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "RL GNZLZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Amarok_V6_TDi_Extreme_2022.jpg",
+    "verified": true
+  },
+  "volkswagen-arteon-g1": {
+    "file": "/cars/volkswagen-arteon-g1.webp",
+    "article": "Commons search: Volkswagen Arteon 2017",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_Arteon_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-atlas-g2": {
+    "file": "/cars/volkswagen-atlas-g2.webp",
+    "article": "Commons search: Volkswagen Atlas 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "BuickRiviera99",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Atlas_SE,_front_left,_08-21-2026.jpg",
+    "verified": true
+  },
+  "volkswagen-beetle-g2": {
+    "file": "/cars/volkswagen-beetle-g2.webp",
+    "article": "Commons search: Volkswagen Beetle A5",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_BEETLE_(A5)_China_(5).jpg",
+    "verified": true
+  },
+  "volkswagen-beetle-type-1-g1": {
+    "file": "/cars/volkswagen-beetle-type-1-g1.webp",
+    "article": "Commons search: Volkswagen Beetle (Type 1) 1940",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "DanTD",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_VW_Bug_with_1940_Ford_Hood-02.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1957_Volkswagen_Beetle,_export_model,_in_front_of_Porta_Nigra_in_Trier_2023-05-01.jpg",
+      "https://commons.wikimedia.org/wiki/File:1970_VW_Bug_with_1940_Ford_Hood-02.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-cc-g1": {
+    "file": "/cars/volkswagen-cc-g1.webp",
+    "article": "Commons search: Volkswagen CC 2008",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Passat_CC_V6_FSI_coupe_01.jpg",
+    "verified": true
+  },
+  "volkswagen-corrado-g1": {
+    "file": "/cars/volkswagen-corrado-g1.webp",
+    "article": "Commons search: Volkswagen Corrado 1988",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Corrado_SLC_in_Black,_front_left.jpg",
+    "verified": true
+  },
+  "volkswagen-eos-g1": {
+    "file": "/cars/volkswagen-eos-g1.webp",
+    "article": "Commons search: Volkswagen Eos 2006",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Eos_-_2.0_FSI_(150PS)_petrol_manual_-_2025-05-05,_front_right.jpg",
+    "verified": true
+  },
+  "volkswagen-fox-g1": {
+    "file": "/cars/volkswagen-fox-g1.webp",
+    "article": "Commons search: Volkswagen Fox 2003",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Fox_1.4_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-gol-g1": {
+    "file": "/cars/volkswagen-gol-g1.webp",
+    "article": "Commons search: Volkswagen Gol 1980",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Saveiro_1.6_MSi_Trendline_(front).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2024_Volkswagen_Saveiro_1.6_MSi_Trendline_(front).jpg"
+    ]
+  },
+  "volkswagen-golf-g1": {
+    "file": "/cars/volkswagen-golf-g1.webp",
+    "article": "Commons search: Volkswagen Golf 1974",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Volkswagen_Golf.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk1_1977.jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-golf-g2": {
+    "file": "/cars/volkswagen-golf-g2.webp",
+    "article": "Commons search: Volkswagen Golf Mk2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Volkswagen_Golf_GTi_(31488973161).jpg",
+    "verified": true
+  },
+  "volkswagen-golf-g3": {
+    "file": "/cars/volkswagen-golf-g3.webp",
+    "article": "Commons search: Volkswagen Golf 1991",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Volkswagen_Golf_Driver_1.6_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1996_Volkswagen_Golf_SE.jpg",
+      "https://commons.wikimedia.org/wiki/File:1991_Volkswagen_Golf_Driver_1.6_Front.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-golf-g4": {
+    "file": "/cars/volkswagen-golf-g4.webp",
+    "article": "Commons search: Volkswagen Golf Mk4",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk4_5-Door_TDI_Front_(Orange_Julep).jpg",
+    "verified": true
+  },
+  "volkswagen-golf-g5": {
+    "file": "/cars/volkswagen-golf-g5.webp",
+    "article": "Commons search: Volkswagen Mk5",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jengtingchen",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_MK5_3-door_Taiwan_002.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Rabbit,_2019_Nissan_Pathfinder,_And_the_fronts_of_a_2000_Dodge_Neon_and_1995_Ford_Thunderbird.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_MK5_3-door_Taiwan_002.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-golf-g6": {
+    "file": "/cars/volkswagen-golf-g6.webp",
+    "article": "Commons search: Volkswagen Golf Mk6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_(Mk6_A6_Typ_5K)_China.jpg",
+    "verified": true
+  },
+  "volkswagen-golf-g7": {
+    "file": "/cars/volkswagen-golf-g7.webp",
+    "article": "Commons search: Volkswagen Golf Mk7",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_(Mk7,_Typ_5G)_China_(38).jpg",
+    "verified": true
+  },
+  "volkswagen-golf-r-g6": {
+    "file": "/cars/volkswagen-golf-r-g6.webp",
+    "article": "Commons search: Volkswagen Golf R Mk6",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Ferry1405",
+    "source": "https://commons.wikimedia.org/wiki/File:4_Door_Volkswagen_Golf_R_mk6.jpg",
+    "verified": true
+  },
+  "volkswagen-golf-r-g7": {
+    "file": "/cars/volkswagen-golf-r-g7.webp",
+    "article": "Commons search: Volkswagen Golf R Mk7",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AIMHO'S REBELLION 8490s",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_VW_Golf_MK7.5_280_TSI_R-Line_front_view_in_Brunei.jpg",
+    "verified": true
+  },
+  "volkswagen-golf-r-g8": {
+    "file": "/cars/volkswagen-golf-r-g8.webp",
+    "article": "Commons search: Volkswagen Mk8",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_(Mk8_CD1)_China_(2).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_R-LINE_(Mk8_CD1)_China_(3).jpg",
+      "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_GOLF_(Mk8_CD1)_China_(2).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-golf-r32-g4": {
+    "file": "/cars/volkswagen-golf-r32-g4.webp",
+    "article": "Commons search: Volkswagen Mk4",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_Mk4_(Front).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Stanced_MK4_R32_Golf.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_Mk4_(Front).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-golf-r32-g5": {
+    "file": "/cars/volkswagen-golf-r32-g5.webp",
+    "article": "Commons search: Volkswagen Mk5",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "David Kernan",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Mk5.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Rabbit,_2019_Nissan_Pathfinder,_And_the_fronts_of_a_2000_Dodge_Neon_and_1995_Ford_Thunderbird.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Mk5.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-id-3-g1": {
+    "file": "/cars/volkswagen-id-3-g1.webp",
+    "article": "Commons search: Volkswagen ID.3 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Volkswagen_ID.3_1st_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-id-5-g1": {
+    "file": "/cars/volkswagen-id-5-g1.webp",
+    "article": "Commons search: Volkswagen ID.5 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_iD.5_GTX_Style.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_ID.5_GTX_IAA_2021_1X7A0026.jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-id-7-g1": {
+    "file": "/cars/volkswagen-id-7-g1.webp",
+    "article": "Commons search: Volkswagen ID.7 2023",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Ubi-testet",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Volkswagen_ID.7_Pro_S_Tourer_front.jpg",
+    "verified": true
+  },
+  "volkswagen-id-buzz-g1": {
+    "file": "/cars/volkswagen-id-buzz-g1.webp",
+    "article": "Commons search: Volkswagen ID. Buzz 2022",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "AutobildEs",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Volkswagen_ID._Buzz_front_view.jpg",
+    "verified": true
+  },
+  "volkswagen-jetta-bora-g4": {
+    "file": "/cars/volkswagen-jetta-bora-g4.webp",
+    "article": "Commons search: Volkswagen Jetta 2001",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Volkswagen_Jetta_(4984193061).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Volkswagen_Jetta.jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-jetta-g1": {
+    "file": "/cars/volkswagen-jetta-g1.webp",
+    "article": "Commons search: Volkswagen Jetta A1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1983_Volkswagen_Jetta_1.3_C_front.jpg",
+    "verified": true
+  },
+  "volkswagen-jetta-g2": {
+    "file": "/cars/volkswagen-jetta-g2.webp",
+    "article": "Commons search: Volkswagen Jetta A2",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "ChengH",
+    "source": "https://commons.wikimedia.org/wiki/File:Customized_FAW_VW_Jetta_(1991)_front.jpg",
+    "verified": true
+  },
+  "volkswagen-jetta-g5": {
+    "file": "/cars/volkswagen-jetta-g5.webp",
+    "article": "Commons search: Volkswagen Jetta A5",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Volkswagen_Jetta_SE_TDi_140_2.0.jpg",
+    "verified": true
+  },
+  "volkswagen-jetta-g6": {
+    "file": "/cars/volkswagen-jetta-g6.webp",
+    "article": "Commons search: Volkswagen Jetta A6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_JETTA_(A6)_China_(29).jpg",
+    "verified": true
+  },
+  "volkswagen-jetta-vento-g3": {
+    "file": "/cars/volkswagen-jetta-vento-g3.webp",
+    "article": "Commons search: Volkswagen Jetta 1992",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Jetta_1.8_GLi_1992_(14357720940).jpg",
+    "verified": true
+  },
+  "volkswagen-karmann-ghia-g1": {
+    "file": "/cars/volkswagen-karmann-ghia-g1.webp",
+    "article": "Commons search: Volkswagen Karmann Ghia Type 14",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "The Essex car spotter",
+    "source": "https://commons.wikimedia.org/wiki/File:1959_Volkswagen_Karmann_Ghia_.jpg",
+    "verified": true
+  },
+  "volkswagen-karmann-ghia-g2": {
+    "file": "/cars/volkswagen-karmann-ghia-g2.webp",
+    "article": "Commons search: Volkswagen Karmann Ghia Type 34",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Karmann_Ghia_Typ_34_Jul_1969_1584_cc.JPG",
+    "verified": true
+  },
+  "volkswagen-lupo-g1": {
+    "file": "/cars/volkswagen-lupo-g1.webp",
+    "article": "Commons search: Volkswagen Lupo 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Lupo_E_1.0_Front_(1).jpg",
+    "verified": true
+  },
+  "volkswagen-multivan-transporter-g7": {
+    "file": "/cars/volkswagen-multivan-transporter-g7.webp",
+    "article": "Commons search: Volkswagen Transporter 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Transporter_-_1896cc_Diesel_-_White_-_05-07-2023,_Front_Right.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2021_Volkswagen_Transporter_T28_Highline.jpg",
+      "https://commons.wikimedia.org/wiki/File:2002_Volkswagen_Transporter_-_1896cc_Diesel_-_White_-_05-07-2023,_Front_Right.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-new-beetle-g1": {
+    "file": "/cars/volkswagen-new-beetle-g1.webp",
+    "article": "Commons search: Volkswagen New Beetle A4",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Damian B Oh",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_New_Beetle_A4_Reflex_Silver_(1).jpg",
+    "verified": true
+  },
+  "volkswagen-nivus-taigo-g1": {
+    "file": "/cars/volkswagen-nivus-taigo-g1.webp",
+    "article": "Commons search: Volkswagen Nivus 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "RL GNZLZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Nivus_TSi_170_Comfortline_2025_(facelift).jpg",
+    "verified": true
+  },
+  "volkswagen-passat-g1": {
+    "file": "/cars/volkswagen-passat-g1.webp",
+    "article": "Commons search: Volkswagen Passat B1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_LS_(B1,_1973)_(52875095795).jpg",
+    "verified": true
+  },
+  "volkswagen-passat-g3": {
+    "file": "/cars/volkswagen-passat-g3.webp",
+    "article": "Commons search: Volkswagen Passat 1990",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Volkswagen_Passat_1.8.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Volkswagen_Passat_B3_(5145900867).jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-passat-g4": {
+    "file": "/cars/volkswagen-passat-g4.webp",
+    "article": "Commons search: Volkswagen Passat 1993",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Passat_CL_Injection_Automatic_2.0_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_B4_Variant_1996.jpg",
+      "https://commons.wikimedia.org/wiki/File:1993_Volkswagen_Passat_CL_Injection_Automatic_2.0_Front.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-passat-g5": {
+    "file": "/cars/volkswagen-passat-g5.webp",
+    "article": "Commons search: Volkswagen Passat 1996",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Christian Giersing",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_B4_Variant_1996.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2004_Volkswagen_Passat_GL_Estate_Wagon_(US_model)_in_Mojave_Beige_color_(front_perspective_view).jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_B4_Variant_1996.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-passat-g6": {
+    "file": "/cars/volkswagen-passat-g6.webp",
+    "article": "Commons search: Volkswagen Passat B6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Volkswagen_Passat_Highline_TDi_140_2.0_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-passat-g7": {
+    "file": "/cars/volkswagen-passat-g7.webp",
+    "article": "Commons search: Volkswagen Passat B7",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bademeister 2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_B7_Limousine,_Baujahr_2011.jpg",
+    "verified": true
+  },
+  "volkswagen-passat-g8": {
+    "file": "/cars/volkswagen-passat-g8.webp",
+    "article": "Commons search: Volkswagen Passat B8",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Aciarium",
+    "source": "https://commons.wikimedia.org/wiki/File:DSC06183_Unmarked_Volkswagen_Passat_B8,_Bundespolizei_%C3%96sterreich,_Front,_2023-10.jpg",
+    "verified": true
+  },
+  "volkswagen-passat-g9": {
+    "file": "/cars/volkswagen-passat-g9.webp",
+    "article": "Commons search: Volkswagen Passat B9",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_Variant_B9_IAA_2023_1X7A0654.jpg",
+    "verified": true
+  },
+  "volkswagen-passat-nms-g1": {
+    "file": "/cars/volkswagen-passat-nms-g1.webp",
+    "article": "Commons search: Volkswagen Passat (NMS) 2011",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dinkun Chen",
+    "source": "https://commons.wikimedia.org/wiki/File:VOLKSWAGEN_PASSAT_NMS_China_(7).jpg",
+    "verified": true
+  },
+  "volkswagen-passat-quantum-g2": {
+    "file": "/cars/volkswagen-passat-quantum-g2.webp",
+    "article": "Commons search: Volkswagen Passat 1982",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "RL GNZLZ from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Passat_1.6_LS_1982_(35861658243).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1980_Volkswagen_Passat_LS_Wagon_(16339750685).jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-phaeton-g1": {
+    "file": "/cars/volkswagen-phaeton-g1.webp",
+    "article": "Commons search: Volkswagen Phaeton 2004",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "BrokenSphere",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_silver_Volkswagen_Phaeton_front.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Phaeton_W12_(2002)_(52874881389).jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-polo-g1": {
+    "file": "/cars/volkswagen-polo-g1.webp",
+    "article": "Commons search: Volkswagen Mk1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charlie from United Kingdom",
+    "source": "https://commons.wikimedia.org/wiki/File:MK1_VW_Polo_1975-79_(11372130286).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_I_1975-1981.jpg",
+      "https://commons.wikimedia.org/wiki/File:MK1_VW_Polo_1975-79_(11372130286).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-polo-g2": {
+    "file": "/cars/volkswagen-polo-g2.webp",
+    "article": "Commons search: Volkswagen Polo Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Volkswagen_Polo_Coupe_Boulevard_1.0_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-polo-g3": {
+    "file": "/cars/volkswagen-polo-g3.webp",
+    "article": "Commons search: Volkswagen Mk3",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Toquehusk",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Volkswagen_Golf_SE.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:VW_Polo_Gen3_6N_1994-1999_special_edition_OPEN_AIR_left_front_door_2003-03-30.jpg",
+      "https://commons.wikimedia.org/wiki/File:1996_Volkswagen_Golf_SE.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-polo-g4": {
+    "file": "/cars/volkswagen-polo-g4.webp",
+    "article": "Commons search: Volkswagen Polo Mk4",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2002-2005_Volkswagen_Polo_(9N)_5-door_hatchback_01.jpg",
+    "verified": true
+  },
+  "volkswagen-polo-g5": {
+    "file": "/cars/volkswagen-polo-g5.webp",
+    "article": "Commons search: Volkswagen Polo Mk5",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "David Kernan",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Polo_Mk5.jpg",
+    "verified": true
+  },
+  "volkswagen-polo-g6": {
+    "file": "/cars/volkswagen-polo-g6.webp",
+    "article": "Commons search: Volkswagen Polo Mk6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Volkswagen_Polo_SE_1.0_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-routan-g1": {
+    "file": "/cars/volkswagen-routan-g1.webp",
+    "article": "Commons search: Volkswagen Routan 2009",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Volkswagen_Routan_SE.jpg",
+    "verified": true
+  },
+  "volkswagen-scirocco-g1": {
+    "file": "/cars/volkswagen-scirocco-g1.webp",
+    "article": "Commons search: Volkswagen Scirocco Mk1",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Scirocco_Mk1_1974_one_of_the_very_early_ones_at_North_Weald_in_2010.JPG",
+    "verified": true
+  },
+  "volkswagen-scirocco-g2": {
+    "file": "/cars/volkswagen-scirocco-g2.webp",
+    "article": "Commons search: Volkswagen Mk2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Volkswagen_Golf_GTi_(31488973161).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1987_Volkswagen_Golf_GTi_(31488973161).jpg"
+    ]
+  },
+  "volkswagen-scirocco-g3": {
+    "file": "/cars/volkswagen-scirocco-g3.webp",
+    "article": "Commons search: Volkswagen Scirocco 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Basilex",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Scirocco_GT24_racecar_fr_2008_26_08.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Golf_Mk3_3-Door_-_W001.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Scirocco_GT24_racecar_fr_2008_26_08.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-sharan-g1": {
+    "file": "/cars/volkswagen-sharan-g1.webp",
+    "article": "Commons search: Volkswagen Sharan 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Sharan_SE_-_1.9_TDI_(115PS)_diesel_automatic_-_2025-29-07,_front_right.jpg",
+    "verified": true
+  },
+  "volkswagen-sharan-g2": {
+    "file": "/cars/volkswagen-sharan-g2.webp",
+    "article": "Commons search: Volkswagen Sharan 2010",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Sharan_II_2.0_TDI_(2018)_(53130336946).jpg",
+    "verified": true
+  },
+  "volkswagen-t-cross-g1": {
+    "file": "/cars/volkswagen-t-cross-g1.webp",
+    "article": "Commons search: Volkswagen T-Cross 2018",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Cross_(2018_-_2022)_(52052976211).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Cross_(2018_-_2022)_(52052976831).jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Cross_(2018_-_2022)_(52052976211).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-t-roc-g1": {
+    "file": "/cars/volkswagen-t-roc-g1.webp",
+    "article": "Commons search: Volkswagen T-Roc 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Roc_CN_001_China_2019-03-28.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2017_Volkswagen_T-Roc_Front_(1).jpg"
+    ],
+    "verified": true
+  },
+  "volkswagen-t-roc-g2": {
+    "file": "/cars/volkswagen-t-roc-g2.webp",
+    "article": "Commons search: Volkswagen T-Roc 2025",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_T-Roc_II_Auto_Zuerich_2025_DSC_3265.jpg",
+    "verified": true
+  },
+  "volkswagen-thing-type-181-g1": {
+    "file": "/cars/volkswagen-thing-type-181-g1.webp",
+    "article": "Commons search: Volkswagen Thing (Type 181) 1968",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Volkswagen_Type_181_Thing_(21869851946).jpg",
+    "verified": true
+  },
+  "volkswagen-tiguan-g1": {
+    "file": "/cars/volkswagen-tiguan-g1.webp",
+    "article": "Commons search: Volkswagen Tiguan 2007",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_Tiguan_Sport_%26_Style_2.0_TDI_4MOTION_BlueMotion_Technology_(Facelift)_%E2%80%93_Frontansicht,_24._Juni_2011,_Velbert.jpg",
+    "verified": true
+  },
+  "volkswagen-tiguan-g2": {
+    "file": "/cars/volkswagen-tiguan-g2.webp",
+    "article": "Commons search: Volkswagen Tiguan 2016",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "SSJF01",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Tiguan_(2016%E2%80%932021).png",
+    "verified": true
+  },
+  "volkswagen-touareg-g1": {
+    "file": "/cars/volkswagen-touareg-g1.webp",
+    "article": "Commons search: Volkswagen Touareg 2002",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Touareg_V6_Sport_Automatic_3.2_Front.jpg",
+    "verified": true
+  },
+  "volkswagen-touareg-g2": {
+    "file": "/cars/volkswagen-touareg-g2.webp",
+    "article": "Commons search: Volkswagen Touareg 2010",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_Hybrid_4motion_C2_from_2010_frontright_2011-08-07_A.jpg",
+    "verified": true
+  },
+  "volkswagen-touareg-g3": {
+    "file": "/cars/volkswagen-touareg-g3.webp",
+    "article": "Commons search: Volkswagen Touareg 2020",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_2.0_TSI_R-Line_(2020)_(54717142060).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_(2018%E2%80%932023)_DSC_0610.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Touareg_2.0_TSI_R-Line_(2020)_(54717142060).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-touran-g1": {
+    "file": "/cars/volkswagen-touran-g1.webp",
+    "article": "Commons search: Volkswagen Touran 2003",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Volkswagen_Touran_(import)_front.jpg",
+    "verified": true
+  },
+  "volkswagen-touran-g2": {
+    "file": "/cars/volkswagen-touran-g2.webp",
+    "article": "Commons search: Volkswagen Touran 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Motor_Show_2015_(352)_-_Volkswagen_Golf_Touran_TSI_Highline_(DBA-1TCTH).JPG",
+    "verified": true
+  },
+  "volkswagen-transporter-eurovan-g4": {
+    "file": "/cars/volkswagen-transporter-eurovan-g4.webp",
+    "article": "Commons search: Volkswagen Transporter 1992",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "FaceMePLS from The Hague, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Transporter_(1992)_-_Flickr_-_FaceMePLS.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990_Volkswagen_Transporter_1.6_TD_High_Roof.jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Transporter_(1992)_-_Flickr_-_FaceMePLS.jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-transporter-g5": {
+    "file": "/cars/volkswagen-transporter-g5.webp",
+    "article": "Commons search: Volkswagen Transporter 2003",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Transporter_2.5_TDI_(Front).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2009_Volkswagen_Transporter_T5_ambulances_(5639440493).jpg",
+      "https://commons.wikimedia.org/wiki/File:2003_Volkswagen_Transporter_2.5_TDI_(Front).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-transporter-g6": {
+    "file": "/cars/volkswagen-transporter-g6.webp",
+    "article": "Commons search: Volkswagen Transporter T6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Volkswagen_Transporter_(T6)_2.0.jpg",
+    "verified": true
+  },
+  "volkswagen-type-2-transporter-g1": {
+    "file": "/cars/volkswagen-type-2-transporter-g1.webp",
+    "article": "Commons search: Volkswagen Type 2 (Transporter) T1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "sv1ambo",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Volkswagen_T1_Transporter_(Type_2)_(5095834671).jpg",
+    "verified": true
+  },
+  "volkswagen-type-2-transporter-g2": {
+    "file": "/cars/volkswagen-type-2-transporter-g2.webp",
+    "article": "Commons search: Volkswagen Type 2 (Transporter) T2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Volkswagen_Transporter_(T2)_van_(17368897920).jpg",
+    "verified": true
+  },
+  "volkswagen-type-2-vanagon-g3": {
+    "file": "/cars/volkswagen-type-2-vanagon-g3.webp",
+    "article": "Commons search: Volkswagen Vanagon 1979",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Transporter_T3_Vanagon_L_(1983)_(52341842092).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1979_Volkswagen_Kombi_(Type_2)_(28830130591).jpg",
+      "https://commons.wikimedia.org/wiki/File:Volkswagen_Transporter_T3_Vanagon_L_(1983)_(52341842092).jpg"
+    ],
+    "rejected": true
+  },
+  "volkswagen-type-3-g1": {
+    "file": "/cars/volkswagen-type-3-g1.webp",
+    "article": "Commons search: Volkswagen Type 3 1961",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_Type_3_Cabriolet_(1961)_Classic-Gala_2021_1X7A0088.jpg",
+    "verified": true
+  },
+  "volkswagen-type-4-411-412-g1": {
+    "file": "/cars/volkswagen-type-4-411-412-g1.webp",
+    "article": "Commons search: Volkswagen Type 4 (411 1968",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1968-72_Volkswagen_411!_(6111304956).jpg",
+    "verified": true
+  },
+  "volkswagen-up-g1": {
+    "file": "/cars/volkswagen-up-g1.webp",
+    "article": "Commons search: Volkswagen up! 2011",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:VW_cheer_up!_1.0_BlueMotion_Technology_%E2%80%93_Frontansicht,_16._Juni_2013,_M%C3%BCnster.jpg",
+    "verified": true
+  },
+  "volkswagen-xl1-g1": {
+    "file": "/cars/volkswagen-xl1-g1.webp",
+    "article": "Commons search: Volkswagen XL1 2014",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ank Kumar",
+    "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_XL1_at_Geneva_2014_(Ank_kumar).jpg",
+    "verified": true
   }
 }

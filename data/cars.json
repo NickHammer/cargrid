@@ -46307,6 +46307,138 @@
     "image_url": "/cars/tvr-sagaris-g1.webp"
   },
   {
+    "id": "volkswagen-amarok-g1",
+    "make": "Volkswagen",
+    "model": "Amarok",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-amarok-g1.webp"
+  },
+  {
+    "id": "volkswagen-amarok-g2",
+    "make": "Volkswagen",
+    "model": "Amarok",
+    "generation": 2,
+    "brands": [
+      "Volkswagen",
+      "Ford"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 298,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-amarok-g2.webp"
+  },
+  {
+    "id": "volkswagen-arteon-g1",
+    "make": "Volkswagen",
+    "model": "Arteon",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 316,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-arteon-g1.webp"
+  },
+  {
     "id": "volkswagen-atlas-cross-sport-g1",
     "make": "Volkswagen",
     "model": "Atlas Cross Sport",
@@ -46386,6 +46518,484 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/volkswagen-atlas-g1.webp"
+  },
+  {
+    "id": "volkswagen-atlas-g2",
+    "make": "Volkswagen",
+    "model": "Atlas",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 269,
+    "power_output_hp_max": 269,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-atlas-g2.webp"
+  },
+  {
+    "id": "volkswagen-beetle-g2",
+    "make": "Volkswagen",
+    "model": "Beetle",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-beetle-g2.webp"
+  },
+  {
+    "id": "volkswagen-cc-g1",
+    "make": "Volkswagen",
+    "model": "CC",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2008,
+    "production_end": 2017,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 138,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-cc-g1.webp"
+  },
+  {
+    "id": "volkswagen-corrado-g1",
+    "make": "Volkswagen",
+    "model": "Corrado",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1988,
+    "production_end": 1995,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 187,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-corrado-g1.webp"
+  },
+  {
+    "id": "volkswagen-eos-g1",
+    "make": "Volkswagen",
+    "model": "Eos",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 247,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-eos-g1.webp"
+  },
+  {
+    "id": "volkswagen-fox-g1",
+    "make": "Volkswagen",
+    "model": "Fox",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2021,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-fox-g1.webp"
+  },
+  {
+    "id": "volkswagen-golf-g1",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1974,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 49,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-g1.webp"
+  },
+  {
+    "id": "volkswagen-golf-g2",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1983,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-g2.webp"
+  },
+  {
+    "id": "volkswagen-golf-g4",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": 4,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1997,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V5",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-g4.webp"
+  },
+  {
+    "id": "volkswagen-golf-g6",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2008,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 232,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-g6.webp"
+  },
+  {
+    "id": "volkswagen-golf-g7",
+    "make": "Volkswagen",
+    "model": "Golf",
+    "generation": 7,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4",
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 306,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-g7.webp"
   },
   {
     "id": "volkswagen-golf-g8",
@@ -46517,6 +47127,127 @@
     "image_url": "/cars/volkswagen-golf-gti-g2.webp"
   },
   {
+    "id": "volkswagen-golf-r-g6",
+    "make": "Volkswagen",
+    "model": "Golf R",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 256,
+    "power_output_hp_max": 266,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-r-g6.webp"
+  },
+  {
+    "id": "volkswagen-golf-r-g7",
+    "make": "Volkswagen",
+    "model": "Golf R",
+    "generation": 7,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2014,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 276,
+    "power_output_hp_max": 306,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-golf-r-g7.webp"
+  },
+  {
+    "id": "volkswagen-id-3-g1",
+    "make": "Volkswagen",
+    "model": "ID.3",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 146,
+    "power_output_hp_max": 322,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-id-3-g1.webp"
+  },
+  {
     "id": "volkswagen-id-4-g1",
     "make": "Volkswagen",
     "model": "ID.4",
@@ -46557,6 +47288,363 @@
     "image_url": "/cars/volkswagen-id-4-g1.webp"
   },
   {
+    "id": "volkswagen-id-5-g1",
+    "make": "Volkswagen",
+    "model": "ID.5",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 172,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-id-5-g1.webp"
+  },
+  {
+    "id": "volkswagen-id-7-g1",
+    "make": "Volkswagen",
+    "model": "ID.7",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 282,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-id-7-g1.webp"
+  },
+  {
+    "id": "volkswagen-id-buzz-g1",
+    "make": "Volkswagen",
+    "model": "ID. Buzz",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-id-buzz-g1.webp"
+  },
+  {
+    "id": "volkswagen-jetta-bora-g4",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 4,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V5",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-bora-g4.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-jetta-g1",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1979,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 49,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-g1.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-jetta-g2",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1984,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-g2.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-jetta-g5",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 5,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 197,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-g5.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-jetta-g6",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-g6.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
     "id": "volkswagen-jetta-g7",
     "make": "Volkswagen",
     "model": "Jetta",
@@ -46595,7 +47683,1108 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/volkswagen-jetta-g7.webp"
+    "image_url": "/cars/volkswagen-jetta-g7.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-jetta-vento-g3",
+    "make": "Volkswagen",
+    "model": "Jetta",
+    "generation": 3,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1992,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 172,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-jetta-vento-g3.webp",
+    "aliases": [
+      "Bora",
+      "Vento"
+    ]
+  },
+  {
+    "id": "volkswagen-karmann-ghia-g1",
+    "make": "Volkswagen",
+    "model": "Karmann Ghia",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1955,
+    "production_end": 1974,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 30,
+    "power_output_hp_max": 49,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-karmann-ghia-g1.webp"
+  },
+  {
+    "id": "volkswagen-karmann-ghia-g2",
+    "make": "Volkswagen",
+    "model": "Karmann Ghia",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1961,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 44,
+    "power_output_hp_max": 53,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-karmann-ghia-g2.webp"
+  },
+  {
+    "id": "volkswagen-lupo-g1",
+    "make": "Volkswagen",
+    "model": "Lupo",
+    "generation": 1,
+    "brands": [
+      "Volkswagen",
+      "SEAT"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1998,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 49,
+    "power_output_hp_max": 123,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-lupo-g1.webp"
+  },
+  {
+    "id": "volkswagen-new-beetle-g1",
+    "make": "Volkswagen",
+    "model": "New Beetle",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1997,
+    "production_end": 2011,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 221,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-new-beetle-g1.webp"
+  },
+  {
+    "id": "volkswagen-nivus-taigo-g1",
+    "make": "Volkswagen",
+    "model": "Nivus / Taigo",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-nivus-taigo-g1.webp"
+  },
+  {
+    "id": "volkswagen-passat-g1",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1973,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g1.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-g3",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 3,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1988,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 172,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g3.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-g6",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g6.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-g7",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 7,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g7.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-g8",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 8,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2014,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g8.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-g9",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 9,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-g9.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-passat-nms-g1",
+    "make": "Volkswagen",
+    "model": "Passat (NMS)",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-nms-g1.webp"
+  },
+  {
+    "id": "volkswagen-passat-quantum-g2",
+    "make": "Volkswagen",
+    "model": "Passat",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1980,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 134,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-passat-quantum-g2.webp",
+    "aliases": [
+      "Quantum"
+    ]
+  },
+  {
+    "id": "volkswagen-phaeton-g1",
+    "make": "Volkswagen",
+    "model": "Phaeton",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2002,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "W12",
+      "V10"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 222,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-phaeton-g1.webp"
+  },
+  {
+    "id": "volkswagen-polo-g2",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1981,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 39,
+    "power_output_hp_max": 113,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-polo-g2.webp"
+  },
+  {
+    "id": "volkswagen-polo-g4",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "generation": 4,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2001,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-polo-g4.webp"
+  },
+  {
+    "id": "volkswagen-polo-g5",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "generation": 5,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2017,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-polo-g5.webp"
+  },
+  {
+    "id": "volkswagen-polo-g6",
+    "make": "Volkswagen",
+    "model": "Polo",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 64,
+    "power_output_hp_max": 204,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-polo-g6.webp"
+  },
+  {
+    "id": "volkswagen-routan-g1",
+    "make": "Volkswagen",
+    "model": "Routan",
+    "generation": 1,
+    "brands": [
+      "Volkswagen",
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 283,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-routan-g1.webp"
+  },
+  {
+    "id": "volkswagen-scirocco-g1",
+    "make": "Volkswagen",
+    "model": "Scirocco",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1974,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 49,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-scirocco-g1.webp"
+  },
+  {
+    "id": "volkswagen-sharan-g1",
+    "make": "Volkswagen",
+    "model": "Sharan",
+    "generation": 1,
+    "brands": [
+      "Volkswagen",
+      "Ford",
+      "SEAT"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1995,
+    "production_end": 2010,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-sharan-g1.webp"
+  },
+  {
+    "id": "volkswagen-sharan-g2",
+    "make": "Volkswagen",
+    "model": "Sharan",
+    "generation": 2,
+    "brands": [
+      "Volkswagen",
+      "SEAT"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-sharan-g2.webp"
+  },
+  {
+    "id": "volkswagen-t-roc-g1",
+    "make": "Volkswagen",
+    "model": "T-Roc",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-t-roc-g1.webp"
+  },
+  {
+    "id": "volkswagen-t-roc-g2",
+    "make": "Volkswagen",
+    "model": "T-Roc",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-t-roc-g2.webp"
   },
   {
     "id": "volkswagen-taos-g1",
@@ -46638,6 +48827,134 @@
     "image_url": "/cars/volkswagen-taos-g1.webp"
   },
   {
+    "id": "volkswagen-thing-type-181-g1",
+    "make": "Volkswagen",
+    "model": "Thing (Type 181)",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1968,
+    "production_end": 1983,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 44,
+    "power_output_hp_max": 48,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-thing-type-181-g1.webp"
+  },
+  {
+    "id": "volkswagen-tiguan-g1",
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2007,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-tiguan-g1.webp"
+  },
+  {
+    "id": "volkswagen-tiguan-g2",
+    "make": "Volkswagen",
+    "model": "Tiguan",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 316,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-tiguan-g2.webp"
+  },
+  {
     "id": "volkswagen-tiguan-g3",
     "make": "Volkswagen",
     "model": "Tiguan",
@@ -46678,6 +48995,472 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/volkswagen-tiguan-g3.webp"
+  },
+  {
+    "id": "volkswagen-touareg-g1",
+    "make": "Volkswagen",
+    "model": "Touareg",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2002,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "W12",
+      "Inline-5",
+      "V10"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 172,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-touareg-g1.webp"
+  },
+  {
+    "id": "volkswagen-touareg-g2",
+    "make": "Volkswagen",
+    "model": "Touareg",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-touareg-g2.webp"
+  },
+  {
+    "id": "volkswagen-touran-g1",
+    "make": "Volkswagen",
+    "model": "Touran",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 168,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-touran-g1.webp"
+  },
+  {
+    "id": "volkswagen-touran-g2",
+    "make": "Volkswagen",
+    "model": "Touran",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 187,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-touran-g2.webp"
+  },
+  {
+    "id": "volkswagen-transporter-g6",
+    "make": "Volkswagen",
+    "model": "Transporter",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Electric"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-transporter-g6.webp",
+    "aliases": [
+      "EuroVan",
+      "Multivan"
+    ]
+  },
+  {
+    "id": "volkswagen-type-2-transporter-g1",
+    "make": "Volkswagen",
+    "model": "Type 2 (Transporter)",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1950,
+    "production_end": 1967,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 24,
+    "power_output_hp_max": 41,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-type-2-transporter-g1.webp"
+  },
+  {
+    "id": "volkswagen-type-2-transporter-g2",
+    "make": "Volkswagen",
+    "model": "Type 2 (Transporter)",
+    "generation": 2,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1967,
+    "production_end": 1979,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 46,
+    "power_output_hp_max": 69,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-type-2-transporter-g2.webp"
+  },
+  {
+    "id": "volkswagen-type-3-g1",
+    "make": "Volkswagen",
+    "model": "Type 3",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1961,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 44,
+    "power_output_hp_max": 64,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-type-3-g1.webp"
+  },
+  {
+    "id": "volkswagen-type-4-411-412-g1",
+    "make": "Volkswagen",
+    "model": "Type 4 (411 / 412)",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1968,
+    "production_end": 1974,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-type-4-411-412-g1.webp"
+  },
+  {
+    "id": "volkswagen-up-g1",
+    "make": "Volkswagen",
+    "model": "up!",
+    "generation": 1,
+    "brands": [
+      "Volkswagen",
+      "Skoda",
+      "SEAT"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 113,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-up-g1.webp"
+  },
+  {
+    "id": "volkswagen-xl1-g1",
+    "make": "Volkswagen",
+    "model": "XL1",
+    "generation": 1,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2014,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-2"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 68,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/volkswagen-xl1-g1.webp"
   },
   {
     "id": "volvo-140-series-g1",
