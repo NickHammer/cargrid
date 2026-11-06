@@ -14565,5 +14565,730 @@
     "artist": "Ank Kumar",
     "source": "https://commons.wikimedia.org/wiki/File:Volkswagen_XL1_at_Geneva_2014_(Ank_kumar).jpg",
     "verified": true
+  },
+  "mazda-323-familia-g4": {
+    "file": "/cars/mazda-323-familia-g4.webp",
+    "article": "Commons search: Mazda 323 1977",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_Mazda_323_1300DL.jpg",
+    "verified": true
+  },
+  "mazda-323-familia-g5": {
+    "file": "/cars/mazda-323-familia-g5.webp",
+    "article": "Commons search: Mazda Familia 1980",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Mazda_Familia_1500XG.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1980_Mazda_323_(16778812004).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-323-familia-g6": {
+    "file": "/cars/mazda-323-familia-g6.webp",
+    "article": "Commons search: Mazda Familia 1985",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Mazda_Familia_(23572090529).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985%E2%80%931987_Mazda_323_Sedan_01_Front.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-323-protege-g7": {
+    "file": "/cars/mazda-323-protege-g7.webp",
+    "article": "Commons search: Mazda 323 1989",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1988-1989_Mazda_323_hatch_front_(US).jpg",
+    "verified": true
+  },
+  "mazda-323-protege-g8": {
+    "file": "/cars/mazda-323-protege-g8.webp",
+    "article": "Commons search: Mazda Protegé 1994",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Cmifsud at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1994-1996_Mazda_323_(BA)_Proteg%C3%A9_1.8_sedan_(2003-03-03).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1994_Mazda_323_Wagon_Full_Time_4WD_front.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-323-protege-g9": {
+    "file": "/cars/mazda-323-protege-g9.webp",
+    "article": "Commons search: Mazda Protegé 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:1997%E2%80%931998_Mazda_Proteg%C3%A9_sedan_front_12.10.17.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Mazda_323.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-626-g1": {
+    "file": "/cars/mazda-626-g1.webp",
+    "article": "Commons search: Mazda 626 CB",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Doctor Robert1966",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Mazda_626_Front.jpg",
+    "verified": true
+  },
+  "mazda-626-g2": {
+    "file": "/cars/mazda-626-g2.webp",
+    "article": "Commons search: Mazda 626 1983",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:1983-1985_Mazda_626_(GC)_Deluxe_hatchback_(2009-06-28)_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1986_Mazda_626_GLX_(GC)_hatchback_(front),_Sukawati.jpg",
+      "https://commons.wikimedia.org/wiki/File:1983-1985_Mazda_626_(GC)_Deluxe_hatchback_(2009-06-28)_01.jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-626-g3": {
+    "file": "/cars/mazda-626-g3.webp",
+    "article": "Commons search: Mazda 626 1988",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "FotoSleuth",
+    "source": "https://commons.wikimedia.org/wiki/File:1988_Mazda_626_(GD)_Turbo_hatchback_(5153658974).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990_Mazda_626_(GD_Series_2)_2.2i_sedan_(2009-12-04).jpg",
+      "https://commons.wikimedia.org/wiki/File:1988_Mazda_626_(GD)_Turbo_hatchback_(5153658974).jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-626-g4": {
+    "file": "/cars/mazda-626-g4.webp",
+    "article": "Commons search: Mazda 626 1992",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Mazda_626_(GE)_2.0_hatchback_(2010-11-03).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1994_Mazda_626_(GE)_2.0_hatchback_(21539715563).jpg",
+      "https://commons.wikimedia.org/wiki/File:1992_Mazda_626_(GE)_2.0_hatchback_(2010-11-03).jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-626-g5": {
+    "file": "/cars/mazda-626-g5.webp",
+    "article": "Commons search: Mazda 626 1997",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1996-1997_Mazda_626.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2000_Mazda_626_(GF_Series_2)_Classic_sedan_(2008-11-13).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-929-g1": {
+    "file": "/cars/mazda-929-g1.webp",
+    "article": "Commons search: Mazda 929 1973",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "René",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_929-1973_(10610774144).jpg",
+    "verified": true
+  },
+  "mazda-b-series-g1": {
+    "file": "/cars/mazda-b-series-g1.webp",
+    "article": "Commons search: Mazda B-Series Various",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Mazda_B2300_SE_Pick-Up_(30965791483).jpg",
+    "verified": true
+  },
+  "mazda-bt-50-g1": {
+    "file": "/cars/mazda-bt-50-g1.webp",
+    "article": "Commons search: Mazda BT-50 2006",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_BT-50_2.5_DiTurbo_4x2_2009.jpg",
+    "verified": true
+  },
+  "mazda-bt-50-g2": {
+    "file": "/cars/mazda-bt-50-g2.webp",
+    "article": "Commons search: Mazda BT-50 2011",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Mazda_BT-50_Cab_Chassis.jpg",
+    "verified": true
+  },
+  "mazda-bt-50-g3": {
+    "file": "/cars/mazda-bt-50-g3.webp",
+    "article": "Commons search: Mazda BT-50 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Mazda_BT-50_XTR_4_door_utility_front.jpg",
+    "verified": true
+  },
+  "mazda-cosmo-g2": {
+    "file": "/cars/mazda-cosmo-g2.webp",
+    "article": "Commons search: Mazda Cosmo CD",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1975_Mazda_Cosmo_AP.jpg",
+    "verified": true
+  },
+  "mazda-cosmo-g3": {
+    "file": "/cars/mazda-cosmo-g3.webp",
+    "article": "Commons search: Mazda Cosmo HB",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Mazda_Cosmo_Rotary_Turbo_Limited.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1984_Mazda_Cosmo_Rotary_Turbo_Limited.jpg"
+    ]
+  },
+  "mazda-cosmo-sport-g1": {
+    "file": "/cars/mazda-cosmo-sport-g1.webp",
+    "article": "Commons search: Mazda Cosmo Sport 1967",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Taisyo, noted in original article",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_mazda_cosmo_sport_1.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1967_mazda_cosmo_sport_3.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-cx-3-g1": {
+    "file": "/cars/mazda-cx-3-g1.webp",
+    "article": "Commons search: Mazda CX-3 DK",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Mazda_CX-3_Sport_Nav%2B_4X4_2.0_Front.jpg",
+    "verified": true
+  },
+  "mazda-cx-5-g1": {
+    "file": "/cars/mazda-cx-5-g1.webp",
+    "article": "Commons search: Mazda KE",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_KE_China_2014-04-16.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mazda_CX-5_-_Mondial_de_l%27Automobile_de_Paris_2012_-_007.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-cx-5-g3": {
+    "file": "/cars/mazda-cx-5-g3.webp",
+    "article": "Commons search: Mazda CX-5 2026",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "M Raisfath",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view_of_Mazda_CX-5_during_GIIAS_2026_in_Bandung_20260911_171735.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:MAZDA_CX-5_(KE)_China_(7).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-cx-60-g1": {
+    "file": "/cars/mazda-cx-60-g1.webp",
+    "article": "Commons search: Mazda CX-60 2022",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Car and Driver España",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_CX-60_e-Skyactiv_PHEV_(Europe)_front_view.png",
+    "verified": true
+  },
+  "mazda-cx-6e-g1": {
+    "file": "/cars/mazda-cx-6e-g1.webp",
+    "article": "Commons search: Mazda CX-6e 2026",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Chanokchon",
+    "source": "https://commons.wikimedia.org/wiki/File:2026_Mazda_CX-6e_Premium.jpg",
+    "verified": true
+  },
+  "mazda-cx-7-g1": {
+    "file": "/cars/mazda-cx-7-g1.webp",
+    "article": "Commons search: Mazda CX-7 ER",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Mazda_CX-7_Sport_Tech_Diesel_2.2_Front.jpg",
+    "verified": true
+  },
+  "mazda-cx-80-g1": {
+    "file": "/cars/mazda-cx-80-g1.webp",
+    "article": "Commons search: Mazda CX-80 2026",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Aos.1905",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_CX-80_(front_three-quarter_view)_at_Mazda_Museum.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mazda_CX-80,_Auto_2024,_Zurich_(PANA0092).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-cx-9-g1": {
+    "file": "/cars/mazda-cx-9-g1.webp",
+    "article": "Commons search: Mazda CX-9 TB",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Mazda_CX-9_Grand_Touring,_front_right,_07-06-2023.jpg",
+    "verified": true
+  },
+  "mazda-cx-9-g2": {
+    "file": "/cars/mazda-cx-9-g2.webp",
+    "article": "Commons search: Mazda CX-9 TC",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Mazda_CX-9_Touring_front.jpg",
+    "verified": true
+  },
+  "mazda-eunos-cosmo-g4": {
+    "file": "/cars/mazda-eunos-cosmo-g4.webp",
+    "article": "Commons search: Mazda Eunos Cosmo JC",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "More Cars",
+    "source": "https://commons.wikimedia.org/wiki/File:Eunos_Cosmo_Mazda_(54739410939).jpg",
+    "verified": true
+  },
+  "mazda-ez-6-6e-g1": {
+    "file": "/cars/mazda-ez-6-6e-g1.webp",
+    "article": "Commons search: Mazda EZ-6 2024",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Autosdeprimera",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Mazda_EZ-6_(China)_front_view.png",
+    "verified": true
+  },
+  "mazda-mazda2-g2": {
+    "file": "/cars/mazda-mazda2-g2.webp",
+    "article": "Commons search: Mazda Mazda2 2004",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2004-2005_Mazda_2_(DY)_Neo_hatchback_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:DSC00769_Toyota_Yaris,_Carabinieri,_Front_Left.jpg",
+      "https://commons.wikimedia.org/wiki/File:2004-2005_Mazda_2_(DY)_Neo_hatchback_01.jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-mazda2-g3": {
+    "file": "/cars/mazda-mazda2-g3.webp",
+    "article": "Commons search: Mazda Mazda2 2009",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harvey Bold",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Mazda_2_Sport_-_1498cc_1.5_(103PS)_Petrol_-_Silver_-_02-2024,_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2007_Mazda2_(DY_Series_2)_Maxx_hatchback_(2015-05-29)_02_(2).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mazda2-g4": {
+    "file": "/cars/mazda-mazda2-g4.webp",
+    "article": "Commons search: Mazda Mazda2 2014",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "オーバードライブ83",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Mazda2_R_1.5_DJ_(20211007).jpg",
+    "verified": true
+  },
+  "mazda-mazda3-g1": {
+    "file": "/cars/mazda-mazda3-g1.webp",
+    "article": "Commons search: Mazda Mazda3 2003",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "© M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda3_E-SKYACTIV-X_2.0_M_Hybrid_Selection_(IV)_%E2%80%93_h_12022023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006_Mazda3_(BK_Series_2)_SP23_sedan_(2006-10-13)_04.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mazda3_E-SKYACTIV-X_2.0_M_Hybrid_Selection_(IV)_%E2%80%93_h_12022023.jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-mazda3-g2": {
+    "file": "/cars/mazda-mazda3-g2.webp",
+    "article": "Commons search: Mazda Mazda3 2009",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Mazda3_in_Copper_Red_Mica,_Front_Right,_05-22-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2009_Mazda3_(BL)_SP25_hatchback_(2010-01-17).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mazda3-g3": {
+    "file": "/cars/mazda-mazda3-g3.webp",
+    "article": "Commons search: Mazda Mazda3 BM/BN",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kārlis Dambrāns",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda3_2014_(BM)_(cropped).jpg",
+    "verified": true
+  },
+  "mazda-mazda5-premacy-g1": {
+    "file": "/cars/mazda-mazda5-premacy-g1.webp",
+    "article": "Commons search: Mazda Mazda5 2007",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2006-2007_Mazda5.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006_Mazda_MPV_and_Mazda5.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mazda5-premacy-g2": {
+    "file": "/cars/mazda-mazda5-premacy-g2.webp",
+    "article": "Commons search: Mazda Mazda5 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "V8Turbodiesel",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda5_Limited_Edition_2010_Front.jpg",
+    "verified": true
+  },
+  "mazda-mazda6-g1": {
+    "file": "/cars/mazda-mazda6-g1.webp",
+    "article": "Commons search: Mazda Mazda6 GG",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Mazda6_i_Sports_Sedan,_front_left,_09-28-2024.jpg",
+    "verified": true
+  },
+  "mazda-mazda6-g2": {
+    "file": "/cars/mazda-mazda6-g2.webp",
+    "article": "Commons search: Mazda Mazda6 GH",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Mazda6_(GH_Series_2_MY10)_Classic_sedan_(2010-04-13).jpg",
+    "verified": true
+  },
+  "mazda-mazda6-g3": {
+    "file": "/cars/mazda-mazda6-g3.webp",
+    "article": "Commons search: Mazda Mazda6 2012",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Mazda6_Grand_Touring,_front_left,_06-19-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mazda6_(GJ,_2017)_IMG_8562.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mazdaspeed3-g1": {
+    "file": "/cars/mazda-mazdaspeed3-g1.webp",
+    "article": "Commons search: Mazda Mazdaspeed3 BK",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kkuffelroy1",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Mazdaspeed3.jpg",
+    "verified": true
+  },
+  "mazda-mazdaspeed3-g2": {
+    "file": "/cars/mazda-mazdaspeed3-g2.webp",
+    "article": "Commons search: Mazda BL",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Mazda3_(BL)_SP25_hatchback_(2010-01-17).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2010_Mazda_Mazdaspeed3_in_Black_Mica,_Front_Left,_06-17-2022.jpg",
+      "https://commons.wikimedia.org/wiki/File:2009_Mazda3_(BL)_SP25_hatchback_(2010-01-17).jpg"
+    ],
+    "rejected": true
+  },
+  "mazda-millenia-g1": {
+    "file": "/cars/mazda-millenia-g1.webp",
+    "article": "Commons search: Mazda Millenia 1995",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2795-%2797_Mazda_Millenia.jpg",
+    "verified": true
+  },
+  "mazda-mpv-g1": {
+    "file": "/cars/mazda-mpv-g1.webp",
+    "article": "Commons search: Mazda MPV LV",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "2000chevymontecarlo",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Mazda_MPV_All_Sport_4WD_(cropped).jpg",
+    "verified": true
+  },
+  "mazda-mpv-g2": {
+    "file": "/cars/mazda-mpv-g2.webp",
+    "article": "Commons search: Mazda MPV LW",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Mazda_MPV_LX,_front_left,_09-10-2023.jpg",
+    "verified": true
+  },
+  "mazda-mpv-g3": {
+    "file": "/cars/mazda-mpv-g3.webp",
+    "article": "Commons search: Mazda MPV LY",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Mazda_MPV_2.3_Front.jpg",
+    "verified": true
+  },
+  "mazda-mx-3-g1": {
+    "file": "/cars/mazda-mx-3-g1.webp",
+    "article": "Commons search: Mazda MX-3 1991",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Mazda_MX-3_ABS_1.8_Front.jpg",
+    "verified": true
+  },
+  "mazda-mx-30-g1": {
+    "file": "/cars/mazda-mx-30-g1.webp",
+    "article": "Commons search: Mazda MX-30 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_MX-30_Advanced_Set_2WD_(5AA-DREJ3P)_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2022_Mazda_MX-30_Sport_Lux.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mx-5-miata-g2": {
+    "file": "/cars/mazda-mx-5-miata-g2.webp",
+    "article": "Commons search: Mazda MX-5 Miata NB",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Mazda_MX-5_Miata,_front_left,_05-24-2026.jpg",
+    "verified": true
+  },
+  "mazda-mx-5-miata-g3": {
+    "file": "/cars/mazda-mx-5-miata-g3.webp",
+    "article": "Commons search: Mazda MX-5 Miata NC",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Mazda_MX-5_Miata_Grand_Touring_in_Marble_White,_Front_Right,_06-08-2023.jpg",
+    "verified": true
+  },
+  "mazda-mx-5-miata-g4": {
+    "file": "/cars/mazda-mx-5-miata-g4.webp",
+    "article": "Commons search: Mazda MX-5 Miata ND",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Mazda_MX-5_Miata_Grand_Touring,_front_left,_06-13-2026.jpg",
+    "verified": true
+  },
+  "mazda-mx-6-g1": {
+    "file": "/cars/mazda-mx-6-g1.webp",
+    "article": "Commons search: Mazda MX-6 1987",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Mazda_MX-6_V6_ABS_2.5_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Mazda_MX-6_(GD)_Turbo_coupe_(23237192301).jpg"
+    ],
+    "verified": true
+  },
+  "mazda-mx-6-g2": {
+    "file": "/cars/mazda-mx-6-g2.webp",
+    "article": "Commons search: Mazda MX-6 GE",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tttkusoialonis",
+    "source": "https://commons.wikimedia.org/wiki/File:1992-Mazda-MX-6-(GE)-2nd-Gen-Taiwan-Front-View.jpg",
+    "verified": true
+  },
+  "mazda-navajo-g1": {
+    "file": "/cars/mazda-navajo-g1.webp",
+    "article": "Commons search: Mazda Navajo 1991",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Interesting.cars.insta",
+    "source": "https://commons.wikimedia.org/wiki/File:1991-1994_Mazda_Navajo_LX_01_Front.jpg",
+    "verified": true
+  },
+  "mazda-r100-g1": {
+    "file": "/cars/mazda-r100-g1.webp",
+    "article": "Commons search: Mazda R100 1968",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Mazda_R100_Coupe_(23738902441).jpg",
+    "verified": true
+  },
+  "mazda-r360-g1": {
+    "file": "/cars/mazda-r360-g1.webp",
+    "article": "Commons search: Mazda R360 1960",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mytho88",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Mazda_R360_Coup%C3%A9_01.jpg",
+    "verified": true
+  },
+  "mazda-rx-2-g1": {
+    "file": "/cars/mazda-rx-2-g1.webp",
+    "article": "Commons search: Mazda RX-2 1970",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Mazda_RX2_Sedan_(23193300294).jpg",
+    "verified": true
+  },
+  "mazda-rx-3-g1": {
+    "file": "/cars/mazda-rx-3-g1.webp",
+    "article": "Commons search: Mazda RX-3 1971",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Mazda_RX3_Series_II_Coupe_(14163803998).jpg",
+    "verified": true
+  },
+  "mazda-rx-4-g1": {
+    "file": "/cars/mazda-rx-4-g1.webp",
+    "article": "Commons search: Mazda RX-4 1972",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Mazda_RX3_Series_I_Sedan_(16719870351).jpg",
+    "verified": true
+  },
+  "mazda-rx-7-g2": {
+    "file": "/cars/mazda-rx-7-g2.webp",
+    "article": "Commons search: Mazda RX-7 FC",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1988_Mazda_RX-7_GXL_in_Claret_Mica,_Front_Right,_07-25-2023.jpg",
+    "verified": true
+  },
+  "mazda-rx-7-g3": {
+    "file": "/cars/mazda-rx-7-g3.webp",
+    "article": "Commons search: Mazda FD",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Damian B Oh",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Mazda_RX-7_FD_White_(1).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Mazda_RX-7.jpg"
+    ],
+    "verified": true
+  },
+  "mazda-rx-8-g1": {
+    "file": "/cars/mazda-rx-8-g1.webp",
+    "article": "Commons search: Mazda RX-8 SE3P",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_RX-8_Type_E_(LA-SE3P)_front.jpg",
+    "verified": true
+  },
+  "mazda-tribute-g1": {
+    "file": "/cars/mazda-tribute-g1.webp",
+    "article": "Commons search: Mazda Tribute EP",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "OWS Photography",
+    "source": "https://commons.wikimedia.org/wiki/File:Mazda_Tribute_(EP)_Washington_DC_Metro_Area,_USA.jpg",
+    "verified": true
+  },
+  "mazda-tribute-g2": {
+    "file": "/cars/mazda-tribute-g2.webp",
+    "article": "Commons search: Mazda Tribute 2007",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Mazda_Tribute_2.3L_2WD_in_Sublime_2-Tone,_front_left.jpg",
+    "verified": true
   }
 }

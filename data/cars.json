@@ -28470,6 +28470,675 @@
     ]
   },
   {
+    "id": "mazda-323-familia-g4",
+    "make": "Mazda",
+    "model": "323 / Familia",
+    "generation": 4,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1977,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 44,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-familia-g4.webp"
+  },
+  {
+    "id": "mazda-323-familia-g5",
+    "make": "Mazda",
+    "model": "323 / Familia",
+    "generation": 5,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1980,
+    "production_end": 1985,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-familia-g5.webp"
+  },
+  {
+    "id": "mazda-323-familia-g6",
+    "make": "Mazda",
+    "model": "323 / Familia",
+    "generation": 6,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1985,
+    "production_end": 1989,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-familia-g6.webp"
+  },
+  {
+    "id": "mazda-323-protege-g7",
+    "make": "Mazda",
+    "model": "323 / Protegé",
+    "generation": 7,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1989,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-protege-g7.webp"
+  },
+  {
+    "id": "mazda-323-protege-g8",
+    "make": "Mazda",
+    "model": "323 / Protegé",
+    "generation": 8,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1994,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 168,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-protege-g8.webp"
+  },
+  {
+    "id": "mazda-323-protege-g9",
+    "make": "Mazda",
+    "model": "323 / Protegé",
+    "generation": 9,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-323-protege-g9.webp"
+  },
+  {
+    "id": "mazda-626-g1",
+    "make": "Mazda",
+    "model": "626",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1978,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 90,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-626-g1.webp"
+  },
+  {
+    "id": "mazda-626-g5",
+    "make": "Mazda",
+    "model": "626",
+    "generation": 5,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1997,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 168,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-626-g5.webp"
+  },
+  {
+    "id": "mazda-929-g1",
+    "make": "Mazda",
+    "model": "929",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1973,
+    "production_end": 1997,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-929-g1.webp"
+  },
+  {
+    "id": "mazda-b-series-g1",
+    "make": "Mazda",
+    "model": "B-Series",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1961,
+    "production_end": 2009,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-b-series-g1.webp"
+  },
+  {
+    "id": "mazda-bt-50-g1",
+    "make": "Mazda",
+    "model": "BT-50",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 141,
+    "power_output_hp_max": 154,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-bt-50-g1.webp"
+  },
+  {
+    "id": "mazda-bt-50-g2",
+    "make": "Mazda",
+    "model": "BT-50",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2011,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 197,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-bt-50-g2.webp"
+  },
+  {
+    "id": "mazda-bt-50-g3",
+    "make": "Mazda",
+    "model": "BT-50",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-bt-50-g3.webp"
+  },
+  {
+    "id": "mazda-cosmo-g2",
+    "make": "Mazda",
+    "model": "Cosmo",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1975,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Rotary",
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 133,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cosmo-g2.webp"
+  },
+  {
+    "id": "mazda-cosmo-sport-g1",
+    "make": "Mazda",
+    "model": "Cosmo Sport",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1967,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 126,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cosmo-sport-g1.webp"
+  },
+  {
+    "id": "mazda-cx-3-g1",
+    "make": "Mazda",
+    "model": "CX-3",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-3-g1.webp"
+  },
+  {
     "id": "mazda-cx-30-g1",
     "make": "Mazda",
     "model": "CX-30",
@@ -28511,6 +29180,47 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/mazda-cx-30-g1.webp"
+  },
+  {
+    "id": "mazda-cx-5-g1",
+    "make": "Mazda",
+    "model": "CX-5",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 187,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-5-g1.webp"
   },
   {
     "id": "mazda-cx-5-g2",
@@ -28559,6 +29269,45 @@
     ]
   },
   {
+    "id": "mazda-cx-5-g3",
+    "make": "Mazda",
+    "model": "CX-5",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 187,
+    "power_output_hp_max": 187,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-5-g3.webp"
+  },
+  {
     "id": "mazda-cx-50-g1",
     "make": "Mazda",
     "model": "CX-50",
@@ -28598,6 +29347,131 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/mazda-cx-50-g1.webp"
+  },
+  {
+    "id": "mazda-cx-60-g1",
+    "make": "Mazda",
+    "model": "CX-60",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 323,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-60-g1.webp"
+  },
+  {
+    "id": "mazda-cx-6e-g1",
+    "make": "Mazda",
+    "model": "CX-6e",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-6e-g1.webp"
+  },
+  {
+    "id": "mazda-cx-7-g1",
+    "make": "Mazda",
+    "model": "CX-7",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 161,
+    "power_output_hp_max": 244,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-7-g1.webp"
   },
   {
     "id": "mazda-cx-70-g1",
@@ -28641,6 +29515,128 @@
     "image_url": "/cars/mazda-cx-70-g1.webp"
   },
   {
+    "id": "mazda-cx-80-g1",
+    "make": "Mazda",
+    "model": "CX-80",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 251,
+    "power_output_hp_max": 323,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-80-g1.webp"
+  },
+  {
+    "id": "mazda-cx-9-g1",
+    "make": "Mazda",
+    "model": "CX-9",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 263,
+    "power_output_hp_max": 273,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-9-g1.webp"
+  },
+  {
+    "id": "mazda-cx-9-g2",
+    "make": "Mazda",
+    "model": "CX-9",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 227,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-cx-9-g2.webp"
+  },
+  {
     "id": "mazda-cx-90-g1",
     "make": "Mazda",
     "model": "CX-90",
@@ -28680,6 +29676,756 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/mazda-cx-90-g1.webp"
+  },
+  {
+    "id": "mazda-eunos-cosmo-g4",
+    "make": "Mazda",
+    "model": "Eunos Cosmo",
+    "generation": 4,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1990,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 227,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-eunos-cosmo-g4.webp"
+  },
+  {
+    "id": "mazda-ez-6-6e-g1",
+    "make": "Mazda",
+    "model": "EZ-6 / 6e",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-ez-6-6e-g1.webp"
+  },
+  {
+    "id": "mazda-mazda2-g3",
+    "make": "Mazda",
+    "model": "Mazda2",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 102,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda2-g3.webp",
+    "aliases": [
+      "Demio"
+    ]
+  },
+  {
+    "id": "mazda-mazda2-g4",
+    "make": "Mazda",
+    "model": "Mazda2",
+    "generation": 4,
+    "brands": [
+      "Mazda",
+      "Toyota",
+      "Scion"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 114,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda2-g4.webp",
+    "aliases": [
+      "Demio"
+    ]
+  },
+  {
+    "id": "mazda-mazda3-g2",
+    "make": "Mazda",
+    "model": "Mazda3",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda3-g2.webp"
+  },
+  {
+    "id": "mazda-mazda3-g3",
+    "make": "Mazda",
+    "model": "Mazda3",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 184,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda3-g3.webp"
+  },
+  {
+    "id": "mazda-mazda5-premacy-g1",
+    "make": "Mazda",
+    "model": "Mazda5 / Premacy",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 153,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda5-premacy-g1.webp"
+  },
+  {
+    "id": "mazda-mazda5-premacy-g2",
+    "make": "Mazda",
+    "model": "Mazda5 / Premacy",
+    "generation": 2,
+    "brands": [
+      "Mazda",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2010,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 157,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda5-premacy-g2.webp"
+  },
+  {
+    "id": "mazda-mazda6-g1",
+    "make": "Mazda",
+    "model": "Mazda6",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 272,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda6-g1.webp"
+  },
+  {
+    "id": "mazda-mazda6-g2",
+    "make": "Mazda",
+    "model": "Mazda6",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 272,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda6-g2.webp"
+  },
+  {
+    "id": "mazda-mazda6-g3",
+    "make": "Mazda",
+    "model": "Mazda6",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 143,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazda6-g3.webp"
+  },
+  {
+    "id": "mazda-mazdaspeed3-g1",
+    "make": "Mazda",
+    "model": "Mazdaspeed3",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 256,
+    "power_output_hp_max": 263,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mazdaspeed3-g1.webp"
+  },
+  {
+    "id": "mazda-millenia-g1",
+    "make": "Mazda",
+    "model": "Millenia",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-millenia-g1.webp"
+  },
+  {
+    "id": "mazda-mpv-g1",
+    "make": "Mazda",
+    "model": "MPV",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1988,
+    "production_end": 1999,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 121,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mpv-g1.webp"
+  },
+  {
+    "id": "mazda-mpv-g2",
+    "make": "Mazda",
+    "model": "MPV",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1999,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mpv-g2.webp"
+  },
+  {
+    "id": "mazda-mpv-g3",
+    "make": "Mazda",
+    "model": "MPV",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 242,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mpv-g3.webp"
+  },
+  {
+    "id": "mazda-mx-3-g1",
+    "make": "Mazda",
+    "model": "MX-3",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 87,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-3-g1.webp"
+  },
+  {
+    "id": "mazda-mx-30-g1",
+    "make": "Mazda",
+    "model": "MX-30",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric",
+      "Rotary",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 141,
+    "power_output_hp_max": 168,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-30-g1.webp"
   },
   {
     "id": "mazda-mx-5-g1",
@@ -28727,6 +30473,442 @@
     ]
   },
   {
+    "id": "mazda-mx-5-miata-g2",
+    "make": "Mazda",
+    "model": "MX-5 Miata",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-5-miata-g2.webp"
+  },
+  {
+    "id": "mazda-mx-5-miata-g3",
+    "make": "Mazda",
+    "model": "MX-5 Miata",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 124,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-5-miata-g3.webp"
+  },
+  {
+    "id": "mazda-mx-5-miata-g4",
+    "make": "Mazda",
+    "model": "MX-5 Miata",
+    "generation": 4,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 129,
+    "power_output_hp_max": 181,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-5-miata-g4.webp"
+  },
+  {
+    "id": "mazda-mx-6-g1",
+    "make": "Mazda",
+    "model": "MX-6",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1987,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 145,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-6-g1.webp"
+  },
+  {
+    "id": "mazda-mx-6-g2",
+    "make": "Mazda",
+    "model": "MX-6",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1993,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 116,
+    "power_output_hp_max": 164,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-mx-6-g2.webp"
+  },
+  {
+    "id": "mazda-navajo-g1",
+    "make": "Mazda",
+    "model": "Navajo",
+    "generation": 1,
+    "brands": [
+      "Mazda",
+      "Ford"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-navajo-g1.webp"
+  },
+  {
+    "id": "mazda-r100-g1",
+    "make": "Mazda",
+    "model": "R100",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1968,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 99,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-r100-g1.webp"
+  },
+  {
+    "id": "mazda-r360-g1",
+    "make": "Mazda",
+    "model": "R360",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1960,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V2"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 16,
+    "power_output_hp_max": 16,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-r360-g1.webp"
+  },
+  {
+    "id": "mazda-rx-2-g1",
+    "make": "Mazda",
+    "model": "RX-2",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1970,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-2-g1.webp"
+  },
+  {
+    "id": "mazda-rx-3-g1",
+    "make": "Mazda",
+    "model": "RX-3",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1971,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-3-g1.webp"
+  },
+  {
+    "id": "mazda-rx-4-g1",
+    "make": "Mazda",
+    "model": "RX-4",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1972,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-4-g1.webp"
+  },
+  {
     "id": "mazda-rx-7-g1",
     "make": "Mazda",
     "model": "RX-7",
@@ -28766,6 +30948,214 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/mazda-rx-7-g1.webp"
+  },
+  {
+    "id": "mazda-rx-7-g2",
+    "make": "Mazda",
+    "model": "RX-7",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1985,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 144,
+    "power_output_hp_max": 212,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-7-g2.webp"
+  },
+  {
+    "id": "mazda-rx-7-g3",
+    "make": "Mazda",
+    "model": "RX-7",
+    "generation": 3,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1992,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 252,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-7-g3.webp"
+  },
+  {
+    "id": "mazda-rx-8-g1",
+    "make": "Mazda",
+    "model": "RX-8",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Rotary"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 189,
+    "power_output_hp_max": 238,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-rx-8-g1.webp"
+  },
+  {
+    "id": "mazda-tribute-g1",
+    "make": "Mazda",
+    "model": "Tribute",
+    "generation": 1,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 127,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-tribute-g1.webp"
+  },
+  {
+    "id": "mazda-tribute-g2",
+    "make": "Mazda",
+    "model": "Tribute",
+    "generation": 2,
+    "brands": [
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 153,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mazda-tribute-g2.webp"
   },
   {
     "id": "mclaren-570s-g1",
