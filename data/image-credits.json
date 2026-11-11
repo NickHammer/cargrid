@@ -3152,12 +3152,15 @@
   },
   "nissan-elgrand-g3": {
     "file": "/cars/nissan-elgrand-g3.webp",
-    "article": "Commons search: Nissan Elgrand 2010",
+    "article": "Commons search: Nissan Elgrand 2012",
     "matched": "search",
-    "license": "CC0",
-    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-    "artist": "TTTNIS",
-    "source": "https://commons.wikimedia.org/wiki/File:2006-2010_Nissan_Elgrand.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "オーバードライブ83",
+    "source": "https://commons.wikimedia.org/wiki/File:2012_Nissan_Elgrand_2.5_Highway_Star_E52_(20210812).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006-2010_Nissan_Elgrand.jpg"
+    ],
     "verified": true
   },
   "nissan-figaro-g1": {
@@ -3605,16 +3608,18 @@
   },
   "nissan-patrol-g4": {
     "file": "/cars/nissan-patrol-g4.webp",
-    "article": "Commons search: Nissan Patrol 1997",
+    "article": "Commons search: Nissan Patrol 1999",
     "matched": "search",
     "license": "Public domain",
     "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
     "artist": "OSX",
-    "source": "https://commons.wikimedia.org/wiki/File:1995-1997_Nissan_Patrol_(GQ_II)_RX_wagon_01.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2006_Nissan_Patrol_(GU)_ST_cab_chassis_01.jpg",
     "rejectedFiles": [
-      "https://commons.wikimedia.org/wiki/File:1997-2000_Nissan_Patrol_(GU)_Ti_4.5i_01.jpg"
+      "https://commons.wikimedia.org/wiki/File:1997-2000_Nissan_Patrol_(GU)_Ti_4.5i_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:1995-1997_Nissan_Patrol_(GQ_II)_RX_wagon_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:1999-2006_Nissan_Patrol_(GU)_ST_cab_chassis_01.jpg"
     ],
-    "verified": true
+    "rejected": true
   },
   "nissan-patrol-g5": {
     "file": "/cars/nissan-patrol-g5.webp",
@@ -3951,24 +3956,28 @@
   },
   "nissan-skyline-g3": {
     "file": "/cars/nissan-skyline-g3.webp",
-    "article": "Commons search: Nissan Skyline 1968",
+    "article": "Commons search: Nissan Skyline 1970",
     "matched": "search",
     "license": "CC0",
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "artist": "TTTNIS",
-    "source": "https://commons.wikimedia.org/wiki/File:1966-1968_Nissan_Prince_Skyline_GT.jpg",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_Nissan_Skyline_Sedan_2000GT_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1966-1968_Nissan_Prince_Skyline_GT.jpg"
+    ],
     "verified": true
   },
   "nissan-skyline-g4": {
     "file": "/cars/nissan-skyline-g4.webp",
-    "article": "Commons search: Nissan Skyline 1972",
+    "article": "Commons search: Nissan Skyline 1974",
     "matched": "search",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Ethan Llamas",
-    "source": "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_1972_Nissan_Skyline_KGC10_2000GT-X_(3).jpg",
+    "artist": "Cabeza2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Nissan_Skyline_Hardtop_2000GT_-_C110_(1974)_at_Nissan_Crossing_showroom_in_Ginza,_Tokyo_(Dec_2019)_-_front.jpg",
     "rejectedFiles": [
-      "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_1972_Nissan_Skyline_KGC10_2000GT-X_(2).jpg"
+      "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_1972_Nissan_Skyline_KGC10_2000GT-X_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:MIAS_2024_-_1972_Nissan_Skyline_KGC10_2000GT-X_(3).jpg"
     ],
     "verified": true
   },
@@ -5836,12 +5845,15 @@
   },
   "mitsubishi-outlander-g2": {
     "file": "/cars/mitsubishi-outlander-g2.webp",
-    "article": "Commons search: Mitsubishi Outlander 2005",
+    "article": "Commons search: Mitsubishi Outlander 2007",
     "matched": "search",
-    "license": "CC BY-SA 3.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "artist": "Charles01",
-    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_Generation_2003_-_2005.JPG",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2007-Mitsubishi-Outlander-DC-2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mitsubishi_Outlander_Generation_2003_-_2005.JPG"
+    ],
     "verified": true
   },
   "mitsubishi-outlander-g3": {
@@ -10636,12 +10648,15 @@
   },
   "volvo-s80-g2": {
     "file": "/cars/volvo-s80-g2.webp",
-    "article": "Commons search: Volvo S80 2006",
+    "article": "Commons search: Volvo S80 2008",
     "matched": "search",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "artist": "IFCAR",
-    "source": "https://commons.wikimedia.org/wiki/File:2004-2006_Volvo_S80.jpg",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Volvo_S80_2.5T_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2004-2006_Volvo_S80.jpg"
+    ],
     "verified": true
   },
   "volvo-s90-v90-g1": {

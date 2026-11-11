@@ -402,6 +402,35 @@ lens. 25 of 79 were parked.
 
 **Every image needs the visual check.** A nameplate's lead image on Wikipedia is almost always the *current* generation, so an unreviewed fetch will happily file a 2024 Rogue under the 2008 one. Only entries marked `"verified": true` in `data/image-credits.json` are wired into `cars.json`; anything else leaves `image_url` empty and the grid renders a text tile instead of the wrong car. When automated resolution keeps failing, pin an exact Commons filename in `PINNED_FILES` in `scripts/fetch-car-images.mjs`.
 
+**Read the Commons file name before the picture.** It is in the `source` URL of
+the credit entry, not the `file` field, which is only the local path. Check the
+leading year against the generation's span, any body style it names against
+`body_style`, and words like police, rally, taxi, interior, concept, prototype.
+A *trailing* date is when the photo was taken. This catches what a thumbnail
+hides — a Ford Laser filed as an Escort, an Econoline van filed as an F-150 —
+and it costs nothing. It is not a substitute for looking: Ford's Territory
+passed on its filename ("wagon" is Australian for SUV) and failed by eye as a
+rear-end shot.
+
+**Neither pass can see a wrong *generation* of the right car**, because the
+filename names the right model and the car looks right. Six such errors were
+live until 2026-11-11, each off by exactly one generation — `nissan-skyline-g3`
+(the 1968-72 C10) held a Prince S54, and `-g4` held the C10 that belongs to g3.
+They surfaced only when a later wave drew the same file and the duplicate-source
+test collided. Two things catch this class:
+
+```bash
+npm run data:audit:years   # photo's stated year vs the record's span
+```
+
+and the duplicate-source test in `curation.test.mjs`, which is therefore a
+**retroactive audit of the whole catalog**, not just a guard on the current
+wave — every new record that draws an older record's file re-examines it. Run
+the year audit every few waves and check each hit by eye: most are venues
+("2014 Škoda Museum"), events ("Rétromobile 2018"), engine sizes ("Crown 1900
+Deluxe") or model names ("Peugeot 2008"). 11 of 17 hits on the first run were
+false alarms.
+
 ## Deployment
 
 Hosted on **Netlify** as a pure static export. `next.config.ts` sets
