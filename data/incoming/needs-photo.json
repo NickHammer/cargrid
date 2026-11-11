@@ -1,5 +1,252 @@
 [
   {
+    "id": "alfa-romeo-159-g1",
+    "make": "Alfa Romeo",
+    "model": "159",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 256,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "alfa-romeo-1900-g1",
+    "make": "Alfa Romeo",
+    "model": "1900",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1950,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 113,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "alfa-romeo-4c-g1",
+    "make": "Alfa Romeo",
+    "model": "4C",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2013,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 237,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "alfa-romeo-alfasud-sprint-sprint-g1",
+    "make": "Alfa Romeo",
+    "model": "Alfasud Sprint / Sprint",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1976,
+    "production_end": 1989,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 117,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "alfa-romeo-alfetta-gt-g1",
+    "make": "Alfa Romeo",
+    "model": "Alfetta GT",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1974,
+    "production_end": 1987,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 158,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "aliases": [
+      "Alfetta GTV",
+      "GTV"
+    ]
+  },
+  {
+    "id": "alfa-romeo-giulia-g1",
+    "make": "Alfa Romeo",
+    "model": "Giulia",
+    "generation": 1,
+    "brands": [
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1962,
+    "production_end": 1978,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 78,
+    "power_output_hp_max": 112,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "cadillac-cts-g3",
     "make": "Cadillac",
     "model": "CTS",

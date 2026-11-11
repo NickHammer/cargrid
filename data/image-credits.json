@@ -17849,5 +17849,455 @@
       "https://commons.wikimedia.org/wiki/File:1995%E2%80%931999_Suzuki_Baleno_3-Door_Hatchback_01_Front.png"
     ],
     "rejected": true
+  },
+  "alfa-romeo-145-146-g1": {
+    "file": "/cars/alfa-romeo-145-146-g1.webp",
+    "article": "Commons search: Alfa Romeo 145 1994",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "AlfaTigerGT",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_145_1996-1998_front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-147-g1": {
+    "file": "/cars/alfa-romeo-147-g1.webp",
+    "article": "Commons search: Alfa Romeo 147 2000",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Alfa_Romeo_147_(MY02)_Selespeed_Twin_Spark_5-door_hatchback_(2010-11-28).jpg",
+    "verified": true
+  },
+  "alfa-romeo-155-g1": {
+    "file": "/cars/alfa-romeo-155-g1.webp",
+    "article": "Commons search: Alfa Romeo 155 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Alfa_Romeo_155_TS_Silverstone.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1992_Alfa_Romeo_155_GTA.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-156-g1": {
+    "file": "/cars/alfa-romeo-156-g1.webp",
+    "article": "Commons search: Alfa Romeo 156 1997",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Zairon",
+    "source": "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1997_156_2.jpg",
+    "verified": true
+  },
+  "alfa-romeo-159-g1": {
+    "file": "/cars/alfa-romeo-159-g1.webp",
+    "article": "Commons search: Alfa Romeo 159 2007",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_159_Sportwagon_2198_cc_registered_March_2007.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2010_Alfa_Romeo_159_1750_TBi_front.JPG",
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_159_Sportwagon_2198_cc_registered_March_2007.jpg"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-164-g1": {
+    "file": "/cars/alfa-romeo-164-g1.webp",
+    "article": "Commons search: Alfa Romeo 164 1987",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Alfa_Romeo_164L,_front_left_(Hershey_2019).jpg",
+    "verified": true
+  },
+  "alfa-romeo-166-g1": {
+    "file": "/cars/alfa-romeo-166-g1.webp",
+    "article": "Commons search: Alfa Romeo 166 2000",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Lunteren, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Alfa_Romeo_166_2.0_T.Spark_(14746672626).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Alfa_Romeo_166_Super.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-1900-g1": {
+    "file": "/cars/alfa-romeo-1900-g1.webp",
+    "article": "Commons search: Alfa Romeo 1900 1952",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_1900_M_AR_52_000_1952-1954_frontleft_2010-03-13_A.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1950_Alfa_Romeo_1900,_Busso%2BSatta.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_1900_M_AR_52_000_1952-1954_frontleft_2010-03-13_A.JPG"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-2600-g1": {
+    "file": "/cars/alfa-romeo-2600-g1.webp",
+    "article": "Commons search: Alfa Romeo 2600 1962",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_2600_Berlina_106.00_1962-1969_frontleft_2011-10-02_U.jpg",
+    "verified": true
+  },
+  "alfa-romeo-33-g1": {
+    "file": "/cars/alfa-romeo-33-g1.webp",
+    "article": "Commons search: Alfa Romeo 33 1985",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Alfa_Romeo_33_1.5_4x4_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_trolleybus_33_of_CTP_on_Via_Cervi_in_Scampia_in_1983.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-33-stradale-g1": {
+    "file": "/cars/alfa-romeo-33-stradale-g1.webp",
+    "article": "Commons search: Alfa Romeo 33 Stradale 2025",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Marie-Lan Taÿ Pamart",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_33_Stradale_2025_MAUTO.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_33_Stradale_at_Paris_Motor_Show_2024.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-4c-g1": {
+    "file": "/cars/alfa-romeo-4c-g1.webp",
+    "article": "Commons search: Alfa Romeo 4C 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Handelsgeselschaft",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_4C_Safety_Car,_Pau_2015.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Alfa_Romeo_4C_red_front_light.jpg",
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_4C_Safety_Car,_Pau_2015.jpg"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-75-g1": {
+    "file": "/cars/alfa-romeo-75-g1.webp",
+    "article": "Commons search: Alfa Romeo 75 1985",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_75_1.8_(1988)_(52856367749).jpg",
+    "verified": true
+  },
+  "alfa-romeo-8c-competizione-g1": {
+    "file": "/cars/alfa-romeo-8c-competizione-g1.webp",
+    "article": "Commons search: Alfa Romeo 8C Competizione 2007",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "azrhey",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_8C_Competizione_2007_Museo_Storico_OCT_2015.jpg",
+    "verified": true
+  },
+  "alfa-romeo-90-g1": {
+    "file": "/cars/alfa-romeo-90-g1.webp",
+    "article": "Commons search: Alfa Romeo 90 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Alfa_Romeo_90_Super_2.0_front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-alfa-6-g1": {
+    "file": "/cars/alfa-romeo-alfa-6-g1.webp",
+    "article": "Commons search: Alfa Romeo Alfa 6 1979",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Alfasud_registered_January_1979_1286cc.jpg",
+    "verified": true
+  },
+  "alfa-romeo-alfasud-g1": {
+    "file": "/cars/alfa-romeo-alfasud-g1.webp",
+    "article": "Commons search: Alfa Romeo Alfasud 1971",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Zairon",
+    "source": "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1971_Alfasud_1.jpg",
+    "verified": true
+  },
+  "alfa-romeo-alfasud-sprint-sprint-g1": {
+    "file": "/cars/alfa-romeo-alfasud-sprint-sprint-g1.webp",
+    "article": "Commons search: Alfa Romeo Sprint 1978",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_Alfa_Romeo_Giulia_Berlina_Nuova_Rallye_Paul_Pietsch_Classic_2025_DSC_9080.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_Sprint_1600_ca_1975.jpg",
+      "https://commons.wikimedia.org/wiki/File:1978_Alfa_Romeo_Giulia_Berlina_Nuova_Rallye_Paul_Pietsch_Classic_2025_DSC_9080.jpg"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-alfetta-g1": {
+    "file": "/cars/alfa-romeo-alfetta-g1.webp",
+    "article": "Commons search: Alfa Romeo Alfetta 1972",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Unknown authorUnknown author",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Alfetta_-_1972_Quattroruote_test_drive.jpg",
+    "verified": true
+  },
+  "alfa-romeo-alfetta-gt-g1": {
+    "file": "/cars/alfa-romeo-alfetta-gt-g1.webp",
+    "article": "Commons search: Alfa Romeo Alfetta GT 1976",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:1976_Alfa_Romeo_Alfetta_GT_coupe_(21435621625).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1976_Alfa_Romeo_Alfetta_GT_coupe_(21435643645).jpg",
+      "https://commons.wikimedia.org/wiki/File:1976_Alfa_Romeo_Alfetta_GT_coupe_(21435621625).jpg"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-arna-g1": {
+    "file": "/cars/alfa-romeo-arna-g1.webp",
+    "article": "Commons search: Alfa Romeo Arna 1983",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Alfa_Romeo_Arna_1.2_68_front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-brera-g1": {
+    "file": "/cars/alfa-romeo-brera-g1.webp",
+    "article": "Commons search: Alfa Romeo Brera 2007",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Alfa_Romeo_Brera_V6_coupe_(23416268426).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Brera_2.2_JTS_16V_(2009)_(53332000626).jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-giulia-g1": {
+    "file": "/cars/alfa-romeo-giulia-g1.webp",
+    "article": "Commons search: Alfa Romeo Giulia 1964",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Alfa_Romeo_Giulia_TZ_Autobau.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1962-06-27_Monza_Alfa_Romeo_Giulia_TI_presented,_Luraghi.jpg",
+      "https://commons.wikimedia.org/wiki/File:1964_Alfa_Romeo_Giulia_TZ_Autobau.jpg"
+    ],
+    "rejected": true
+  },
+  "alfa-romeo-giulia-g2": {
+    "file": "/cars/alfa-romeo-giulia-g2.webp",
+    "article": "Commons search: Alfa Romeo Giulia 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Alfa_Romeo_Giulia_Q4,_front_left,_10-17-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulia_BW_2016-09-03_14-21-23.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-giulia-sprint-gta-g1": {
+    "file": "/cars/alfa-romeo-giulia-sprint-gta-g1.webp",
+    "article": "Commons search: Alfa Romeo Giulia Sprint GTA 1967",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Rex Gray",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Alfa_Romeo_Giulia_GTA_-_white_-_fvr.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1965_Alfa_Romeo_Giulia_Sprint_GTA_Red.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-giulietta-g1": {
+    "file": "/cars/alfa-romeo-giulietta-g1.webp",
+    "article": "Commons search: Alfa Romeo Giulietta 1954",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Zairon",
+    "source": "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_1955_Alfa_Romeo_Giulietta_Berlina,_front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-giulietta-g2": {
+    "file": "/cars/alfa-romeo-giulietta-g2.webp",
+    "article": "Commons search: Alfa Romeo Giulietta 1977",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulietta_1984.jpg",
+    "verified": true
+  },
+  "alfa-romeo-giulietta-g3": {
+    "file": "/cars/alfa-romeo-giulietta-g3.webp",
+    "article": "Commons search: Alfa Romeo Giulietta 2012",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Giulietta_(940)_registered_September_2012_1368cc.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2010_Alfa_Romeo_Giulietta_white_(cropped).jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-gt-g1": {
+    "file": "/cars/alfa-romeo-gt-g1.webp",
+    "article": "Commons search: Alfa Romeo GT 2005",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_GT_1.9_JTD_16V_(2005)_(52912606790).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006_Alfa_Romeo_GT_-_1998_Alfa_Romeo_GTV_2,0_16V_TSL.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-gtv-g1": {
+    "file": "/cars/alfa-romeo-gtv-g1.webp",
+    "article": "Commons search: Alfa Romeo GTV 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Alfa_Romeo_GTV_V6_Lusso_24V_3.0_Front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-junior-g1": {
+    "file": "/cars/alfa-romeo-junior-g1.webp",
+    "article": "Commons search: Alfa Romeo Junior 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Junior_Auto_Zuerich_2024_DSC_6376.jpg",
+    "verified": true
+  },
+  "alfa-romeo-mito-g1": {
+    "file": "/cars/alfa-romeo-mito-g1.webp",
+    "article": "Commons search: Alfa Romeo MiTo 2008",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bahnfrend",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Alfa_Romeo_MiTo_Goodwood,_2009_(01).jpg",
+    "verified": true
+  },
+  "alfa-romeo-montreal-g1": {
+    "file": "/cars/alfa-romeo-montreal-g1.webp",
+    "article": "Commons search: Alfa Romeo Montreal 1972",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:AutoCl%C3%A1sica_2026._Alfa_Romeo_Montreal_1972.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Arese_Museo_Storico_Alfa_Romeo_1970_Montreal_3.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-spider-g1": {
+    "file": "/cars/alfa-romeo-spider-g1.webp",
+    "article": "Commons search: Alfa Romeo Spider 1966",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_Alfa_Romeo_Spider_front.jpg",
+    "verified": true
+  },
+  "alfa-romeo-spider-g2": {
+    "file": "/cars/alfa-romeo-spider-g2.webp",
+    "article": "Commons search: Alfa Romeo Spider 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_(1995)_DSC_8914.jpg",
+    "verified": true
+  },
+  "alfa-romeo-spider-g3": {
+    "file": "/cars/alfa-romeo-spider-g3.webp",
+    "article": "Commons search: Alfa Romeo Spider 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Alfa_Romeo_Spider_July_2008_at_Snetterton.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:11-08-07_Alfa_Romeo_Spider_2006_in_Porto_Recanati_front_view_11.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-stelvio-g1": {
+    "file": "/cars/alfa-romeo-stelvio-g1.webp",
+    "article": "Commons search: Alfa Romeo Stelvio 2017",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Alfa_Romeo_Stelvio_Milano_Edizione_TD_Automatic_2.1.jpg",
+    "verified": true
+  },
+  "alfa-romeo-sz-rz-g1": {
+    "file": "/cars/alfa-romeo-sz-rz-g1.webp",
+    "article": "Commons search: Alfa Romeo RZ 1989",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Alfa_Romeo_SZ_3.0_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:R%C3%A9tromobile_2018_-_Alfa_Romeo_SZ_-_1989_-_002.jpg"
+    ],
+    "verified": true
+  },
+  "alfa-romeo-tonale-g1": {
+    "file": "/cars/alfa-romeo-tonale-g1.webp",
+    "article": "Commons search: Alfa Romeo Tonale 2022",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Alfa_Romeo_Tonale_Speciale_in_Verde_Montreal,_front_left_(NYIAS_2022).jpg",
+    "verified": true
   }
 }
