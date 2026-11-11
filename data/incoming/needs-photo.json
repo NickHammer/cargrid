@@ -1311,6 +1311,2233 @@
     "image_url": ""
   },
   {
+    "id": "ford-bronco-g3",
+    "make": "Ford",
+    "model": "Bronco",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1986,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-cortina-g4",
+    "make": "Ford",
+    "model": "Cortina",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1976,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 57,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-econoline-e-series-g1",
+    "make": "Ford",
+    "model": "Econoline / E-Series",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-econoline-e-series-g3",
+    "make": "Ford",
+    "model": "Econoline / E-Series",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1991,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 245,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-econoline-e-series-g4",
+    "make": "Ford",
+    "model": "Econoline / E-Series",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": null,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8",
+      "V10"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-ecosport-g1",
+    "make": "Ford",
+    "model": "EcoSport",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 98,
+    "power_output_hp_max": 143,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escape-g3",
+    "make": "Ford",
+    "model": "Escape",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 245,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escort-europe-g3",
+    "make": "Ford",
+    "model": "Escort (Europe)",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1986,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escort-europe-g4",
+    "make": "Ford",
+    "model": "Escort (Europe)",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1986,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escort-europe-g5",
+    "make": "Ford",
+    "model": "Escort (Europe)",
+    "generation": 5,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escort-europe-g6",
+    "make": "Ford",
+    "model": "Escort (Europe)",
+    "generation": 6,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 113,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-escort-na-g3",
+    "make": "Ford",
+    "model": "Escort (NA)",
+    "generation": 3,
+    "brands": [
+      "Ford",
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-everest-g1",
+    "make": "Ford",
+    "model": "Everest",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 154,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-explorer-g4",
+    "make": "Ford",
+    "model": "Explorer",
+    "generation": 4,
+    "brands": [
+      "Ford",
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 292,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-f-150-lightning-g1",
+    "make": "Ford",
+    "model": "F-150 Lightning",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 452,
+    "power_output_hp_max": 580,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-f-series-g3",
+    "make": "Ford",
+    "model": "F-Series",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 139,
+    "power_output_hp_max": 186,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-f-series-g5",
+    "make": "Ford",
+    "model": "F-Series",
+    "generation": 5,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-f-series-g8",
+    "make": "Ford",
+    "model": "F-Series",
+    "generation": 8,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-f-series-g9",
+    "make": "Ford",
+    "model": "F-Series",
+    "generation": 9,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 245,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-fairmont-g1",
+    "make": "Ford",
+    "model": "Fairmont",
+    "generation": 1,
+    "brands": [
+      "Ford",
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g1",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 121,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g2",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1966,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g3",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1972,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g4",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1979,
+    "production_end": 1988,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g5",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 5,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 121,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g6",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 6,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1994,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 158,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g7",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 7,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 196,
+    "power_output_hp_max": 295,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-au-g8",
+    "make": "Ford",
+    "model": "Falcon (AU)",
+    "generation": 8,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 389,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-us-g1",
+    "make": "Ford",
+    "model": "Falcon (US)",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 164,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-us-g2",
+    "make": "Ford",
+    "model": "Falcon (US)",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-falcon-us-g3",
+    "make": "Ford",
+    "model": "Falcon (US)",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1966,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-focus-g4",
+    "make": "Ford",
+    "model": "Focus",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-freestyle-taurus-x-g1",
+    "make": "Ford",
+    "model": "Freestyle / Taurus X",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 203,
+    "power_output_hp_max": 263,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-galaxie-g1",
+    "make": "Ford",
+    "model": "Galaxie",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1974,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-galaxy-g3",
+    "make": "Ford",
+    "model": "Galaxy",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-granada-europe-g2",
+    "make": "Ford",
+    "model": "Granada (Europe)",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1985,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 158,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-granada-na-g1",
+    "make": "Ford",
+    "model": "Granada (NA)",
+    "generation": 1,
+    "brands": [
+      "Ford",
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 154,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-gt40-g1",
+    "make": "Ford",
+    "model": "GT40",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 485,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-model-18-model-b-g1",
+    "make": "Ford",
+    "model": "Model 18 / Model B",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1932,
+    "production_end": 1934,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 75,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-mondeo-g1",
+    "make": "Ford",
+    "model": "Mondeo",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1993,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 168,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-mondeo-g3",
+    "make": "Ford",
+    "model": "Mondeo",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-mustang-g2",
+    "make": "Ford",
+    "model": "Mustang",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 139,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "aliases": [
+      "Mustang II"
+    ]
+  },
+  {
+    "id": "ford-mustang-g3",
+    "make": "Ford",
+    "model": "Mustang",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1979,
+    "production_end": 1993,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-mustang-g7",
+    "make": "Ford",
+    "model": "Mustang",
+    "generation": 7,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 315,
+    "power_output_hp_max": 815,
+    "power_output_ranges": [
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-puma-gen-e-g1",
+    "make": "Ford",
+    "model": "Puma Gen-E",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 166,
+    "power_output_hp_max": 166,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-rs200-g1",
+    "make": "Ford",
+    "model": "RS200",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1986,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-s-max-g1",
+    "make": "Ford",
+    "model": "S-Max",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 123,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-tempo-g1",
+    "make": "Ford",
+    "model": "Tempo",
+    "generation": 1,
+    "brands": [
+      "Ford",
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 52,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-thunderbird-g8",
+    "make": "Ford",
+    "model": "Thunderbird",
+    "generation": 8,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1982,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 131,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-transit-connect-g1",
+    "make": "Ford",
+    "model": "Transit Connect",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2023,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 169,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-transit-g2",
+    "make": "Ford",
+    "model": "Transit",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-transit-g3",
+    "make": "Ford",
+    "model": "Transit",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1986,
+    "production_end": 2000,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 145,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "ford-transit-g6",
+    "make": "Ford",
+    "model": "Transit",
+    "generation": 6,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD",
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 197,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "holden-astra-g1",
     "make": "Holden",
     "model": "Astra",

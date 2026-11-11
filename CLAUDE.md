@@ -40,6 +40,14 @@ node scripts/fetch-car-specs.mjs "<make>" "<model>"
 # Extend the daily grid schedule (idempotent — existing dates are kept)
 node scripts/generate-grids.mjs --from 2027-10-22 --days 180
 
+# Rebuild future dates so newly eligible categories can appear.
+# --force REPLACES the file with exactly the range you ask for; it does not
+# merge. Dates before --from are DELETED, including today's live grid and the
+# whole archive. Copy data/grids.json first, regenerate from tomorrow, then put
+# the past dates back and diff them — they must be byte-identical, or a player
+# mid-game sees their board change under them.
+node scripts/generate-grids.mjs --from <tomorrow> --days <n> --force
+
 # Which categories can't appear in any grid, and which are one partner from it
 node scripts/generate-grids.mjs --report
 

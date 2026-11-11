@@ -15290,5 +15290,2107 @@
     "artist": "Ethan Llamas",
     "source": "https://commons.wikimedia.org/wiki/File:2007_Mazda_Tribute_2.3L_2WD_in_Sublime_2-Tone,_front_left.jpg",
     "verified": true
+  },
+  "ford-aerostar-g1": {
+    "file": "/cars/ford-aerostar-g1.webp",
+    "article": "Commons search: Ford Aerostar 1986",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Aerostar_2.3_XL_1986_(17139184721).jpg",
+    "verified": true
+  },
+  "ford-anglia-g1": {
+    "file": "/cars/ford-anglia-g1.webp",
+    "article": "Commons search: Ford Anglia 105E",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Alf van Beem",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Ford_105E_Anglia,_licence_AL-17-79,_pic6.JPG",
+    "verified": true
+  },
+  "ford-aspire-g1": {
+    "file": "/cars/ford-aspire-g1.webp",
+    "article": "Commons search: Ford Aspire 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Ford_Aspire_in_Blueberry,_Front_Left,_02-11-2020.jpg",
+    "verified": true
+  },
+  "ford-b-max-g1": {
+    "file": "/cars/ford-b-max-g1.webp",
+    "article": "Commons search: Ford B-Max 2014",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_B-Max_Titanium_%E2%80%93_Frontansicht,_22._Februar_2014,_Ratingen.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_B-Max_%C3%A9corch%C3%A9e_-_Mondial_de_l%27Automobile_de_Paris_2012_-_001.jpg"
+    ],
+    "verified": true
+  },
+  "ford-bronco-g2": {
+    "file": "/cars/ford-bronco-g2.webp",
+    "article": "Commons search: Ford Bronco 1978",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Magley64",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_ford_bronco_front.JPG",
+    "verified": true
+  },
+  "ford-bronco-g3": {
+    "file": "/cars/ford-bronco-g3.webp",
+    "article": "Commons search: Ford Bronco 1982",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Karl Schumacher",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_OvalOffice.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_OvalOffice.jpg"
+    ]
+  },
+  "ford-bronco-g4": {
+    "file": "/cars/ford-bronco-g4.webp",
+    "article": "Commons search: Ford Bronco 1987",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1987-91_Ford_Bronco.jpg",
+    "verified": true
+  },
+  "ford-bronco-g5": {
+    "file": "/cars/ford-bronco-g5.webp",
+    "article": "Commons search: Ford Bronco 1992",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Ford_Bronco_XLT_in_Deep_Shadow_Blue_Metallic,_front_left,_07-04-2026.jpg",
+    "verified": true
+  },
+  "ford-bronco-g6": {
+    "file": "/cars/ford-bronco-g6.webp",
+    "article": "Commons search: Ford Bronco 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Big_Bend,_Front_Right,_07-11-2021.jpg",
+    "verified": true
+  },
+  "ford-bronco-ii-g1": {
+    "file": "/cars/ford-bronco-ii-g1.webp",
+    "article": "Commons search: Ford Bronco II 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Ford_Bronco_(13886262896).jpg",
+    "verified": true
+  },
+  "ford-bronco-sport-g1": {
+    "file": "/cars/ford-bronco-sport-g1.webp",
+    "article": "Commons search: Ford Bronco Sport 2021",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "SUMMITAUTO",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_Bronco_Sport_Badlands_front_view.png",
+    "verified": true
+  },
+  "ford-c-max-g1": {
+    "file": "/cars/ford-c-max-g1.webp",
+    "article": "Commons search: Ford C-Max 2005",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Ford_Focus_C-Max_Ghia_2.0_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_C-Max_1.6_TDCi_Trend_(II)_%E2%80%93_Frontansicht_(1),_30._Juli_2011,_Mettmann.jpg"
+    ],
+    "verified": true
+  },
+  "ford-c-max-g2": {
+    "file": "/cars/ford-c-max-g2.webp",
+    "article": "Commons search: Ford C-Max 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_C-Max_Zetec_TD_115_1.8_Front.jpg",
+    "verified": true
+  },
+  "ford-capri-g1": {
+    "file": "/cars/ford-capri-g1.webp",
+    "article": "Commons search: Ford Capri Mk1",
+    "matched": "search",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "PhG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_capri_mk1_1973.jpg",
+    "verified": true
+  },
+  "ford-capri-g2": {
+    "file": "/cars/ford-capri-g2.webp",
+    "article": "Commons search: Ford Capri Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "PhG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_capri_mk2_1974.jpg",
+    "verified": true
+  },
+  "ford-capri-g3": {
+    "file": "/cars/ford-capri-g3.webp",
+    "article": "Commons search: Ford Capri Mk3",
+    "matched": "search",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "PhG",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_capri_mk3_1978.jpg",
+    "verified": true
+  },
+  "ford-capri-g4": {
+    "file": "/cars/ford-capri-g4.webp",
+    "article": "Commons search: Ford Capri EV",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Capri_(2024)_Auto_Zuerich_2024_DSC_6382.jpg",
+    "verified": true
+  },
+  "ford-contour-g1": {
+    "file": "/cars/ford-contour-g1.webp",
+    "article": "Commons search: Ford Contour 1995",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Ford_Contour_GL_in_Toreador_Red_Metallic,_front_left,_10-10-2026.jpg",
+    "verified": true
+  },
+  "ford-cortina-g1": {
+    "file": "/cars/ford-cortina-g1.webp",
+    "article": "Commons search: Ford Cortina Mk1",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Cortina_Mk1_2-door_post_facelift_1498cc_registered_December_1966.jpg",
+    "verified": true
+  },
+  "ford-cortina-g2": {
+    "file": "/cars/ford-cortina-g2.webp",
+    "article": "Commons search: Ford Cortina Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Ford_Cortina_Lotus_MK2.jpg",
+    "verified": true
+  },
+  "ford-cortina-g3": {
+    "file": "/cars/ford-cortina-g3.webp",
+    "article": "Commons search: Ford Cortina Mk3",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "NZ Car Freak",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Ford_Cortina_2000_GT_(Mk3).jpg",
+    "verified": true
+  },
+  "ford-cortina-g4": {
+    "file": "/cars/ford-cortina-g4.webp",
+    "article": "Commons search: Ford Mk4",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Rudolf Stricker",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_front_20070926.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Ford_Cortina_1.6L_(Mk4).jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_front_20070926.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-cortina-g5": {
+    "file": "/cars/ford-cortina-g5.webp",
+    "article": "Commons search: Ford Cortina Mk5",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "GPS 56 from New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Ford_Cortina_Mk5_(34443896420).jpg",
+    "verified": true
+  },
+  "ford-crown-victoria-g1": {
+    "file": "/cars/ford-crown-victoria-g1.webp",
+    "article": "Commons search: Ford Crown Victoria 1992",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "BlueCrabRedCrab",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Ford_Crown_Victoria_LX_in_Medium_Regatta_Blue_Metallic,_front_left,_4-3-2021.jpg",
+    "verified": true
+  },
+  "ford-crown-victoria-g2": {
+    "file": "/cars/ford-crown-victoria-g2.webp",
+    "article": "Commons search: Ford Crown Victoria 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Ford_Crown_Victoria,_front_left,_09-06-2026.jpg",
+    "verified": true
+  },
+  "ford-econoline-e-series-g1": {
+    "file": "/cars/ford-econoline-e-series-g1.webp",
+    "article": "Commons search: Ford E-Series 1961",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Michael Gil from Calgary, AB, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:1961-1967_Ford_E-Series_Van_(4980863112).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Econoline_(1961)_Kulmbach_17RM0427.jpg",
+      "https://commons.wikimedia.org/wiki/File:1961-1967_Ford_E-Series_Van_(4980863112).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-econoline-e-series-g2": {
+    "file": "/cars/ford-econoline-e-series-g2.webp",
+    "article": "Commons search: Ford Econoline 1968",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mister Falcon",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Ford_Econoline_100.jpg",
+    "verified": true
+  },
+  "ford-econoline-e-series-g3": {
+    "file": "/cars/ford-econoline-e-series-g3.webp",
+    "article": "Commons search: Ford E-Series 1975",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "White House Photographic Office (WHPO) - Fitz-Patrick",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_A4334_NLGRF_photo_contact_sheet_(1975-05-02)(Gerald_Ford_Library).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Ford_Econoline_350.JPG",
+      "https://commons.wikimedia.org/wiki/File:Ford_A4334_NLGRF_photo_contact_sheet_(1975-05-02)(Gerald_Ford_Library).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-econoline-e-series-g4": {
+    "file": "/cars/ford-econoline-e-series-g4.webp",
+    "article": "Commons search: Ford E-Series 1992",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_E-Series_(Auto_expo_VAQ_Beaconsfield_2015).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1997_Ford_Econoline_E-150_Explorer_Limited_conversion_van_by_Explorer_Van_Company,_front_right,_05-16-2023.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_E-Series_(Auto_expo_VAQ_Beaconsfield_2015).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-ecosport-g1": {
+    "file": "/cars/ford-ecosport-g1.webp",
+    "article": "Commons search: Ford EcoSport 2005",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "RL GNZLZ",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_1.6_XLT_2005.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Lamparaaltabaja-FordEcosport.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_1.6_XLT_2005.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-ecosport-g2": {
+    "file": "/cars/ford-ecosport-g2.webp",
+    "article": "Commons search: Ford EcoSport 2013",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_EcoSport_1.6_Titanium_2013_(17393024331).jpg",
+    "verified": true
+  },
+  "ford-edge-g2": {
+    "file": "/cars/ford-edge-g2.webp",
+    "article": "Commons search: Ford Edge 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Edge_IAA_2015.jpg",
+    "verified": true
+  },
+  "ford-escape-g2": {
+    "file": "/cars/ford-escape-g2.webp",
+    "article": "Commons search: Ford Escape 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_Escape_XLT,_Front_Left,_02-18-2021.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2008_Ford_Escape_Hybrid_Taxi.JPG"
+    ],
+    "verified": true
+  },
+  "ford-escape-g3": {
+    "file": "/cars/ford-escape-g3.webp",
+    "article": "Commons search: Ford Escape 2013",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Michael Sheehan",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_View_of_2013_Ford_Escape_(6615503641).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Front_View_of_2013_Ford_Escape_(6615503641).jpg"
+    ]
+  },
+  "ford-escape-g4": {
+    "file": "/cars/ford-escape-g4.webp",
+    "article": "Commons search: Ford Escape 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Ford_Escape_ST-Line_AWD_front.jpg",
+    "verified": true
+  },
+  "ford-escort-europe-g1": {
+    "file": "/cars/ford-escort-europe-g1.webp",
+    "article": "Commons search: Ford Escort (Europe) 1968",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Ford_Escort_Super.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford-fiesta-mk1_1976.jpg"
+    ],
+    "verified": true
+  },
+  "ford-escort-europe-g2": {
+    "file": "/cars/ford-escort-europe-g2.webp",
+    "article": "Commons search: Ford Escort (Europe) Mk2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Ford_Escort_1.3L_(6152065729).jpg",
+    "verified": true
+  },
+  "ford-escort-europe-g3": {
+    "file": "/cars/ford-escort-europe-g3.webp",
+    "article": "Commons search: Ford Mk3",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985_Ford_Escort_XR3i_Cabriolet_(37047116370).jpg",
+      "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG"
+    ],
+    "rejected": true
+  },
+  "ford-escort-europe-g4": {
+    "file": "/cars/ford-escort-europe-g4.webp",
+    "article": "Commons search: Ford Escort (Europe) 1986",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Pedro Ribeiro Simões from Lisboa, Portugal",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_RS_200_(this_is_the_car_involved_in_The_accident_at_Rally_Portugal)_(11799405975).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_front_20070926.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_RS_200_(this_is_the_car_involved_in_The_accident_at_Rally_Portugal)_(11799405975).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-escort-europe-g5": {
+    "file": "/cars/ford-escort-europe-g5.webp",
+    "article": "Commons search: Ford Escort (Europe) 1992",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "John K  Thorne from Universal , Universal",
+    "source": "https://commons.wikimedia.org/wiki/File:Art_Deco_Haynes_Ford_Maidstone._(51997457898).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990_Ford_Laser_(KE)_GL_sedan_(8530823496).jpg",
+      "https://commons.wikimedia.org/wiki/File:Art_Deco_Haynes_Ford_Maidstone._(51997457898).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-escort-europe-g6": {
+    "file": "/cars/ford-escort-europe-g6.webp",
+    "article": "Commons search: Ford Escort (Europe) 1997",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "User Melderen on en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Ford_Escort.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_6._Generation_5-T%C3%BCrer_front.jpg",
+      "https://commons.wikimedia.org/wiki/File:1997_Ford_Escort.JPG"
+    ],
+    "rejected": true
+  },
+  "ford-escort-na-g1": {
+    "file": "/cars/ford-escort-na-g1.webp",
+    "article": "Commons search: Ford Escort (NA) 1983",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:81-85_Ford_Escort.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1981_Ford_Escort_-_Flickr_-_dave_7.jpg"
+    ],
+    "verified": true
+  },
+  "ford-escort-na-g2": {
+    "file": "/cars/ford-escort-na-g2.webp",
+    "article": "Commons search: Ford Escort (NA) 1991",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1991-1994_Ford_Escort_LX_hatch_front.jpg",
+    "verified": true
+  },
+  "ford-escort-na-g3": {
+    "file": "/cars/ford-escort-na-g3.webp",
+    "article": "Commons search: Ford Escort (NA) 1999",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DestinationFearFan",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Ford_Escort_SE_Wagon.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1997_Ford_Escort_LX_Sport_wagon,_front_8.18.19.jpg",
+      "https://commons.wikimedia.org/wiki/File:1999_Ford_Escort_SE_Wagon.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-escort-rs-cosworth-g1": {
+    "file": "/cars/ford-escort-rs-cosworth-g1.webp",
+    "article": "Commons search: Ford Escort RS Cosworth 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Ford_Escort_RS_Cosworth_2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1992_Ford_Escort_RS_Cosworth_Rally_HCC23.jpg"
+    ],
+    "verified": true
+  },
+  "ford-everest-g1": {
+    "file": "/cars/ford-everest-g1.webp",
+    "article": "Commons search: Ford Everest 2005",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ziaur6786",
+    "source": "https://commons.wikimedia.org/wiki/File:Front_view.RFM.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Everest_3.0_Turbo_4WD_XLT_(2015)_(52720097112).jpg",
+      "https://commons.wikimedia.org/wiki/File:Front_view.RFM.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-everest-g2": {
+    "file": "/cars/ford-everest-g2.webp",
+    "article": "Commons search: Ford Everest 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "NZ Car Freak",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Ford_Everest_Titanium_(New_Zealand).jpg",
+    "verified": true
+  },
+  "ford-everest-g3": {
+    "file": "/cars/ford-everest-g3.webp",
+    "article": "Commons search: Ford Everest 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Everest_III_02_--_Bangkok_Motor_Show_--_2022-03-23.jpg",
+    "verified": true
+  },
+  "ford-exp-g1": {
+    "file": "/cars/ford-exp-g1.webp",
+    "article": "Commons search: Ford EXP 1982",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Ford_EXP_front_(cropped).jpg",
+    "verified": true
+  },
+  "ford-expedition-g2": {
+    "file": "/cars/ford-expedition-g2.webp",
+    "article": "Commons search: Ford Expedition 2003",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Expedition_XLT_2003.jpg",
+    "verified": true
+  },
+  "ford-expedition-g3": {
+    "file": "/cars/ford-expedition-g3.webp",
+    "article": "Commons search: Ford Expedition 2007",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2007-Ford-Expedition-EL.jpg",
+    "verified": true
+  },
+  "ford-expedition-g4": {
+    "file": "/cars/ford-expedition-g4.webp",
+    "article": "Commons search: Ford Expedition 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Ford_Expedition_XLT,_front_7.17.19.jpg",
+    "verified": true
+  },
+  "ford-expedition-g5": {
+    "file": "/cars/ford-expedition-g5.webp",
+    "article": "Commons search: Ford Expedition 2025",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Raszbeary",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Ford_Expedition_On_Display_(Front)_(2025_NYC_Auto_Show).png",
+    "verified": true
+  },
+  "ford-explorer-ev-g1": {
+    "file": "/cars/ford-explorer-ev-g1.webp",
+    "article": "Commons search: Ford Explorer EV 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_EV_Auto_Zuerich_2024_DSC_6360.jpg",
+    "verified": true
+  },
+  "ford-explorer-g2": {
+    "file": "/cars/ford-explorer-g2.webp",
+    "article": "Commons search: Ford Explorer 1995",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_Gen2_1995-2001_special_BLACK_EDITION_frontleft_2008-04-03_U.jpg",
+    "verified": true
+  },
+  "ford-explorer-g3": {
+    "file": "/cars/ford-explorer-g3.webp",
+    "article": "Commons search: Ford Explorer 2002",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Ford_Explorer_XLS_in_Silver_Birch_Metallic,_front_left,_05-17-2022.jpg",
+    "verified": true
+  },
+  "ford-explorer-g4": {
+    "file": "/cars/ford-explorer-g4.webp",
+    "article": "Commons search: Ford Explorer 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_Gen2_1995-2001_special_BLACK_EDITION_frontleft_2008-04-03_U.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006_Ford_Explorer_with_Ramones_custom_graphics.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Explorer_Gen2_1995-2001_special_BLACK_EDITION_frontleft_2008-04-03_U.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-explorer-g5": {
+    "file": "/cars/ford-explorer-g5.webp",
+    "article": "Commons search: Ford Explorer 2011",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "2007FordExplorer",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Ford_Explorer_Limited_(front).jpg",
+    "verified": true
+  },
+  "ford-explorer-g6": {
+    "file": "/cars/ford-explorer-g6.webp",
+    "article": "Commons search: Ford Explorer 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Ford_Explorer_XLT_02-15-2020_Front.jpg",
+    "verified": true
+  },
+  "ford-explorer-sport-trac-g1": {
+    "file": "/cars/ford-explorer-sport-trac-g1.webp",
+    "article": "Commons search: Ford Explorer Sport Trac 2001",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Ford_Explorer_Sport_Trac_in_Black,_front_right,_09-19-2026.jpg",
+    "verified": true
+  },
+  "ford-f-150-g10": {
+    "file": "/cars/ford-f-150-g10.webp",
+    "article": "Commons search: Ford F-150 1999",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Ford_F-150_XL_SuperCab_in_Forest_Service_Green,_Front_Left,_08-06-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1997_Ford_Econoline_E-150_Explorer_Limited_conversion_van_by_Explorer_Van_Company,_front_right,_05-16-2023.jpg"
+    ],
+    "verified": true
+  },
+  "ford-f-150-g11": {
+    "file": "/cars/ford-f-150-g11.webp",
+    "article": "Commons search: Ford F-150 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jimwww",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Ford_F-150_XLT_Lifted..jpg",
+    "verified": true
+  },
+  "ford-f-150-g12": {
+    "file": "/cars/ford-f-150-g12.webp",
+    "article": "Commons search: Ford F-150 2009",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Ford_F-150_XLT_5.4_V8.jpg",
+    "verified": true
+  },
+  "ford-f-150-g13": {
+    "file": "/cars/ford-f-150-g13.webp",
+    "article": "Commons search: Ford F-150 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Ford_F-150_Lariat_SuperCab_4x4_with_Lariat_Chrome_package,_front_right,_06-22-2024.jpg",
+    "verified": true
+  },
+  "ford-f-150-g14": {
+    "file": "/cars/ford-f-150-g14.webp",
+    "article": "Commons search: Ford F-150 2021",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Gold Pony",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_(fourteenth_generation)_front_view_01.png",
+    "verified": true
+  },
+  "ford-f-150-lightning-g1": {
+    "file": "/cars/ford-f-150-lightning-g1.webp",
+    "article": "Commons search: Ford EV",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_EV_IAA_2023_1X7A0593.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Green_EV_plate_light_truck_CRI_02_2023_1905.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Explorer_EV_IAA_2023_1X7A0593.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-f-150-raptor-g1": {
+    "file": "/cars/ford-f-150-raptor-g1.webp",
+    "article": "Commons search: Ford F-150 Raptor 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_F-150_SVT_Raptor_SuperCab,_front_left,_04-04-2023.jpg",
+    "verified": true
+  },
+  "ford-f-150-raptor-g2": {
+    "file": "/cars/ford-f-150-raptor-g2.webp",
+    "article": "Commons search: Ford F-150 Raptor 2017",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Ford_F-150_Raptor_Crew_Cab.jpg",
+    "verified": true
+  },
+  "ford-f-150-raptor-g3": {
+    "file": "/cars/ford-f-150-raptor-g3.webp",
+    "article": "Commons search: Ford F-150 Raptor 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_F-150_Raptor,_front.jpg",
+    "verified": true
+  },
+  "ford-f-150-svt-lightning-g1": {
+    "file": "/cars/ford-f-150-svt-lightning-g1.webp",
+    "article": "Commons search: Ford F-150 SVT Lightning 1993",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_F-150_Lightning_(1994)_(54872367368).jpg",
+    "verified": true
+  },
+  "ford-f-150-svt-lightning-g2": {
+    "file": "/cars/ford-f-150-svt-lightning-g2.webp",
+    "article": "Commons search: Ford F-150 SVT Lightning 1999",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Ford_F-150_SVT_Lightning_5.4.jpg",
+    "verified": true
+  },
+  "ford-f-series-g1": {
+    "file": "/cars/ford-f-series-g1.webp",
+    "article": "Commons search: Ford F-Series 1950",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mister Falcon",
+    "source": "https://commons.wikimedia.org/wiki/File:1950_Ford_F-1_Pickup_Truck.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_F-Series_(1948)_Panel_van_Classic-Gala_2021_1X7A0084.jpg"
+    ],
+    "verified": true
+  },
+  "ford-f-series-g3": {
+    "file": "/cars/ford-f-series-g3.webp",
+    "article": "Commons search: Ford F-Series 1959",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Lyn Gateley from Silicon Valley, CA, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1966_Plymouth_VIP_vs_1959_Ford_F-Series_pickup;_2005_Hot_August_Nights_(355606373).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1957_Chevy_Bel_Air_4-Door_vs_1955_Ford_F-Series_pickup_@_2005_Hot_August_Nights_(355606257).jpg",
+      "https://commons.wikimedia.org/wiki/File:1966_Plymouth_VIP_vs_1959_Ford_F-Series_pickup;_2005_Hot_August_Nights_(355606373).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-f-series-g4": {
+    "file": "/cars/ford-f-series-g4.webp",
+    "article": "Commons search: Ford F-Series 1963",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Xnatedawgx",
+    "source": "https://commons.wikimedia.org/wiki/File:1963_Ford_F-Series_pickup_truck,_Golden_Super_Cruise_2026-09-05.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1965%E2%80%931966_Ford_F-Series,_red_%26_white,_Golden_Super_Cruise_2026-10-03.jpg"
+    ],
+    "verified": true
+  },
+  "ford-f-series-g5": {
+    "file": "/cars/ford-f-series-g5.webp",
+    "article": "Commons search: Ford F-Series 1969",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Andrew Bone from Weymouth, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_F-Series_(1969)_(51185397933).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_F-Series_(1967),_two-tone_custom,_Golden_Super_Cruise_2026-07-04.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_F-Series_(1969)_(51185397933).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-f-series-g7": {
+    "file": "/cars/ford-f-series-g7.webp",
+    "article": "Commons search: Ford F-Series 1980",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Ford_F-100_Ranger_in_Candy_Apple_Red,_Front_Right,_06-26-2022.jpg",
+    "verified": true
+  },
+  "ford-f-series-g8": {
+    "file": "/cars/ford-f-series-g8.webp",
+    "article": "Commons search: Ford F-Series 1987",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Ford Motor Company",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Ford_F-Series_XLT_Lariat_instrument_panel.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1987_Ford_F-Series_XLT_Lariat_instrument_panel.jpg"
+    ]
+  },
+  "ford-f-series-g9": {
+    "file": "/cars/ford-f-series-g9.webp",
+    "article": "Commons search: Ford F-Series 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LBM1948",
+    "source": "https://commons.wikimedia.org/wiki/File:Mendoza,_calles_1994_05.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1992-98_Ford_F-Super_Duty.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mendoza,_calles_1994_05.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-fairlane-g1": {
+    "file": "/cars/ford-fairlane-g1.webp",
+    "article": "Commons search: Ford Fairlane 1955",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1955_Ford_Fairlane_Crown_Victoria,_front_left,_08-29-2026.jpg",
+    "verified": true
+  },
+  "ford-fairmont-g1": {
+    "file": "/cars/ford-fairmont-g1.webp",
+    "article": "Commons search: Ford Fairmont 1980",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Cars Down Under",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Ford_XD_Fairmont_Ghia_Sedan.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Ford_Fairmont_Wagon_4-Door_(1977_publicity_photo).jpg",
+      "https://commons.wikimedia.org/wiki/File:1980_Ford_XD_Fairmont_Ghia_Sedan.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-au-g1": {
+    "file": "/cars/ford-falcon-au-g1.webp",
+    "article": "Commons search: Ford Falcon (AU) 1962",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1962_Falcon_XL_Armstrong_500_winner_(9031568830).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1962_Falcon_XL_Armstrong_500_winner_(9031568830).jpg"
+    ]
+  },
+  "ford-falcon-au-g2": {
+    "file": "/cars/ford-falcon-au-g2.webp",
+    "article": "Commons search: Ford Falcon (AU) 1968",
+    "matched": "search",
+    "license": "CC BY-SA 2.5 au",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/au/deed.en",
+    "artist": "Bidgee",
+    "source": "https://commons.wikimedia.org/wiki/File:1968_Ford_XR_Falcon_GT.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1966_Ford_XP_Falcon_utility_(5637224076).jpg",
+      "https://commons.wikimedia.org/wiki/File:1968_Ford_XR_Falcon_GT.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-au-g5": {
+    "file": "/cars/ford-falcon-au-g5.webp",
+    "article": "Commons search: Ford Falcon (AU) 1988",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Ford_Falcon_(XG)_XR6_utility_(19157882960).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995_Ford_Falcon_(XG)_XR6_utility_(19157882960).jpg"
+    ]
+  },
+  "ford-falcon-au-g6": {
+    "file": "/cars/ford-falcon-au-g6.webp",
+    "article": "Commons search: Ford Falcon (AU) 1994",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Ford_Falcon_(XG)_XR6_utility_(19157882960).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995_Ford_Falcon_(XG)_XR6_utility_(19157882960).jpg"
+    ]
+  },
+  "ford-falcon-au-g7": {
+    "file": "/cars/ford-falcon-au-g7.webp",
+    "article": "Commons search: Ford AU",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "MartinHansV",
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2000_Ford_Falcon_(AU)_XL_utility_(2008-08-20)_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Ford_Falcon_(AU)_XLS_utility_(2010-05-09).jpg",
+      "https://commons.wikimedia.org/wiki/File:1999-2000_Ford_Falcon_(AU)_XL_utility_(2008-08-20)_01.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-au-g8": {
+    "file": "/cars/ford-falcon-au-g8.webp",
+    "article": "Commons search: Ford Falcon (AU) 2004",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "The original uploader was Jonathan Rabbitt at English Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Ford_Falcon_(AU)_XR8_sedan_(2004-01-24)_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Falcon_AU_of_Steven_Johnson_(2002).jpg",
+      "https://commons.wikimedia.org/wiki/File:1999_Ford_Falcon_(AU)_XR8_sedan_(2004-01-24)_01.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-au-g9": {
+    "file": "/cars/ford-falcon-au-g9.webp",
+    "article": "Commons search: Ford FG",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Ford_Falcon_(FG)_XR6_sedan_(2016-01-04)_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2008_Ford_FG_Falcon_ute_(without_the_tray).jpg"
+    ],
+    "verified": true
+  },
+  "ford-falcon-us-g1": {
+    "file": "/cars/ford-falcon-us-g1.webp",
+    "article": "Commons search: Ford Falcon (US) 1962",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "https://www.flickr.com/photos/photohype/",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Ford_Falcon_XM_Coupe_3.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1961_Ford_Falcon_Convertible.jpg",
+      "https://commons.wikimedia.org/wiki/File:1964_Ford_Falcon_XM_Coupe_3.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-us-g2": {
+    "file": "/cars/ford-falcon-us-g2.webp",
+    "article": "Commons search: Ford Falcon (US) 1965",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1965_Ford_Falcon_Futura_Sports_Coupe_(22650095232).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_falcon_argentina_1964.jpg",
+      "https://commons.wikimedia.org/wiki/File:1965_Ford_Falcon_Futura_Sports_Coupe_(22650095232).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-falcon-us-g3": {
+    "file": "/cars/ford-falcon-us-g3.webp",
+    "article": "Commons search: Ford Falcon (US) 1968",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1968_Ford_Falcon_XT_GT_Candyapple_Red.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1966_Ford_XP_Falcon_utility_(4973176210).jpg",
+      "https://commons.wikimedia.org/wiki/File:1968_Ford_Falcon_XT_GT_Candyapple_Red.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-festiva-g1": {
+    "file": "/cars/ford-festiva-g1.webp",
+    "article": "Commons search: Ford Festiva 1988",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1988-1989_Ford_Festiva_--_02-22-2010.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g1": {
+    "file": "/cars/ford-fiesta-g1.webp",
+    "article": "Commons search: Ford Fiesta Mk1",
+    "matched": "search",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "artist": "Lothar Spurzem",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK_I,_Bj._1981,_getunt_mit_MK-II-Teilen.JPG",
+    "verified": true
+  },
+  "ford-fiesta-g2": {
+    "file": "/cars/ford-fiesta-g2.webp",
+    "article": "Commons search: Ford Fiesta Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1989_Ford_Fiesta_XR2_1.6_Front.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g3": {
+    "file": "/cars/ford-fiesta-g3.webp",
+    "article": "Commons search: Ford Fiesta Mk3",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Bernard Ladenthin",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK3_GFJ_1995_front.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g4": {
+    "file": "/cars/ford-fiesta-g4.webp",
+    "article": "Commons search: Ford Fiesta Mk4",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_(1995-1999)_front.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g5": {
+    "file": "/cars/ford-fiesta-g5.webp",
+    "article": "Commons search: Ford Fiesta Mk5",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Ford_Fiesta_Zetec_1.4_Front.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g6": {
+    "file": "/cars/ford-fiesta-g6.webp",
+    "article": "Commons search: Ford Fiesta Mk6",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_(2008)_Mk6_Trend_5-door_front.jpg",
+    "verified": true
+  },
+  "ford-fiesta-g7": {
+    "file": "/cars/ford-fiesta-g7.webp",
+    "article": "Commons search: Ford Fiesta Mk7",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Ford_Fiesta_Zetec_Turbo_1.0_Front.jpg",
+    "verified": true
+  },
+  "ford-five-hundred-g1": {
+    "file": "/cars/ford-five-hundred-g1.webp",
+    "article": "Commons search: Ford Five Hundred 2007",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Ford_Five_Hundred_in_Alloy_Clearcoat_Metallic,_front_left,_10-11-2025.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2005_Ford_Five_Hundred.jpg"
+    ],
+    "verified": true
+  },
+  "ford-focus-g2": {
+    "file": "/cars/ford-focus-g2.webp",
+    "article": "Commons search: Ford Focus Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "No machine-readable author provided. M 93 assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Focus_II_(Modellpflege,_seit_2008)_front_MJ.JPG",
+    "verified": true
+  },
+  "ford-focus-g3": {
+    "file": "/cars/ford-focus-g3.webp",
+    "article": "Commons search: Ford Focus Mk3",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Ford_Focus_Zetec_Edition_1.0_Front.jpg",
+    "verified": true
+  },
+  "ford-focus-g4": {
+    "file": "/cars/ford-focus-g4.webp",
+    "article": "Commons search: Ford Mk4",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Rudolf Stricker",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_front_20070926.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Focus_MK4_sedan_004.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK4_front_20070926.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-focus-rs-g1": {
+    "file": "/cars/ford-focus-rs-g1.webp",
+    "article": "Commons search: Ford Focus RS Mk1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kieran White from Manchester, England",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Ford_Focus_RS_(12854891325).jpg",
+    "verified": true
+  },
+  "ford-focus-rs-g2": {
+    "file": "/cars/ford-focus-rs-g2.webp",
+    "article": "Commons search: Ford Focus RS Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mk2granada",
+    "source": "https://commons.wikimedia.org/wiki/File:Mk2_Focus_RS.jpg",
+    "verified": true
+  },
+  "ford-freestar-g1": {
+    "file": "/cars/ford-freestar-g1.webp",
+    "article": "Commons search: Ford Freestar 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Ford_Freestar_SE,_front_3.11.20.jpg",
+    "verified": true
+  },
+  "ford-freestyle-taurus-x-g1": {
+    "file": "/cars/ford-freestyle-taurus-x-g1.webp",
+    "article": "Commons search: Ford Freestyle 2007",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Maxi-Napo-99",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Ford_EcoSport_1.6_Freestyle_4x2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Freestyle_3.0_SE_2005_(41267011100).jpg",
+      "https://commons.wikimedia.org/wiki/File:2007_Ford_EcoSport_1.6_Freestyle_4x2.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-fusion-g2": {
+    "file": "/cars/ford-fusion-g2.webp",
+    "article": "Commons search: Ford Fusion 2013",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sarah Larson from Ann Arbor, MI, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Ford_Fusion_(8404102108).jpg",
+    "verified": true
+  },
+  "ford-galaxie-g1": {
+    "file": "/cars/ford-galaxie-g1.webp",
+    "article": "Commons search: Ford Galaxie 1961",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Oleg Yunakov",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Ford_Galaxie_(front).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1959_Ford_Galaxie_Sunliner,_front_right,_09-12-2026.jpg",
+      "https://commons.wikimedia.org/wiki/File:1961_Ford_Galaxie_(front).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-galaxy-g1": {
+    "file": "/cars/ford-galaxy-g1.webp",
+    "article": "Commons search: Ford Galaxy Mk1",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kieran White from Manchester, England",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Ford_Galaxy_2.0_GLX_Automatic_(24784307669).jpg",
+    "verified": true
+  },
+  "ford-galaxy-g2": {
+    "file": "/cars/ford-galaxy-g2.webp",
+    "article": "Commons search: Ford Galaxy 2006",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "H005 at de.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Galaxy_2006_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Moscow_bus_%D0%95688%D0%92%D0%90197_2013-02_Berezhkovskaya_Embankment_Ford_Transit_Mk2_118.JPG"
+    ],
+    "verified": true
+  },
+  "ford-galaxy-g3": {
+    "file": "/cars/ford-galaxy-g3.webp",
+    "article": "Commons search: Ford Galaxy 2015",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Ford_Transit.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Focus_III_Hatch_Sanming_01_2022-08-06.jpg",
+      "https://commons.wikimedia.org/wiki/File:2015_Ford_Transit.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-granada-europe-g1": {
+    "file": "/cars/ford-granada-europe-g1.webp",
+    "article": "Commons search: Ford Granada (Europe) 1972",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Ford_Granada_Mk_I_Ghia_Saloon_(47210858492).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford-fiesta-mk1_1976.jpg"
+    ],
+    "verified": true
+  },
+  "ford-granada-europe-g2": {
+    "file": "/cars/ford-granada-europe-g2.webp",
+    "article": "Commons search: Ford Granada (Europe) 1977",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Ford_Granada_Kombi_2.0_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985_Ford_Fiesta_Popular_Plus_1.6_D_(13918638317).jpg",
+      "https://commons.wikimedia.org/wiki/File:1979_Ford_Granada_Kombi_2.0_front.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-gt-g2": {
+    "file": "/cars/ford-gt-g2.webp",
+    "article": "Commons search: Ford GT 2017",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Latvian98",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Ford_GT_front.JPG",
+    "verified": true
+  },
+  "ford-gt40-g1": {
+    "file": "/cars/ford-gt40-g1.webp",
+    "article": "Commons search: Ford GT40 1966",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_GT40_(1966)_Solitude_Revival_2022_1X7A0005.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1964_Ford_GT40_proto_GT.104.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_GT40_(1966)_Solitude_Revival_2022_1X7A0005.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-ka-g1": {
+    "file": "/cars/ford-ka-g1.webp",
+    "article": "Commons search: Ford Ka 1996",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Ford_KA_1.3_(Front).jpg",
+    "verified": true
+  },
+  "ford-ka-g2": {
+    "file": "/cars/ford-ka-g2.webp",
+    "article": "Commons search: Ford Ka 2008",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "KAgamemnon",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Ka_2009_Front.jpg",
+    "verified": true
+  },
+  "ford-ka-plus-g1": {
+    "file": "/cars/ford-ka-plus-g1.webp",
+    "article": "Commons search: Ford Ka Plus 2014",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Maxi-Napo-99",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Ford_Ka_1.0_Fly_Plus,_facelift_(Brazil,_front_view).jpg",
+    "verified": true
+  },
+  "ford-kuga-g1": {
+    "file": "/cars/ford-kuga-g1.webp",
+    "article": "Commons search: Ford Kuga 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Kuga_from_2008_dealer_decals_frontright_2008-06-09_A.jpg",
+    "verified": true
+  },
+  "ford-kuga-g2": {
+    "file": "/cars/ford-kuga-g2.webp",
+    "article": "Commons search: Ford Kuga 2012",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harvey Bold",
+    "source": "https://commons.wikimedia.org/wiki/File:2012_Ford_Kuga_Titanium_TDCi_-_1997cc_2.0_(163PS)_Diesel_-_Silver_-_08-2024,_Front.jpg",
+    "verified": true
+  },
+  "ford-kuga-g3": {
+    "file": "/cars/ford-kuga-g3.webp",
+    "article": "Commons search: Ford Kuga 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_Kuga_ST-Line_PHEV.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2019_Ford_Kuga_Zetec_TDCi_4x4_Police_6.jpg"
+    ],
+    "verified": true
+  },
+  "ford-ltd-crown-victoria-g1": {
+    "file": "/cars/ford-ltd-crown-victoria-g1.webp",
+    "article": "Commons search: Ford LTD Crown Victoria 1985",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Accord14",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Ford_LTD_Crown_Victoria_2-door_sedan,_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Annandale_-_House_%22Sold%22_(1987).jpg"
+    ],
+    "verified": true
+  },
+  "ford-ltd-g1": {
+    "file": "/cars/ford-ltd-g1.webp",
+    "article": "Commons search: Ford LTD 1965",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1965_Ford_Galaxie_500_LTD_4-Door_Hardtop,_front_right,_05-05-2023.jpg",
+    "verified": true
+  },
+  "ford-maverick-g2": {
+    "file": "/cars/ford-maverick-g2.webp",
+    "article": "Commons search: Ford Maverick 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Ford_Maverick_XLT_AWD,_Front_Right,_10-10-2021.jpg",
+    "verified": true
+  },
+  "ford-model-18-model-b-g1": {
+    "file": "/cars/ford-model-18-model-b-g1.webp",
+    "article": "Commons search: Ford Model B 1932",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Lars-Göran Lindgren Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:1932_Ford_Model_B_45_Coupe_PDE186.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1932_Ford_Model_18_Pickup.jpg",
+      "https://commons.wikimedia.org/wiki/File:1932_Ford_Model_B_45_Coupe_PDE186.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-model-a-g1": {
+    "file": "/cars/ford-model-a-g1.webp",
+    "article": "Commons search: Ford Model A 1927",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Richard Smith",
+    "source": "https://commons.wikimedia.org/wiki/File:1928_Model_A_Ford.jpg",
+    "verified": true
+  },
+  "ford-model-t-g1": {
+    "file": "/cars/ford-model-t-g1.webp",
+    "article": "Commons search: Ford Model T 1908",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Valder137",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Model_T_1909_Serial337_RSideFront_Lake_Mirror_Cassic_16Oct2010_(14877235955).jpg",
+    "verified": true
+  },
+  "ford-mondeo-g1": {
+    "file": "/cars/ford-mondeo-g1.webp",
+    "article": "Commons search: Ford Mk1",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Rudolf Stricker",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK1_front_20071023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1993_Ford_Mondeo_Ghia_(11917946094).jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK1_front_20071023.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-mondeo-g2": {
+    "file": "/cars/ford-mondeo-g2.webp",
+    "article": "Commons search: Ford Mondeo Mk2",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Mondeo_MK2_(1997-2000)_front.jpg",
+    "verified": true
+  },
+  "ford-mondeo-g3": {
+    "file": "/cars/ford-mondeo-g3.webp",
+    "article": "Commons search: Ford Mk3",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2001_Ford_Mondeo_1.8_LX_Estate_(16698373749).jpg",
+      "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG"
+    ],
+    "rejected": true
+  },
+  "ford-mondeo-g4": {
+    "file": "/cars/ford-mondeo-g4.webp",
+    "article": "Commons search: Ford Mondeo Mk4",
+    "matched": "search",
+    "license": "CC BY-SA 2.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "artist": "LSDSL",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Mondeo_3_(2007)_Sedan.jpg",
+    "verified": true
+  },
+  "ford-mondeo-g5": {
+    "file": "/cars/ford-mondeo-g5.webp",
+    "article": "Commons search: Ford Mondeo Mk5",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Mondeo_Mk1_y_Mk5.jpg",
+    "verified": true
+  },
+  "ford-mustang-g2": {
+    "file": "/cars/ford-mustang-g2.webp",
+    "article": "Commons search: Ford Mustang 1976",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Guywelch2000",
+    "source": "https://commons.wikimedia.org/wiki/File:Dyno_Dons_1976_Ford_Mustang_II.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Mustang_II_1974_(15116707559).jpg",
+      "https://commons.wikimedia.org/wiki/File:Dyno_Dons_1976_Ford_Mustang_II.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-mustang-g3": {
+    "file": "/cars/ford-mustang-g3.webp",
+    "article": "Commons search: Ford Mustang 1981",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Ford_Mustang_Cobra_Hatchback_(14203296488).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Mustang_Coup%C3%A9_Ghia,_1979,_Farbe_light_chamois.png",
+      "https://commons.wikimedia.org/wiki/File:1981_Ford_Mustang_Cobra_Hatchback_(14203296488).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-mustang-g7": {
+    "file": "/cars/ford-mustang-g7.webp",
+    "article": "Commons search: Ford Mustang 2026",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Ford_Mustang_GT_convertible,_front_left,_06-06-2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2020_Ford_Mustang_5.0_GT_V8_in_Shadow_Black,_front_right,_06-23-2024.jpg",
+      "https://commons.wikimedia.org/wiki/File:2000_Ford_Mustang_GT_convertible,_front_left,_06-06-2026.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-mustang-mach-e-g1": {
+    "file": "/cars/ford-mustang-mach-e-g1.webp",
+    "article": "Commons search: Ford Mustang Mach-E 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Ford_Mustang_Mach-E_Premium,_front_left,_12-17-2022.jpg",
+    "verified": true
+  },
+  "ford-pinto-g1": {
+    "file": "/cars/ford-pinto-g1.webp",
+    "article": "Commons search: Ford Pinto 1971",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Mustang Joe",
+    "source": "https://commons.wikimedia.org/wiki/File:1971_Ford_Pinto_Runabout_(53931760878).jpg",
+    "verified": true
+  },
+  "ford-probe-g1": {
+    "file": "/cars/ford-probe-g1.webp",
+    "article": "Commons search: Ford Probe 1991",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Lunteren, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Ford_Probe_LX_(8948498139).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1989_Ford_Probe.jpg"
+    ],
+    "verified": true
+  },
+  "ford-probe-g2": {
+    "file": "/cars/ford-probe-g2.webp",
+    "article": "Commons search: Ford Probe 1993",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Ford_Probe_GT_in_Black,_Front_Right,_05-21-2023.jpg",
+    "verified": true
+  },
+  "ford-puma-g1": {
+    "file": "/cars/ford-puma-g1.webp",
+    "article": "Commons search: Ford Puma 1997",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Harvey Bold",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Ford_Puma_Millenium_Edition_-_1679cc_1.7_(125PS)_Petrol_-_Millenium_Yellow_-_12-2023,_Front.jpg",
+    "verified": true
+  },
+  "ford-puma-g2": {
+    "file": "/cars/ford-puma-g2.webp",
+    "article": "Commons search: Ford Puma Crossover",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Ford_Puma_Titanium_EcoBoost_Hybrid_1.0_Front.jpg",
+    "verified": true
+  },
+  "ford-puma-gen-e-g1": {
+    "file": "/cars/ford-puma-gen-e-g1.webp",
+    "article": "Commons search: Ford Puma Gen-E 2026",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "© M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Premium_%E2%80%93_h_28022026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2025_Ford_Puma_Gen-E_Front_View.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Puma_Gen-E_Premium_%E2%80%93_h_28022026.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-ranger-g2": {
+    "file": "/cars/ford-ranger-g2.webp",
+    "article": "Commons search: Ford Ranger 1993",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:1993-1997_Ford_Ranger_XLT_V6_SuperCab.jpg",
+    "verified": true
+  },
+  "ford-ranger-g3": {
+    "file": "/cars/ford-ranger-g3.webp",
+    "article": "Commons search: Ford Ranger 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LoveTripSpotting",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Ford_Ranger_Supercab_XL.jpg",
+    "verified": true
+  },
+  "ford-ranger-g4": {
+    "file": "/cars/ford-ranger-g4.webp",
+    "article": "Commons search: Ford Ranger T6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Ford_Ranger_Limited.jpg",
+    "verified": true
+  },
+  "ford-ranger-g5": {
+    "file": "/cars/ford-ranger-g5.webp",
+    "article": "Commons search: Ford Ranger 2024",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Ford_Ranger_V6_Limited_(Argentina),_front_side.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1994_Ford_Ranger_Splash_4x2_Regular_Cab,_front_left,_09-24-2022.jpg"
+    ],
+    "verified": true
+  },
+  "ford-ranger-raptor-g1": {
+    "file": "/cars/ford-ranger-raptor-g1.webp",
+    "article": "Commons search: Ford Ranger Raptor 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Poramin",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Ranger_Raptor_display_in_Surin.jpg",
+    "verified": true
+  },
+  "ford-ranger-raptor-g2": {
+    "file": "/cars/ford-ranger-raptor-g2.webp",
+    "article": "Commons search: Ford Ranger Raptor 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Ford_Ranger_Raptor_front.jpg",
+    "verified": true
+  },
+  "ford-rs200-g1": {
+    "file": "/cars/ford-rs200-g1.webp",
+    "article": "Commons search: Ford RS200 1986",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Ford_RS200_Rally_car.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1984_Ford_RS200_Rally.jpg",
+      "https://commons.wikimedia.org/wiki/File:1986_Ford_RS200_Rally_car.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-s-max-g1": {
+    "file": "/cars/ford-s-max-g1.webp",
+    "article": "Commons search: Ford S-Max 2006",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_S-Max_Titanium_(II)_%E2%80%93_Frontansicht,_8._November_2015,_D%C3%BCsseldorf.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_MK1_front_20071023.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_S-Max_Titanium_(II)_%E2%80%93_Frontansicht,_8._November_2015,_D%C3%BCsseldorf.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-s-max-g2": {
+    "file": "/cars/ford-s-max-g2.webp",
+    "article": "Commons search: Ford S-Max 2015",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_S-Max_Titanium_(II)_%E2%80%93_Frontansicht,_8._November_2015,_D%C3%BCsseldorf.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_front_20070920.jpg"
+    ],
+    "verified": true
+  },
+  "ford-scorpio-g1": {
+    "file": "/cars/ford-scorpio-g1.webp",
+    "article": "Commons search: Ford Scorpio 1985",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Ford_Granada_Scorpio_I_Automatuc_2.8_Front.jpg",
+    "verified": true
+  },
+  "ford-scorpio-g2": {
+    "file": "/cars/ford-scorpio-g2.webp",
+    "article": "Commons search: Ford Scorpio 1994",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Spanish Coches",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Ford_Scorpio_(5857228013).jpg",
+    "verified": true
+  },
+  "ford-sierra-g1": {
+    "file": "/cars/ford-sierra-g1.webp",
+    "article": "Commons search: Ford Sierra 1982",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Lunteren, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Ford_Sierra_2.0_Ghia_(8854619885).jpg",
+    "verified": true
+  },
+  "ford-sierra-rs-cosworth-g1": {
+    "file": "/cars/ford-sierra-rs-cosworth-g1.webp",
+    "article": "Commons search: Ford Sierra RS Cosworth 1986",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DieselFordMondeo",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Ford_Sierra_RS_Cosworth_-_2.0_(204PS)_petrol_manual_-_2025-05-05,_front_right.jpg",
+    "verified": true
+  },
+  "ford-super-duty-g1": {
+    "file": "/cars/ford-super-duty-g1.webp",
+    "article": "Commons search: Ford Super Duty 1999",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Ford_F-250_Super_Duty_in_Black_Clearcoat,_front_left,_07-22-2022.jpg",
+    "verified": true
+  },
+  "ford-super-duty-g2": {
+    "file": "/cars/ford-super-duty-g2.webp",
+    "article": "Commons search: Ford Super Duty 2010",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-2010_Ford_F-350_Super_Duty_Double_Cabbie.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:US_Navy_SEALs_Ford_F-350_XL_Super_Duty_at_WOWC_2008_front.JPG"
+    ],
+    "verified": true
+  },
+  "ford-super-duty-g3": {
+    "file": "/cars/ford-super-duty-g3.webp",
+    "article": "Commons search: Ford Super Duty 2017",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2017-2019_Ford_F-450_Super_Duty_Crew_Cab_Spinelli.jpg",
+    "verified": true
+  },
+  "ford-super-duty-g4": {
+    "file": "/cars/ford-super-duty-g4.webp",
+    "article": "Commons search: Ford Super Duty 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "deathpallie325",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-350_Super_Duty_front_view.jpg",
+    "verified": true
+  },
+  "ford-taurus-g2": {
+    "file": "/cars/ford-taurus-g2.webp",
+    "article": "Commons search: Ford Taurus 1992",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Ford_Taurus_GL_Sedan,_front_right,_02-06-2023.jpg",
+    "verified": true
+  },
+  "ford-taurus-g3": {
+    "file": "/cars/ford-taurus-g3.webp",
+    "article": "Commons search: Ford Taurus 1996",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1996-1999_Ford_Taurus_SHO_front.jpg",
+    "verified": true
+  },
+  "ford-taurus-g4": {
+    "file": "/cars/ford-taurus-g4.webp",
+    "article": "Commons search: Ford Taurus 2002",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Ford_Taurus_LX,_Front_Left,_06-13-2020.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2000_Ford_Taurus_wagon_in_Graphite_Blue_Metallic,_front_left,_10-11-2025.jpg"
+    ],
+    "verified": true
+  },
+  "ford-taurus-g5": {
+    "file": "/cars/ford-taurus-g5.webp",
+    "article": "Commons search: Ford Taurus 2008",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Ford_Taurus_SEL,_front_left,_02-23-2023.jpg",
+    "verified": true
+  },
+  "ford-taurus-g6": {
+    "file": "/cars/ford-taurus-g6.webp",
+    "article": "Commons search: Ford Taurus 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_Taurus_SE,_front_left,_07-22-2022.jpg",
+    "verified": true
+  },
+  "ford-tempo-g1": {
+    "file": "/cars/ford-tempo-g1.webp",
+    "article": "Commons search: Ford Tempo 1986",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Explorer4x4 at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Ford_Tempo_GL_Coupe.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1984_Ford_Tempo_Sedan_(customized).jpg",
+      "https://commons.wikimedia.org/wiki/File:1986_Ford_Tempo_GL_Coupe.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-territory-g1": {
+    "file": "/cars/ford-territory-g1.webp",
+    "article": "Commons search: Ford Territory 2006",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Bidgee",
+    "source": "https://commons.wikimedia.org/wiki/File:2006-2009_Ford_Territory_(SY)_TX_RWD_wagon_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2005_Ford_Territory_(SX)_TX_wagon_(2007-10-02)_02.jpg"
+    ],
+    "verified": true
+  },
+  "ford-thunderbird-g1": {
+    "file": "/cars/ford-thunderbird-g1.webp",
+    "article": "Commons search: Ford Thunderbird 1955",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1955_Ford_Thunderbird_front.jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g10": {
+    "file": "/cars/ford-thunderbird-g10.webp",
+    "article": "Commons search: Ford Thunderbird 1989",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Thunderbird_3.8_1989_(10790667376).jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g11": {
+    "file": "/cars/ford-thunderbird-g11.webp",
+    "article": "Commons search: Ford Thunderbird 2002",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Ford_Thunderbird_Deluxe,_front_left,_09-12-2026.jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g2": {
+    "file": "/cars/ford-thunderbird-g2.webp",
+    "article": "Commons search: Ford Thunderbird 1958",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1958_Ford_Thunderbird,_front_left,_08-30-2026.jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g3": {
+    "file": "/cars/ford-thunderbird-g3.webp",
+    "article": "Commons search: Ford Thunderbird 1961",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Ford_Thunderbird_hardtop,_front_left,_08-27-2023.jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g4": {
+    "file": "/cars/ford-thunderbird-g4.webp",
+    "article": "Commons search: Ford Thunderbird 1964",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Ford_Thunderbird_Landau,_front_left_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g5": {
+    "file": "/cars/ford-thunderbird-g5.webp",
+    "article": "Commons search: Ford Thunderbird 1969",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "69thunderbird",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Ford_Thunderbird_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1967_Ford_Thunderbird_Four-Door_Landau,_front_left.jpg"
+    ],
+    "verified": true
+  },
+  "ford-thunderbird-g6": {
+    "file": "/cars/ford-thunderbird-g6.webp",
+    "article": "Commons search: Ford Thunderbird 1972",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Eric Friedebach",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Ford_Thunderbird.jpg",
+    "verified": true
+  },
+  "ford-thunderbird-g7": {
+    "file": "/cars/ford-thunderbird-g7.webp",
+    "article": "Commons search: Ford Thunderbird 1979",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Ford_Thunderbird,_front_left,_08-27-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1977-1980_Ford_Thunderbird,_front_left.jpg"
+    ],
+    "verified": true
+  },
+  "ford-thunderbird-g8": {
+    "file": "/cars/ford-thunderbird-g8.webp",
+    "article": "Commons search: Ford Thunderbird 1982",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Ford_Thunderbird_Town_Landau_fR.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1977-1980_Ford_Thunderbird,_front_left.jpg",
+      "https://commons.wikimedia.org/wiki/File:1982_Ford_Thunderbird_Town_Landau_fR.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-thunderbird-g9": {
+    "file": "/cars/ford-thunderbird-g9.webp",
+    "article": "Commons search: Ford Thunderbird 1983",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1983_Ford_Thunderbird,_front_left,_07-25-2026.jpg",
+    "verified": true
+  },
+  "ford-torino-gran-torino-g1": {
+    "file": "/cars/ford-torino-gran-torino-g1.webp",
+    "article": "Commons search: Ford Torino 1968",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Ford_Torino_GT_SportsRoof_fastback_front_left.jpg",
+    "verified": true
+  },
+  "ford-transit-connect-g1": {
+    "file": "/cars/ford-transit-connect-g1.webp",
+    "article": "Commons search: Ford Transit Connect 2002",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kieran White from Manchester, England",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Ford_Transit_Connect_T200_TDDI_(38624762482).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2002_Ford_Transit_Connect_T200_TDDI_(38624762482).jpg"
+    ]
+  },
+  "ford-transit-g2": {
+    "file": "/cars/ford-transit-g2.webp",
+    "article": "Commons search: Ford Mk2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kieran White from Manchester, England",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Ford_Fiesta_Popular_Plus_1.6_D_(13918638317).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1986_Ford_Transit_190_Diesel_(12854922875).jpg",
+      "https://commons.wikimedia.org/wiki/File:1985_Ford_Fiesta_Popular_Plus_1.6_D_(13918638317).jpg"
+    ],
+    "rejected": true
+  },
+  "ford-transit-g3": {
+    "file": "/cars/ford-transit-g3.webp",
+    "article": "Commons search: Ford Mk3",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:M053_Ford_Transit_Mk3_Van_-_North_Yorkshire_Police_(2224509838).jpg",
+      "https://commons.wikimedia.org/wiki/File:The_frontview_of_Ford_Focus_III_Sports.JPG"
+    ],
+    "rejected": true
+  },
+  "ford-transit-g6": {
+    "file": "/cars/ford-transit-g6.webp",
+    "article": "Commons search: Ford Mk6",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_(2008)_Mk6_Trend_5-door_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Ford_Transit_Mk6_R.jpg",
+      "https://commons.wikimedia.org/wiki/File:Ford_Fiesta_(2008)_Mk6_Trend_5-door_front.jpg"
+    ],
+    "rejected": true
+  },
+  "ford-transit-g7": {
+    "file": "/cars/ford-transit-g7.webp",
+    "article": "Commons search: Ford Transit 2014",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Threecharlie",
+    "source": "https://commons.wikimedia.org/wiki/File:Ford_Transit_(2014)_fronte_a_Rovigo.JPG",
+    "verified": true
+  },
+  "ford-windstar-g1": {
+    "file": "/cars/ford-windstar-g1.webp",
+    "article": "Commons search: Ford Windstar 1995",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1995-97_Ford_Windstar.JPG",
+    "verified": true
   }
 }
