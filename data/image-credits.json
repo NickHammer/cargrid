@@ -18750,5 +18750,475 @@
     "artist": "Detectandpreserve",
     "source": "https://commons.wikimedia.org/wiki/File:MG_ZT_190_Gen1_prefacelift_X10_2001-2004_frontleft_2012-05-06_U.jpg",
     "verified": true
+  },
+  "mercedes-amg-300-e-6-0-hammer-g1": {
+    "file": "/cars/mercedes-amg-300-e-6-0-hammer-g1.webp",
+    "article": "Commons search: Mercedes-AMG 300 E 6.0 \"Hammer\" W124",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_500_E_6.0_AMG_Hammer_(W124,_1993)_(53773540247).jpg",
+    "verified": true
+  },
+  "mercedes-amg-a-45-g1": {
+    "file": "/cars/mercedes-amg-a-45-g1.webp",
+    "article": "Commons search: Mercedes-AMG A 45 W176",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "© M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_A_45_4MATIC_(W_176,_Facelift)_%E2%80%93_Frontansicht,_7._Oktober_2018,_D%C3%BCsseldorf.jpg",
+    "verified": true
+  },
+  "mercedes-amg-a-45-g2": {
+    "file": "/cars/mercedes-amg-a-45-g2.webp",
+    "article": "Commons search: Mercedes-AMG W177",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vogue2Voke",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-AMG_A_45_W177.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2019_Mercedes-AMG_A_45_S_FOS19.jpg"
+    ],
+    "verified": true
+  },
+  "mercedes-amg-c-36-amg-g1": {
+    "file": "/cars/mercedes-amg-c-36-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG C 36 AMG W202",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C_36_AMG_(W202,_1997)_(54872381309).jpg",
+    "verified": true
+  },
+  "mercedes-amg-c-63-amg-black-series-g1": {
+    "file": "/cars/mercedes-amg-c-63-amg-black-series-g1.webp",
+    "article": "Commons search: Mercedes-AMG C 63 AMG Black Series C204",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2012_Mercedes_C_63_AMG_Black_Series_Auto.jpg",
+    "verified": true
+  },
+  "mercedes-amg-c-63-g1": {
+    "file": "/cars/mercedes-amg-c-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG C 63 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "BrokenSphere",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_black_Mercedes_SL_63_AMG_front.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C63_S_(W205)_front.JPG",
+      "https://commons.wikimedia.org/wiki/File:2009_black_Mercedes_SL_63_AMG_front.JPG"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-c-63-g2": {
+    "file": "/cars/mercedes-amg-c-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG C 63 2017",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Matti Blume",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63S_Coupe,_IAA_2017,_Frankfurt_(1Y7A3011).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2015_Mercedes-Benz_S_63_AMG_(C_217)_coupe_(16516873389).jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63S_Coupe,_IAA_2017,_Frankfurt_(1Y7A3011).jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-c-63-g3": {
+    "file": "/cars/mercedes-amg-c-63-g3.webp",
+    "article": "Commons search: Mercedes-AMG C 63 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63_(S206)_Auto_Zuerich_2023_1X7A0927.jpg",
+    "verified": true
+  },
+  "mercedes-amg-cla-45-g1": {
+    "file": "/cars/mercedes-amg-cla-45-g1.webp",
+    "article": "Commons search: Mercedes-AMG CLA 45 C117",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Mercedes-AMG_CLA_45_Shooting_Brake_4MATIC_Automatic_2.0_Front.jpg",
+    "verified": true
+  },
+  "mercedes-amg-cla-45-g2": {
+    "file": "/cars/mercedes-amg-cla-45-g2.webp",
+    "article": "Commons search: Mercedes-AMG CLA 45 C118",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Koenigseggvibes",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Mercedes-AMG_CLA_45S_C118_Front.jpg",
+    "verified": true
+  },
+  "mercedes-amg-clk-63-amg-black-series-g1": {
+    "file": "/cars/mercedes-amg-clk-63-amg-black-series-g1.webp",
+    "article": "Commons search: Mercedes-AMG C209",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Spanish Coches",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Mercedes-Benz_CLK_AMG_(C209)_(6236778811).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_CLK-Klasse_Coup%C3%A9_(C209)_CLK_63_AMG_Black_Series_(2008)_(52871084309).jpg"
+    ],
+    "verified": true
+  },
+  "mercedes-amg-clk-dtm-amg-g1": {
+    "file": "/cars/mercedes-amg-clk-dtm-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG CLK DTM AMG C209",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Mercedes-Benz_CLK_DTM_AMG_FOS25.jpg",
+    "verified": true
+  },
+  "mercedes-amg-clk-gtr-g1": {
+    "file": "/cars/mercedes-amg-clk-gtr-g1.webp",
+    "article": "Commons search: Mercedes-AMG CLK GTR 1999",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Stephen Hanafin from Kilkenny, Ireland",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_CLK-GTR_roadster_Singen,_1999.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes_Benz_CLK-GTR_roadster_Singen,_1999.jpg"
+    ]
+  },
+  "mercedes-amg-e-55-amg-g1": {
+    "file": "/cars/mercedes-amg-e-55-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG E 55 AMG 1998",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL-Klasse_(R129)_SL_55_AMG_(2001)_(52573611024).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1999_Mercedes-Benz_E_55_AMG_(W210).jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL-Klasse_(R129)_SL_55_AMG_(2001)_(52573611024).jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-e-55-amg-g2": {
+    "file": "/cars/mercedes-amg-e-55-amg-g2.webp",
+    "article": "Commons search: Mercedes-AMG E 55 AMG W211",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Rich7333",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Mercedes-Benz_E55_AMG_W211_Front.jpg",
+    "verified": true
+  },
+  "mercedes-amg-e-63-g1": {
+    "file": "/cars/mercedes-amg-e-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG W213",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "OWS Photography",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_E63_S_(W213)_Washington_DC_Metro_Area,_USA.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:MERCEDES-AMG_E_63_S_4MATIC%2B_(W213)_China.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_E63_S_(W213)_Washington_DC_Metro_Area,_USA.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-e-63-g2": {
+    "file": "/cars/mercedes-amg-e-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG E 63 2012",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Mercedes_CLS_63_AMG_Auto.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_W212_E_63_AMG_V8_Bi-Turbo_2011_(2).jpg",
+      "https://commons.wikimedia.org/wiki/File:2013_Mercedes_CLS_63_AMG_Auto.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-e-63-g3": {
+    "file": "/cars/mercedes-amg-e-63-g3.webp",
+    "article": "Commons search: Mercedes-AMG E 63 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Mercedes-AMG_E_63_S_Premium_4MATIC_4.0_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_C_63S_Coupe,_IAA_2017,_Frankfurt_(1Y7A3011).jpg"
+    ],
+    "verified": true
+  },
+  "mercedes-amg-g-63-g1": {
+    "file": "/cars/mercedes-amg-g-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG W463A",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(668)_-_Mercedes-AMG_G_63_(W463A)_tuned_by_ZERO_DESIGN.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(667)_-_Mercedes-AMG_G_63_(W463A)_tuned_by_ZERO_DESIGN.jpg",
+      "https://commons.wikimedia.org/wiki/File:Osaka_Auto_Messe_2019_(668)_-_Mercedes-AMG_G_63_(W463A)_tuned_by_ZERO_DESIGN.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-g-63-g2": {
+    "file": "/cars/mercedes-amg-g-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG G 63 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_G_63_(2018)_IMG_4370.jpg",
+    "verified": true
+  },
+  "mercedes-amg-glc-63-g1": {
+    "file": "/cars/mercedes-amg-glc-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG GLC 63 X253",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Mercedes-AMG_GLC_63_front_in_white_NYIAS_2019.jpg",
+    "verified": true
+  },
+  "mercedes-amg-glc-63-g2": {
+    "file": "/cars/mercedes-amg-glc-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG GLC 63 2025",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLC_63_(C254)_DSC_8448.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLC_63_(53133997667).jpg"
+    ],
+    "verified": true
+  },
+  "mercedes-amg-gle-63-g2": {
+    "file": "/cars/mercedes-amg-gle-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG GLE 63 2012",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vogue2Voke",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Mercedes-AMG_ML_63_AMG_wagon.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2014_Mercedes-AMG_ML_63_AMG_wagon.jpg"
+    ]
+  },
+  "mercedes-amg-gle-63-g3": {
+    "file": "/cars/mercedes-amg-gle-63-g3.webp",
+    "article": "Commons search: Mercedes-AMG GLE 63 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLE_63_S_4MATIC_IMG_3430.jpg",
+    "verified": true
+  },
+  "mercedes-amg-gls-63-g1": {
+    "file": "/cars/mercedes-amg-gls-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG X167",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_X167_DSC_8945.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLS_63_AMG_4MATIC%2B_(X167,_2021)_(54812512053).jpg",
+      "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_X167_DSC_8945.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-gt-4-door-coupe-g1": {
+    "file": "/cars/mercedes-amg-gt-4-door-coupe-g1.webp",
+    "article": "Commons search: Mercedes-AMG GT 4-Door Coupé 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Mercedes-AMG_GT63_S_4_Door_Coupe_Premium_%2B.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_4-Door_Coup%C3%A9_Shishi_02_2022-06-22.jpg"
+    ],
+    "verified": true
+  },
+  "mercedes-amg-gt-g1": {
+    "file": "/cars/mercedes-amg-gt-g1.webp",
+    "article": "Commons search: Mercedes-AMG GT 2016",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "The Car Spy",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Mansory_at_Geneva_2016,_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Edition_1_03_Mondial_de_l%27Automobile_2014-10-14.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GT_Mansory_at_Geneva_2016,_front.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-gt-g2": {
+    "file": "/cars/mercedes-amg-gt-g2.webp",
+    "article": "Commons search: Mercedes-AMG GT 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Teves 9",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Mercedes-Benz_AMG_GT_front.jpg",
+    "verified": true
+  },
+  "mercedes-amg-one-g1": {
+    "file": "/cars/mercedes-amg-one-g1.webp",
+    "article": "Commons search: Mercedes-AMG ONE 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Mercedes-AMG_GT_Black_Series_P_One_Edition_SP22.jpg",
+    "verified": true
+  },
+  "mercedes-amg-s-63-g1": {
+    "file": "/cars/mercedes-amg-s-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG W222",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "OWS Photography",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_S63_(W222)_Greater_Toronto_Area,_Canada.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2013-2017_Mercedes-Benz_S_63_AMG_(W_222)_sedan_(2018-10-19)_01.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_S63_(W222)_Greater_Toronto_Area,_Canada.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-s-63-g2": {
+    "file": "/cars/mercedes-amg-s-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG S 63 2016",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Mercedes-AMG_C_63_S_Premium_Automatic_Coupe_4.0_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_E_63_AMG_S_4MATIC_(W_212,_Facelift)_%E2%80%93_Frontansicht,_5._Juli_2014,_D%C3%BCsseldorf.jpg",
+      "https://commons.wikimedia.org/wiki/File:2016_Mercedes-AMG_C_63_S_Premium_Automatic_Coupe_4.0_Front.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-s-63-g3": {
+    "file": "/cars/mercedes-amg-s-63-g3.webp",
+    "article": "Commons search: Mercedes-AMG S 63 2025",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_GLE_63_S_4MATIC_DSC_8921.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_GLE_63_S_4MATIC_IMG_9842.jpg",
+      "https://commons.wikimedia.org/wiki/File:2023_Mercedes-AMG_GLE_63_S_4MATIC_DSC_8921.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-sl-55-amg-g1": {
+    "file": "/cars/mercedes-amg-sl-55-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG R230",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Mercedes-Benz_R230_SL_65_AMG_V12_Bi-Turbo_in_Majestic_Black_Metallic,_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL_55_AMG_(R230,_2006)_(54804630583).jpg",
+      "https://commons.wikimedia.org/wiki/File:2008_Mercedes-Benz_R230_SL_65_AMG_V12_Bi-Turbo_in_Majestic_Black_Metallic,_front_left.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-sl-63-g1": {
+    "file": "/cars/mercedes-amg-sl-63-g1.webp",
+    "article": "Commons search: Mercedes-AMG SL 63 2008",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "BrokenSphere",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_black_Mercedes_SL_63_AMG_front.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SL-Klasse_(R231)_SL_63_AMG_(2013)_(53327092285).jpg",
+      "https://commons.wikimedia.org/wiki/File:2009_black_Mercedes_SL_63_AMG_front.JPG"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-sl-63-g2": {
+    "file": "/cars/mercedes-amg-sl-63-g2.webp",
+    "article": "Commons search: Mercedes-AMG R232",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_1X7A7444.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_4MATIC%2B_(R232)_front.jpg",
+      "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_1X7A7444.jpg"
+    ],
+    "rejected": true
+  },
+  "mercedes-amg-sl-63-g3": {
+    "file": "/cars/mercedes-amg-sl-63-g3.webp",
+    "article": "Commons search: Mercedes-AMG SL 63 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_SL_63_(R232)_Classic-Days_2022_DSC_0078.jpg",
+    "verified": true
+  },
+  "mercedes-amg-sl-65-amg-g1": {
+    "file": "/cars/mercedes-amg-sl-65-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG SL 65 AMG R230",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Mercedes-Benz_R230_SL_65_AMG_V12_Bi-Turbo_in_Majestic_Black_Metallic,_front_left.jpg",
+    "verified": true
+  },
+  "mercedes-amg-sl-73-amg-g1": {
+    "file": "/cars/mercedes-amg-sl-73-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG SL 73 AMG R129",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Mercedes-Benz_SL_73_AMG_LC26.jpg",
+    "verified": true
+  },
+  "mercedes-amg-sls-amg-g1": {
+    "file": "/cars/mercedes-amg-sls-amg-g1.webp",
+    "article": "Commons search: Mercedes-AMG SLS AMG 2012",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Julian Herzog (Website)",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C197_SLS_AMG_Mercedes-Benz_Museum_2012.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg"
+    ],
+    "verified": true
   }
 }

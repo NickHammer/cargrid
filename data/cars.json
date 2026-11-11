@@ -38512,6 +38512,924 @@
     ]
   },
   {
+    "id": "mercedes-amg-300-e-6-0-hammer-g1",
+    "make": "Mercedes-AMG",
+    "model": "300 E 6.0 \"Hammer\"",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1986,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-300-e-6-0-hammer-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-a-45-g1",
+    "make": "Mercedes-AMG",
+    "model": "A 45",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-a-45-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-a-45-g2",
+    "make": "Mercedes-AMG",
+    "model": "A 45",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 382,
+    "power_output_hp_max": 416,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-a-45-g2.webp"
+  },
+  {
+    "id": "mercedes-amg-c-36-amg-g1",
+    "make": "Mercedes-AMG",
+    "model": "C 36 AMG",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1993,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 276,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-c-36-amg-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-c-63-amg-black-series-g1",
+    "make": "Mercedes-AMG",
+    "model": "C 63 AMG Black Series",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2013,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 510,
+    "power_output_hp_max": 510,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-c-63-amg-black-series-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-c-63-g3",
+    "make": "Mercedes-AMG",
+    "model": "C 63",
+    "generation": 3,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 671,
+    "power_output_hp_max": 671,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-c-63-g3.webp",
+    "aliases": [
+      "C 63 S E Performance"
+    ]
+  },
+  {
+    "id": "mercedes-amg-cla-45-g1",
+    "make": "Mercedes-AMG",
+    "model": "CLA 45",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-cla-45-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-cla-45-g2",
+    "make": "Mercedes-AMG",
+    "model": "CLA 45",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 382,
+    "power_output_hp_max": 416,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-cla-45-g2.webp"
+  },
+  {
+    "id": "mercedes-amg-clk-63-amg-black-series-g1",
+    "make": "Mercedes-AMG",
+    "model": "CLK 63 AMG Black Series",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2007,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-clk-63-amg-black-series-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-clk-dtm-amg-g1",
+    "make": "Mercedes-AMG",
+    "model": "CLK DTM AMG",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 574,
+    "power_output_hp_max": 574,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-clk-dtm-amg-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-e-55-amg-g2",
+    "make": "Mercedes-AMG",
+    "model": "E 55 AMG",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 469,
+    "power_output_hp_max": 469,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-e-55-amg-g2.webp"
+  },
+  {
+    "id": "mercedes-amg-e-63-g3",
+    "make": "Mercedes-AMG",
+    "model": "E 63",
+    "generation": 3,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 604,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-e-63-g3.webp"
+  },
+  {
+    "id": "mercedes-amg-g-63-g2",
+    "make": "Mercedes-AMG",
+    "model": "G 63",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 577,
+    "power_output_hp_max": 577,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-g-63-g2.webp"
+  },
+  {
+    "id": "mercedes-amg-glc-63-g1",
+    "make": "Mercedes-AMG",
+    "model": "GLC 63",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 469,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-glc-63-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-glc-63-g2",
+    "make": "Mercedes-AMG",
+    "model": "GLC 63",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 671,
+    "power_output_hp_max": 671,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-glc-63-g2.webp",
+    "aliases": [
+      "GLC 63 S E Performance"
+    ]
+  },
+  {
+    "id": "mercedes-amg-gle-63-g3",
+    "make": "Mercedes-AMG",
+    "model": "GLE 63",
+    "generation": 3,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 603,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-gle-63-g3.webp"
+  },
+  {
+    "id": "mercedes-amg-gt-4-door-coupe-g1",
+    "make": "Mercedes-AMG",
+    "model": "GT 4-Door Coupé",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 831,
+    "power_output_ranges": [
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-gt-4-door-coupe-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-gt-g2",
+    "make": "Mercedes-AMG",
+    "model": "GT",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 416,
+    "power_output_hp_max": 805,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-gt-g2.webp"
+  },
+  {
+    "id": "mercedes-amg-one-g1",
+    "make": "Mercedes-AMG",
+    "model": "ONE",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2022,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1049,
+    "power_output_hp_max": 1049,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-one-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-sl-63-g3",
+    "make": "Mercedes-AMG",
+    "model": "SL 63",
+    "generation": 3,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 577,
+    "power_output_hp_max": 805,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-sl-63-g3.webp"
+  },
+  {
+    "id": "mercedes-amg-sl-65-amg-g1",
+    "make": "Mercedes-AMG",
+    "model": "SL 65 AMG",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 604,
+    "power_output_hp_max": 661,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-sl-65-amg-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-sl-73-amg-g1",
+    "make": "Mercedes-AMG",
+    "model": "SL 73 AMG",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 518,
+    "power_output_hp_max": 518,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-sl-73-amg-g1.webp"
+  },
+  {
+    "id": "mercedes-amg-sls-amg-g1",
+    "make": "Mercedes-AMG",
+    "model": "SLS AMG",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2014,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Electric"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 740,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-sls-amg-g1.webp"
+  },
+  {
     "id": "mercedes-benz-300sl-g1",
     "make": "Mercedes-Benz",
     "model": "300 SL",

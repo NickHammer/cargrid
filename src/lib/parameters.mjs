@@ -131,6 +131,7 @@ const PARENT_GROUP_BY_BRAND = {
   Jaguar: "Tata Motors", "Land Rover": "Tata Motors",
   Volvo: "Geely",
   Lexus: "Toyota Motor", Toyota: "Toyota Motor",
+  "Mercedes-Benz": "Mercedes-Benz Group", "Mercedes-AMG": "Mercedes-Benz Group",
 };
 
 /** @param {import('./types').Car} car */
