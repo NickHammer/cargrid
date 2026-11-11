@@ -4562,6 +4562,215 @@
     "image_url": ""
   },
   {
+    "id": "isuzu-bellett-g1",
+    "make": "Isuzu",
+    "model": "Bellett",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1963,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 56,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "isuzu-d-max-g2",
+    "make": "Isuzu",
+    "model": "D-Max",
+    "generation": 2,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "isuzu-faster-pup-g1",
+    "make": "Isuzu",
+    "model": "Faster / P'up",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1972,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 90,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "isuzu-i-series-g1",
+    "make": "Isuzu",
+    "model": "i-Series",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Chevrolet",
+      "GMC"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "isuzu-rodeo-g1",
+    "make": "Isuzu",
+    "model": "Rodeo",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "jeep-cj-6-g1",
     "make": "Jeep",
     "model": "CJ-6",

@@ -30232,6 +30232,1061 @@
     "image_url": "/cars/infiniti-q60-g2.webp"
   },
   {
+    "id": "isuzu-117-coupe-g1",
+    "make": "Isuzu",
+    "model": "117 Coupé",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1968,
+    "production_end": 1981,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-117-coupe-g1.webp"
+  },
+  {
+    "id": "isuzu-amigo-g1",
+    "make": "Isuzu",
+    "model": "Amigo",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1989,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-amigo-g1.webp"
+  },
+  {
+    "id": "isuzu-amigo-g2",
+    "make": "Isuzu",
+    "model": "Amigo",
+    "generation": 2,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-amigo-g2.webp",
+    "aliases": [
+      "Rodeo Sport"
+    ]
+  },
+  {
+    "id": "isuzu-ascender-g1",
+    "make": "Isuzu",
+    "model": "Ascender",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "GMC"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-ascender-g1.webp"
+  },
+  {
+    "id": "isuzu-axiom-g1",
+    "make": "Isuzu",
+    "model": "Axiom",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 230,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-axiom-g1.webp"
+  },
+  {
+    "id": "isuzu-d-max-g1",
+    "make": "Isuzu",
+    "model": "D-Max",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 161,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-d-max-g1.webp"
+  },
+  {
+    "id": "isuzu-d-max-g3",
+    "make": "Isuzu",
+    "model": "D-Max",
+    "generation": 3,
+    "brands": [
+      "Isuzu",
+      "Mazda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-d-max-g3.webp"
+  },
+  {
+    "id": "isuzu-faster-pup-g2",
+    "make": "Isuzu",
+    "model": "Faster / P'up",
+    "generation": 2,
+    "brands": [
+      "Isuzu",
+      "Chevrolet",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1980,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 58,
+    "power_output_hp_max": 96,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-faster-pup-g2.webp"
+  },
+  {
+    "id": "isuzu-faster-pup-g3",
+    "make": "Isuzu",
+    "model": "Faster / P'up",
+    "generation": 3,
+    "brands": [
+      "Isuzu",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1988,
+    "production_end": 2002,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-faster-pup-g3.webp"
+  },
+  {
+    "id": "isuzu-florian-g1",
+    "make": "Isuzu",
+    "model": "Florian",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1967,
+    "production_end": 1983,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 61,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-florian-g1.webp"
+  },
+  {
+    "id": "isuzu-gemini-g1",
+    "make": "Isuzu",
+    "model": "Gemini",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1974,
+    "production_end": 1987,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-gemini-g1.webp"
+  },
+  {
+    "id": "isuzu-gemini-g2",
+    "make": "Isuzu",
+    "model": "Gemini",
+    "generation": 2,
+    "brands": [
+      "Isuzu",
+      "Holden",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1985,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-gemini-g2.webp"
+  },
+  {
+    "id": "isuzu-gemini-g3",
+    "make": "Isuzu",
+    "model": "Gemini",
+    "generation": 3,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1990,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-gemini-g3.webp"
+  },
+  {
+    "id": "isuzu-hombre-g1",
+    "make": "Isuzu",
+    "model": "Hombre",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Chevrolet",
+      "GMC"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1996,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-hombre-g1.webp"
+  },
+  {
+    "id": "isuzu-i-mark-g1",
+    "make": "Isuzu",
+    "model": "I-Mark",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1989,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-i-mark-g1.webp"
+  },
+  {
+    "id": "isuzu-impulse-g1",
+    "make": "Isuzu",
+    "model": "Impulse",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-impulse-g1.webp",
+    "aliases": [
+      "Piazza"
+    ]
+  },
+  {
+    "id": "isuzu-impulse-g2",
+    "make": "Isuzu",
+    "model": "Impulse",
+    "generation": 2,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1990,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 160,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-impulse-g2.webp"
+  },
+  {
+    "id": "isuzu-mu-7-g1",
+    "make": "Isuzu",
+    "model": "MU-7",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 161,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-mu-7-g1.webp"
+  },
+  {
+    "id": "isuzu-mu-x-g1",
+    "make": "Isuzu",
+    "model": "MU-X",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-mu-x-g1.webp"
+  },
+  {
+    "id": "isuzu-mu-x-g2",
+    "make": "Isuzu",
+    "model": "MU-X",
+    "generation": 2,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-mu-x-g2.webp"
+  },
+  {
+    "id": "isuzu-rodeo-g2",
+    "make": "Isuzu",
+    "model": "Rodeo",
+    "generation": 2,
+    "brands": [
+      "Isuzu",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-rodeo-g2.webp"
+  },
+  {
+    "id": "isuzu-stylus-g1",
+    "make": "Isuzu",
+    "model": "Stylus",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1990,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-stylus-g1.webp"
+  },
+  {
+    "id": "isuzu-trooper-g1",
+    "make": "Isuzu",
+    "model": "Trooper",
+    "generation": 1,
+    "brands": [
+      "Isuzu",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 82,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-trooper-g1.webp"
+  },
+  {
+    "id": "isuzu-trooper-g2",
+    "make": "Isuzu",
+    "model": "Trooper",
+    "generation": 2,
+    "brands": [
+      "Isuzu",
+      "Acura",
+      "Honda",
+      "Holden",
+      "Opel",
+      "Vauxhall"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-trooper-g2.webp"
+  },
+  {
+    "id": "isuzu-vehicross-g1",
+    "make": "Isuzu",
+    "model": "VehiCROSS",
+    "generation": 1,
+    "brands": [
+      "Isuzu"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1997,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/isuzu-vehicross-g1.webp"
+  },
+  {
     "id": "jaguar-e-pace-g1",
     "make": "Jaguar",
     "model": "E-Pace",
