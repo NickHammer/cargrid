@@ -12819,6 +12819,46 @@
     "image_url": "/cars/citroen-zx-g1.webp"
   },
   {
+    "id": "dodge-aries-g1",
+    "make": "Dodge",
+    "model": "Aries",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1981,
+    "production_end": 1989,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-aries-g1.webp"
+  },
+  {
     "id": "dodge-avenger-g1",
     "make": "Dodge",
     "model": "Avenger",
@@ -12860,6 +12900,48 @@
     "image_url": "/cars/dodge-avenger-g1.webp"
   },
   {
+    "id": "dodge-avenger-g2",
+    "make": "Dodge",
+    "model": "Avenger",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 173,
+    "power_output_hp_max": 283,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-avenger-g2.webp"
+  },
+  {
     "id": "dodge-caliber-g1",
     "make": "Dodge",
     "model": "Caliber",
@@ -12899,6 +12981,180 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/dodge-caliber-g1.webp"
+  },
+  {
+    "id": "dodge-caravan-g1",
+    "make": "Dodge",
+    "model": "Caravan",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-caravan-g1.webp"
+  },
+  {
+    "id": "dodge-caravan-g2",
+    "make": "Dodge",
+    "model": "Caravan",
+    "generation": 2,
+    "brands": [
+      "Dodge",
+      "Chrysler",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 162,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-caravan-g2.webp"
+  },
+  {
+    "id": "dodge-caravan-g3",
+    "make": "Dodge",
+    "model": "Caravan",
+    "generation": 3,
+    "brands": [
+      "Dodge",
+      "Plymouth",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-caravan-g3.webp"
+  },
+  {
+    "id": "dodge-caravan-g4",
+    "make": "Dodge",
+    "model": "Caravan",
+    "generation": 4,
+    "brands": [
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2001,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-caravan-g4.webp"
   },
   {
     "id": "dodge-challenger-g1",
@@ -12997,6 +13253,86 @@
     "manufacturer_still_active": true
   },
   {
+    "id": "dodge-charger-daytona-g2",
+    "make": "Dodge",
+    "model": "Charger Daytona",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-daytona-g2.webp"
+  },
+  {
+    "id": "dodge-charger-daytona-g8",
+    "make": "Dodge",
+    "model": "Charger Daytona",
+    "generation": 8,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 496,
+    "power_output_hp_max": 670,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-daytona-g8.webp"
+  },
+  {
     "id": "dodge-charger-g1",
     "make": "Dodge",
     "model": "Charger",
@@ -13085,6 +13421,131 @@
     "image_url": "/cars/dodge-charger-g2.webp"
   },
   {
+    "id": "dodge-charger-g3",
+    "make": "Dodge",
+    "model": "Charger",
+    "generation": 3,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1974,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-g3.webp"
+  },
+  {
+    "id": "dodge-charger-g4",
+    "make": "Dodge",
+    "model": "Charger",
+    "generation": 4,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-g4.webp"
+  },
+  {
+    "id": "dodge-charger-g6",
+    "make": "Dodge",
+    "model": "Charger",
+    "generation": 6,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-g6.webp"
+  },
+  {
     "country_of_origin": "American",
     "fuel_type": [
       "Gasoline"
@@ -13131,6 +13592,97 @@
     "manufacturer_still_active": true
   },
   {
+    "id": "dodge-colt-g1",
+    "make": "Dodge",
+    "model": "Colt",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Mitsubishi",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1994,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-colt-g1.webp"
+  },
+  {
+    "id": "dodge-coronet-g1",
+    "make": "Dodge",
+    "model": "Coronet",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1976,
+    "decades": [
+      "1940s",
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-coronet-g1.webp"
+  },
+  {
     "id": "dodge-coronet-super-bee-g1",
     "make": "Dodge",
     "model": "Coronet Super Bee",
@@ -13170,6 +13722,139 @@
     "price_at_launch_usd": 3027,
     "manufacturer_still_active": true,
     "image_url": "/cars/dodge-coronet-super-bee-g1.webp"
+  },
+  {
+    "id": "dodge-dakota-g1",
+    "make": "Dodge",
+    "model": "Dakota",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1996,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 96,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-dakota-g1.webp"
+  },
+  {
+    "id": "dodge-dakota-g2",
+    "make": "Dodge",
+    "model": "Dakota",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-dakota-g2.webp"
+  },
+  {
+    "id": "dodge-dakota-g3",
+    "make": "Dodge",
+    "model": "Dakota",
+    "generation": 3,
+    "brands": [
+      "Dodge",
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-dakota-g3.webp"
   },
   {
     "id": "dodge-dart-g4",
@@ -13214,6 +13899,130 @@
     "image_url": "/cars/dodge-dart-g4.webp"
   },
   {
+    "id": "dodge-dart-g5",
+    "make": "Dodge",
+    "model": "Dart",
+    "generation": 5,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2013,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 184,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-dart-g5.webp"
+  },
+  {
+    "id": "dodge-demon-g1",
+    "make": "Dodge",
+    "model": "Demon",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1972,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-demon-g1.webp"
+  },
+  {
+    "id": "dodge-diplomat-g1",
+    "make": "Dodge",
+    "model": "Diplomat",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1989,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-diplomat-g1.webp"
+  },
+  {
     "id": "dodge-durango-g1",
     "make": "Dodge",
     "model": "Durango",
@@ -13255,6 +14064,136 @@
     "image_url": "/cars/dodge-durango-g1.webp"
   },
   {
+    "id": "dodge-durango-g2",
+    "make": "Dodge",
+    "model": "Durango",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-durango-g2.webp"
+  },
+  {
+    "id": "dodge-durango-g3",
+    "make": "Dodge",
+    "model": "Durango",
+    "generation": 3,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 710,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-durango-g3.webp"
+  },
+  {
+    "id": "dodge-dynasty-g1",
+    "make": "Dodge",
+    "model": "Dynasty",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 147,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-dynasty-g1.webp"
+  },
+  {
     "id": "dodge-grand-caravan-g1",
     "make": "Dodge",
     "model": "Grand Caravan",
@@ -13294,6 +14233,90 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/dodge-grand-caravan-g1.webp"
+  },
+  {
+    "id": "dodge-grand-caravan-g5",
+    "make": "Dodge",
+    "model": "Grand Caravan",
+    "generation": 5,
+    "brands": [
+      "Dodge",
+      "Chrysler",
+      "Volkswagen",
+      "Lancia"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2020,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 283,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-grand-caravan-g5.webp"
+  },
+  {
+    "id": "dodge-hornet-g1",
+    "make": "Dodge",
+    "model": "Hornet",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Alfa Romeo"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-hornet-g1.webp"
   },
   {
     "id": "dodge-intrepid-g1",
@@ -13378,18 +14401,145 @@
     "image_url": "/cars/dodge-journey-g1.webp"
   },
   {
-    "id": "dodge-neon-g1",
+    "id": "dodge-lancer-g1",
     "make": "Dodge",
-    "model": "Neon",
+    "model": "Lancer",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1989,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 96,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-lancer-g1.webp"
+  },
+  {
+    "id": "dodge-magnum-g1",
+    "make": "Dodge",
+    "model": "Magnum",
     "generation": 1,
     "brands": [
       "Dodge"
     ],
     "country_of_origin": "American",
-    "production_start": 1994,
-    "production_end": 1999,
+    "production_start": 2005,
+    "production_end": 2008,
     "decades": [
-      "1990s"
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-magnum-g1.webp"
+  },
+  {
+    "id": "dodge-monaco-g1",
+    "make": "Dodge",
+    "model": "Monaco",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1978,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-monaco-g1.webp"
+  },
+  {
+    "id": "dodge-neon-g2",
+    "make": "Dodge",
+    "model": "Neon",
+    "generation": 2,
+    "brands": [
+      "Dodge",
+      "Plymouth",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
     ],
     "engine_layouts": [
       "Inline-4"
@@ -13414,7 +14564,449 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/dodge-neon-g1.webp"
+    "image_url": "/cars/dodge-neon-g2.webp"
+  },
+  {
+    "id": "dodge-neon-g3",
+    "make": "Dodge",
+    "model": "Neon",
+    "generation": 3,
+    "brands": [
+      "Dodge",
+      "Fiat"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2016,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-neon-g3.webp"
+  },
+  {
+    "id": "dodge-nitro-g1",
+    "make": "Dodge",
+    "model": "Nitro",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-nitro-g1.webp"
+  },
+  {
+    "id": "dodge-polara-g1",
+    "make": "Dodge",
+    "model": "Polara",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-polara-g1.webp"
+  },
+  {
+    "id": "dodge-ram-g1",
+    "make": "Dodge",
+    "model": "Ram",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1981,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-ram-g1.webp"
+  },
+  {
+    "id": "dodge-ram-g2",
+    "make": "Dodge",
+    "model": "Ram",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1994,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "V10",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-ram-g2.webp"
+  },
+  {
+    "id": "dodge-ram-g3",
+    "make": "Dodge",
+    "model": "Ram",
+    "generation": 3,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "V10",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-ram-g3.webp"
+  },
+  {
+    "id": "dodge-ramcharger-g1",
+    "make": "Dodge",
+    "model": "Ramcharger",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1993,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-ramcharger-g1.webp"
+  },
+  {
+    "id": "dodge-shadow-g1",
+    "make": "Dodge",
+    "model": "Shadow",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 93,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-shadow-g1.webp"
+  },
+  {
+    "id": "dodge-spirit-g1",
+    "make": "Dodge",
+    "model": "Spirit",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1989,
+    "production_end": 1995,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 224,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-spirit-g1.webp"
+  },
+  {
+    "id": "dodge-stealth-g1",
+    "make": "Dodge",
+    "model": "Stealth",
+    "generation": 1,
+    "brands": [
+      "Dodge",
+      "Mitsubishi"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 164,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-stealth-g1.webp"
   },
   {
     "id": "dodge-stratus-g1",
@@ -13458,6 +15050,47 @@
     "image_url": "/cars/dodge-stratus-g1.webp"
   },
   {
+    "id": "dodge-super-bee-g1",
+    "make": "Dodge",
+    "model": "Super Bee",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-super-bee-g1.webp"
+  },
+  {
     "id": "dodge-viper-g1",
     "make": "Dodge",
     "model": "Viper",
@@ -13494,6 +15127,123 @@
     "price_at_launch_usd": 50000,
     "manufacturer_still_active": true,
     "image_url": "/cars/dodge-viper-g1.webp"
+  },
+  {
+    "id": "dodge-viper-g3",
+    "make": "Dodge",
+    "model": "Viper",
+    "generation": 3,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 510,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-viper-g3.webp"
+  },
+  {
+    "id": "dodge-viper-g4",
+    "make": "Dodge",
+    "model": "Viper",
+    "generation": 4,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 600,
+    "power_output_hp_max": 600,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-viper-g4.webp"
+  },
+  {
+    "id": "dodge-viper-g5",
+    "make": "Dodge",
+    "model": "Viper",
+    "generation": 5,
+    "brands": [
+      "Dodge",
+      "SRT"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 640,
+    "power_output_hp_max": 645,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-viper-g5.webp"
   },
   {
     "id": "ferrari-12cilindri-g1",

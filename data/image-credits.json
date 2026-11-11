@@ -609,7 +609,10 @@
     "license": "Public domain",
     "artist": "IFCAR",
     "source": "https://commons.wikimedia.org/wiki/File:2000-2002_Dodge_Neon_--_06-20-2011.jpg",
-    "verified": true
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2000-2002_Dodge_Neon_--_06-20-2011.jpg"
+    ]
   },
   "dodge-caliber-g1": {
     "file": "/cars/dodge-caliber-g1.webp",
@@ -20421,6 +20424,628 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "artist": "Jones028 from Hong Kong",
     "source": "https://commons.wikimedia.org/wiki/File:1997-2001_Isuzu_VehiCROSS_(49207459748).jpg",
+    "verified": true
+  },
+  "dodge-aries-g1": {
+    "file": "/cars/dodge-aries-g1.webp",
+    "article": "Commons search: Dodge Aries 1981",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Dodge_Aries_coup%C3%A9,_front_right_(6294877055).jpg",
+    "verified": true
+  },
+  "dodge-aspen-g1": {
+    "file": "/cars/dodge-aspen-g1.webp",
+    "article": "Commons search: Dodge Aspen 1978",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Veronidae",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Aspen_1978_000.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1976_Dodge_Aspen_Coupe_Special_Edition,_front_left_(Hershey_2019).jpg"
+    ]
+  },
+  "dodge-avenger-g2": {
+    "file": "/cars/dodge-avenger-g2.webp",
+    "article": "Commons search: Dodge Avenger Sedan",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Avenger_SXT_Plus_in_Bright_Silver_Metallic_Clearcoat,_front_left,_2024-06-05.jpg",
+    "verified": true
+  },
+  "dodge-b-series-ram-van-g1": {
+    "file": "/cars/dodge-b-series-ram-van-g1.webp",
+    "article": "Commons search: Dodge B-Series 1971",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "User3204",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Dodge_Ram_Van_campervan_(front).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Dodge_Ram_Van_campervan_(front).jpg"
+    ]
+  },
+  "dodge-caravan-g1": {
+    "file": "/cars/dodge-caravan-g1.webp",
+    "article": "Commons search: Dodge Caravan 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Dodge_Caravan_LE_(31774971395).jpg",
+    "verified": true
+  },
+  "dodge-caravan-g2": {
+    "file": "/cars/dodge-caravan-g2.webp",
+    "article": "Commons search: Dodge Caravan 1991",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Dodge_Caravan.jpg",
+    "verified": true
+  },
+  "dodge-caravan-g3": {
+    "file": "/cars/dodge-caravan-g3.webp",
+    "article": "Commons search: Dodge Caravan 1996",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2000_Dodge_Grand_Caravan.JPG",
+    "verified": true
+  },
+  "dodge-caravan-g4": {
+    "file": "/cars/dodge-caravan-g4.webp",
+    "article": "Commons search: Dodge Caravan 2001",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Dodge_Grand_Caravan.JPG",
+    "verified": true
+  },
+  "dodge-charger-daytona-g2": {
+    "file": "/cars/dodge-charger-daytona-g2.webp",
+    "article": "Commons search: Dodge Charger Daytona 1969",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Dodge_Charger_Daytona_(13419983895).jpg",
+    "verified": true
+  },
+  "dodge-charger-daytona-g8": {
+    "file": "/cars/dodge-charger-daytona-g8.webp",
+    "article": "Commons search: Dodge Charger Daytona 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Dodge_Charger_Daytona_RT,_front_4.14.25.jpg",
+    "verified": true
+  },
+  "dodge-charger-g3": {
+    "file": "/cars/dodge-charger-g3.webp",
+    "article": "Commons search: Dodge Charger 1971",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Pierre André Leclercq",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Charger_1971_left_view.jpg",
+    "verified": true
+  },
+  "dodge-charger-g4": {
+    "file": "/cars/dodge-charger-g4.webp",
+    "article": "Commons search: Dodge Charger 1975",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1975_Dodge_Charger_SE_(28360396136).jpg",
+    "verified": true
+  },
+  "dodge-charger-g5": {
+    "file": "/cars/dodge-charger-g5.webp",
+    "article": "Commons search: Dodge Charger 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1983_Dodge_Daytona_Advertisement_(6088440142).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1982_Dodge_Shelby_Charger_prototype,_2018_Greenwich_Concours.jpg"
+    ]
+  },
+  "dodge-charger-g6": {
+    "file": "/cars/dodge-charger-g6.webp",
+    "article": "Commons search: Dodge Charger 2008",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Dodge_Charger_SE_in_Inferno_Red_Crystal_Pearl,_Front_Left,_08-17-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2006_modified_Dodge_Charger_SRT-8_front.JPG"
+    ],
+    "verified": true
+  },
+  "dodge-charger-sixpack-g8": {
+    "file": "/cars/dodge-charger-sixpack-g8.webp",
+    "article": "Commons search: Dodge Charger Sixpack 2026",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Dodge_Charger_Daytona_RT,_front_4.14.25.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2024_Dodge_Charger_Daytona_RT,_front_4.14.25.jpg"
+    ]
+  },
+  "dodge-colt-g1": {
+    "file": "/cars/dodge-colt-g1.webp",
+    "article": "Commons search: Dodge Colt 1971",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kabu Sawsaw",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Mitsubishi_Dodge_Colt.jpg",
+    "verified": true
+  },
+  "dodge-coronet-g1": {
+    "file": "/cars/dodge-coronet-g1.webp",
+    "article": "Commons search: Dodge Coronet 1949",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Damian B Oh",
+    "source": "https://commons.wikimedia.org/wiki/File:1949_Dodge_Coronet_3.8L_Gyro-Matic_(5).jpg",
+    "verified": true
+  },
+  "dodge-d-series-g1": {
+    "file": "/cars/dodge-d-series-g1.webp",
+    "article": "Commons search: Dodge D-Series 1963",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "USAF official photograph by Senior Airman Dillon White",
+    "source": "https://commons.wikimedia.org/wiki/File:1963_Power_Wagon_ambulance.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1969_Dodge_D500_Custom,_front_left,_08-05-2023.jpg",
+      "https://commons.wikimedia.org/wiki/File:1963_Power_Wagon_ambulance.jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-dakota-g1": {
+    "file": "/cars/dodge-dakota-g1.webp",
+    "article": "Commons search: Dodge Dakota 1987",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1987-90_Dodge_Dakota.jpg",
+    "verified": true
+  },
+  "dodge-dakota-g2": {
+    "file": "/cars/dodge-dakota-g2.webp",
+    "article": "Commons search: Dodge Dakota 1997",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Artaxerxes",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Dodge_Dakota_Sport_Our_Community_Place_Harrisonburg_VA_April_2009.jpg",
+    "verified": true
+  },
+  "dodge-dakota-g3": {
+    "file": "/cars/dodge-dakota-g3.webp",
+    "article": "Commons search: Dodge Dakota 2005",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Dodge_Dakota_SLT_Pick-Up_(17073144780).jpg",
+    "verified": true
+  },
+  "dodge-dart-g5": {
+    "file": "/cars/dodge-dart-g5.webp",
+    "article": "Commons search: Dodge Dart 2015",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_%26_2016_Dodge_Dart_Rallye_%26_SE_(22399698594).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Front_-_2013_Dodge_Dart_Rallye_(8475492043).jpg",
+      "https://commons.wikimedia.org/wiki/File:2015_%26_2016_Dodge_Dart_Rallye_%26_SE_(22399698594).jpg"
+    ],
+    "verified": true
+  },
+  "dodge-daytona-g1": {
+    "file": "/cars/dodge-daytona-g1.webp",
+    "article": "Commons search: Dodge Daytona 1986",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Dodge Division of Chrysler Corporation",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Dodge_Daytona_Turbo_Z_%22Pure_Adrenalin.%22_Ad.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1984_Chrysler_Daytona_Turbo_Z_in_Black,_front_right,_2026-04-29.jpg"
+    ]
+  },
+  "dodge-demon-g1": {
+    "file": "/cars/dodge-demon-g1.webp",
+    "article": "Commons search: Dodge Demon 1971",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1971_Dodge_Dart_Demon_in_Black,_Front_Left,_07-27-2019.jpg",
+    "verified": true
+  },
+  "dodge-diplomat-g1": {
+    "file": "/cars/dodge-diplomat-g1.webp",
+    "article": "Commons search: Dodge Diplomat 1977",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_Dodge_Diplomat_(34302417664).jpg",
+    "verified": true
+  },
+  "dodge-durango-g2": {
+    "file": "/cars/dodge-durango-g2.webp",
+    "article": "Commons search: Dodge Durango 2006",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Dodge_Durango_SLT_4WD_in_Bright_Silver_Metallic_Clearcoat,_front_left,_05-20-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2004-%2706_Dodge_Durango.JPG"
+    ],
+    "verified": true
+  },
+  "dodge-durango-g3": {
+    "file": "/cars/dodge-durango-g3.webp",
+    "article": "Commons search: Dodge Durango 2011",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Dodge_Durango_Crewlux_--_2011_DC.jpg",
+    "verified": true
+  },
+  "dodge-dynasty-g1": {
+    "file": "/cars/dodge-dynasty-g1.webp",
+    "article": "Commons search: Dodge Dynasty 1988",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge-Dynasty.jpg",
+    "verified": true
+  },
+  "dodge-grand-caravan-g5": {
+    "file": "/cars/dodge-grand-caravan-g5.webp",
+    "article": "Commons search: Dodge Grand Caravan 2008",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Dodge_Grand_Caravan_in_Modern_Blue_Pearlcoat,_front_left,_10-12-2025.jpg",
+    "verified": true
+  },
+  "dodge-hornet-g1": {
+    "file": "/cars/dodge-hornet-g1.webp",
+    "article": "Commons search: Dodge Hornet 2025",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Dodge_Hornet_in_Hot_Tamale,_front_right,_10-25-2025.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2023_Dodge_Hornet_GT_GLH_Concept_front_view.png"
+    ],
+    "verified": true
+  },
+  "dodge-lancer-g1": {
+    "file": "/cars/dodge-lancer-g1.webp",
+    "article": "Commons search: Dodge Lancer 1987",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Dodge_Shelby_Lancer_(26889334343).jpg",
+    "verified": true
+  },
+  "dodge-magnum-g1": {
+    "file": "/cars/dodge-magnum-g1.webp",
+    "article": "Commons search: Dodge Magnum 2007",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Dodge_Magnum_SXT_(19848553561).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2005%E2%80%932008_Dodge_Magnum,_white,_Golden_Super_Cruise_2026-09-05.jpg"
+    ],
+    "verified": true
+  },
+  "dodge-monaco-g1": {
+    "file": "/cars/dodge-monaco-g1.webp",
+    "article": "Commons search: Dodge Monaco 1967",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Triple-green",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Monaco_1967_(39400754812).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1973_Dodge_Monaco_2-Door_Hardtop,_front_left_(2022_Ellwood_City_Fall_Fest_%26_Car_Cruise).jpg"
+    ],
+    "verified": true
+  },
+  "dodge-monaco-g2": {
+    "file": "/cars/dodge-monaco-g2.webp",
+    "article": "Commons search: Dodge Monaco 1990",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Taxiguy57",
+    "source": "https://commons.wikimedia.org/wiki/File:1990-92_Dodge_Monaco.JPG",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990-92_Dodge_Monaco.JPG"
+    ]
+  },
+  "dodge-neon-g2": {
+    "file": "/cars/dodge-neon-g2.webp",
+    "article": "Commons search: Dodge Neon 2002",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2000-2002_Dodge_Neon_--_06-20-2011.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2008_Volkswagen_Rabbit,_2019_Nissan_Pathfinder,_And_the_fronts_of_a_2000_Dodge_Neon_and_1995_Ford_Thunderbird.jpg"
+    ],
+    "verified": true
+  },
+  "dodge-neon-g3": {
+    "file": "/cars/dodge-neon-g3.webp",
+    "article": "Commons search: Dodge Neon 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "FilipoGarcìa",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Neon_2018_1.6_16V_SXT_Automatic_AT6.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Shibuya_Crossing_2015_(20641063821).jpg"
+    ],
+    "verified": true
+  },
+  "dodge-nitro-g1": {
+    "file": "/cars/dodge-nitro-g1.webp",
+    "article": "Commons search: Dodge Nitro 2007",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2007-Dodge-Nitro-4.jpg",
+    "verified": true
+  },
+  "dodge-omni-g1": {
+    "file": "/cars/dodge-omni-g1.webp",
+    "article": "Commons search: Dodge Omni 1980",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Dodge_St.Regis_(18356661630).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1983_Talbot_Horizon_(4538968228).jpg",
+      "https://commons.wikimedia.org/wiki/File:1980_Dodge_St.Regis_(18356661630).jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-polara-g1": {
+    "file": "/cars/dodge-polara-g1.webp",
+    "article": "Commons search: Dodge Polara 1960",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Spanish Coches",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Dodge_Polara_(4828378171).jpg",
+    "verified": true
+  },
+  "dodge-power-wagon-g1": {
+    "file": "/cars/dodge-power-wagon-g1.webp",
+    "article": "Commons search: Dodge Power Wagon 1947",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1947_Dodge_Flatbed_%26_1948_Dodge_Power_Wagon_Pick-Up_(27365726775).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1954_Dodge_Power_Wagon_(6027653308).jpg",
+      "https://commons.wikimedia.org/wiki/File:1947_Dodge_Flatbed_%26_1948_Dodge_Power_Wagon_Pick-Up_(27365726775).jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-ram-g1": {
+    "file": "/cars/dodge-ram-g1.webp",
+    "article": "Commons search: Dodge Ram 1981",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Dodge_W150_Power_Ram_Royal_SE_Conventional_Cab_in_Black,_front_right_(Queen_Street_2023).jpg",
+    "verified": true
+  },
+  "dodge-ram-g2": {
+    "file": "/cars/dodge-ram-g2.webp",
+    "article": "Commons search: Dodge Ram 1996",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jameshooper81",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Dodge_Ram_front_view.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1997_Roadtrek_190_Popular_on_Dodge_Ram_Van_B3500_in_Bright_White,_Front_Left,_04-06-2023.jpg"
+    ],
+    "verified": true
+  },
+  "dodge-ram-g3": {
+    "file": "/cars/dodge-ram-g3.webp",
+    "article": "Commons search: Dodge Ram 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Dodge_Ram_1500,_Front_Left,_10-10-2020.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2002_Dodge_Ram_2500_Wagon,_front_right,_09-09-2023.jpg"
+    ],
+    "verified": true
+  },
+  "dodge-ram-g4": {
+    "file": "/cars/dodge-ram-g4.webp",
+    "article": "Commons search: Dodge Ram 2010",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Artaxerxes",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Dodge_Ram_1500_van_Our_Community_Place_Harrisonburg_VA_March_2010.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2009_silver_Dodge_Ram_Big_Horn_ed._front.JPG",
+      "https://commons.wikimedia.org/wiki/File:1990_Dodge_Ram_1500_van_Our_Community_Place_Harrisonburg_VA_March_2010.jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-ramcharger-g1": {
+    "file": "/cars/dodge-ramcharger-g1.webp",
+    "article": "Commons search: Dodge Ramcharger 1974",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CZmarlin — Christopher Ziemnowicz — a photo credit is required if this image is used anywhere other than Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Dodge_Ramcharger_topless_SUV_at_2015_Macungie_show_1of2.jpg",
+    "verified": true
+  },
+  "dodge-shadow-g1": {
+    "file": "/cars/dodge-shadow-g1.webp",
+    "article": "Commons search: Dodge Shadow 1987",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Shadow_Shelby_CSX_(1987)_(54871039481).jpg",
+    "verified": true
+  },
+  "dodge-spirit-g1": {
+    "file": "/cars/dodge-spirit-g1.webp",
+    "article": "Commons search: Dodge Spirit 1989",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Dodge_Spirit_in_Black_Cherry,_front_right,_2-27-2021.jpg",
+    "verified": true
+  },
+  "dodge-srt-4-g1": {
+    "file": "/cars/dodge-srt-4-g1.webp",
+    "article": "Commons search: Dodge SRT-4 2005",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Dodge_Neon_SXT_with_SRT_Design_Group,_front_left,_08-12-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2003_Dodge_Viper_SRT-10_Roadster_in_Viper_Red,_Front_Right_(St._Ignace_2023).jpg",
+      "https://commons.wikimedia.org/wiki/File:2005_Dodge_Neon_SXT_with_SRT_Design_Group,_front_left,_08-12-2022.jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-stealth-g1": {
+    "file": "/cars/dodge-stealth-g1.webp",
+    "article": "Commons search: Dodge Stealth 1991",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Dodge_Stealth_RT_Turbo,_Front_Left,_10-03-2021.jpg",
+    "verified": true
+  },
+  "dodge-stratus-g2": {
+    "file": "/cars/dodge-stratus-g2.webp",
+    "article": "Commons search: Dodge Stratus 2003",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Stratus_SXT_Coup%C3%A9_(2003)_(55258258125).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2001_Dodge_Stratus_SE_coupe_--_NHTSA_02.jpg",
+      "https://commons.wikimedia.org/wiki/File:Dodge_Stratus_SXT_Coup%C3%A9_(2003)_(55258258125).jpg"
+    ],
+    "rejected": true
+  },
+  "dodge-super-bee-g1": {
+    "file": "/cars/dodge-super-bee-g1.webp",
+    "article": "Commons search: Dodge Super Bee 1968",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1968_Dodge_Super_Bee_(20997704873).jpg",
+    "verified": true
+  },
+  "dodge-viper-g2": {
+    "file": "/cars/dodge-viper-g2.webp",
+    "article": "Commons search: Dodge Viper 1996",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "OctaviaCombi",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Indy_500_Pace_Car_-_Dodge_Viper_GTS.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Indianapolis_Motor_Speedway_Museum_May_2026_54_(1996_Dodge_Viper_GTS_pace_car).jpg"
+    ]
+  },
+  "dodge-viper-g3": {
+    "file": "/cars/dodge-viper-g3.webp",
+    "article": "Commons search: Dodge Viper ZB I",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Norbert Aepli, Switzerland (User:Noebu)",
+    "source": "https://commons.wikimedia.org/wiki/File:2005-03-04_Motorshow_Geneva_117.JPG",
+    "verified": true
+  },
+  "dodge-viper-g4": {
+    "file": "/cars/dodge-viper-g4.webp",
+    "article": "Commons search: Dodge Viper ZB II",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Dodge_Viper_ACR.jpg",
+    "verified": true
+  },
+  "dodge-viper-g5": {
+    "file": "/cars/dodge-viper-g5.webp",
+    "article": "Commons search: Dodge Viper VX I",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Dodge_Viper_ACR_with_Extreme_Aero_package,_front_left,_06-16-2024.jpg",
     "verified": true
   }
 }
