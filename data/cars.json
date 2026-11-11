@@ -53091,6 +53091,1583 @@
     ]
   },
   {
+    "id": "suzuki-across-g1",
+    "make": "Suzuki",
+    "model": "Across",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 302,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-across-g1.webp"
+  },
+  {
+    "id": "suzuki-aerio-liana-g1",
+    "make": "Suzuki",
+    "model": "Aerio / Liana",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2001,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-aerio-liana-g1.webp"
+  },
+  {
+    "id": "suzuki-alto-g1",
+    "make": "Suzuki",
+    "model": "Alto",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1979,
+    "production_end": null,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 28,
+    "power_output_hp_max": 63,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-alto-g1.webp"
+  },
+  {
+    "id": "suzuki-baleno-g2",
+    "make": "Suzuki",
+    "model": "Baleno",
+    "generation": 2,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 82,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-baleno-g2.webp"
+  },
+  {
+    "id": "suzuki-brezza-g1",
+    "make": "Suzuki",
+    "model": "Brezza",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2016,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 102,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-brezza-g1.webp"
+  },
+  {
+    "id": "suzuki-cappuccino-g1",
+    "make": "Suzuki",
+    "model": "Cappuccino",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 63,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-cappuccino-g1.webp"
+  },
+  {
+    "id": "suzuki-celerio-g1",
+    "make": "Suzuki",
+    "model": "Celerio",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 67,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-celerio-g1.webp"
+  },
+  {
+    "id": "suzuki-e-vitara-g1",
+    "make": "Suzuki",
+    "model": "e Vitara",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 142,
+    "power_output_hp_max": 181,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-e-vitara-g1.webp"
+  },
+  {
+    "id": "suzuki-equator-g1",
+    "make": "Suzuki",
+    "model": "Equator",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 152,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-equator-g1.webp"
+  },
+  {
+    "id": "suzuki-ertiga-g1",
+    "make": "Suzuki",
+    "model": "Ertiga",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 104,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-ertiga-g1.webp"
+  },
+  {
+    "id": "suzuki-forenza-g1",
+    "make": "Suzuki",
+    "model": "Forenza",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 126,
+    "power_output_hp_max": 126,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-forenza-g1.webp"
+  },
+  {
+    "id": "suzuki-fronx-g1",
+    "make": "Suzuki",
+    "model": "Fronx",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 101,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-fronx-g1.webp"
+  },
+  {
+    "id": "suzuki-grand-vitara-g2",
+    "make": "Suzuki",
+    "model": "Grand Vitara",
+    "generation": 2,
+    "brands": [
+      "Suzuki",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-grand-vitara-g2.webp"
+  },
+  {
+    "id": "suzuki-grand-vitara-g3",
+    "make": "Suzuki",
+    "model": "Grand Vitara",
+    "generation": 3,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-grand-vitara-g3.webp"
+  },
+  {
+    "id": "suzuki-grand-vitara-india-g1",
+    "make": "Suzuki",
+    "model": "Grand Vitara (India)",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 114,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-grand-vitara-india-g1.webp"
+  },
+  {
+    "id": "suzuki-hustler-g1",
+    "make": "Suzuki",
+    "model": "Hustler",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 63,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-hustler-g1.webp"
+  },
+  {
+    "id": "suzuki-ignis-g1",
+    "make": "Suzuki",
+    "model": "Ignis",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Chevrolet",
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-ignis-g1.webp"
+  },
+  {
+    "id": "suzuki-ignis-g2",
+    "make": "Suzuki",
+    "model": "Ignis",
+    "generation": 2,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2016,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 82,
+    "power_output_hp_max": 89,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-ignis-g2.webp"
+  },
+  {
+    "id": "suzuki-jimny-g1",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1970,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-2",
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 25,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-jimny-g1.webp"
+  },
+  {
+    "id": "suzuki-jimny-g2",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "generation": 2,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1998,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 26,
+    "power_output_hp_max": 79,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-jimny-g2.webp",
+    "aliases": [
+      "Samurai",
+      "SJ"
+    ]
+  },
+  {
+    "id": "suzuki-jimny-g3",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "generation": 3,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2018,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-jimny-g3.webp"
+  },
+  {
+    "id": "suzuki-jimny-g4",
+    "make": "Suzuki",
+    "model": "Jimny",
+    "generation": 4,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 101,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-jimny-g4.webp"
+  },
+  {
+    "id": "suzuki-kizashi-g1",
+    "make": "Suzuki",
+    "model": "Kizashi",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-kizashi-g1.webp"
+  },
+  {
+    "id": "suzuki-reno-g1",
+    "make": "Suzuki",
+    "model": "Reno",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 126,
+    "power_output_hp_max": 126,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-reno-g1.webp"
+  },
+  {
+    "id": "suzuki-s-cross-g1",
+    "make": "Suzuki",
+    "model": "S-Cross",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-s-cross-g1.webp"
+  },
+  {
+    "id": "suzuki-splash-g1",
+    "make": "Suzuki",
+    "model": "Splash",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Opel",
+      "Vauxhall"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 64,
+    "power_output_hp_max": 93,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-splash-g1.webp"
+  },
+  {
+    "id": "suzuki-swace-g1",
+    "make": "Suzuki",
+    "model": "Swace",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-swace-g1.webp"
+  },
+  {
+    "id": "suzuki-swift-g1",
+    "make": "Suzuki",
+    "model": "Swift",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Chevrolet",
+      "Holden"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1983,
+    "production_end": 1989,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 46,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-swift-g1.webp",
+    "aliases": [
+      "Cultus"
+    ]
+  },
+  {
+    "id": "suzuki-swift-g4",
+    "make": "Suzuki",
+    "model": "Swift",
+    "generation": 4,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 123,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-swift-g4.webp"
+  },
+  {
+    "id": "suzuki-swift-g6",
+    "make": "Suzuki",
+    "model": "Swift",
+    "generation": 6,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2017,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-swift-g6.webp"
+  },
+  {
+    "id": "suzuki-sx4-g1",
+    "make": "Suzuki",
+    "model": "SX4",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Fiat"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 106,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-sx4-g1.webp"
+  },
+  {
+    "id": "suzuki-verona-g1",
+    "make": "Suzuki",
+    "model": "Verona",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-verona-g1.webp"
+  },
+  {
+    "id": "suzuki-vitara-g1",
+    "make": "Suzuki",
+    "model": "Vitara",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Chevrolet",
+      "Geo"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1988,
+    "production_end": 1998,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 134,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-vitara-g1.webp",
+    "aliases": [
+      "Sidekick",
+      "Escudo"
+    ]
+  },
+  {
+    "id": "suzuki-vitara-g4",
+    "make": "Suzuki",
+    "model": "Vitara",
+    "generation": 4,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-vitara-g4.webp"
+  },
+  {
+    "id": "suzuki-wagon-r-g1",
+    "make": "Suzuki",
+    "model": "Wagon R",
+    "generation": 1,
+    "brands": [
+      "Suzuki",
+      "Opel",
+      "Vauxhall"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1993,
+    "production_end": null,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 77,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-wagon-r-g1.webp"
+  },
+  {
+    "id": "suzuki-x-90-g1",
+    "make": "Suzuki",
+    "model": "X-90",
+    "generation": 1,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 95,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-x-90-g1.webp"
+  },
+  {
+    "id": "suzuki-xl7-g2",
+    "make": "Suzuki",
+    "model": "XL7",
+    "generation": 2,
+    "brands": [
+      "Suzuki"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 252,
+    "power_output_hp_max": 252,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/suzuki-xl7-g2.webp"
+  },
+  {
     "engine_layouts": [
       "Electric"
     ],
