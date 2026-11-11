@@ -89,8 +89,38 @@ was the game's bottleneck: every grid needs three identity categories and there
 were only three types to draw them from. They are Tier 2 rather than Tier 1
 because each is broader than the category it generalises, so it makes an easier
 puzzle than Brand or Country and should not outrank them. Parent Group maps only
-genuine multi-marque owners and is a point-in-time fact — Subaru and Mazda are
-*not* Toyota subsidiaries (minority stakes), and Bugatti left VW Group in 2021.
+genuine multi-marque owners — Subaru and Mazda are *not* Toyota subsidiaries
+(minority stakes), and a parent with one marque in this catalog would produce a
+duplicate of that brand's own category, which is why MG is absent.
+
+**Parent Group is era-aware** (changed 2026-11-11). `PARENT_GROUP_SPANS` maps a
+brand to one or more `{group, from?, to?}` windows, and a car matches a window
+its production years **overlap** — so a 2015–2020 Opel carries both General
+Motors and Stellantis, because it was built under both. It used to be a flat
+brand → group map read as "who owns the marque today", which made a 1985 Opel
+Kadett answer Stellantis, a company formed in 2021, and a 1960 Volvo answer
+Geely.
+
+Two kinds of brand, and the distinction is load-bearing:
+
+- A brand the group was **built from** keeps it for its whole history, because
+  the family was named after it rather than acquiring it: Nissan, Renault and
+  Mitsubishi are all named in Renault-Nissan-Mitsubishi, so a 1970 Datsun 240Z
+  carries it even though the Alliance dates from 1999. Peugeot, Citroën, Fiat
+  and Chrysler are what Stellantis was assembled from.
+- A brand **acquired into** another family is bounded to the years it was held:
+  Volvo, Jaguar, Porsche, Škoda, SEAT, Kia, Opel, Alfa Romeo, Maserati.
+
+Reading it strictly by ownership date, with no exception for constituents,
+strips 151 records — 107 of them Japanese — and shrinks
+Renault-Nissan-Mitsubishi by about 40%. Ford's Premier Automotive Group years
+are kept, so a 2005 Volvo answers Ford Motor Company rather than nothing.
+
+**Editing these spans can make a scheduled grid unsolvable.** The change is not
+purely additive: narrowing a window removes answers. Narrowing Geely to
+2010-onward Volvos broke `Geely × 0–100 hp` on two future dates, because every
+modern Volvo clears 100 hp. Always run `validate-grids.mjs` after touching the
+table, and regenerate from tomorrow if anything fails.
 
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.
