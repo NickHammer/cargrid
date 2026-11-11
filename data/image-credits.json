@@ -19737,5 +19737,375 @@
     "artist": "Calreyn88",
     "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Zephyr_1938.jpg",
     "verified": true
+  },
+  "maserati-3200-gt-g1": {
+    "file": "/cars/maserati-3200-gt-g1.webp",
+    "article": "Commons search: Maserati 3200 GT 1998",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Maserati_3200_GT_(M338)_coupe_(2015-07-14)_01.jpg",
+    "verified": true
+  },
+  "maserati-3500-gt-g1": {
+    "file": "/cars/maserati-3500-gt-g1.webp",
+    "article": "Commons search: Maserati 3500 GT 1959",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1959_Maserati_3500_GT_Vignale_Spyder_Prototipo.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Maserati_3500_GT_(1959)_(52867928416).jpg",
+      "https://commons.wikimedia.org/wiki/File:1959_Maserati_3500_GT_Vignale_Spyder_Prototipo.jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-5000-gt-g1": {
+    "file": "/cars/maserati-5000-gt-g1.webp",
+    "article": "Commons search: Maserati 5000 GT 1959",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Craig Howell",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_5000_GT_Sci%C3%A0_di_Persia_(1959)_at_Laguna_Seca_Historics_(2014)_02.jpg",
+    "verified": true
+  },
+  "maserati-a6-1500-g1": {
+    "file": "/cars/maserati-a6-1500-g1.webp",
+    "article": "Commons search: Maserati A6 1500 1949",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Craig Howell from San Carlos, CA, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1949_Maserati_A6_1500_s-n_059_at_Bonhams_Quail.jpeg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1947_Maserati_A6_1500_on_lorry.jpg"
+    ],
+    "verified": true
+  },
+  "maserati-biturbo-g1": {
+    "file": "/cars/maserati-biturbo-g1.webp",
+    "article": "Commons search: Maserati Biturbo 1981",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1985_Maserati_Biturbo_E,_front_left_(US).jpg",
+    "verified": true
+  },
+  "maserati-bora-g1": {
+    "file": "/cars/maserati-bora-g1.webp",
+    "article": "Commons search: Maserati Bora 1971",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Valder137",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Bora_1977_RSideFront_CECF_9April2011_(14414263038).jpg",
+    "verified": true
+  },
+  "maserati-coupe-spyder-4200-g1": {
+    "file": "/cars/maserati-coupe-spyder-4200-g1.webp",
+    "article": "Commons search: Maserati Coupé 2002",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Ede, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Maserati_Coup%C3%A9_(25878189966).jpg",
+    "verified": true
+  },
+  "maserati-ghibli-g1": {
+    "file": "/cars/maserati-ghibli-g1.webp",
+    "article": "Commons search: Maserati Ghibli AM115",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Thesupermat",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Bonhams_2016_-_Maserati_Ghibli_4.9_litre_SS_coup%C3%A9_-_1970_-_001.jpg",
+    "verified": true
+  },
+  "maserati-ghibli-g2": {
+    "file": "/cars/maserati-ghibli-g2.webp",
+    "article": "Commons search: Maserati Ghibli AM336",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "GPS 56 from New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Maserati_Ghibli_(15783869872).jpg",
+    "verified": true
+  },
+  "maserati-ghibli-g3": {
+    "file": "/cars/maserati-ghibli-g3.webp",
+    "article": "Commons search: Maserati Ghibli 2013",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "El monty",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Ghibli_-_AutoShanghai_2013_(01).JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2017_Maserati_Ghibli_(M157)_Automatic_3.0_Front.jpg"
+    ],
+    "verified": true
+  },
+  "maserati-grancabrio-g1": {
+    "file": "/cars/maserati-grancabrio-g1.webp",
+    "article": "Commons search: Maserati M145",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Maserati_GranTurismo_(M145)_4.2_coupe_(2015-07-26)_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_MC_GT3.png",
+      "https://commons.wikimedia.org/wiki/File:2010_Maserati_GranTurismo_(M145)_4.2_coupe_(2015-07-26)_01.jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-grancabrio-g2": {
+    "file": "/cars/maserati-grancabrio-g2.webp",
+    "article": "Commons search: Maserati M189",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "OWS Photography",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_(M189)_Washington_DC_Metro_Area,_USA.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_MC_GT3.png",
+      "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_(M189)_Washington_DC_Metro_Area,_USA.jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-gransport-g1": {
+    "file": "/cars/maserati-gransport-g1.webp",
+    "article": "Commons search: Maserati GranSport 2006",
+    "matched": "search",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "Brett Weinstein (Wikipedia User: Nrbelex)",
+    "source": "https://commons.wikimedia.org/wiki/File:SC06_2006_Maserati_GranSport_Spyder.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2004_Maserati_Coupe_V8_Gransport_S-A_(WX54_UOH).jpg",
+      "https://commons.wikimedia.org/wiki/File:SC06_2006_Maserati_GranSport_Spyder.jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-granturismo-g2": {
+    "file": "/cars/maserati-granturismo-g2.webp",
+    "article": "Commons search: Maserati GranTurismo 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Maserati_GranTurismo_in_Nero,_Front_Right,_08-14-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Maserati_GranTurismo_(M189)_Washington_DC_Metro_Area,_USA.jpg",
+      "https://commons.wikimedia.org/wiki/File:2008_Maserati_GranTurismo_in_Nero,_Front_Right,_08-14-2022.jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-grecale-g1": {
+    "file": "/cars/maserati-grecale-g1.webp",
+    "article": "Commons search: Maserati Grecale 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Maserati_Grecale_GT_HCC22.jpg",
+    "verified": true
+  },
+  "maserati-indy-g1": {
+    "file": "/cars/maserati-indy-g1.webp",
+    "article": "Commons search: Maserati Indy 1969",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Andrew Bone from Weymouth, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Indy_(1969-75)_(49555729878).jpg",
+    "verified": true
+  },
+  "maserati-khamsin-g1": {
+    "file": "/cars/maserati-khamsin-g1.webp",
+    "article": "Commons search: Maserati Khamsin 1974",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1976_Maserati_Khamsin_Coupe_(31145546282).jpg",
+    "verified": true
+  },
+  "maserati-kyalami-g1": {
+    "file": "/cars/maserati-kyalami-g1.webp",
+    "article": "Commons search: Maserati Kyalami 1976",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Martin V.",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_Maserati_Kyalami_Spider_front_Berlin_2009.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Maserati_Kyalami_Spider_front_Berlin_2009.jpg"
+    ]
+  },
+  "maserati-levante-g1": {
+    "file": "/cars/maserati-levante-g1.webp",
+    "article": "Commons search: Maserati Levante M161",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Damian B Oh",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Levante_Tipo_M161_Nero_Ribelle.jpg",
+    "verified": true
+  },
+  "maserati-mc12-g1": {
+    "file": "/cars/maserati-mc12-g1.webp",
+    "article": "Commons search: Maserati MC12 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Maserati_MC12_HCC23.jpg",
+    "verified": true
+  },
+  "maserati-mc20-g1": {
+    "file": "/cars/maserati-mc20-g1.webp",
+    "article": "Commons search: Maserati MC20 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_MC20_IAA_2021_1X7A0087.jpg",
+    "verified": true
+  },
+  "maserati-mcpura-g1": {
+    "file": "/cars/maserati-mcpura-g1.webp",
+    "article": "Commons search: Maserati MCPura 2026",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Turning67",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_MCPura_2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Maserati_MCPura_Cielo_Fuoriserie,_Auto_2025,_Zurich_(20251029-P1074268).jpg"
+    ],
+    "verified": true
+  },
+  "maserati-merak-g1": {
+    "file": "/cars/maserati-merak-g1.webp",
+    "article": "Commons search: Maserati Merak 1972",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Maserati_Merak_SS_(US_model)_in_Black,_front_right.jpg",
+    "verified": true
+  },
+  "maserati-mexico-g1": {
+    "file": "/cars/maserati-mexico-g1.webp",
+    "article": "Commons search: Maserati Mexico 1966",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Mexico_4700_(1971)_(52867928026).jpg",
+    "verified": true
+  },
+  "maserati-mistral-g1": {
+    "file": "/cars/maserati-mistral-g1.webp",
+    "article": "Commons search: Maserati Mistral 1963",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Mistral_Coupe_4.0_Gen2_000_1963-1973_1968_frontleft_2013-03-17_A.jpg",
+    "verified": true
+  },
+  "maserati-quattroporte-g1": {
+    "file": "/cars/maserati-quattroporte-g1.webp",
+    "article": "Commons search: Maserati I",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bahnfrend",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Maserati_Ghibli_Spyder_Goodwood,_2009_(01).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1966_Modena_Quattroporte_Orsi_Benvenuti_Perdisa.png",
+      "https://commons.wikimedia.org/wiki/File:1969_Maserati_Ghibli_Spyder_Goodwood,_2009_(01).jpg"
+    ],
+    "rejected": true
+  },
+  "maserati-quattroporte-g2": {
+    "file": "/cars/maserati-quattroporte-g2.webp",
+    "article": "Commons search: Maserati Quattroporte II",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Loudumo",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_%22QuattroPorte_II%22_-_1974.jpg",
+    "verified": true
+  },
+  "maserati-quattroporte-g3": {
+    "file": "/cars/maserati-quattroporte-g3.webp",
+    "article": "Commons search: Maserati Quattroporte 1979",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "Buch-t",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_1979_Heck.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1982_Maserati_Quattroporte_III_-_15805519389.jpg",
+      "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_1979_Heck.JPG"
+    ],
+    "rejected": true
+  },
+  "maserati-quattroporte-g4": {
+    "file": "/cars/maserati-quattroporte-g4.webp",
+    "article": "Commons search: Maserati Quattroporte IV",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Lanciatype840",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Quattroporte_2.0_V6_1995.jpg",
+    "verified": true
+  },
+  "maserati-quattroporte-g5": {
+    "file": "/cars/maserati-quattroporte-g5.webp",
+    "article": "Commons search: Maserati Quattroporte V",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Maserati_Quattroporte,_front_left,_03-15-2024.jpg",
+    "verified": true
+  },
+  "maserati-quattroporte-g6": {
+    "file": "/cars/maserati-quattroporte-g6.webp",
+    "article": "Commons search: Maserati Quattroporte VI",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Maserati_Quattroporte_DV6_Automatic_3.0_Front.jpg",
+    "verified": true
+  },
+  "maserati-sebring-g1": {
+    "file": "/cars/maserati-sebring-g1.webp",
+    "article": "Commons search: Maserati Sebring 1962",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Maserati_Sebring.jpg",
+    "verified": true
+  },
+  "maserati-shamal-g1": {
+    "file": "/cars/maserati-shamal-g1.webp",
+    "article": "Commons search: Maserati Shamal 1990",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Maserati_Shamal_(1992)_(55311209414).jpg",
+    "verified": true
   }
 }

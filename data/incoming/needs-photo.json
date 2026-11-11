@@ -5038,6 +5038,328 @@
     "image_url": ""
   },
   {
+    "id": "maserati-3500-gt-g1",
+    "make": "Maserati",
+    "model": "3500 GT",
+    "generation": 1,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1957,
+    "production_end": 1964,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 217,
+    "power_output_hp_max": 232,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-grancabrio-g1",
+    "make": "Maserati",
+    "model": "GranCabrio",
+    "generation": 1,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2010,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 433,
+    "power_output_hp_max": 454,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-grancabrio-g2",
+    "make": "Maserati",
+    "model": "GranCabrio",
+    "generation": 2,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Electric"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 483,
+    "power_output_hp_max": 751,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-gransport-g1",
+    "make": "Maserati",
+    "model": "GranSport",
+    "generation": 1,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2004,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 395,
+    "power_output_hp_max": 395,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-granturismo-g2",
+    "make": "Maserati",
+    "model": "GranTurismo",
+    "generation": 2,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Electric"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 483,
+    "power_output_hp_max": 751,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-kyalami-g1",
+    "make": "Maserati",
+    "model": "Kyalami",
+    "generation": 1,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1976,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 251,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-quattroporte-g1",
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "generation": 1,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1963,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 256,
+    "power_output_hp_max": 286,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "maserati-quattroporte-g3",
+    "make": "Maserati",
+    "model": "Quattroporte",
+    "generation": 3,
+    "brands": [
+      "Maserati"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1979,
+    "production_end": 1990,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 251,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "mazda-626-g2",
     "make": "Mazda",
     "model": "626",
