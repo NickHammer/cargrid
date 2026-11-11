@@ -4975,6 +4975,246 @@
     "image_url": ""
   },
   {
+    "id": "mg-cyberster-g1",
+    "make": "MG",
+    "model": "Cyberster",
+    "generation": 1,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 536,
+    "power_output_ranges": [
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mg-mg3-g2",
+    "make": "MG",
+    "model": "MG3",
+    "generation": 2,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 191,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mg-mg6-g1",
+    "make": "MG",
+    "model": "MG6",
+    "generation": 1,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2010,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 131,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mg-mg7-g1",
+    "make": "MG",
+    "model": "MG7",
+    "generation": 1,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2007,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 158,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mg-mga-g1",
+    "make": "MG",
+    "model": "MGA",
+    "generation": 1,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1955,
+    "production_end": 1962,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mg-ta-tb-g1",
+    "make": "MG",
+    "model": "TA / TB",
+    "generation": 1,
+    "brands": [
+      "MG"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1936,
+    "production_end": 1939,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 54,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "mitsubishi-galant-g6",
     "make": "Mitsubishi",
     "model": "Galant",
