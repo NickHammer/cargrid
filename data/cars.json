@@ -35324,6 +35324,165 @@
     "image_url": "/cars/lexus-ux-g1.webp"
   },
   {
+    "id": "lincoln-aviator-g1",
+    "make": "Lincoln",
+    "model": "Aviator",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 302,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-aviator-g1.webp"
+  },
+  {
+    "id": "lincoln-aviator-g2",
+    "make": "Lincoln",
+    "model": "Aviator",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 494,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-aviator-g2.webp"
+  },
+  {
+    "id": "lincoln-blackwood-g1",
+    "make": "Lincoln",
+    "model": "Blackwood",
+    "generation": 1,
+    "brands": [
+      "Lincoln",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2002,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-blackwood-g1.webp"
+  },
+  {
+    "id": "lincoln-capri-g1",
+    "make": "Lincoln",
+    "model": "Capri",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1952,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-capri-g1.webp"
+  },
+  {
     "id": "lincoln-continental-g1",
     "make": "Lincoln",
     "model": "Continental",
@@ -35361,6 +35520,1250 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/lincoln-continental-g1.webp"
+  },
+  {
+    "id": "lincoln-continental-g10",
+    "make": "Lincoln",
+    "model": "Continental",
+    "generation": 10,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 305,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-g10.webp"
+  },
+  {
+    "id": "lincoln-continental-g4",
+    "make": "Lincoln",
+    "model": "Continental",
+    "generation": 4,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-g4.webp"
+  },
+  {
+    "id": "lincoln-continental-g5",
+    "make": "Lincoln",
+    "model": "Continental",
+    "generation": 5,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1970,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 166,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-g5.webp"
+  },
+  {
+    "id": "lincoln-continental-g7",
+    "make": "Lincoln",
+    "model": "Continental",
+    "generation": 7,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-g7.webp"
+  },
+  {
+    "id": "lincoln-continental-g9",
+    "make": "Lincoln",
+    "model": "Continental",
+    "generation": 9,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 260,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-g9.webp"
+  },
+  {
+    "id": "lincoln-continental-mark-ii-g1",
+    "make": "Lincoln",
+    "model": "Continental Mark II",
+    "generation": 1,
+    "brands": [
+      "Lincoln",
+      "Continental"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1956,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 285,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-mark-ii-g1.webp"
+  },
+  {
+    "id": "lincoln-continental-mark-iv-g1",
+    "make": "Lincoln",
+    "model": "Continental Mark IV",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1972,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 194,
+    "power_output_hp_max": 224,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-mark-iv-g1.webp"
+  },
+  {
+    "id": "lincoln-continental-mark-v-g1",
+    "make": "Lincoln",
+    "model": "Continental Mark V",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 166,
+    "power_output_hp_max": 208,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-mark-v-g1.webp"
+  },
+  {
+    "id": "lincoln-continental-mark-vi-g1",
+    "make": "Lincoln",
+    "model": "Continental Mark VI",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1983,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 129,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-continental-mark-vi-g1.webp"
+  },
+  {
+    "id": "lincoln-corsair-g1",
+    "make": "Lincoln",
+    "model": "Corsair",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 295,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-corsair-g1.webp"
+  },
+  {
+    "id": "lincoln-cosmopolitan-g1",
+    "make": "Lincoln",
+    "model": "Cosmopolitan",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1954,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 152,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-cosmopolitan-g1.webp"
+  },
+  {
+    "id": "lincoln-ls-g1",
+    "make": "Lincoln",
+    "model": "LS",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-ls-g1.webp"
+  },
+  {
+    "id": "lincoln-mark-lt-g1",
+    "make": "Lincoln",
+    "model": "Mark LT",
+    "generation": 1,
+    "brands": [
+      "Lincoln",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mark-lt-g1.webp"
+  },
+  {
+    "id": "lincoln-mark-vii-g1",
+    "make": "Lincoln",
+    "model": "Mark VII",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mark-vii-g1.webp"
+  },
+  {
+    "id": "lincoln-mark-viii-g1",
+    "make": "Lincoln",
+    "model": "Mark VIII",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1993,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mark-viii-g1.webp"
+  },
+  {
+    "id": "lincoln-mkc-g1",
+    "make": "Lincoln",
+    "model": "MKC",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkc-g1.webp"
+  },
+  {
+    "id": "lincoln-mks-g1",
+    "make": "Lincoln",
+    "model": "MKS",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 273,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mks-g1.webp"
+  },
+  {
+    "id": "lincoln-mkt-g1",
+    "make": "Lincoln",
+    "model": "MKT",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkt-g1.webp"
+  },
+  {
+    "id": "lincoln-mkx-g1",
+    "make": "Lincoln",
+    "model": "MKX",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkx-g1.webp"
+  },
+  {
+    "id": "lincoln-mkx-g2",
+    "make": "Lincoln",
+    "model": "MKX",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2016,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 303,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkx-g2.webp"
+  },
+  {
+    "id": "lincoln-mkz-g1",
+    "make": "Lincoln",
+    "model": "MKZ",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 221,
+    "power_output_hp_max": 263,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkz-g1.webp",
+    "aliases": [
+      "Zephyr"
+    ]
+  },
+  {
+    "id": "lincoln-mkz-g2",
+    "make": "Lincoln",
+    "model": "MKZ",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2013,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 188,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-mkz-g2.webp"
+  },
+  {
+    "id": "lincoln-nautilus-g1",
+    "make": "Lincoln",
+    "model": "Nautilus",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2019,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-nautilus-g1.webp"
+  },
+  {
+    "id": "lincoln-nautilus-g2",
+    "make": "Lincoln",
+    "model": "Nautilus",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-nautilus-g2.webp"
+  },
+  {
+    "id": "lincoln-navigator-g1",
+    "make": "Lincoln",
+    "model": "Navigator",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 230,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-navigator-g1.webp"
+  },
+  {
+    "id": "lincoln-navigator-g2",
+    "make": "Lincoln",
+    "model": "Navigator",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-navigator-g2.webp"
+  },
+  {
+    "id": "lincoln-navigator-g3",
+    "make": "Lincoln",
+    "model": "Navigator",
+    "generation": 3,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2017,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-navigator-g3.webp"
+  },
+  {
+    "id": "lincoln-navigator-g4",
+    "make": "Lincoln",
+    "model": "Navigator",
+    "generation": 4,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 450,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-navigator-g4.webp"
+  },
+  {
+    "id": "lincoln-navigator-g5",
+    "make": "Lincoln",
+    "model": "Navigator",
+    "generation": 5,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 440,
+    "power_output_hp_max": 440,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-navigator-g5.webp"
+  },
+  {
+    "id": "lincoln-town-car-g2",
+    "make": "Lincoln",
+    "model": "Town Car",
+    "generation": 2,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-town-car-g2.webp"
+  },
+  {
+    "id": "lincoln-zephyr-g1",
+    "make": "Lincoln",
+    "model": "Zephyr",
+    "generation": 1,
+    "brands": [
+      "Lincoln"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1936,
+    "production_end": 1942,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lincoln-zephyr-g1.webp"
   },
   {
     "id": "maserati-granturismo-g1",

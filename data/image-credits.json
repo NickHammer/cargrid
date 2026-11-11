@@ -19220,5 +19220,522 @@
       "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_SLS_AMG_(C_197)_%E2%80%93_Frontansicht_ge%C3%B6ffnet,_10._August_2011,_D%C3%BCsseldorf.jpg"
     ],
     "verified": true
+  },
+  "lincoln-aviator-g1": {
+    "file": "/cars/lincoln-aviator-g1.webp",
+    "article": "Commons search: Lincoln Aviator 2003",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Lincoln_Aviator_in_Mineral_Gray_Clearcoat_Metallic,_front_right,_08-15-2022.jpg",
+    "verified": true
+  },
+  "lincoln-aviator-g2": {
+    "file": "/cars/lincoln-aviator-g2.webp",
+    "article": "Commons search: Lincoln Aviator 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Lincoln_Aviator_Reserve_AWD,_front_left,_10-28-2022.jpg",
+    "verified": true
+  },
+  "lincoln-blackwood-g1": {
+    "file": "/cars/lincoln-blackwood-g1.webp",
+    "article": "Commons search: Lincoln Blackwood 2002",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Lincoln_Blackwood,_front_left,_5-23-2021.jpg",
+    "verified": true
+  },
+  "lincoln-capri-g1": {
+    "file": "/cars/lincoln-capri-g1.webp",
+    "article": "Commons search: Lincoln Capri 1954",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1954_Lincoln_Capri_Special_Custom_4-door_sedan,_front_right,_06-21-2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1952_Lincoln_Capri_(5815981504).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-g10": {
+    "file": "/cars/lincoln-continental-g10.webp",
+    "article": "Commons search: Lincoln Continental 2017",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Lincoln_Continental_Reserve_in_Diamond_Black_Metallic,_front_left,_2024-10-28.jpg",
+    "verified": true
+  },
+  "lincoln-continental-g3": {
+    "file": "/cars/lincoln-continental-g3.webp",
+    "article": "Commons search: Lincoln Continental 1960",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Lincoln_Continental_Mark_V_Convertible,_front_right_(2022_Back_to_the_50%27s_Weekend).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1958_Continental_Mark_III_convertible,_front_left,_09-07-2024.jpg",
+      "https://commons.wikimedia.org/wiki/File:1960_Lincoln_Continental_Mark_V_Convertible,_front_right_(2022_Back_to_the_50%27s_Weekend).jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-continental-g4": {
+    "file": "/cars/lincoln-continental-g4.webp",
+    "article": "Commons search: Lincoln Continental 1961",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Lincoln_Continental_Sedan.jpg",
+    "verified": true
+  },
+  "lincoln-continental-g5": {
+    "file": "/cars/lincoln-continental-g5.webp",
+    "article": "Commons search: Lincoln Continental 1972",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "That Hartford Guy",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Lincoln_Continental_2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1970_Lincoln_Continental_Mark_III_(2).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-g6": {
+    "file": "/cars/lincoln-continental-g6.webp",
+    "article": "Commons search: Lincoln Continental 1981",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Lincoln_Continental_Mark_VI_(20026750578).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1980_Lincoln_Continental_Coupe,_front_right_(Hershey_2019).jpg",
+      "https://commons.wikimedia.org/wiki/File:1981_Lincoln_Continental_Mark_VI_(20026750578).jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-continental-g7": {
+    "file": "/cars/lincoln-continental-g7.webp",
+    "article": "Commons search: Lincoln Continental 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dave_7",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Continental_1984-1987_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1982_Continental_Mark_VI_Two-Door_in_Dark_Red_Metallic,_front_right,_2024-09-28.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-g8": {
+    "file": "/cars/lincoln-continental-g8.webp",
+    "article": "Commons search: Lincoln Continental 1990",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Alden Jewell",
+    "source": "https://commons.wikimedia.org/wiki/File:1940_%26_1990_Lincoln_Continentals.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Lincoln_Mark_VII_LSC_(1988-89).jpg",
+      "https://commons.wikimedia.org/wiki/File:1940_%26_1990_Lincoln_Continentals.jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-continental-g9": {
+    "file": "/cars/lincoln-continental-g9.webp",
+    "article": "Commons search: Lincoln Continental 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Lincoln_Continental.png",
+    "verified": true
+  },
+  "lincoln-continental-mark-ii-g1": {
+    "file": "/cars/lincoln-continental-mark-ii-g1.webp",
+    "article": "Commons search: Lincoln Continental Mark II 1957",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Continental_Mark_II_Coup%C3%A9_(1957)_(53774465368).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Continental_1956_MarkII_HenryFordII_RFront_Lake_Mirror_Cassic_16Oct2010_(14874760414).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-mark-iii-g1": {
+    "file": "/cars/lincoln-continental-mark-iii-g1.webp",
+    "article": "Commons search: Lincoln Continental Mark III 1969",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Pittigrilli",
+    "source": "https://commons.wikimedia.org/wiki/File:Autumn_front_view_with_fallen_leafs_of_a_Lincoln_Continental_Mark_III_(built_1968_to_1971).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Autumn_front_view_with_fallen_leafs_of_a_Lincoln_Continental_Mark_III_(built_1968_to_1971).jpg"
+    ]
+  },
+  "lincoln-continental-mark-iv-g1": {
+    "file": "/cars/lincoln-continental-mark-iv-g1.webp",
+    "article": "Commons search: Lincoln Continental Mark IV 1974",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Lincoln_Continental_Mark_IV_in_Maize_Yellow,_front_right.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1972_Lincoln_Continental_Mark_IV_(7027844249).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-mark-v-g1": {
+    "file": "/cars/lincoln-continental-mark-v-g1.webp",
+    "article": "Commons search: Lincoln Continental Mark V 1979",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Lincoln_Continental_Mark_V_Collectors_Series.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1977_Lincoln_Continental_Mark_V,_Front_Left,_07-19-2020.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-continental-mark-vi-g1": {
+    "file": "/cars/lincoln-continental-mark-vi-g1.webp",
+    "article": "Commons search: Lincoln Continental Mark VI 1982",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Continental_Mark_VI_Two-Door_in_Dark_Red_Metallic,_front_right,_2024-09-28.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Lincoln_Continental_Mark_V_%26_1980_Lincoln_Continental_Mark_VI_(26723949903).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-corsair-g1": {
+    "file": "/cars/lincoln-corsair-g1.webp",
+    "article": "Commons search: Lincoln Corsair 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Lincoln_Corsair_base,_front_12.12.20.jpg",
+    "verified": true
+  },
+  "lincoln-cosmopolitan-g1": {
+    "file": "/cars/lincoln-cosmopolitan-g1.webp",
+    "article": "Commons search: Lincoln Cosmopolitan 1951",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "JOHN LLOYD from Concrete, Washington, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:1951_Lincoln_Cosmopolitan_(6899800299).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1949_Lincoln_Cosmopolitan_convertible.JPG"
+    ],
+    "verified": true
+  },
+  "lincoln-ls-g1": {
+    "file": "/cars/lincoln-ls-g1.webp",
+    "article": "Commons search: Lincoln LS 2000",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2000-2002_Lincoln_LS.jpg",
+    "verified": true
+  },
+  "lincoln-mark-lt-g1": {
+    "file": "/cars/lincoln-mark-lt-g1.webp",
+    "article": "Commons search: Lincoln Mark LT 2006",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Lincoln_Mark_LT_in_White,_front_left.jpg",
+    "verified": true
+  },
+  "lincoln-mark-lt-g2": {
+    "file": "/cars/lincoln-mark-lt-g2.webp",
+    "article": "Commons search: Lincoln Mark LT 2012",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:%2707-%2708_Lincoln_Mark_LT.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:US_Navy_101008-N-2937R-036_Lt._Cmdr._William_Marks,_public_affairs_officer_aboard_the_aircraft_carrier_USS_Abraham_Lincoln_(CVN_72),.jpg",
+      "https://commons.wikimedia.org/wiki/File:%2707-%2708_Lincoln_Mark_LT.JPG"
+    ],
+    "rejected": true
+  },
+  "lincoln-mark-vii-g1": {
+    "file": "/cars/lincoln-mark-vii-g1.webp",
+    "article": "Commons search: Lincoln Mark VII 1984",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1984-1985_Lincoln_Continental_Mark_VII.jpg",
+    "verified": true
+  },
+  "lincoln-mark-viii-g1": {
+    "file": "/cars/lincoln-mark-viii-g1.webp",
+    "article": "Commons search: Lincoln Mark VIII 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Lincoln_Mark_VIII_in_Medium_Willow_Green_Clearcoat_Metallic,_Front_Left,_04-16-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:93_Lincoln_Mark_VIII_(7811258950).jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-mkc-g1": {
+    "file": "/cars/lincoln-mkc-g1.webp",
+    "article": "Commons search: Lincoln MKC 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_MKC_China_2015-04-06.jpg",
+    "verified": true
+  },
+  "lincoln-mks-g1": {
+    "file": "/cars/lincoln-mks-g1.webp",
+    "article": "Commons search: Lincoln MKS 2009",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Lincoln_MKS_AWD,_front_right,_05-09-2023.jpg",
+    "verified": true
+  },
+  "lincoln-mkt-g1": {
+    "file": "/cars/lincoln-mkt-g1.webp",
+    "article": "Commons search: Lincoln MKT 2012",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_MKT_--_Auto_Chongqing_--_2012-06-07.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2010_Lincoln_MKT--DC.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-mkx-g1": {
+    "file": "/cars/lincoln-mkx-g1.webp",
+    "article": "Commons search: Lincoln MKX 2007",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Crazytales",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_MKX_2007.jpg",
+    "verified": true
+  },
+  "lincoln-mkx-g2": {
+    "file": "/cars/lincoln-mkx-g2.webp",
+    "article": "Commons search: Lincoln MKX 2018",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2716-%2718_Lincoln_MKX_Premi%C3%A9reaction.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Lincoln_MKX_2016.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-mkz-g1": {
+    "file": "/cars/lincoln-mkz-g1.webp",
+    "article": "Commons search: Lincoln MKZ 2008",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_MKZ.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Lincoln_MKZ_front.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-mkz-g2": {
+    "file": "/cars/lincoln-mkz-g2.webp",
+    "article": "Commons search: Lincoln MKZ 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Lincoln_MKZ_Hybrid,_Front_Right,_09-13-2020.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:LINCOLN_MKZ_2013_SMS_03.JPG"
+    ],
+    "verified": true
+  },
+  "lincoln-nautilus-g1": {
+    "file": "/cars/lincoln-nautilus-g1.webp",
+    "article": "Commons search: Lincoln Nautilus 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Lincoln_Nautilus_%27Reserve%27,_front_2.29.20.jpg",
+    "verified": true
+  },
+  "lincoln-nautilus-g2": {
+    "file": "/cars/lincoln-nautilus-g2.webp",
+    "article": "Commons search: Lincoln Nautilus 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Lincoln_Nautilus_Reserve_III,_front_right,_03-15-2026.jpg",
+    "verified": true
+  },
+  "lincoln-navigator-g1": {
+    "file": "/cars/lincoln-navigator-g1.webp",
+    "article": "Commons search: Lincoln Navigator 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Lincoln_Navigator_3.5L_BioFuel.jpg",
+    "verified": true
+  },
+  "lincoln-navigator-g2": {
+    "file": "/cars/lincoln-navigator-g2.webp",
+    "article": "Commons search: Lincoln Navigator 2005",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Anorak Cline",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Lincoln_Navigator_Monotone_Appearance_Package.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2003_Lincoln_Navigator_Front_Panel.jpg"
+    ],
+    "verified": true
+  },
+  "lincoln-navigator-g3": {
+    "file": "/cars/lincoln-navigator-g3.webp",
+    "article": "Commons search: Lincoln Navigator 2007",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "JuWiki2 at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Lincoln_Navigator_2.jpg",
+    "verified": true
+  },
+  "lincoln-navigator-g4": {
+    "file": "/cars/lincoln-navigator-g4.webp",
+    "article": "Commons search: Lincoln Navigator 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Lincoln_Navigator_Reserve,_front_left,_03-15-2024.jpg",
+    "verified": true
+  },
+  "lincoln-navigator-g5": {
+    "file": "/cars/lincoln-navigator-g5.webp",
+    "article": "Commons search: Lincoln Navigator 2025",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Lincoln_Navigator,_front_5.16.25.jpg",
+    "verified": true
+  },
+  "lincoln-premiere-g1": {
+    "file": "/cars/lincoln-premiere-g1.webp",
+    "article": "Commons search: Lincoln Premiere 1958",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SamDuluth",
+    "source": "https://commons.wikimedia.org/wiki/File:1958_Lincoln_Premiere_Sedan_Drawing.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1956_Lincoln_Premiere_(20404069188).jpg",
+      "https://commons.wikimedia.org/wiki/File:1958_Lincoln_Premiere_Sedan_Drawing.jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-town-car-g1": {
+    "file": "/cars/lincoln-town-car-g1.webp",
+    "article": "Commons search: Lincoln Town Car 1983",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Infrogmation of New Orleans",
+    "source": "https://commons.wikimedia.org/wiki/File:Bogalusa_Louisiana_Easter_1983_-_Christ_is_Risen_BBQ_Ribs.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985_Lincoln_Town_Car_Excalibur_Limousine_-_10.jpg",
+      "https://commons.wikimedia.org/wiki/File:Bogalusa_Louisiana_Easter_1983_-_Christ_is_Risen_BBQ_Ribs.jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-town-car-g2": {
+    "file": "/cars/lincoln-town-car-g2.webp",
+    "article": "Commons search: Lincoln Town Car 1990",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Lincoln_Town_Car_base,_front_right.jpg",
+    "verified": true
+  },
+  "lincoln-town-car-g3": {
+    "file": "/cars/lincoln-town-car-g3.webp",
+    "article": "Commons search: Lincoln Town Car 2000",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Spanish Coches",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Lincoln_Town_Car_Cartier_(8197736458).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Lincoln_Town_Car_Lowrider.jpg",
+      "https://commons.wikimedia.org/wiki/File:2000_Lincoln_Town_Car_Cartier_(8197736458).jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-versailles-g1": {
+    "file": "/cars/lincoln-versailles-g1.webp",
+    "article": "Commons search: Lincoln Versailles 1979",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Lincoln_Versailles-_2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1977_Lincoln_Versailles_sedan_(17535352169).jpg",
+      "https://commons.wikimedia.org/wiki/File:1979_Lincoln_Versailles-_2.jpg"
+    ],
+    "rejected": true
+  },
+  "lincoln-zephyr-g1": {
+    "file": "/cars/lincoln-zephyr-g1.webp",
+    "article": "Commons search: Lincoln Zephyr 1936",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:Lincoln_Zephyr_1938.jpg",
+    "verified": true
   }
 }
