@@ -596,3 +596,51 @@ Sandero buried under dealer advertising decals. The Sandero recovered on round
 as a Stepway. Under the fold that is accurate — the Stepway *is* the Sandero
 in this catalog — but it is the kind of thing that looks wrong to someone who
 does not know the records were merged.
+
+### Lada (2026-11-19) — 21 staged, 18 shipped, 3 parked
+
+The Dacia play again, and the last one available: **`country_of_origin:Russian`**
+at 17 nameplates, alongside `brand:Lada` at 17. Both margin +9. No other staged
+brand opens a country. A side benefit — `lada-largus-g1` carries Dacia in
+`brands` (it is a rebadged Logan MCV), so it lifted `brand:Dacia` to 16 as well.
+
+Renamed `2101 (Zhiguli)` → `2101`, keeping `Zhiguli` and `VAZ-2101` as aliases;
+parentheses in a model name read as a note rather than a name in the dropdown.
+
+**The 210x series was the test this wave was picked to fail, and it passed.**
+2101, 2103, 2104, 2105, 2106 and 2107 are six near-identical boxy saloons whose
+names differ by one digit — exactly the hazard that sank Mercedes-AMG's C/E/S/SL
+63. It worked because **they are separable by headlight**, which a contact sheet
+shows plainly even when the filename is useless:
+
+| model | tell |
+|---|---|
+| 2101, 2102 | single round headlights |
+| 2103, 2106 | quad round headlights |
+| 2104, 2105 | rectangular headlights |
+| 2107 | rectangular, plus the raised chrome radiator grille |
+
+Export names are the other half of it: Lada 1200 = 2101, 1500 = 2103,
+1600 = 2106, and "Nova" = the 2105/2107 family, so a filename naming one of
+those still identifies the car. Round 1 lost four of the six to **rear
+three-quarter shots** — a framing fault, not an identity fault — and round 2
+recovered 2103, 2106 and 2107.
+
+**Parked (3):** `lada-2102-g1` (both rounds returned one photo containing two
+cars, a Polski Fiat and a 2101 saloon, neither of them the wagon),
+`lada-samara-2-g1` (the same snowy rear shot twice), and —
+the real loss — **`lada-niva-niva-legend-g1`**. The Niva is Lada's most
+recognisable car and its only genuine off-roader, and search returned a trailer
+bed on round 1 and a 2104 estate on round 2. `Niva Travel` did ship, so the
+nameplate family is represented, but the original 2121 is worth a pinned
+`PINNED_FILES` entry rather than another search.
+
+**One photo of a lamp.** `lada-granta-g1` round 1 came back as a German
+technical illustration of a daytime running light with green arrows drawn on
+it — the filename said "Obere Tagfahrleuchte für Kraftfahrzeuge" and the
+contact sheet showed the arrows. Both passes caught it independently.
+
+**The Granta also shows why the four recrop options exist.** At 2.35:1 the
+`attention` strategy chose the car's *back half*; only `entropy` contained the
+grille and badge. A face identifies a car and a rear quarter does not, so the
+automatic winner was the wrong answer again.

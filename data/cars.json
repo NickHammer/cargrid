@@ -41385,6 +41385,737 @@
     ]
   },
   {
+    "id": "lada-110-g1",
+    "make": "Lada",
+    "model": "110",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1995,
+    "production_end": 2014,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 91,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-110-g1.webp"
+  },
+  {
+    "id": "lada-2101-g1",
+    "make": "Lada",
+    "model": "2101",
+    "generation": 1,
+    "brands": [
+      "Lada",
+      "Fiat"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1970,
+    "production_end": 1988,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 64,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2101-g1.webp",
+    "aliases": [
+      "Zhiguli",
+      "VAZ-2101"
+    ]
+  },
+  {
+    "id": "lada-2103-g1",
+    "make": "Lada",
+    "model": "2103",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1972,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 71,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2103-g1.webp"
+  },
+  {
+    "id": "lada-2104-g1",
+    "make": "Lada",
+    "model": "2104",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1984,
+    "production_end": 2012,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 64,
+    "power_output_hp_max": 76,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2104-g1.webp"
+  },
+  {
+    "id": "lada-2105-g1",
+    "make": "Lada",
+    "model": "2105",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1980,
+    "production_end": 2010,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 64,
+    "power_output_hp_max": 73,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2105-g1.webp"
+  },
+  {
+    "id": "lada-2106-g1",
+    "make": "Lada",
+    "model": "2106",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1976,
+    "production_end": 2006,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 64,
+    "power_output_hp_max": 79,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2106-g1.webp"
+  },
+  {
+    "id": "lada-2107-g1",
+    "make": "Lada",
+    "model": "2107",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1982,
+    "production_end": 2012,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 76,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-2107-g1.webp"
+  },
+  {
+    "id": "lada-granta-g1",
+    "make": "Lada",
+    "model": "Granta",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2011,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 86,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-granta-g1.webp"
+  },
+  {
+    "id": "lada-iskra-g1",
+    "make": "Lada",
+    "model": "Iskra",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-iskra-g1.webp"
+  },
+  {
+    "id": "lada-kalina-g1",
+    "make": "Lada",
+    "model": "Kalina",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2004,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 98,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-kalina-g1.webp"
+  },
+  {
+    "id": "lada-kalina-g2",
+    "make": "Lada",
+    "model": "Kalina",
+    "generation": 2,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 86,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-kalina-g2.webp"
+  },
+  {
+    "id": "lada-largus-g1",
+    "make": "Lada",
+    "model": "Largus",
+    "generation": 1,
+    "brands": [
+      "Lada",
+      "Dacia"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2012,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 86,
+    "power_output_hp_max": 105,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-largus-g1.webp"
+  },
+  {
+    "id": "lada-niva-travel-g1",
+    "make": "Lada",
+    "model": "Niva Travel",
+    "generation": 1,
+    "brands": [
+      "Lada",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2002,
+    "production_end": null,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-niva-travel-g1.webp"
+  },
+  {
+    "id": "lada-oka-g1",
+    "make": "Lada",
+    "model": "Oka",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1988,
+    "production_end": 2008,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-2"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 29,
+    "power_output_hp_max": 33,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-oka-g1.webp"
+  },
+  {
+    "id": "lada-priora-g1",
+    "make": "Lada",
+    "model": "Priora",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2007,
+    "production_end": 2018,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 106,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-priora-g1.webp"
+  },
+  {
+    "id": "lada-samara-g1",
+    "make": "Lada",
+    "model": "Samara",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1984,
+    "production_end": 2004,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 53,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-samara-g1.webp"
+  },
+  {
+    "id": "lada-vesta-g1",
+    "make": "Lada",
+    "model": "Vesta",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2015,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 145,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-vesta-g1.webp"
+  },
+  {
+    "id": "lada-xray-g1",
+    "make": "Lada",
+    "model": "XRAY",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 2015,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 122,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lada-xray-g1.webp"
+  },
+  {
     "id": "lamborghini-aventador-g1",
     "make": "Lamborghini",
     "model": "Aventador",

@@ -24797,5 +24797,246 @@
     "artist": "Maxime Poujade",
     "source": "https://commons.wikimedia.org/wiki/File:Dacia_SupeRNova_%C3%A0_Nice_(1).jpg",
     "verified": true
+  },
+  "lada-110-g1": {
+    "file": "/cars/lada-110-g1.webp",
+    "article": "Commons search: Lada 110 1995",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "lorentey (Karoly Lorentey) from Budapest, Hungary",
+    "source": "https://commons.wikimedia.org/wiki/File:Lada_110_in_Geneva_2005.jpg",
+    "verified": true
+  },
+  "lada-2101-g1": {
+    "file": "/cars/lada-2101-g1.webp",
+    "article": "Commons search: Lada 2101 1970",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Jamshid Nurkulov",
+    "source": "https://commons.wikimedia.org/wiki/File:VAZ_2101._Chilonzor-5,_Tashkent,_Uzbekistan_01.jpg",
+    "verified": true
+  },
+  "lada-2102-g1": {
+    "file": "/cars/lada-2102-g1.webp",
+    "article": "Commons search: Lada 2102 1973",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Tobias Nordhausen from Sondershausen, Deutschland",
+    "source": "https://commons.wikimedia.org/wiki/File:Polski_Fiat_125p_und_Lada_1200_(7522182170).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Polski_Fiat_125p_und_Lada_1200_(7522182170).jpg"
+    ]
+  },
+  "lada-2103-g1": {
+    "file": "/cars/lada-2103-g1.webp",
+    "article": "Commons search: Lada 2103 1974",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tsungam",
+    "source": "https://commons.wikimedia.org/wiki/File:Detmold_-_2017-08-26_-_Shiguli_Lada_1500-2103_BJ_1974_(06).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Vaz_2103_1972_time_series_(2).jpg"
+    ],
+    "verified": true
+  },
+  "lada-2104-g1": {
+    "file": "/cars/lada-2104-g1.webp",
+    "article": "Commons search: Lada 2104 1984",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Fiver, der Hellseher",
+    "source": "https://commons.wikimedia.org/wiki/File:Red_Lada_2104.jpg",
+    "verified": true
+  },
+  "lada-2105-g1": {
+    "file": "/cars/lada-2105-g1.webp",
+    "article": "Commons search: Lada 2105 1980",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Oleg Yunakov",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Lada_2105_-_01.jpg",
+    "verified": true
+  },
+  "lada-2106-g1": {
+    "file": "/cars/lada-2106-g1.webp",
+    "article": "Commons search: Lada 2106 1978",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "granada_turnier",
+    "source": "https://commons.wikimedia.org/wiki/File:Lada_1600,_produced_in_1978,_at_the_I._International_Oldtimer_and_Youngtimer_Festival,_Budapest,_2011.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:White_VAZ-2106_in_Krak%C3%B3w.jpg"
+    ],
+    "verified": true
+  },
+  "lada-2107-g1": {
+    "file": "/cars/lada-2107-g1.webp",
+    "article": "Commons search: Lada 2107 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Tobias Nordhausen from Sondershausen, Deutschland",
+    "source": "https://commons.wikimedia.org/wiki/File:Lada_Nova_(7859204248).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:KB_1982_051.jpg"
+    ],
+    "verified": true
+  },
+  "lada-granta-g1": {
+    "file": "/cars/lada-granta-g1.webp",
+    "article": "Commons search: Lada Granta 2013",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Lada_Granta_219010_white_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:%27Lada%27_Obere_Tagfahrleuchte_f%C3%BCr_Kraftfahrzeuge_Nr._21_2021_000_172_Vadim_Chuprina.jpg"
+    ],
+    "verified": true
+  },
+  "lada-iskra-g1": {
+    "file": "/cars/lada-iskra-g1.webp",
+    "article": "Commons search: Lada Iskra 2025",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "gleb",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Lada_Iskra_white_front.jpg",
+    "verified": true
+  },
+  "lada-kalina-g1": {
+    "file": "/cars/lada-kalina-g1.webp",
+    "article": "Commons search: Lada Kalina 2006",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Lada_Kalina_11183_grey_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2013_Lada_Kalina_219270_dark_blue_front.jpg"
+    ],
+    "verified": true
+  },
+  "lada-kalina-g2": {
+    "file": "/cars/lada-kalina-g2.webp",
+    "article": "Commons search: Lada Kalina 2013",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Lada_Kalina_Sport_219210_black_front.jpg",
+    "verified": true
+  },
+  "lada-largus-g1": {
+    "file": "/cars/lada-largus-g1.webp",
+    "article": "Commons search: Lada Largus 2014",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Lada_Largus_RS0Y5L_beige_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2018_Dacia_Logan_MCV_Stepway_Comfort_900cc_Front.jpg"
+    ],
+    "verified": true
+  },
+  "lada-niva-niva-legend-g1": {
+    "file": "/cars/lada-niva-niva-legend-g1.webp",
+    "article": "Commons search: Lada Niva 1979",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Lada_2104_(25126371137).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Lada_Niva_4x4_(2005)_(53504779265).jpg",
+      "https://commons.wikimedia.org/wiki/File:1990_Lada_2104_(25126371137).jpg"
+    ],
+    "rejected": true
+  },
+  "lada-niva-travel-g1": {
+    "file": "/cars/lada-niva-travel-g1.webp",
+    "article": "Lada Niva Travel",
+    "matched": "main-article",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Lada_Niva_Travel_black_front.jpg",
+    "verified": true
+  },
+  "lada-oka-g1": {
+    "file": "/cars/lada-oka-g1.webp",
+    "article": "Commons search: Lada Oka 1988",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "mvs 63",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_VAZ_111130_Oka_Lady_silver_front.jpg",
+    "verified": true
+  },
+  "lada-priora-g1": {
+    "file": "/cars/lada-priora-g1.webp",
+    "article": "Commons search: Lada Priora 2007",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "gleb",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Lada_Priora_Premier_21708-28_silver_front.jpg",
+    "verified": true
+  },
+  "lada-samara-2-g1": {
+    "file": "/cars/lada-samara-2-g1.webp",
+    "article": "Commons search: Lada Samara 2 1997",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Dogs.barking.duster.rolling",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Lada_Samara_(2).jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1997_Lada_Samara_(2).jpg"
+    ]
+  },
+  "lada-samara-g1": {
+    "file": "/cars/lada-samara-g1.webp",
+    "article": "Commons search: Lada Samara 1984",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Ржавый номер",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Lada_Samara_1100_Topas_grey_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1992_Lada_Samara_Hanseat_white_front.jpg"
+    ],
+    "verified": true
+  },
+  "lada-vesta-g1": {
+    "file": "/cars/lada-vesta-g1.webp",
+    "article": "Commons search: Lada Vesta 2015",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Lada_Vesta_GFL120_grey_front.jpg",
+    "verified": true
+  },
+  "lada-xray-g1": {
+    "file": "/cars/lada-xray-g1.webp",
+    "article": "Commons search: Lada XRAY 2017",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Throwawayacc222",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Lada_XRAY_GAB_130_brown_front.jpg",
+    "verified": true
   }
 }

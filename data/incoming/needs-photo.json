@@ -7201,6 +7201,128 @@
     "image_url": ""
   },
   {
+    "id": "lada-2102-g1",
+    "make": "Lada",
+    "model": "2102",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1971,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 64,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "lada-niva-niva-legend-g1",
+    "make": "Lada",
+    "model": "Niva / Niva Legend",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1977,
+    "production_end": null,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 83,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "lada-samara-2-g1",
+    "make": "Lada",
+    "model": "Samara 2",
+    "generation": 1,
+    "brands": [
+      "Lada"
+    ],
+    "country_of_origin": "Russian",
+    "production_start": 1997,
+    "production_end": 2013,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "lexus-es-g2",
     "make": "Lexus",
     "model": "ES",
