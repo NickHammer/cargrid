@@ -557,3 +557,42 @@ wave was the counter-example to.
 
 Also parked: `chevrolet-vega-g1` (a cutout illustration, then a partial crop)
 and `chevrolet-suburban-g10` (a presidential motorcade).
+
+### Dacia (2026-11-19) — 21 staged, 20 shipped, 1 parked
+
+**Picked for a new country, not for size.** Dacia was the only brand left in
+the queue that opens a `country_of_origin` axis — **Romanian**, at 14
+nameplates — alongside `brand:Dacia` at 15. CLAUDE.md calls the identity axis
+the game's bottleneck, so a whole new country from 21 records is the best
+value-per-record left in the queue. Both now appear in 11 grids. It beat
+Bentley (3 unlocks, but two at margin +0) and Audi/BMW/Hyundai/Opel, which
+unlock nothing between them.
+
+**Folded away the Sandero Stepway (3 records).** It is a raised trim, not a
+model: same `car_class`, same `body_style`, same `drivetrain`, same fuel and
+engines, and gens 1 and 2 were **spec-identical** to the Sandero records they
+shadowed while gen 3 was a strict subset. That is exactly CLAUDE.md's fold
+test. Keeping them would have added three nameplates that answer every square
+the Sandero answers — one car counted twice in `minSupport`, which is the
+fault the nameplate rule exists to stop. "Sandero Stepway" and "Stepway" live
+on as aliases, so search still finds them.
+
+This cost real eligibility and was still right: brand:Dacia fell from 17
+nameplates to 15 and Romanian from 16 to 14. **Margin is not a reason to keep
+a duplicate nameplate.**
+
+Also renamed `SupeRNova` → `SuperNova` (Dacia's stylised badge reads as a typo
+in a dropdown row), keeping the stylisation as an alias.
+
+**19 of 21 on round 1 — 90%, the best wave yet**, and the reason is the
+mirror image of Chevrolet's problem: Dacia is a modern, European, volume brand
+whose cars are photographed in car parks and at motor shows rather than
+preserved by collectors. No body-style drift, no near-identical model names,
+no race liveries. Only two faults: a rear three-quarter of the Nova and a
+Sandero buried under dealer advertising decals. The Sandero recovered on round
+2; the Nova returned the same photo and is parked.
+
+**A side effect of the fold worth noting:** `dacia-sandero-g2` is photographed
+as a Stepway. Under the fold that is accurate — the Stepway *is* the Sandero
+in this catalog — but it is the kind of thing that looks wrong to someone who
+does not know the records were merged.
