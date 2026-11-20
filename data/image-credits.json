@@ -25172,5 +25172,142 @@
     "artist": "M 93",
     "source": "https://commons.wikimedia.org/wiki/File:Bugatti_Veyron_16.4_%E2%80%93_Frontansicht_(3),_5._April_2012,_D%C3%BCsseldorf.jpg",
     "verified": true
+  },
+  "vinfast-fadil-g1": {
+    "file": "/cars/vinfast-fadil-g1.webp",
+    "article": "Commons search: VinFast Fadil 2019",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Autodaily.vn",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_Fadil_front_view_03.png",
+    "verified": true
+  },
+  "vinfast-limo-green-g1": {
+    "file": "/cars/vinfast-limo-green-g1.webp",
+    "article": "Commons search: VinFast Limo Green 2025",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "VinhXXX",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_VinFast_Limo_Green_(Vietnam)_front_view.png",
+    "verified": true
+  },
+  "vinfast-lux-a2-0-g1": {
+    "file": "/cars/vinfast-lux-a2-0-g1.webp",
+    "article": "Commons search: VinFast Lux A2.0 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Newone",
+    "source": "https://commons.wikimedia.org/wiki/File:Newone_-_white_real_VinFast_Lux_A2.0_front.jpg",
+    "verified": true
+  },
+  "vinfast-lux-sa2-0-g1": {
+    "file": "/cars/vinfast-lux-sa2-0-g1.webp",
+    "article": "Commons search: VinFast Lux SA2.0 2021",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_Lux_SA2.0_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Newone_-_Red_VinFast_Lux_SA2.0.jpg"
+    ],
+    "verified": true
+  },
+  "vinfast-president-g1": {
+    "file": "/cars/vinfast-president-g1.webp",
+    "article": "Commons search: VinFast President 2020",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Newone",
+    "source": "https://commons.wikimedia.org/wiki/File:Newone_-_Black_VinFast_President_14.jpg",
+    "verified": true
+  },
+  "vinfast-vf-3-g1": {
+    "file": "/cars/vinfast-vf-3-g1.webp",
+    "article": "Commons search: VinFast VF 3 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_3,_front_left.jpg",
+    "verified": true
+  },
+  "vinfast-vf-5-g1": {
+    "file": "/cars/vinfast-vf-5-g1.webp",
+    "article": "Commons search: VinFast VF 5 2025",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_5_in_Vinfast_Blue,_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Newone_-_White_VinFast_VF_5,_Blue_VinFast_VF_9_and_Neptune_Grey_VinFast_VF_8_02.jpg"
+    ],
+    "verified": true
+  },
+  "vinfast-vf-6-g1": {
+    "file": "/cars/vinfast-vf-6-g1.webp",
+    "article": "Commons search: VinFast VF 6 2026",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Eco_AWD_(2025)_(55012870180).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_7_in_Vinfast_Blue,_front_right.jpg",
+      "https://commons.wikimedia.org/wiki/File:VinFast_VF_8_Eco_AWD_(2025)_(55012870180).jpg"
+    ],
+    "rejected": true
+  },
+  "vinfast-vf-7-g1": {
+    "file": "/cars/vinfast-vf-7-g1.webp",
+    "article": "Commons search: VinFast VF 7 2026",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_7_Eco_Crimson_Red.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2025_VinFast_VF_7_in_Vinfast_Blue,_front_right.jpg"
+    ],
+    "verified": true
+  },
+  "vinfast-vf-8-g1": {
+    "file": "/cars/vinfast-vf-8-g1.webp",
+    "article": "Commons search: VinFast VF 8 2022",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF8,_front_NYIAS_2022.jpg",
+    "verified": true
+  },
+  "vinfast-vf-9-g1": {
+    "file": "/cars/vinfast-vf-9-g1.webp",
+    "article": "Commons search: VinFast VF 9 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Baoothersks",
+    "source": "https://commons.wikimedia.org/wiki/File:VinFast_VF_9,_front_view.jpg",
+    "verified": true
+  },
+  "vinfast-vf-e34-g1": {
+    "file": "/cars/vinfast-vf-e34-g1.webp",
+    "article": "Commons search: VinFast VF e34 2023",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tttrung",
+    "source": "https://commons.wikimedia.org/wiki/File:A_VinFast_VF_e34_charging_at_Vincom%2B_K%E1%BB%B3_Anh,_H%C3%A0_T%C4%A9nh,_Vi%E1%BB%87t_Nam_2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2024_VinFast_Limo_Green_Xanh_SM_Taxi_in_Indonesia.jpg",
+      "https://commons.wikimedia.org/wiki/File:A_VinFast_VF_e34_charging_at_Vincom%2B_K%E1%BB%B3_Anh,_H%C3%A0_T%C4%A9nh,_Vi%E1%BB%87t_Nam_2023.jpg"
+    ],
+    "rejected": true
   }
 }

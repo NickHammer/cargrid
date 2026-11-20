@@ -77658,6 +77658,396 @@
     "image_url": "/cars/tvr-sagaris-g1.webp"
   },
   {
+    "id": "vinfast-fadil-g1",
+    "make": "VinFast",
+    "model": "Fadil",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2019,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 97,
+    "power_output_hp_max": 97,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-fadil-g1.webp"
+  },
+  {
+    "id": "vinfast-limo-green-g1",
+    "make": "VinFast",
+    "model": "Limo Green",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-limo-green-g1.webp"
+  },
+  {
+    "id": "vinfast-lux-a2-0-g1",
+    "make": "VinFast",
+    "model": "Lux A2.0",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2019,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 228,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-lux-a2-0-g1.webp"
+  },
+  {
+    "id": "vinfast-lux-sa2-0-g1",
+    "make": "VinFast",
+    "model": "Lux SA2.0",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2019,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 228,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-lux-sa2-0-g1.webp"
+  },
+  {
+    "id": "vinfast-president-g1",
+    "make": "VinFast",
+    "model": "President",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2020,
+    "production_end": 2021,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 414,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-president-g1.webp"
+  },
+  {
+    "id": "vinfast-vf-3-g1",
+    "make": "VinFast",
+    "model": "VF 3",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 43,
+    "power_output_hp_max": 43,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-vf-3-g1.webp"
+  },
+  {
+    "id": "vinfast-vf-5-g1",
+    "make": "VinFast",
+    "model": "VF 5",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 134,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-vf-5-g1.webp"
+  },
+  {
+    "id": "vinfast-vf-7-g1",
+    "make": "VinFast",
+    "model": "VF 7",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 348,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-vf-7-g1.webp"
+  },
+  {
+    "id": "vinfast-vf-8-g1",
+    "make": "VinFast",
+    "model": "VF 8",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 349,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-vf-8-g1.webp"
+  },
+  {
+    "id": "vinfast-vf-9-g1",
+    "make": "VinFast",
+    "model": "VF 9",
+    "generation": 1,
+    "brands": [
+      "VinFast"
+    ],
+    "country_of_origin": "Vietnamese",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 402,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vinfast-vf-9-g1.webp"
+  },
+  {
     "id": "volkswagen-amarok-g1",
     "make": "Volkswagen",
     "model": "Amarok",

@@ -692,3 +692,41 @@ motor-show cars on turntables. The opposite of the Chevrolet problem.
 "1932 Bugatti **Coupe** Type 55" against a `Convertible` record — a body
 mismatch on paper. The photograph is plainly an open roadster. "Coupé" in
 1930s French coachbuilding is not the modern body term.
+
+### VinFast (2026-11-19) — 12 staged, 10 shipped, 2 parked
+
+**`country_of_origin:Vietnamese`**, the last new country left in the queue, at
+10 nameplates alongside `brand:VinFast` at 10. In 9 and 6 grids.
+
+**Both sit at margin +2, and that is a standing risk, not a footnote.** Two
+lost photos and either category drops out of the pool and invalidates the
+grids built on it — the Tata Motors situation again, and worse, because the
+two parked records (`vinfast-vf-6-g1`, `vinfast-vf-e34-g1`) are the obvious
+restorations. **Restoring either one is worth more than it looks**: it is the
+difference between a fragile axis and a safe one.
+
+**A numeric model family needs a cross-model filename check, not a word list.**
+VF 3, 5, 6, 7, 8, 9 and e34 are seven names one character apart, and the
+generic "police / rally / interior" word list is blind to the fault that
+actually occurs — a photo of the *wrong sibling*. Checking each candidate's
+filename against **every other model name in the same wave** caught three
+faults in one pass that no amount of looking would have settled:
+
+- `vinfast-vf-6-g1` drew the identical file as `vinfast-vf-7-g1`
+- `vinfast-vf-5-g1` drew a photo captioned as holding a VF 5, a VF 8 *and* a
+  VF 9 — three cars, and nothing says which is which
+- `vinfast-vf-e34-g1` drew a Limo Green taxi
+
+This check is cheap and should be run for any marque whose models differ by a
+digit — Lada's 210x, Infiniti's Q/QX, Alpina's B3/B5/B7, BMW's 3/5/7.
+
+**VF 6 is parked as an identity fault, confirmed by the mechanism rather than
+guessed.** Round 1 returned a VF 7; round 2 returned a VF 8. A different wrong
+sibling each time is the signature of a search that cannot separate the
+candidates, and no third round fixes it. It needs a pinned file.
+
+**58% on round 1, 83% after round 2** — below Dacia's 90% despite both being
+modern volume brands, and the reason is instructive: VinFast's catalogue is
+*one model family of near-identical electric crossovers*, where Dacia's is a
+set of visually distinct cars with distinct names. **Model-name distinctiveness
+predicts attrition better than era or region does.**
