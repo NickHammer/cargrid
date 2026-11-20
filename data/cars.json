@@ -3120,6 +3120,44 @@
     "image_url": "/cars/bmw-z4-g1.webp"
   },
   {
+    "id": "bugatti-centodieci-g1",
+    "make": "Bugatti",
+    "model": "Centodieci",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2022,
+    "production_end": 2022,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "W16"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1578,
+    "power_output_hp_max": 1578,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-centodieci-g1.webp"
+  },
+  {
     "id": "bugatti-chiron-g1",
     "make": "Bugatti",
     "model": "Chiron",
@@ -3164,6 +3202,440 @@
         "aspiration": "Turbocharged"
       }
     ]
+  },
+  {
+    "id": "bugatti-divo-g1",
+    "make": "Bugatti",
+    "model": "Divo",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2019,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "W16"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1479,
+    "power_output_hp_max": 1479,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-divo-g1.webp"
+  },
+  {
+    "id": "bugatti-eb110-g1",
+    "make": "Bugatti",
+    "model": "EB110",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 552,
+    "power_output_hp_max": 603,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-eb110-g1.webp"
+  },
+  {
+    "id": "bugatti-mistral-g1",
+    "make": "Bugatti",
+    "model": "Mistral",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "W16"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1578,
+    "power_output_hp_max": 1578,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-mistral-g1.webp"
+  },
+  {
+    "id": "bugatti-tourbillon-g1",
+    "make": "Bugatti",
+    "model": "Tourbillon",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V16"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1775,
+    "power_output_hp_max": 1775,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-tourbillon-g1.webp"
+  },
+  {
+    "id": "bugatti-type-101-g1",
+    "make": "Bugatti",
+    "model": "Type 101",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1951,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-101-g1.webp"
+  },
+  {
+    "id": "bugatti-type-13-g1",
+    "make": "Bugatti",
+    "model": "Type 13",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1910,
+    "production_end": 1926,
+    "decades": [
+      "1910s",
+      "1920s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 15,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-13-g1.webp",
+    "aliases": [
+      "Brescia",
+      "Type 13 Brescia"
+    ]
+  },
+  {
+    "id": "bugatti-type-41-royale-g1",
+    "make": "Bugatti",
+    "model": "Type 41",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1927,
+    "production_end": 1933,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-41-royale-g1.webp",
+    "aliases": [
+      "Royale",
+      "Type 41 Royale"
+    ]
+  },
+  {
+    "id": "bugatti-type-43-g1",
+    "make": "Bugatti",
+    "model": "Type 43",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1927,
+    "production_end": 1931,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-43-g1.webp"
+  },
+  {
+    "id": "bugatti-type-55-g1",
+    "make": "Bugatti",
+    "model": "Type 55",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1932,
+    "production_end": 1935,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-55-g1.webp"
+  },
+  {
+    "id": "bugatti-type-57-g1",
+    "make": "Bugatti",
+    "model": "Type 57",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1934,
+    "production_end": 1940,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-type-57-g1.webp"
+  },
+  {
+    "id": "bugatti-veyron-g1",
+    "make": "Bugatti",
+    "model": "Veyron",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2005,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "W16"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 987,
+    "power_output_hp_max": 1184,
+    "power_output_ranges": [
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bugatti-veyron-g1.webp"
   },
   {
     "id": "buick-cascada-g1",

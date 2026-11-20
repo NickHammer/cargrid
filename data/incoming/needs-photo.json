@@ -247,6 +247,46 @@
     "image_url": ""
   },
   {
+    "id": "bugatti-type-35-g1",
+    "make": "Bugatti",
+    "model": "Type 35",
+    "generation": 1,
+    "brands": [
+      "Bugatti"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1924,
+    "production_end": 1930,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "cadillac-cts-g3",
     "make": "Cadillac",
     "model": "CTS",

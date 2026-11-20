@@ -644,3 +644,51 @@ contact sheet showed the arrows. Both passes caught it independently.
 `attention` strategy chose the car's *back half*; only `entropy` contained the
 grille and badge. A face identifies a car and a rear quarter does not, so the
 automatic winner was the wrong answer again.
+
+### Bugatti (2026-11-19) — 13 staged, 12 shipped, 1 parked
+
+**Picked to repair a fragile category, not just to add one.** With every
+country axis taken, the remaining value is in the THIN list from
+`generate-grids.mjs --report`, where `car_class:Hypercar` sat at 9 nameplates
+with only **3 partners** — one lost photo from falling out of the pool
+entirely. Bugatti was the single brand that both unlocks categories and fixes
+that:
+
+| category | before | after |
+|---|---|---|
+| `car_class:Hypercar` | 9 plates, 3 partners | **14 plates, 5 partners** |
+| `power_output:1000+` | 13 | **18** |
+| `brand:Bugatti` | — | **13** (new) |
+| `engine_layout:Inline-8` | — | **11** (new) |
+
+Two unlocks and a repair from 13 records. `Inline-8` is a genuinely new kind of
+axis — it exists because Bugatti's pre-war straight-eights (Types 35, 41, 43,
+55, 57, 101) arrived all at once.
+
+**Excluded `bugatti-bolide-g1`.** The Bolide is track-only and Bugatti does not
+sell it road-legal — the same class as Ferrari's FXX and the Aston Vulcan,
+which CLAUDE.md names explicitly.
+
+**Kept the Type 35, and the reasoning is worth recording because it cuts the
+other way from the Jaguar C-Type and D-Type.** All three are competition cars
+with a road sibling in the same wave (Type 43 here, XKSS there). The difference
+is a fact, not a judgment: the D-Type was **not road legal**, which is *why*
+Jaguar converted leftover chassis into the XKSS. No equivalent is true of the
+Type 35 — it predates type approval, and the detuned Type 35A was sold for road
+use. CLAUDE.md's test is "whether a road-legal version was sold", and for the
+Type 35 one was.
+
+**Its photo is parked anyway, on photo grounds.** Round 1 returned a blue GP car
+carrying race number 13; round 2 a yellow Type 35C carrying number 21. Every
+surviving Type 35 wears a roundel, because racing is what they are for. The
+record stays in the catalog's parked list and wants a pinned `PINNED_FILES`
+entry for a road-equipped car with wings and lamps, not a third search.
+
+**12 of 13 on round 1 — 92%.** Exotic cars are the best-photographed subjects
+on Commons: museum pieces shot in good light from the front three-quarter, and
+motor-show cars on turntables. The opposite of the Chevrolet problem.
+
+**The Type 55 is a clean case of pass 2 overturning pass 1.** Its filename reads
+"1932 Bugatti **Coupe** Type 55" against a `Convertible` record — a body
+mismatch on paper. The photograph is plainly an open roadster. "Coupé" in
+1930s French coachbuilding is not the modern body term.
