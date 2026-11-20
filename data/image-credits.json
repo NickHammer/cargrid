@@ -22780,5 +22780,304 @@
       "https://commons.wikimedia.org/wiki/File:Toyota_Yaris_Hybrid_GR_Sport_(XP210)_Automesse_Ludwigsburg_2022_1X7A5892.jpg"
     ],
     "verified": true
+  },
+  "jaguar-420-g1": {
+    "file": "/cars/jaguar-420-g1.webp",
+    "article": "Commons search: Jaguar 420 1966",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Andrew Bone from Weymouth, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_420_(1966)_(27259871011).jpg",
+    "verified": true
+  },
+  "jaguar-e-type-g2": {
+    "file": "/cars/jaguar-e-type-g2.webp",
+    "article": "Commons search: Jaguar E-Type Series 2",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DeFacto",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_E-Type_series_2_coup%C3%A9_1968.jpg",
+    "verified": true
+  },
+  "jaguar-e-type-g3": {
+    "file": "/cars/jaguar-e-type-g3.webp",
+    "article": "Commons search: Jaguar Series 3",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1975_Jaguar_E-Type_Series_3.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1972_Jaguar_E-Type_Series_3_Coupe_at_Capel_Manor,_Enfield,_London,_England.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-i-pace-g1": {
+    "file": "/cars/jaguar-i-pace-g1.webp",
+    "article": "Commons search: Jaguar I-Pace X590",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Jaguar_I-Pace_EV400_AWD_Front.jpg",
+    "verified": true
+  },
+  "jaguar-mark-1-g1": {
+    "file": "/cars/jaguar-mark-1-g1.webp",
+    "article": "Commons search: Jaguar Mark 1 1957",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Ypsilon from Finland",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_3.4_Mark_I_1957_front_view.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1955_Jaguar_Mark_VIIM_Queen_Mothers_Car.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jaguar_3.4_Mark_I_1957_front_view.jpg"
+    ],
+    "rejected": true
+  },
+  "jaguar-mark-2-g1": {
+    "file": "/cars/jaguar-mark-2-g1.webp",
+    "article": "Commons search: Jaguar Mark 2 1961",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Jaguar_Mark_2.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1959_Jaguar_Mark_IX_(24738990513).jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-mark-vii-g1": {
+    "file": "/cars/jaguar-mark-vii-g1.webp",
+    "article": "Commons search: Jaguar Mark VII 1953",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1953_Jaguar_Mark_VII_Convertible_by_Beutler,_front_left.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1953_Jaguar_Mark_VII_Convertible_by_Beutler,_front_left.jpg"
+    ]
+  },
+  "jaguar-mark-x-420g-g1": {
+    "file": "/cars/jaguar-mark-x-420g-g1.webp",
+    "article": "Commons search: Jaguar Mark X 1961",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1965_Jaguar_Mark_X.jpg",
+    "verified": true
+  },
+  "jaguar-s-type-g1": {
+    "file": "/cars/jaguar-s-type-g1.webp",
+    "article": "Commons search: Jaguar S-Type 1963",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "User Jolox on en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1966-Jaguar-S-type.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Jaguar_S-Type_Front_Left.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-ss-100-g1": {
+    "file": "/cars/jaguar-ss-100-g1.webp",
+    "article": "Commons search: Jaguar SS 100 1936",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DeFacto",
+    "source": "https://commons.wikimedia.org/wiki/File:SS_Jaguar_100_-_2%C2%BD_Litre_1938.jpg",
+    "verified": true
+  },
+  "jaguar-x-type-g1": {
+    "file": "/cars/jaguar-x-type-g1.webp",
+    "article": "Commons search: Jaguar X-Type X400",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Damian B Oh",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_X-Type_3.0_X400_Titanium_(24).jpg",
+    "verified": true
+  },
+  "jaguar-xf-g2": {
+    "file": "/cars/jaguar-xf-g2.webp",
+    "article": "Commons search: Jaguar X260",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Matti Blume",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XF_Sportsbrake,_IAA_2017,_Frankfurt_(1Y7A3100).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Jaguar_XF_Sportbrake,_IAA_2017,_Frankfurt_(1Y7A3098).jpg",
+      "https://commons.wikimedia.org/wiki/File:Jaguar_XF_Sportsbrake,_IAA_2017,_Frankfurt_(1Y7A3100).jpg"
+    ],
+    "rejected": true
+  },
+  "jaguar-xj-g1": {
+    "file": "/cars/jaguar-xj-g1.webp",
+    "article": "Commons search: Jaguar Series 1",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Coolalabright",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Jaguar_XJ6_Series_I_Saloon.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1973-79_Jaguar_XJ_(Series_II)_(6885968154).jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-xj-g2": {
+    "file": "/cars/jaguar-xj-g2.webp",
+    "article": "Commons search: Jaguar Series 2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "SG2012",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ6_3.4L_Series_2_(1977).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Jaguar_XJ_4.2_1980.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-xj-g3": {
+    "file": "/cars/jaguar-xj-g3.webp",
+    "article": "Commons search: Jaguar XJ Series 3",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ermell",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ_Series_III_P5201297.jpg",
+    "verified": true
+  },
+  "jaguar-xj-g4": {
+    "file": "/cars/jaguar-xj-g4.webp",
+    "article": "Commons search: Jaguar XJ40",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Magnus Bäck",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XJR_(1993)_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1993_(L)_Jaguar_XJ.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-xj-g5": {
+    "file": "/cars/jaguar-xj-g5.webp",
+    "article": "Commons search: Jaguar XJ X300",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Magnus Bäck",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_xj_sport_1995_aquamarine.jpg",
+    "verified": true
+  },
+  "jaguar-xj-g6": {
+    "file": "/cars/jaguar-xj-g6.webp",
+    "article": "Commons search: Jaguar XJ X308",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Jaguar_XJ_Sovereign_4.0_V8_(X308)_(52033228318).jpg",
+    "verified": true
+  },
+  "jaguar-xj-g7": {
+    "file": "/cars/jaguar-xj-g7.webp",
+    "article": "Commons search: Jaguar XJ X350",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Seventies51",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ_X350_Sovereign_2006.jpg",
+    "verified": true
+  },
+  "jaguar-xj220-g1": {
+    "file": "/cars/jaguar-xj220-g1.webp",
+    "article": "Commons search: Jaguar XJ220 1992",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XJ220_SAJJEAEX7AX220894_1992.jpg",
+    "verified": true
+  },
+  "jaguar-xjs-g1": {
+    "file": "/cars/jaguar-xjs-g1.webp",
+    "article": "Commons search: Jaguar XJ-S 1977",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_Jaguar_XJ-S_Automatic_5.3.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Jaguar_XJ-S_V12_Convertible.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-xk-g1": {
+    "file": "/cars/jaguar-xk-g1.webp",
+    "article": "Commons search: Jaguar XK 1998",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "free photos &amp; art",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Jaguar_XK_8_Coupe_(8077452839).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2007-Jaguar-XKR-convertible-front.jpg",
+      "https://commons.wikimedia.org/wiki/File:1998_Jaguar_XK_8_Coupe_(8077452839).jpg"
+    ],
+    "rejected": true
+  },
+  "jaguar-xk120-g1": {
+    "file": "/cars/jaguar-xk120-g1.webp",
+    "article": "Commons search: Jaguar XK120 1948",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1951_Jaguar_XK120_Roadster_(12157223906).jpg",
+    "verified": true
+  },
+  "jaguar-xk140-g1": {
+    "file": "/cars/jaguar-xk140-g1.webp",
+    "article": "Commons search: Jaguar XK140 1956",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "DeFacto",
+    "source": "https://commons.wikimedia.org/wiki/File:Jaguar_XK140_1956.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Jaguar_XK140_1954.jpg"
+    ],
+    "verified": true
+  },
+  "jaguar-xk150-g1": {
+    "file": "/cars/jaguar-xk150-g1.webp",
+    "article": "Commons search: Jaguar XK150 1957",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1957_Jaguar_XK150_SE_HCC22.jpg",
+    "verified": true
+  },
+  "jaguar-xkss-g1": {
+    "file": "/cars/jaguar-xkss-g1.webp",
+    "article": "Commons search: Jaguar XKSS 1957",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1957_Jaguar_XKSS_no.769.jpg",
+    "verified": true
   }
 }

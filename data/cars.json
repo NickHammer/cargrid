@@ -33037,6 +33037,46 @@
     "image_url": "/cars/isuzu-vehicross-g1.webp"
   },
   {
+    "id": "jaguar-420-g1",
+    "make": "Jaguar",
+    "model": "420",
+    "generation": 1,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1966,
+    "production_end": 1968,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 245,
+    "power_output_hp_max": 245,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-420-g1.webp"
+  },
+  {
     "id": "jaguar-e-pace-g1",
     "make": "Jaguar",
     "model": "E-Pace",
@@ -33116,6 +33156,85 @@
     "price_at_launch_usd": 5600,
     "manufacturer_still_active": true,
     "image_url": "/cars/jaguar-e-type-g1.webp"
+  },
+  {
+    "id": "jaguar-e-type-g2",
+    "make": "Jaguar",
+    "model": "E-Type",
+    "generation": 2,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1968,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 246,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-e-type-g2.webp"
+  },
+  {
+    "id": "jaguar-e-type-g3",
+    "make": "Jaguar",
+    "model": "E-Type",
+    "generation": 3,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1971,
+    "production_end": 1975,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 272,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-e-type-g3.webp"
   },
   {
     "id": "jaguar-f-pace-g1",
@@ -33204,6 +33323,165 @@
     "image_url": "/cars/jaguar-f-type-g1.webp"
   },
   {
+    "id": "jaguar-i-pace-g1",
+    "make": "Jaguar",
+    "model": "I-Pace",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 394,
+    "power_output_hp_max": 394,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-i-pace-g1.webp"
+  },
+  {
+    "id": "jaguar-mark-2-g1",
+    "make": "Jaguar",
+    "model": "Mark 2",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1959,
+    "production_end": 1967,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-mark-2-g1.webp"
+  },
+  {
+    "id": "jaguar-mark-x-420g-g1",
+    "make": "Jaguar",
+    "model": "Mark X / 420G",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1961,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-mark-x-420g-g1.webp"
+  },
+  {
+    "id": "jaguar-s-type-g1",
+    "make": "Jaguar",
+    "model": "S-Type",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1963,
+    "production_end": 1968,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-s-type-g1.webp"
+  },
+  {
     "id": "jaguar-s-type-g2",
     "make": "Jaguar",
     "model": "S-Type",
@@ -33242,6 +33520,89 @@
     "price_at_launch_usd": 42500,
     "manufacturer_still_active": true,
     "image_url": "/cars/jaguar-s-type-g2.webp"
+  },
+  {
+    "id": "jaguar-ss-100-g1",
+    "make": "Jaguar",
+    "model": "SS 100",
+    "generation": 1,
+    "brands": [
+      "Jaguar",
+      "SS"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1936,
+    "production_end": 1940,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 125,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-ss-100-g1.webp"
+  },
+  {
+    "id": "jaguar-x-type-g1",
+    "make": "Jaguar",
+    "model": "X-Type",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2001,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 231,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-x-type-g1.webp"
   },
   {
     "id": "jaguar-xe-g1",
@@ -33332,6 +33693,303 @@
     "image_url": "/cars/jaguar-xf-g1.webp"
   },
   {
+    "id": "jaguar-xj-g1",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 1,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1968,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g1.webp"
+  },
+  {
+    "id": "jaguar-xj-g2",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 2,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1973,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g2.webp"
+  },
+  {
+    "id": "jaguar-xj-g3",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 3,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1979,
+    "production_end": 1992,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 295,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g3.webp"
+  },
+  {
+    "id": "jaguar-xj-g4",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 4,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1986,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 165,
+    "power_output_hp_max": 318,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g4.webp"
+  },
+  {
+    "id": "jaguar-xj-g5",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 5,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1994,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 219,
+    "power_output_hp_max": 322,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g5.webp"
+  },
+  {
+    "id": "jaguar-xj-g6",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 6,
+    "brands": [
+      "Jaguar",
+      "Daimler"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1997,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g6.webp"
+  },
+  {
+    "id": "jaguar-xj-g7",
+    "make": "Jaguar",
+    "model": "XJ",
+    "generation": 7,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2003,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 204,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj-g7.webp"
+  },
+  {
     "id": "jaguar-xj-g8",
     "make": "Jaguar",
     "model": "XJ",
@@ -33374,6 +34032,90 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/jaguar-xj-g8.webp"
+  },
+  {
+    "id": "jaguar-xj220-g1",
+    "make": "Jaguar",
+    "model": "XJ220",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1992,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 542,
+    "power_output_hp_max": 542,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xj220-g1.webp"
+  },
+  {
+    "id": "jaguar-xjs-g1",
+    "make": "Jaguar",
+    "model": "XJ-S",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1975,
+    "production_end": 1996,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 221,
+    "power_output_hp_max": 333,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xjs-g1.webp",
+    "aliases": [
+      "XJS"
+    ]
   },
   {
     "id": "jaguar-xk-g2",
@@ -33421,6 +34163,164 @@
         "aspiration": "Naturally aspirated"
       }
     ]
+  },
+  {
+    "id": "jaguar-xk120-g1",
+    "make": "Jaguar",
+    "model": "XK120",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1948,
+    "production_end": 1954,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xk120-g1.webp"
+  },
+  {
+    "id": "jaguar-xk140-g1",
+    "make": "Jaguar",
+    "model": "XK140",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1954,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xk140-g1.webp"
+  },
+  {
+    "id": "jaguar-xk150-g1",
+    "make": "Jaguar",
+    "model": "XK150",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1957,
+    "production_end": 1961,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xk150-g1.webp"
+  },
+  {
+    "id": "jaguar-xkss-g1",
+    "make": "Jaguar",
+    "model": "XKSS",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1957,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xkss-g1.webp"
   },
   {
     "id": "jeep-avenger-g1",

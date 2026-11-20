@@ -446,3 +446,51 @@ generation come back.
 - Adding `engine_position` or `powertrains` without a citation (D2).
 - Re-pointing `image_url` at a file that does not exist.
 - Importing the Chinese brands the log removed, or re-removing our BYD records.
+
+## 5. Wave log — decisions taken as brands landed
+
+### Jaguar (2026-11-19) — 26 staged, 22 shipped, 4 parked
+
+**Two records excluded outright as competition cars**, under the "road cars
+only" rule: `jaguar-c-type-g1` (1951-53) and `jaguar-d-type-g1` (1954-57).
+The decisive evidence is a third record in the same wave — the **XKSS** exists
+precisely because the D-Type was *not* road legal, so Jaguar converted leftover
+chassis into road cars. `jaguar-xkss-g1` ships; the racers do not. This is the
+same reasoning that excluded `nissan-r390-gt1-g1`.
+
+**Three nameplates renamed before the wave landed**, all caught by reading the
+model strings rather than by a test:
+
+| staged as | shipped as | why |
+|---|---|---|
+| `Mark 1 (2.4 / 3.4)` | `Mark 1`, aliases `2.4 Litre`, `3.4 Litre` | a stray slash and an unreadable dropdown row |
+| `XJ-S / XJS` | `XJ-S`, alias `XJS` | both halves normalise to `xjs`, so the slash carried nothing |
+| `XK8 / XKR` | `XK` g1, aliases `XK8`, `XKR` | **the catalog already held `jaguar-xk-g2`** — numbering that asserts a g1 exists. The XK8 is that g1, so shipping it under its own name would have split one lineage across two dropdown rows |
+
+`XK` g1 also took `car_class: Coupe` from g2, per the GT → Coupe rule; one
+nameplate had been about to hold two classes. The folded XKR keeps the 290-400
+hp span — 1.4x, well inside the 2.2x un-folding signal in §2.7, and a
+supercharged engine option rather than a different machine.
+
+**A pinned file was keyed to the wrong generation.** `PINNED_FILES` mapped
+`jaguar-s-type-g1` to a photo of the 1999-2007 X200 — which `jaguar-s-type-g2`
+was already published with. It went unnoticed while the 1963 S-Type was still
+staged; importing it put one photo on two generations. Re-keyed to g2.
+
+**Parked (4):** `jaguar-mark-1-g1` (both rounds returned a grille close-up),
+`jaguar-mark-vii-g1` (only a coachbuilt Beutler convertible exists on Commons;
+the record is the saloon), `jaguar-xf-g2` (both rounds returned the Sportbrake
+estate, adjacent frames from the same motor show), `jaguar-xk-g1` (round 1 gave
+the 2007 X150, round 2 a rear three-quarter).
+
+**Round 1 was 14/26 (54%), round 2 took it to 22/26 (85%)** — the recovery the
+failure taxonomy predicts, because most round-1 faults were framing and wrong
+generation on a *searchable* name. The two that recurred identically were the
+XF Sportbrake and the Mark VII convertible: body-variant faults, where the wrong
+body is the better-photographed one.
+
+**Jaguar's Mark series is a worked example of the near-identical-name hazard.**
+Mark 1, Mark 2, Mark VII, Mark IX and Mark X are five different cars whose names
+differ by one token, and search cannot separate them: the Mark 1 record drew a
+Mark VIIM, and the Mark 2 record drew a Mark IX. Expect this wherever a marque
+numbers its models rather than naming them.

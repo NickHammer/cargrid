@@ -5438,6 +5438,179 @@
     "image_url": ""
   },
   {
+    "id": "jaguar-mark-1-g1",
+    "make": "Jaguar",
+    "model": "Mark 1",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1955,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "aliases": [
+      "Mark I",
+      "2.4 Litre",
+      "3.4 Litre"
+    ]
+  },
+  {
+    "id": "jaguar-mark-vii-g1",
+    "make": "Jaguar",
+    "model": "Mark VII",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1951,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "jaguar-xf-g2",
+    "make": "Jaguar",
+    "model": "XF",
+    "generation": 2,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 161,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "jaguar-xk-g1",
+    "make": "Jaguar",
+    "model": "XK",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1996,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "aliases": [
+      "XK8",
+      "XKR"
+    ]
+  },
+  {
     "id": "jeep-cj-6-g1",
     "make": "Jeep",
     "model": "CJ-6",
