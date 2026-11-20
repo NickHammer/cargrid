@@ -494,3 +494,66 @@ Mark 1, Mark 2, Mark VII, Mark IX and Mark X are five different cars whose names
 differ by one token, and search cannot separate them: the Mark 1 record drew a
 Mark VIIM, and the Mark 2 record drew a Mark IX. Expect this wherever a marque
 numbers its models rather than naming them.
+
+### Chevrolet (2026-11-19) — 131 staged, 95 shipped, 36 parked
+
+The biggest wave so far, and it **unlocked `brand:GMC`** — not from GMC records,
+of which none were imported, but from Chevrolet's rebadged twins carrying GMC in
+`brands`. GMC reached 12 nameplates and now appears in 10 grids.
+`brand:Chevrolet` went from 21 nameplates to 74.
+
+**One record excluded:** `chevrolet-caprice-ppv-g1` (2011-2017). The Caprice PPV
+was sold to law-enforcement agencies and never to the public, so it fails
+"road cars only" the same way a race car does — and every photo of one is a
+police car, which pass 1 rejects anyway.
+
+**Four nameplate splits fixed before landing**, only one of which any test
+would have caught:
+
+| staged as | shipped as | caught by |
+|---|---|---|
+| `Chevy II / Nova` g1-g2 | `Nova` g1-g2, alias `Chevy II` | **the test** — slash variant of the existing `Nova` g3 |
+| `Bolt` g2 | `Bolt EV` g2, alias `Bolt` | reading the names: the catalog holds `Bolt EV` g1 |
+| `K5 Blazer` g2 (1973-91) | `Blazer` g2 | reading the years |
+| `Blazer` g2 (1995-2005) | `S-10 Blazer` g2, alias `Blazer` | reading the years |
+
+Blazer was the interesting one. Three unrelated vehicles sat under one
+continuous generation count: the full-size K5, the S-series, and the 2019
+crossover. The live `chevrolet-blazer-g1` (1969-72) is a K5, so the K5 lineage
+keeps the name and the S-series gets its own:
+
+- **Blazer** g1 1969-72 + g2 1973-91 (one real lineage) + g3 2019- (name reuse)
+- **S-10 Blazer** g1 1983-94 + g2 1995-2005 (one real lineage)
+
+**Renaming `Bolt` to `Bolt EV` is what exposed a wrong-generation photo.** Once
+the two generations shared a nameplate, the round-2 fetch for the 2026 car
+returned the *identical Commons file* already published on the 2017-2023 Bolt.
+Unifying a split name makes the duplicate-source test able to see the lineage.
+
+**I skipped the filename pass on round 2 and it cost five records.** Pass 1 ran
+properly on round 1 but not on round 2, where only the fetcher's *search terms*
+were read, not the filenames it came back with. Running it late caught five
+photos my eye had passed: a Malibu **wagon** on a Sedan record, a Caprice
+**Convertible**, an Impala **Sport Coupe**, a Monza **Towne Coupe** on a
+Hatchback record, and a Nova **Super Sport Coupe**. The wagon only became
+obvious when `recrop-wide-images` rendered the *whole* frame and the tailgate
+appeared — the contact-sheet crop had hidden it.
+
+**Both passes run on every round, not just the first.** That is the rule this
+wave was the counter-example to.
+
+**Round 1 was 77/131 (59%), round 2 took it to 95/131 (73%)** — below the usual
+70-90% band at round 1 because of two structural problems with this marque:
+
+- **Body style.** Chevrolet's 1950s-70s nameplates are recorded as `Sedan`, but
+  Commons overwhelmingly photographs the 2-door hardtops and convertibles,
+  because those are what enthusiasts keep. Bel Air lost 6 of 8 generations this
+  way, Impala 4 of 9, Caprice 3 of 4. These are **identity faults**: round 2
+  returned another coupe or convertible almost every time.
+- **Name ambiguity on short model names.** `Tracker` returned a Corvette in
+  front of a MiG, `Montana` a school bus (twice), `Silverado` an ambulance and
+  then a Suburban, `Trailblazer` a row of police pickups, and `Nova` a wedding
+  photograph.
+
+Also parked: `chevrolet-vega-g1` (a cutout illustration, then a partial crop)
+and `chevrolet-suburban-g10` (a presidential motorcade).

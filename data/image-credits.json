@@ -23079,5 +23079,1507 @@
     "artist": "MrWalkr",
     "source": "https://commons.wikimedia.org/wiki/File:1957_Jaguar_XKSS_no.769.jpg",
     "verified": true
+  },
+  "chevrolet-astro-g1": {
+    "file": "/cars/chevrolet-astro-g1.webp",
+    "article": "Commons search: Chevrolet Astro 1985",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1985-1994_Chevrolet_Astro_SWB.jpg",
+    "verified": true
+  },
+  "chevrolet-astro-g2": {
+    "file": "/cars/chevrolet-astro-g2.webp",
+    "article": "Commons search: Chevrolet Astro 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Makizox",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Chevrolet_Astro_Starcraft_4.2_Front.jpg",
+    "verified": true
+  },
+  "chevrolet-avalanche-g1": {
+    "file": "/cars/chevrolet-avalanche-g1.webp",
+    "article": "Commons search: Chevrolet Avalanche 2002",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Just a Man",
+    "source": "https://commons.wikimedia.org/wiki/File:2002-2006_Chevrolet_Avalanche_Z71.jpg",
+    "verified": true
+  },
+  "chevrolet-avalanche-g2": {
+    "file": "/cars/chevrolet-avalanche-g2.webp",
+    "article": "Commons search: Chevrolet Avalanche 2007",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "U.S. National Highway Traffic Safety Administration",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Chevrolet_Avalanche_LS.jpg",
+    "verified": true
+  },
+  "chevrolet-aveo-g1": {
+    "file": "/cars/chevrolet-aveo-g1.webp",
+    "article": "Commons search: Chevrolet Aveo T200/T250",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "EurovisionNim",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Chevrolet_Aveo_(T250)_1.4_hatchback_(2016-01-07)_01.jpg",
+    "verified": true
+  },
+  "chevrolet-bel-air-g1": {
+    "file": "/cars/chevrolet-bel-air-g1.webp",
+    "article": "Commons search: Chevrolet Bel Air 1952",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Bel_Air_Hardtop_manufactured_1952_3549cc.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1950_Chevrolet_Bel_Air_right.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Bel_Air_Hardtop_manufactured_1952_3549cc.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-bel-air-g2": {
+    "file": "/cars/chevrolet-bel-air-g2.webp",
+    "article": "Commons search: Chevrolet Bel Air 1954",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1954_Chevrolet_Bel_Air_4-Door_Sedan,_front_right,_06-03-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Bel_Air_(1953).-_Carmel_by_the_sea,_California_USA.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-bel-air-g3": {
+    "file": "/cars/chevrolet-bel-air-g3.webp",
+    "article": "Commons search: Chevrolet Tri-Five",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1957_Chevrolet_Bel_Air_Convertible_(32018846855).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1957_Chevrolet_Bel_Air_Convertible_(33342361716).jpg",
+      "https://commons.wikimedia.org/wiki/File:1957_Chevrolet_Bel_Air_Convertible_(32018846855).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-bel-air-g4": {
+    "file": "/cars/chevrolet-bel-air-g4.webp",
+    "article": "Commons search: Chevrolet Bel Air 1958",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1958_Chevrolet_Bel_Air_Impala_Sport_Coupe,_front_left,_06-15-2024.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1958_Chevrolet_Bel_Air_Impala_Sport_Coupe,_front_left,_06-15-2024.jpg"
+    ]
+  },
+  "chevrolet-bel-air-g5": {
+    "file": "/cars/chevrolet-bel-air-g5.webp",
+    "article": "Commons search: Chevrolet Bel Air 1959",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "granada_turnier",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_1959_Bel_Air_Front.jpg",
+    "verified": true
+  },
+  "chevrolet-bel-air-g6": {
+    "file": "/cars/chevrolet-bel-air-g6.webp",
+    "article": "Commons search: Chevrolet Bel Air 1963",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Bel_Air_in_Azure_Aqua,_Front_Left,_06-18-2022.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1961_Chevrolet_Bel_Air_(19862223090).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-bel-air-g7": {
+    "file": "/cars/chevrolet-bel-air-g7.webp",
+    "article": "Commons search: Chevrolet Bel Air 1965",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen",
+    "source": "https://commons.wikimedia.org/wiki/File:1965_Chevrolet_Bel_Air_front.jpg",
+    "verified": true
+  },
+  "chevrolet-bel-air-g8": {
+    "file": "/cars/chevrolet-bel-air-g8.webp",
+    "article": "Commons search: Chevrolet Bel Air 1973",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Zytonits",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_Bel_Air_Sedan_1_(32696331105).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1971_Bel_Air.jpg",
+      "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_Bel_Air_Sedan_1_(32696331105).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-beretta-g1": {
+    "file": "/cars/chevrolet-beretta-g1.webp",
+    "article": "Commons search: Chevrolet Beretta 1989",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "RL GNZLZ from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Beretta_GT_1989_(53066262074).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990_Chevrolet_Beretta_Base_in_Medium_Maui_Blue_Metallic,_Front_Right,_06-12-2022.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Beretta_GT_1989_(53066262074).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-biscayne-g1": {
+    "file": "/cars/chevrolet-biscayne-g1.webp",
+    "article": "Commons search: Chevrolet Biscayne 1958",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Xen 1986 at English Wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:1958_Chevrolet_Biscayne_State_Car.jpg",
+    "verified": true
+  },
+  "chevrolet-blazer-ev-g1": {
+    "file": "/cars/chevrolet-blazer-ev-g1.webp",
+    "article": "Commons search: Chevrolet Blazer EV 2024",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Booredatwork.com",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Blazer_EV_SS_(United_States)_front_view.png",
+    "verified": true
+  },
+  "chevrolet-blazer-g2": {
+    "file": "/cars/chevrolet-blazer-g2.webp",
+    "article": "Commons search: Chevrolet Blazer 1973",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ArildV",
+    "source": "https://commons.wikimedia.org/wiki/File:1988_Chevrolet_Blazer_C10_Hardtop.jpg",
+    "verified": true
+  },
+  "chevrolet-blazer-g3": {
+    "file": "/cars/chevrolet-blazer-g3.webp",
+    "article": "Commons search: Chevrolet Blazer Crossover",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2020_Chevrolet_Blazer_RS,_front_10.25.20.jpg",
+    "verified": true
+  },
+  "chevrolet-bolt-euv-g1": {
+    "file": "/cars/chevrolet-bolt-euv-g1.webp",
+    "article": "Commons search: Chevrolet Bolt EUV 2022",
+    "matched": "search",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "ChevroletCanada",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Bolt_EUV_(Canada)_front_view.png",
+    "verified": true
+  },
+  "chevrolet-bolt-ev-g2": {
+    "file": "/cars/chevrolet-bolt-ev-g2.webp",
+    "article": "Chevrolet Bolt",
+    "matched": "main-article",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Bolt_EV_2LT,_NYC_official_fleet_1.2.23.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Massachusetts_DCR_park_ranger_2017-2021_Chevrolet_Bolt_EV_July_2026.jpg",
+      "https://commons.wikimedia.org/wiki/File:2022_Chevrolet_Bolt_EV_2LT,_NYC_official_fleet_1.2.23.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-c-k-g1": {
+    "file": "/cars/chevrolet-c-k-g1.webp",
+    "article": "Commons search: Chevrolet K 1960",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Noah Wulf",
+    "source": "https://commons.wikimedia.org/wiki/File:Black_1960-66_Chevrolet_C-K_on_Ferell_Street.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Corvair_Monza_Front.JPG"
+    ],
+    "verified": true
+  },
+  "chevrolet-c-k-g2": {
+    "file": "/cars/chevrolet-c-k-g2.webp",
+    "article": "Commons search: Chevrolet C 1967",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_K20_8%27_Fleetside,_front_right,_08-03-2024.jpg",
+    "verified": true
+  },
+  "chevrolet-c-k-g3": {
+    "file": "/cars/chevrolet-c-k-g3.webp",
+    "article": "Commons search: Chevrolet C 1973",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ermell",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Silverado_1977_C20_Oldtimertreffen_Ebern_2019_6200347.jpg",
+    "verified": true
+  },
+  "chevrolet-c-k-g4": {
+    "file": "/cars/chevrolet-c-k-g4.webp",
+    "article": "Commons search: Chevrolet C 1990",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Chevrolet_C1500_Sportside_in_Sable_Black_Metallic,_front_right.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Chevrolet_R30_Custom_Deluxe_regular_cab_Big_Dooley_flatbed,_front_right,_06-06-2026.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-camaro-g2": {
+    "file": "/cars/chevrolet-camaro-g2.webp",
+    "article": "Commons search: Chevrolet Camaro 1970",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MerlinS.69",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Chevrolet_Camaro_Front_Rot_%22Split_Bumper%22.jpg",
+    "verified": true
+  },
+  "chevrolet-camaro-g3": {
+    "file": "/cars/chevrolet-camaro-g3.webp",
+    "article": "Commons search: Chevrolet Camaro 1982",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1983_Chevrolet_Camaro_Berlinetta,_front_left,_07-19-2023.jpg",
+    "verified": true
+  },
+  "chevrolet-caprice-g1": {
+    "file": "/cars/chevrolet-caprice-g1.webp",
+    "article": "Commons search: Chevrolet Caprice 1967",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Caprice_coup%C3%A9_283,_front_left.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1965_Chevrolet_Impala_Caprice.jpg",
+      "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Caprice_coup%C3%A9_283,_front_left.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-caprice-g2": {
+    "file": "/cars/chevrolet-caprice-g2.webp",
+    "article": "Commons search: Chevrolet Caprice 1973",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_Caprice_Convertible,_front_right_(Les_chauds_vendredis_%2710).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1971_Chevrolet_Caprice_2-Door_Coupe,_front_left.jpg",
+      "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_Caprice_Convertible,_front_right_(Les_chauds_vendredis_%2710).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-caprice-g3": {
+    "file": "/cars/chevrolet-caprice-g3.webp",
+    "article": "Commons search: Chevrolet Caprice 1979",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Chevrolet_Caprice_Classic_in_Beige_and_Camel_two-tone,_front_right,_05-09-2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Auto_Chevrolet_Caprice_(1977%E2%80%931990)_Moscow_Zelyony_Prospekt_%D0%95587%D0%9D%D0%9D797_2025-08_1756491780.JPG"
+    ],
+    "verified": true
+  },
+  "chevrolet-caprice-g4": {
+    "file": "/cars/chevrolet-caprice-g4.webp",
+    "article": "Commons search: Chevrolet Caprice 1991",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Chevrolet_Caprice_Classic_Sedan,_front_left,_09-16-2022.jpg",
+    "verified": true
+  },
+  "chevrolet-captiva-sport-g1": {
+    "file": "/cars/chevrolet-captiva-sport-g1.webp",
+    "article": "Commons search: Chevrolet Captiva Sport 2010",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2710.5-%2712_Chevrolet_Captiva_Sport_--_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:%2708_Chevrolet_Captiva_Sport_--_Front.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-cavalier-g1": {
+    "file": "/cars/chevrolet-cavalier-g1.webp",
+    "article": "Commons search: Chevrolet Cavalier 1984",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Chevrolet_Cavalier_Type_10_convertible,_front_left,_03-15-2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Chevrolet_Cavalier_Photographed_in_the_USA.jpg",
+      "https://commons.wikimedia.org/wiki/File:1984_Chevrolet_Cavalier_Type_10_convertible,_front_left,_03-15-2026.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-cavalier-g2": {
+    "file": "/cars/chevrolet-cavalier-g2.webp",
+    "article": "Commons search: Chevrolet Cavalier 1990",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1988-1990_Chevrolet_Cavalier_Z24_coupe.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1988_Chevrolet_Cavalier_Z24_Convertible,_front_left,_05-05-2023.jpg",
+      "https://commons.wikimedia.org/wiki/File:1988-1990_Chevrolet_Cavalier_Z24_coupe.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-cavalier-g3": {
+    "file": "/cars/chevrolet-cavalier-g3.webp",
+    "article": "Commons search: Chevrolet Cavalier 1997",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Chevrolet_Cavalier,_Front_Left,_04-28-2020.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995_Chevrolet_Cavalier_base_in_Bright_Aqua_Metallic,_front_left,_05-31-2021.jpg",
+      "https://commons.wikimedia.org/wiki/File:1997_Chevrolet_Cavalier,_Front_Left,_04-28-2020.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-celebrity-g1": {
+    "file": "/cars/chevrolet-celebrity-g1.webp",
+    "article": "Commons search: Chevrolet Celebrity 1982",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Chevrolet_Celebrity_Coup%C3%A9_front.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1984_Chevrolet_Celebrity_Coup%C3%A9_front.jpg"
+    ]
+  },
+  "chevrolet-chevelle-g3": {
+    "file": "/cars/chevrolet-chevelle-g3.webp",
+    "article": "Commons search: Chevrolet Chevelle 1975",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1975_Chevrolet_Chevelle_Malibu_wagon,_front_right_(ISWC_meet,_July_15,_2023).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1973_Chevelle_Laguna_urethane_front_end.jpg",
+      "https://commons.wikimedia.org/wiki/File:1975_Chevrolet_Chevelle_Malibu_wagon,_front_right_(ISWC_meet,_July_15,_2023).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-chevette-g1": {
+    "file": "/cars/chevrolet-chevette-g1.webp",
+    "article": "Commons search: Chevrolet Chevette 1976",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Michael Barera",
+    "source": "https://commons.wikimedia.org/wiki/File:Sloan_Museum_July_2018_26_(1976_Chevrolet_Chevette).jpg",
+    "verified": true
+  },
+  "chevrolet-citation-g1": {
+    "file": "/cars/chevrolet-citation-g1.webp",
+    "article": "Commons search: Chevrolet Citation 1980",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "The original uploader was Uniquesweetguy at English Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Chevrolet_Citation_X11.jpg",
+    "verified": true
+  },
+  "chevrolet-colorado-g2": {
+    "file": "/cars/chevrolet-colorado-g2.webp",
+    "article": "Commons search: Chevrolet Colorado 2015",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Colorado_Z71_Extended_Cab_4WD,_front.jpg",
+    "verified": true
+  },
+  "chevrolet-colorado-g3": {
+    "file": "/cars/chevrolet-colorado-g3.webp",
+    "article": "Commons search: Chevrolet Colorado 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Aarav Dhond",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Colorado_Front_View.jpg",
+    "verified": true
+  },
+  "chevrolet-corsica-g1": {
+    "file": "/cars/chevrolet-corsica-g1.webp",
+    "article": "Commons search: Chevrolet Corsica 1987",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1987-1991_Chevrolet_Corsica_in_White,_front_right.jpg",
+    "verified": true
+  },
+  "chevrolet-corvair-g1": {
+    "file": "/cars/chevrolet-corvair-g1.webp",
+    "article": "Commons search: Chevrolet Corvair 1962",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1962_Chevrolet_Corvair_Monza_Convertible_in_White,_front_right.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1960_Chevrolet_Corvair.JPG",
+      "https://commons.wikimedia.org/wiki/File:1962_Chevrolet_Corvair_Monza_Convertible_in_White,_front_right.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-corvair-g2": {
+    "file": "/cars/chevrolet-corvair-g2.webp",
+    "article": "Commons search: Chevrolet Corvair 1965",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1965_Chevrolet_Corvair_Monza_Sport_Coupe,_front_left,_09-06-2025.jpg",
+    "verified": true
+  },
+  "chevrolet-corvette-g2": {
+    "file": "/cars/chevrolet-corvette-g2.webp",
+    "article": "Commons search: Chevrolet Corvette 1963",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Herranderssvensson",
+    "source": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Corvette_front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_Corvette_C2.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-corvette-g3": {
+    "file": "/cars/chevrolet-corvette-g3.webp",
+    "article": "Commons search: Chevrolet Corvette 1968",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Aos.1905",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Convertible_(C3,_1968)_(front_three-quarter_view)_at_GLION_MUSEUM.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1968_Chevrolet_Corvette_C3.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_Convertible_(C3,_1968)_(front_three-quarter_view)_at_GLION_MUSEUM.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-corvette-g4": {
+    "file": "/cars/chevrolet-corvette-g4.webp",
+    "article": "Commons search: Chevrolet Corvette C4",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Chevrolet_Corvette_C4_ZR-1.jpg",
+    "verified": true
+  },
+  "chevrolet-corvette-g5": {
+    "file": "/cars/chevrolet-corvette-g5.webp",
+    "article": "Commons search: Chevrolet Corvette 1997",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "I did",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C5_1997-2004.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Chevrolet_Corvette_C5.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-corvette-g6": {
+    "file": "/cars/chevrolet-corvette-g6.webp",
+    "article": "Commons search: Chevrolet Corvette C6",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Chevrolet_Corvette_C6.jpg",
+    "verified": true
+  },
+  "chevrolet-corvette-g7": {
+    "file": "/cars/chevrolet-corvette-g7.webp",
+    "article": "Commons search: Chevrolet Corvette C7",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Joe deSousa",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Chevrolet_Corvette_C7.R_(24818587543).jpg",
+    "verified": true
+  },
+  "chevrolet-corvette-g8": {
+    "file": "/cars/chevrolet-corvette-g8.webp",
+    "article": "Commons search: Chevrolet Corvette C8",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Corvette_C8_IAA_2021_1X7A0156.jpg",
+    "verified": true
+  },
+  "chevrolet-cruze-g2": {
+    "file": "/cars/chevrolet-cruze-g2.webp",
+    "article": "Commons search: Chevrolet Cruze J400",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Chevrolet_Cruze_LT_front_5.26.18.jpg",
+    "verified": true
+  },
+  "chevrolet-el-camino-g1": {
+    "file": "/cars/chevrolet-el-camino-g1.webp",
+    "article": "Commons search: Chevrolet El Camino 1959",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1959_Chevrolet_El_Camino_in_Canyon_Coral,_Front_Left,_08-14-2022.jpg",
+    "verified": true
+  },
+  "chevrolet-el-camino-g2": {
+    "file": "/cars/chevrolet-el-camino-g2.webp",
+    "article": "Commons search: Chevrolet El Camino 1964",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_El_Camino,_front_left,_09-06-2026.jpg",
+    "verified": true
+  },
+  "chevrolet-el-camino-g3": {
+    "file": "/cars/chevrolet-el-camino-g3.webp",
+    "article": "Commons search: Chevrolet El Camino 1970",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Michael Barera",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Downtown_West_Allis_Classic_Car_Show_030_(1970_Chevrolet_El_Camino_SS).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2022_Downtown_West_Allis_Classic_Car_Show_054_(1968_Chevrolet_El_Camino_SS).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-el-camino-g4": {
+    "file": "/cars/chevrolet-el-camino-g4.webp",
+    "article": "Commons search: Chevrolet El Camino 1973",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Lunteren, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_El_Camino_(9268996867).jpg",
+    "verified": true
+  },
+  "chevrolet-el-camino-g5": {
+    "file": "/cars/chevrolet-el-camino-g5.webp",
+    "article": "Commons search: Chevrolet El Camino 1978",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_Chevrolet_El_Camino_Conquista,_front_left_(Cruisin%27_the_River_Lowellville_Car_Show,_July_10th,_2023).jpg",
+    "verified": true
+  },
+  "chevrolet-equinox-ev-g1": {
+    "file": "/cars/chevrolet-equinox-ev-g1.webp",
+    "article": "Commons search: Chevrolet Equinox EV 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Equinox_EV_2LT_in_Summit_White,_front_right,_2024-06-30.jpg",
+    "verified": true
+  },
+  "chevrolet-equinox-g2": {
+    "file": "/cars/chevrolet-equinox-g2.webp",
+    "article": "Commons search: Chevrolet Equinox 2010",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Chevrolet_Equinox_LTZ--DC.jpg",
+    "verified": true
+  },
+  "chevrolet-equinox-g3": {
+    "file": "/cars/chevrolet-equinox-g3.webp",
+    "article": "Commons search: Chevrolet Equinox 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Equinox_LT,_front_3.24.19.jpg",
+    "verified": true
+  },
+  "chevrolet-equinox-g4": {
+    "file": "/cars/chevrolet-equinox-g4.webp",
+    "article": "Commons search: Chevrolet Equinox 2025",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Deathpallie325",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Chevrolet_Equinox_front_view.jpg",
+    "verified": true
+  },
+  "chevrolet-fleetline-g1": {
+    "file": "/cars/chevrolet-fleetline-g1.webp",
+    "article": "Commons search: Chevrolet Fleetline 1941",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1941_Chevrolet_Special_Deluxe_Fleetline_Town_Sedan_(21050883569).jpg",
+    "verified": true
+  },
+  "chevrolet-impala-g10": {
+    "file": "/cars/chevrolet-impala-g10.webp",
+    "article": "Commons search: Chevrolet Impala 2014",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala_(2014%E2%80%932020)_1X7A7173.jpg",
+    "verified": true
+  },
+  "chevrolet-impala-g2": {
+    "file": "/cars/chevrolet-impala-g2.webp",
+    "article": "Commons search: Chevrolet Impala 1960",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Xnatedawgx",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Chevrolet_Impala,_front_left_side,_Coffee_%26_Cars_%E2%80%93_Littleton_2026-10-03.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1959_Chevrolet_Impala_in_Cuba,_Havana,_2019_(front).jpg",
+      "https://commons.wikimedia.org/wiki/File:1960_Chevrolet_Impala,_front_left_side,_Coffee_%26_Cars_%E2%80%93_Littleton_2026-10-03.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-impala-g3": {
+    "file": "/cars/chevrolet-impala-g3.webp",
+    "article": "Commons search: Chevrolet Impala 1963",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Impala_convertible,_front_left,_06-16-2024.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1961_Chevrolet_Impala_SS_Sport_Coupe,_front_left,_10-12-2025.jpg",
+      "https://commons.wikimedia.org/wiki/File:1963_Chevrolet_Impala_convertible,_front_left,_06-16-2024.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-impala-g4": {
+    "file": "/cars/chevrolet-impala-g4.webp",
+    "article": "Commons search: Chevrolet Impala 1967",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "GPS 56 from New Zealand\n\nediting by Kathleen Vail AishaAbdel",
+    "source": "https://commons.wikimedia.org/wiki/File:1967_Chevrolet_Impala_(10917022495)_cropped_edited.png",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1965_Chevrolet_Impala_SS_Convertible_front.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-impala-g5": {
+    "file": "/cars/chevrolet-impala-g5.webp",
+    "article": "Commons search: Chevrolet Impala 1973",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Cjp24",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala,_1973_(4).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_impala_1971.JPG",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala,_1973_(4).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-impala-g6": {
+    "file": "/cars/chevrolet-impala-g6.webp",
+    "article": "Commons search: Chevrolet Impala 1979",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Valder137",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala_1979_Sport_Coupe_LSideFront_Lake_Mirror_Cassic_16Oct2010_(14897144653).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1983_Chevrolet_Impala_(Ossining_PD),_front_right.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Impala_1979_Sport_Coupe_LSideFront_Lake_Mirror_Cassic_16Oct2010_(14897144653).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-impala-g8": {
+    "file": "/cars/chevrolet-impala-g8.webp",
+    "article": "Commons search: Chevrolet Impala 2000",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Chevrolet_Impala,_front_left,_09-12-2026.jpg",
+    "verified": true
+  },
+  "chevrolet-impala-g9": {
+    "file": "/cars/chevrolet-impala-g9.webp",
+    "article": "Commons search: Chevrolet Impala 2006",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "SsmIntrigue",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Chevrolet_Impala_LS,_Front_Left,_09-16-2020.jpg",
+    "verified": true
+  },
+  "chevrolet-impala-ss-g7": {
+    "file": "/cars/chevrolet-impala-ss-g7.webp",
+    "article": "Commons search: Chevrolet Impala SS 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1996_Chevrolet_Impala_SS,_front_right_(Cruisin%27_the_River_Lowellville_Car_Show,_June_19th,_2023).jpg",
+    "verified": true
+  },
+  "chevrolet-lumina-apv-g1": {
+    "file": "/cars/chevrolet-lumina-apv-g1.webp",
+    "article": "Commons search: Chevrolet Lumina APV 1990",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Lumina_APV_1990_(15047929105).jpg",
+    "verified": true
+  },
+  "chevrolet-lumina-g1": {
+    "file": "/cars/chevrolet-lumina-g1.webp",
+    "article": "Commons search: Chevrolet Lumina 1992",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1992_Chevrolet_Lumina_Euro_in_Medium_Garnet_Red_Metallic,_front_left,_09-20-2025.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Lumina_APV_1990_(15047929105).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-lumina-g2": {
+    "file": "/cars/chevrolet-lumina-g2.webp",
+    "article": "Commons search: Chevrolet Lumina 1997",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1997-99_Chevrolet_Lumina_LTZ.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995_Chevrolet_Lumina_LS_(10333826246).jpg",
+      "https://commons.wikimedia.org/wiki/File:1997-99_Chevrolet_Lumina_LTZ.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-malibu-g4": {
+    "file": "/cars/chevrolet-malibu-g4.webp",
+    "article": "Commons search: Chevrolet Malibu 1980",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Chevrolet_Malibu_wagon_front_--_10-21-2010.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Chevrolet_Malibu_sedan_(21204520442).jpg",
+      "https://commons.wikimedia.org/wiki/File:1980_Chevrolet_Malibu_wagon_front_--_10-21-2010.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-malibu-g5": {
+    "file": "/cars/chevrolet-malibu-g5.webp",
+    "article": "Commons search: Chevrolet Malibu 1997",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1997-1999_Chevrolet_Malibu_(N-body).jpg",
+    "verified": true
+  },
+  "chevrolet-malibu-g6": {
+    "file": "/cars/chevrolet-malibu-g6.webp",
+    "article": "Commons search: Chevrolet Malibu 2004",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Chevrolet_Malibu_LS,_Front_Left,_09-06-2021.jpg",
+    "verified": true
+  },
+  "chevrolet-malibu-g7": {
+    "file": "/cars/chevrolet-malibu-g7.webp",
+    "article": "Commons search: Chevrolet Malibu 2008",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Chevrolet_Malibu_LTZ_in_Red_Jewel_Tintcoat,_front_right,_09-19-2026.jpg",
+    "verified": true
+  },
+  "chevrolet-malibu-g8": {
+    "file": "/cars/chevrolet-malibu-g8.webp",
+    "article": "Commons search: Chevrolet Malibu 2013",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Chevrolet_Malibu_1LT,_front_left,_09-30-2023.jpg",
+    "verified": true
+  },
+  "chevrolet-malibu-g9": {
+    "file": "/cars/chevrolet-malibu-g9.webp",
+    "article": "Commons search: Chevrolet Malibu 2016",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Morio",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Malibu_front_2016_Auto_China.jpg",
+    "verified": true
+  },
+  "chevrolet-metro-g1": {
+    "file": "/cars/chevrolet-metro-g1.webp",
+    "article": "Commons search: Chevrolet Metro 2000",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "ITakePhotosOfCars",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Suzuki_Swift_in_Victory_Red,_Left_Front.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Chevrolet_Metro.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-montana-g1": {
+    "file": "/cars/chevrolet-montana-g1.webp",
+    "article": "Commons search: Chevrolet Montana 2003",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Djembayz",
+    "source": "https://commons.wikimedia.org/wiki/File:Salish_schoolbus_snukwunwe_missoula_2011.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Salish_schoolbus_snukwunwe_missoula_2011.jpg"
+    ]
+  },
+  "chevrolet-montana-g3": {
+    "file": "/cars/chevrolet-montana-g3.webp",
+    "article": "Commons search: Chevrolet Montana 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Maxi-Napo-99",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Chevrolet_Montana_LTZ_front.jpg",
+    "verified": true
+  },
+  "chevrolet-monte-carlo-g1": {
+    "file": "/cars/chevrolet-monte-carlo-g1.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 1970",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_Chevrolet_Monte_Carlo_front_view.png",
+    "verified": true
+  },
+  "chevrolet-monte-carlo-g2": {
+    "file": "/cars/chevrolet-monte-carlo-g2.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 1973",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Chevrolet_Monte_Carlo_(27753817774).jpg",
+    "verified": true
+  },
+  "chevrolet-monte-carlo-g3": {
+    "file": "/cars/chevrolet-monte-carlo-g3.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 1980",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Accord14",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Chevrolet_Monte_Carlo_in_white_and_gray,_front_right.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1978_Chevrolet_Monte_Carlo_(5687810590).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-monte-carlo-g4": {
+    "file": "/cars/chevrolet-monte-carlo-g4.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 1981",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Chevrolet_Monte_Carlo_5.0_V8.jpg",
+    "verified": true
+  },
+  "chevrolet-monte-carlo-g5": {
+    "file": "/cars/chevrolet-monte-carlo-g5.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 1997",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Bahnfrend",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Chevrolet_Monte_Carlo_%27T-Rex%27_Goodwood,_2009_(01).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1995_Chevrolet_Monte_Carlo_NASCAR_at_the_2026_Adelaide_Motorsport_Festival_(DSCF2462).jpg",
+      "https://commons.wikimedia.org/wiki/File:1997_Chevrolet_Monte_Carlo_%27T-Rex%27_Goodwood,_2009_(01).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-monte-carlo-g6": {
+    "file": "/cars/chevrolet-monte-carlo-g6.webp",
+    "article": "Commons search: Chevrolet Monte Carlo 2000",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Chevrolet_Monte_Carlo_SS_in_Torch_Red,_front_right,_05-20-2022.jpg",
+    "verified": true
+  },
+  "chevrolet-monza-g1": {
+    "file": "/cars/chevrolet-monza-g1.webp",
+    "article": "Commons search: Chevrolet Monza 1977",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile, cropped and levels adjusted by uploader Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1977_Chevrolet_Monza_Towne_Coupe.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1975_Chevrolet_Monza_2%2B2.jpg",
+      "https://commons.wikimedia.org/wiki/File:1977_Chevrolet_Monza_Towne_Coupe.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-nomad-g1": {
+    "file": "/cars/chevrolet-nomad-g1.webp",
+    "article": "Commons search: Chevrolet Nomad 1955",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Valder137",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nomad_1955_RSideFront_Lake_Mirror_Cassic_16Oct2010_(14690592340).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1957_Chevrolet_Bel_Air_Convertible_(32018846855).jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Nomad_1955_RSideFront_Lake_Mirror_Cassic_16Oct2010_(14690592340).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-nova-g1": {
+    "file": "/cars/chevrolet-nova-g1.webp",
+    "article": "Commons search: Chevrolet Nova 1964",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_Chevy_II_Nova_Super_Sport_Coupe,_front_right,_09-09-2023.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1962_Chevrolet_Chevy_II_Nova_400_convertible_(8706772190).jpg",
+      "https://commons.wikimedia.org/wiki/File:1964_Chevrolet_Chevy_II_Nova_Super_Sport_Coupe,_front_right,_09-09-2023.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-nova-g2": {
+    "file": "/cars/chevrolet-nova-g2.webp",
+    "article": "Commons search: Chevrolet Nova 1967",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Raul Gonzalez from Chile;cropped and lightly adjusted by uploader Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Chevy_II_Nova_Wagon_1967.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:The_frontview_of_Chevrolet_Chevy_II_Nova_400_mid-year_1966.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Chevy_II_Nova_Wagon_1967.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-nova-g4": {
+    "file": "/cars/chevrolet-nova-g4.webp",
+    "article": "Commons search: Chevrolet Nova 1977",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Nova_Coupe_1977_(11825480676).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1975_Chevrolet_Nova_LN.jpg",
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Nova_Coupe_1977_(11825480676).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-nova-g5": {
+    "file": "/cars/chevrolet-nova-g5.webp",
+    "article": "Commons search: Chevrolet Nova 1987",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1987_Chevrolet_Nova_sedan_in_White,_front_right,_08-22-2026_1.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Nova_1.6_1985_(17091809972).jpg",
+      "https://commons.wikimedia.org/wiki/File:1987_Chevrolet_Nova_sedan_in_White,_front_right,_08-22-2026_1.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-onix-g1": {
+    "file": "/cars/chevrolet-onix-g1.webp",
+    "article": "Commons search: Chevrolet Onix 2014",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "RL GNZLZ from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Onix_1.4_LT_2014.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Onix_1.4_LT_2014.jpg"
+    ]
+  },
+  "chevrolet-onix-g2": {
+    "file": "/cars/chevrolet-onix-g2.webp",
+    "article": "Commons search: Chevrolet Onix 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "User3204",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_SAIC-GM_Chevrolet_Onix_(front).jpg",
+    "verified": true
+  },
+  "chevrolet-orlando-g1": {
+    "file": "/cars/chevrolet-orlando-g1.webp",
+    "article": "Commons search: Chevrolet Orlando 2013",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Chevrolet_Orlando_1LT_in_Silver_Ice_Metallic,_Front_Left,_10-08-2022.jpg",
+    "verified": true
+  },
+  "chevrolet-prizm-g1": {
+    "file": "/cars/chevrolet-prizm-g1.webp",
+    "article": "Commons search: Chevrolet Prizm 1998",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Chevrolet_Prizm_2.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1998_Chevrolet_Prizm_2.jpg"
+    ]
+  },
+  "chevrolet-s-10-blazer-g1": {
+    "file": "/cars/chevrolet-s-10-blazer-g1.webp",
+    "article": "Commons search: Chevrolet S-10 Blazer 1983",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_S-10_Blazer_2-door.jpg",
+    "verified": true
+  },
+  "chevrolet-s-10-blazer-g2": {
+    "file": "/cars/chevrolet-s-10-blazer-g2.webp",
+    "article": "Commons search: Chevrolet S-10 Blazer 1995",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Interesting.cars.insta",
+    "source": "https://commons.wikimedia.org/wiki/File:1995-2005_Chevrolet_Blazer_S-10_01_Front.jpg",
+    "verified": true
+  },
+  "chevrolet-s-10-g1": {
+    "file": "/cars/chevrolet-s-10-g1.webp",
+    "article": "Commons search: Chevrolet S-10 1984",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1984_Chevrolet_S-10_Super_Shopper_(9345573585).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_S-10_Blazer_1992_(16256958826).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-s-10-g2": {
+    "file": "/cars/chevrolet-s-10-g2.webp",
+    "article": "Commons search: Chevrolet S-10 1994",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1994_Chevrolet_S-10_Super_Sport,_front_left_(Cruisin%27_the_River_Lowellville_Car_Show,_June_19th,_2023).jpg",
+    "verified": true
+  },
+  "chevrolet-silverado-ev-g1": {
+    "file": "/cars/chevrolet-silverado-ev-g1.webp",
+    "article": "Commons search: Chevrolet Silverado EV 2026",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2026_Chevrolet_Silverado_EV_au_SIAM_2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Silverado_EV_RST,_front_NYIAS_2022.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-silverado-g2": {
+    "file": "/cars/chevrolet-silverado-g2.webp",
+    "article": "Commons search: Chevrolet GMT900",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Stephen Foskett",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Chevrolet_Suburban.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2009-box-and-sprinter-chevr.jpg",
+      "https://commons.wikimedia.org/wiki/File:2007_Chevrolet_Suburban.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-silverado-g3": {
+    "file": "/cars/chevrolet-silverado-g3.webp",
+    "article": "Commons search: Chevrolet Silverado 2014",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:2014-2015_Chevrolet_1500_Silverado_Crew_Cab.jpg",
+    "verified": true
+  },
+  "chevrolet-silverado-g4": {
+    "file": "/cars/chevrolet-silverado-g4.webp",
+    "article": "Commons search: Chevrolet Silverado 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Chevrolet_Silverado_LT_Trail_Boss_front_NYIAS_2019.jpg",
+    "verified": true
+  },
+  "chevrolet-sonic-g1": {
+    "file": "/cars/chevrolet-sonic-g1.webp",
+    "article": "Commons search: Chevrolet Sonic T300",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Sonic_(T300)_front.JPG",
+    "verified": true
+  },
+  "chevrolet-spark-g1": {
+    "file": "/cars/chevrolet-spark-g1.webp",
+    "article": "Commons search: Chevrolet Spark M300",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Chevrolet_Spark_1.0_LS,_front_left,_06-23-2024.jpg",
+    "verified": true
+  },
+  "chevrolet-spark-g2": {
+    "file": "/cars/chevrolet-spark-g2.webp",
+    "article": "Commons search: Chevrolet Spark M400",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Benespit",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Spark_(M400).jpg",
+    "verified": true
+  },
+  "chevrolet-ss-g1": {
+    "file": "/cars/chevrolet-ss-g1.webp",
+    "article": "Commons search: Chevrolet SS 2014",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "That Hartford Guy",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Chevrolet_SS_front.png",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2014_Holden_Commodore_(VF_MY14)_SS_Sportwagon_(18698844380).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-suburban-g10": {
+    "file": "/cars/chevrolet-suburban-g10.webp",
+    "article": "Commons search: Chevrolet Suburban 2009",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Connect2Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:Obama_Cadillac_limousine_in_2009_inaugural_parade.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Suburban_LTZ_2013_1.jpg",
+      "https://commons.wikimedia.org/wiki/File:Obama_Cadillac_limousine_in_2009_inaugural_parade.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-suburban-g11": {
+    "file": "/cars/chevrolet-suburban-g11.webp",
+    "article": "Commons search: Chevrolet Suburban 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Suburban_1500_LTZ,_front_4.18.19.jpg",
+    "verified": true
+  },
+  "chevrolet-suburban-g12": {
+    "file": "/cars/chevrolet-suburban-g12.webp",
+    "article": "Commons search: Chevrolet Suburban 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_K10_Suburban_Custom_in_Light_Blue,_Front_Right_(St._Ignace_2023).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Suburban_LT,_front_6.14.21.jpg",
+      "https://commons.wikimedia.org/wiki/File:1969_Chevrolet_K10_Suburban_Custom_in_Light_Blue,_Front_Right_(St._Ignace_2023).jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-suburban-g7": {
+    "file": "/cars/chevrolet-suburban-g7.webp",
+    "article": "Commons search: Chevrolet Suburban 1973",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Anorak Cline",
+    "source": "https://commons.wikimedia.org/wiki/File:1973%E2%80%9374_Chevrolet_Suburban.jpg",
+    "verified": true
+  },
+  "chevrolet-suburban-g8": {
+    "file": "/cars/chevrolet-suburban-g8.webp",
+    "article": "Commons search: Chevrolet Suburban 1992",
+    "matched": "search",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_1500_Suburban_Silverado_1992_(9989096165).jpg",
+    "verified": true
+  },
+  "chevrolet-suburban-g9": {
+    "file": "/cars/chevrolet-suburban-g9.webp",
+    "article": "Commons search: Chevrolet Suburban 2002",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2002_Chevrolet_Suburban_1500_LS_in_Summit_White,_front_left,_09-19-2026.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_2500_Suburban_2000_(9766502093).jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-tahoe-g2": {
+    "file": "/cars/chevrolet-tahoe-g2.webp",
+    "article": "Commons search: Chevrolet Tahoe GMT800",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Tahoe_(GMT800).jpg",
+    "verified": true
+  },
+  "chevrolet-tahoe-g3": {
+    "file": "/cars/chevrolet-tahoe-g3.webp",
+    "article": "Commons search: Chevrolet Tahoe GMT900",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "No machine-readable author provided. Sfoskett~commonswiki assumed (based on copyright claims).",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Chevrolet_Tahoe.jpg",
+    "verified": true
+  },
+  "chevrolet-tahoe-g4": {
+    "file": "/cars/chevrolet-tahoe-g4.webp",
+    "article": "Commons search: Chevrolet Tahoe 2015",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Chevrolet_Tahoe_LT_5.3L_front_3.24.19.jpg",
+    "verified": true
+  },
+  "chevrolet-tahoe-g5": {
+    "file": "/cars/chevrolet-tahoe-g5.webp",
+    "article": "Commons search: Chevrolet Tahoe 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Gold Pony",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Tahoe_front_view_(United_States).jpg",
+    "verified": true
+  },
+  "chevrolet-tracker-g1": {
+    "file": "/cars/chevrolet-tracker-g1.webp",
+    "article": "Commons search: Chevrolet Tracker 1989",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Eric Friedebach",
+    "source": "https://commons.wikimedia.org/wiki/File:1990_Chevrolet_Corvette_ZR1.jpg",
+    "rejected": true,
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1990_Chevrolet_Corvette_ZR1.jpg"
+    ]
+  },
+  "chevrolet-tracker-g2": {
+    "file": "/cars/chevrolet-tracker-g2.webp",
+    "article": "Commons search: Chevrolet Tracker Crossover",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Trax_1.2_RS_2023.jpg",
+    "verified": true
+  },
+  "chevrolet-trailblazer-g2": {
+    "file": "/cars/chevrolet-trailblazer-g2.webp",
+    "article": "Commons search: Chevrolet Trailblazer 2014",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Captainmorlypogi1959",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_Trailblazer_4x4_LTZ_2014_(1).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Chevrolet_Trailblazer_(2012)_do_GPT_e_CPE_da_PM-GO.jpg"
+    ],
+    "verified": true
+  },
+  "chevrolet-trailblazer-g3": {
+    "file": "/cars/chevrolet-trailblazer-g3.webp",
+    "article": "Commons search: Chevrolet Trailblazer 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "CChanSonichu",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Chevrolet_Trailblazer_Activ_(front).jpg",
+    "verified": true
+  },
+  "chevrolet-traverse-g2": {
+    "file": "/cars/chevrolet-traverse-g2.webp",
+    "article": "Commons search: Chevrolet Traverse 2018",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Chevrolet_Traverse_front_3.17.18.jpg",
+    "verified": true
+  },
+  "chevrolet-traverse-g3": {
+    "file": "/cars/chevrolet-traverse-g3.webp",
+    "article": "Commons search: Chevrolet Traverse 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Deathpallie325",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Traverse_front_view.jpg",
+    "verified": true
+  },
+  "chevrolet-trax-g2": {
+    "file": "/cars/chevrolet-trax-g2.webp",
+    "article": "Commons search: Chevrolet Trax 2024",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Chevrolet_Trax_LS,_front_right,_05-26-2024.jpg",
+    "verified": true
+  },
+  "chevrolet-uplander-g1": {
+    "file": "/cars/chevrolet-uplander-g1.webp",
+    "article": "Commons search: Chevrolet Uplander 2005",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Chevrolet_Uplander_LS,_front_left,_06-01-2024.jpg",
+    "verified": true
+  },
+  "chevrolet-vega-g1": {
+    "file": "/cars/chevrolet-vega-g1.webp",
+    "article": "Commons search: Chevrolet Vega 1973",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Vegavairbob (talk) 05:28, 26 June 2009 (UTC)",
+    "source": "https://commons.wikimedia.org/wiki/File:1973_Vega_GT_-_5_MPH_front_bumper.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1971_Chevrolet_Vega-cutaway.jpg",
+      "https://commons.wikimedia.org/wiki/File:1973_Vega_GT_-_5_MPH_front_bumper.jpg"
+    ],
+    "rejected": true
+  },
+  "chevrolet-venture-g1": {
+    "file": "/cars/chevrolet-venture-g1.webp",
+    "article": "Commons search: Chevrolet Venture 1997",
+    "matched": "search",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1997-2000_Chevrolet_Venture_SWB_3-Door.jpg",
+    "verified": true
+  },
+  "chevrolet-volt-g2": {
+    "file": "/cars/chevrolet-volt-g2.webp",
+    "article": "Commons search: Chevrolet Volt 2016",
+    "matched": "search",
+    "license": "CC BY 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+    "artist": "2016 Chevrolet Volt NAIAS 2015.jpg: William Oliver\nderivative work: Mariordo",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Chevrolet_Volt_NAIAS_2015_trimmed.jpg",
+    "verified": true
   }
 }
