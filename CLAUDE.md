@@ -40,6 +40,14 @@ node scripts/fetch-car-specs.mjs "<make>" "<model>"
 # Extend the daily grid schedule (idempotent — existing dates are kept)
 node scripts/generate-grids.mjs --from 2027-10-22 --days 180
 
+# Rebuild future dates so newly eligible categories can appear.
+# --force REPLACES the file with exactly the range you ask for; it does not
+# merge. Dates before --from are DELETED, including today's live grid and the
+# whole archive. Copy data/grids.json first, regenerate from tomorrow, then put
+# the past dates back and diff them — they must be byte-identical, or a player
+# mid-game sees their board change under them.
+node scripts/generate-grids.mjs --from <tomorrow> --days <n> --force
+
 # Which categories can't appear in any grid, and which are one partner from it
 node scripts/generate-grids.mjs --report
 
@@ -81,8 +89,38 @@ was the game's bottleneck: every grid needs three identity categories and there
 were only three types to draw them from. They are Tier 2 rather than Tier 1
 because each is broader than the category it generalises, so it makes an easier
 puzzle than Brand or Country and should not outrank them. Parent Group maps only
-genuine multi-marque owners and is a point-in-time fact — Subaru and Mazda are
-*not* Toyota subsidiaries (minority stakes), and Bugatti left VW Group in 2021.
+genuine multi-marque owners — Subaru and Mazda are *not* Toyota subsidiaries
+(minority stakes), and a parent with one marque in this catalog would produce a
+duplicate of that brand's own category, which is why MG is absent.
+
+**Parent Group is era-aware** (changed 2026-11-11). `PARENT_GROUP_SPANS` maps a
+brand to one or more `{group, from?, to?}` windows, and a car matches a window
+its production years **overlap** — so a 2015–2020 Opel carries both General
+Motors and Stellantis, because it was built under both. It used to be a flat
+brand → group map read as "who owns the marque today", which made a 1985 Opel
+Kadett answer Stellantis, a company formed in 2021, and a 1960 Volvo answer
+Geely.
+
+Two kinds of brand, and the distinction is load-bearing:
+
+- A brand the group was **built from** keeps it for its whole history, because
+  the family was named after it rather than acquiring it: Nissan, Renault and
+  Mitsubishi are all named in Renault-Nissan-Mitsubishi, so a 1970 Datsun 240Z
+  carries it even though the Alliance dates from 1999. Peugeot, Citroën, Fiat
+  and Chrysler are what Stellantis was assembled from.
+- A brand **acquired into** another family is bounded to the years it was held:
+  Volvo, Jaguar, Porsche, Škoda, SEAT, Kia, Opel, Alfa Romeo, Maserati.
+
+Reading it strictly by ownership date, with no exception for constituents,
+strips 151 records — 107 of them Japanese — and shrinks
+Renault-Nissan-Mitsubishi by about 40%. Ford's Premier Automotive Group years
+are kept, so a 2005 Volvo answers Ford Motor Company rather than nothing.
+
+**Editing these spans can make a scheduled grid unsolvable.** The change is not
+purely additive: narrowing a window removes answers. Narrowing Geely to
+2010-onward Volvos broke `Geely × 0–100 hp` on two future dates, because every
+modern Volvo clears 100 hp. Always run `validate-grids.mjs` after touching the
+table, and regenerate from tomorrow if anything fails.
 
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.
@@ -393,6 +431,35 @@ police car, a fire engine, two interior shots and a close-up of an indicator
 lens. 25 of 79 were parked.
 
 **Every image needs the visual check.** A nameplate's lead image on Wikipedia is almost always the *current* generation, so an unreviewed fetch will happily file a 2024 Rogue under the 2008 one. Only entries marked `"verified": true` in `data/image-credits.json` are wired into `cars.json`; anything else leaves `image_url` empty and the grid renders a text tile instead of the wrong car. When automated resolution keeps failing, pin an exact Commons filename in `PINNED_FILES` in `scripts/fetch-car-images.mjs`.
+
+**Read the Commons file name before the picture.** It is in the `source` URL of
+the credit entry, not the `file` field, which is only the local path. Check the
+leading year against the generation's span, any body style it names against
+`body_style`, and words like police, rally, taxi, interior, concept, prototype.
+A *trailing* date is when the photo was taken. This catches what a thumbnail
+hides — a Ford Laser filed as an Escort, an Econoline van filed as an F-150 —
+and it costs nothing. It is not a substitute for looking: Ford's Territory
+passed on its filename ("wagon" is Australian for SUV) and failed by eye as a
+rear-end shot.
+
+**Neither pass can see a wrong *generation* of the right car**, because the
+filename names the right model and the car looks right. Six such errors were
+live until 2026-11-11, each off by exactly one generation — `nissan-skyline-g3`
+(the 1968-72 C10) held a Prince S54, and `-g4` held the C10 that belongs to g3.
+They surfaced only when a later wave drew the same file and the duplicate-source
+test collided. Two things catch this class:
+
+```bash
+npm run data:audit:years   # photo's stated year vs the record's span
+```
+
+and the duplicate-source test in `curation.test.mjs`, which is therefore a
+**retroactive audit of the whole catalog**, not just a guard on the current
+wave — every new record that draws an older record's file re-examines it. Run
+the year audit every few waves and check each hit by eye: most are venues
+("2014 Škoda Museum"), events ("Rétromobile 2018"), engine sizes ("Crown 1900
+Deluxe") or model names ("Peugeot 2008"). 11 of 17 hits on the first run were
+false alarms.
 
 ## Deployment
 

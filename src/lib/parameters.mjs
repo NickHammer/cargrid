@@ -97,48 +97,173 @@ function regionValues(car) {
 }
 
 /**
- * Corporate parent, as of 2026 — a point-in-time fact, not a historical one.
- * A Lancia built in 1972 is mapped to Stellantis because that is who owns the
- * marque now, which is how players think about "who makes it".
+ * Corporate parent, era-aware.
+ *
+ * Each brand maps to one or more spans of years under a group. A car matches a
+ * span when its production years OVERLAP it, so a record that straddles a
+ * handover legitimately carries both groups — a 2015–2020 Opel was built under
+ * General Motors and under Stellantis, and answers either square.
+ *
+ * `from` and `to` are both inclusive, and either may be omitted to mean
+ * "always". A brand with no entry has no parent group.
+ *
+ * WHY ERA-AWARE. This used to be a flat brand -> group map read as "who owns
+ * the marque today". That made a 1985 Opel Kadett answer Stellantis, a company
+ * formed in 2021, and a 1960 Volvo answer Geely. Spans fix that without losing
+ * coverage: the 1985 Opel answers General Motors, which is who actually built
+ * it, and a 2005 Volvo answers Ford Motor Company rather than nothing.
+ *
+ * TWO KINDS OF BRAND, and the distinction is load-bearing:
+ *
+ *   - A brand the group was BUILT FROM keeps the group for its whole history,
+ *     because the family was named after it rather than acquiring it. Nissan,
+ *     Renault and Mitsubishi are all named in Renault-Nissan-Mitsubishi, so a
+ *     1970 Datsun 240Z carries it even though the Alliance dates from 1999.
+ *     Peugeot, Citroen, Fiat and Chrysler are the companies Stellantis was
+ *     assembled from, so their marques carry it throughout.
+ *   - A brand ACQUIRED INTO someone else's family is bounded to the years that
+ *     family held it: Volvo, Jaguar, Porsche, Skoda, SEAT, Kia, Opel, Alfa
+ *     Romeo, Maserati and the rest below.
+ *
+ *   Reading it the other way — strictly by ownership date, with no exception
+ *   for constituents — strips 151 records, 107 of them Japanese, and shrinks
+ *   Renault-Nissan-Mitsubishi by about 40%. That is more literal than useful.
  *
  * Only genuine multi-marque parents are listed. A brand whose parent owns no
- * other marque would produce a group with exactly the brand's own cars, which
- * is a duplicate category rather than a new one.
+ * other marque in this catalog would produce a group holding exactly that
+ * brand's cars, which is a duplicate category rather than a new one — which is
+ * why MG is absent despite SAIC owning several marques elsewhere.
  *
  * Deliberate exclusions:
  *   - Subaru and Mazda. Toyota holds minority stakes (~20% and ~5%); neither is
  *     a subsidiary, and folding them into "Toyota Group" would be wrong.
- *   - Bugatti. Majority-owned by Bugatti Rimac since 2021, so it is no longer
- *     a VW Group marque.
- *   - Ferrari, Aston Martin, McLaren, Tesla, Rivian, Rimac, BYD, Koenigsegg,
- *     Pagani, Isuzu, TVR — independent, or sole marque of their owner.
+ *   - Bugatti. Majority-owned by Bugatti Rimac since 2021, and its one record
+ *     postdates the VW Group years.
+ *   - Ferrari, McLaren, Tesla, Rivian, Rimac, BYD, Koenigsegg, Pagani, Isuzu,
+ *     Suzuki, TVR — independent, or sole marque of their owner.
+ *   - Austin-Healey, Bertone, Polski Fiat, Dino. The chain to any modern owner
+ *     is broken or disputed; a guess here would be worse than a blank.
  */
-const PARENT_GROUP_BY_BRAND = {
-  Audi: "VW Group", Bentley: "VW Group", Lamborghini: "VW Group",
-  Porsche: "VW Group", Volkswagen: "VW Group",
-  "Alfa Romeo": "Stellantis", Chrysler: "Stellantis", Dodge: "Stellantis",
-  Lancia: "Stellantis", Maserati: "Stellantis", Peugeot: "Stellantis",
-  Plymouth: "Stellantis",
-  Buick: "General Motors", Chevrolet: "General Motors", GMC: "General Motors",
-  Pontiac: "General Motors",
-  Ford: "Ford Motor Company", Lincoln: "Ford Motor Company",
-  Acura: "Honda Motor", Honda: "Honda Motor",
-  Datsun: "Renault-Nissan-Mitsubishi", Infiniti: "Renault-Nissan-Mitsubishi",
-  Mitsubishi: "Renault-Nissan-Mitsubishi", Nissan: "Renault-Nissan-Mitsubishi",
-  Renault: "Renault-Nissan-Mitsubishi",
-  BMW: "BMW Group", MINI: "BMW Group", "Rolls-Royce": "BMW Group",
-  Hyundai: "Hyundai Motor Group", Kia: "Hyundai Motor Group",
-  Jaguar: "Tata Motors", "Land Rover": "Tata Motors",
-  Volvo: "Geely",
-  Lexus: "Toyota Motor", Toyota: "Toyota Motor",
+const PARENT_GROUP_SPANS = {
+  // --- Constituents: named in or built into the group, so no bound ---
+  Volkswagen: [{ group: "VW Group" }],
+  Audi: [{ group: "VW Group", from: 1965 }],
+
+  Peugeot: [{ group: "Stellantis" }],
+  "Citroën": [{ group: "Stellantis" }],
+  Fiat: [{ group: "Stellantis" }],
+  Chrysler: [{ group: "Stellantis" }],
+  Dodge: [{ group: "Stellantis" }],
+  Plymouth: [{ group: "Stellantis" }],
+  Eagle: [{ group: "Stellantis" }],
+  Ram: [{ group: "Stellantis" }],
+  SRT: [{ group: "Stellantis" }],
+  // Jeep and Willys are one lineage — Willys-Overland to Kaiser to AMC to
+  // Chrysler in 1987 — and it ends inside Stellantis, so it carries throughout.
+  Jeep: [{ group: "Stellantis" }],
+  Willys: [{ group: "Stellantis" }],
+
+  Buick: [{ group: "General Motors" }],
+  Chevrolet: [{ group: "General Motors" }],
+  GMC: [{ group: "General Motors" }],
+  Pontiac: [{ group: "General Motors" }],
+  Cadillac: [{ group: "General Motors" }],
+  Holden: [{ group: "General Motors" }],
+  Saturn: [{ group: "General Motors" }],
+  Geo: [{ group: "General Motors" }],
+
+  Ford: [{ group: "Ford Motor Company" }],
+  Lincoln: [{ group: "Ford Motor Company" }],
+  Mercury: [{ group: "Ford Motor Company" }],
+  Merkur: [{ group: "Ford Motor Company" }],
+  Continental: [{ group: "Ford Motor Company" }],
+
+  Honda: [{ group: "Honda Motor" }],
+  Acura: [{ group: "Honda Motor" }],
+
+  Nissan: [{ group: "Renault-Nissan-Mitsubishi" }],
+  Datsun: [{ group: "Renault-Nissan-Mitsubishi" }],
+  Infiniti: [{ group: "Renault-Nissan-Mitsubishi" }],
+  Renault: [{ group: "Renault-Nissan-Mitsubishi" }],
+  Mitsubishi: [{ group: "Renault-Nissan-Mitsubishi" }],
+
+  BMW: [{ group: "BMW Group" }],
+  Hyundai: [{ group: "Hyundai Motor Group" }],
+  Toyota: [{ group: "Toyota Motor" }],
+  Lexus: [{ group: "Toyota Motor" }],
+  Scion: [{ group: "Toyota Motor" }],
+  "Mercedes-Benz": [{ group: "Mercedes-Benz Group" }],
+  "Mercedes-AMG": [{ group: "Mercedes-Benz Group" }],
+
+  // --- Acquired: bounded to the years the family actually held the marque ---
+  Bentley: [{ group: "VW Group", from: 1998 }],
+  Lamborghini: [
+    { group: "Stellantis", from: 1987, to: 1994 }, // Chrysler owned it outright
+    { group: "VW Group", from: 1998 },
+  ],
+  Porsche: [{ group: "VW Group", from: 2012 }],
+  Skoda: [{ group: "VW Group", from: 1991 }],
+  SEAT: [{ group: "VW Group", from: 1986 }],
+
+  Lancia: [{ group: "Stellantis", from: 1969 }],
+  "Alfa Romeo": [{ group: "Stellantis", from: 1986 }],
+  // Citroen owned Maserati 1968-75, then De Tomaso held it privately until
+  // Fiat bought in. Both windows land in the Stellantis lineage; the gap does
+  // not, so it is two spans rather than one.
+  Maserati: [
+    { group: "Stellantis", from: 1968, to: 1975 },
+    { group: "Stellantis", from: 1993 },
+  ],
+  Opel: [
+    { group: "General Motors", to: 2017 },
+    { group: "Stellantis", from: 2017 },
+  ],
+  Vauxhall: [
+    { group: "General Motors", to: 2017 },
+    { group: "Stellantis", from: 2017 },
+  ],
+  Daewoo: [{ group: "General Motors", from: 2002 }],
+
+  MINI: [{ group: "BMW Group", from: 2001 }],
+  "Rolls-Royce": [{ group: "BMW Group", from: 2003 }],
+  Kia: [{ group: "Hyundai Motor Group", from: 1998 }],
+
+  // Ford's Premier Automotive Group years are real and worth keeping: a 2005
+  // Volvo S40 shares its platform with the Focus.
+  Volvo: [
+    { group: "Ford Motor Company", from: 1999, to: 2010 },
+    { group: "Geely", from: 2010 },
+  ],
+  Jaguar: [
+    { group: "Ford Motor Company", from: 1989, to: 2008 },
+    { group: "Tata Motors", from: 2008 },
+  ],
+  "Land Rover": [
+    { group: "BMW Group", from: 1994, to: 2000 },
+    { group: "Ford Motor Company", from: 2000, to: 2008 },
+    { group: "Tata Motors", from: 2008 },
+  ],
+  "Aston Martin": [{ group: "Ford Motor Company", from: 1994, to: 2007 }],
+
+  Dacia: [{ group: "Renault-Nissan-Mitsubishi", from: 1999 }],
 };
 
-/** @param {import('./types').Car} car */
+/**
+ * Every group that owned the car's brand at any point while it was being
+ * built. `production_end: null` means still in production, so the span runs to
+ * Infinity rather than a hard-coded current year, which keeps grid generation
+ * deterministic.
+ *
+ * @param {import('./types').Car} car
+ */
 function parentGroupValues(car) {
-  return [...new Set(car.brands.flatMap((b) => {
-    const group = PARENT_GROUP_BY_BRAND[b];
-    return group ? [group] : [];
-  }))];
+  const start = car.production_start;
+  const end = car.production_end ?? Infinity;
+  return [...new Set(car.brands.flatMap((brand) =>
+    (PARENT_GROUP_SPANS[brand] ?? [])
+      .filter((s) => end >= (s.from ?? -Infinity) && start <= (s.to ?? Infinity))
+      .map((s) => s.group),
+  ))];
 }
 
 // Exact cc boundaries; electric cars never acquire a fictional 0 L engine.

@@ -46,6 +46,27 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   );
   const [selectedCell, setSelectedCell] = useState<{ row: number; col: number } | null>(null);
   const [lastResult, setLastResult] = useState<"correct" | "incorrect" | null>(null);
+  // Which board's results card the player has dismissed. Stored as a date
+  // rather than a boolean so `showResults` can be derived: the card shows
+  // whenever a finished board has not been dismissed, which means it opens by
+  // itself on the ninth guess and again on a different finished board, with no
+  // effect writing state on render.
+  const [dismissedResults, setDismissedResults] = useState<string | null>(null);
+
+  // "Not quite — try another car" used to sit there until the player picked a
+  // different square, and while it was up it pushed the guess input down and
+  // took the results list with it, off the bottom of the window. It says one
+  // thing and has said it within a few seconds.
+  // `guessesUsed` is in the deps, not decoration: two wrong guesses in a row
+  // leave `lastResult` on "incorrect" the whole time, so without a value that
+  // actually changes the effect would not re-run and the second notice would
+  // inherit whatever was left of the first one's 3.5s.
+  const guessesUsed = state?.guessesUsed ?? 0;
+  useEffect(() => {
+    if (lastResult !== "incorrect") return;
+    const t = setTimeout(() => setLastResult(null), 3500);
+    return () => clearTimeout(t);
+  }, [lastResult, guessesUsed]);
 
   // Nameplate keys, not car ids: a nameplate is used up whole, so guessing
   // "Honda Civic" takes all eleven Civics off the board rather than leaving ten
@@ -56,6 +77,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   );
 
   const gameOver = !!state && isGameOver(state);
+
+  const showResults = gameOver && dismissedResults !== date;
 
   // One example answer per cell, shown for unsolved cells after the game ends
   // so a 6/9 tells you what you missed.
@@ -83,6 +106,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     setState(nextGrid ? loadGameState(next, nextGrid.id) : null);
     setSelectedCell(null);
     setLastResult(null);
+    setDismissedResults(null);
     setPendingDate(null);
   }, []);
 
@@ -214,7 +238,10 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   const activeCol = selectedCell ? grid.columns[selectedCell.col] : null;
 
   return (
-    <div className="flex min-h-[100dvh] flex-col px-3 py-3 sm:px-4">
+    // h-[100dvh] not min-h-: the board is meant to be one screen in every
+    // state. dvh rather than vh because mobile browser chrome makes vh
+    // overflow, the same reason Grid.tsx uses it.
+    <div className="flex h-[100dvh] flex-col overflow-hidden px-3 py-3 sm:px-4">
       {/* Compact top bar — wordmark + date left, stats right, so the grid gets
           the vertical space instead of a stacked header. */}
       <header className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 pb-3">
@@ -241,7 +268,17 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
         <div className="flex items-center gap-4 text-sm">
           <HowToPlay />
-          <Stat label="Solved" value={`${solved}/9`} />
+          {gameOver ? (
+            <button
+              onClick={() => setDismissedResults(null)}
+              className="rounded-lg px-1 transition-colors hover:text-hazard-400"
+              aria-label="Show results"
+            >
+              <Stat label="Solved" value={`${solved}/9`} />
+            </button>
+          ) : (
+            <Stat label="Solved" value={`${solved}/9`} />
+          )}
           <Stat
             label="Left"
             value={String(guessesLeft)}
@@ -276,9 +313,29 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           reveals={reveals}
         />
 
-        {/* Game over banner */}
-        {gameOver && (
-          <div className="panel mt-4 flex w-full max-w-sm flex-col items-center gap-3 px-5 py-4 text-center">
+      </main>
+
+      <SiteFooter current={isArchive ? "archive" : "today"} compact />
+
+      {/* Results overlay.
+          This used to be another block stacked under the grid, which is what
+          pushed the page past one screen the moment a board finished. As an
+          overlay the page height never changes, the finished grid stays
+          visible behind it, and it can be dismissed and reopened from the
+          Solved stat in the header. */}
+      {showResults && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          onClick={(e) => e.target === e.currentTarget && setDismissedResults(date)}
+        >
+          <div className="panel relative flex max-h-[90dvh] w-full max-w-sm flex-col items-center gap-3 overflow-y-auto px-5 py-4 text-center shadow-2xl">
+            <button
+              onClick={() => setDismissedResults(date)}
+              className="absolute right-3 top-3 rounded-lg p-1 text-ink-faint transition-colors hover:text-ink"
+              aria-label="Close results"
+            >
+              ✕
+            </button>
             <div>
               <p className="font-display text-xl uppercase">
                 {solved === 9 ? (
@@ -329,10 +386,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
               )}
             </p>
           </div>
-        )}
-      </main>
-
-      <SiteFooter current={isArchive ? "archive" : "today"} />
+        </div>
+      )}
 
       {/* Guess modal */}
       {selectedCell && !gameOver && (
@@ -340,8 +395,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
           onClick={(e) => e.target === e.currentTarget && handleCloseModal()}
         >
-          <div className="panel w-full max-w-md p-6 shadow-2xl">
-            <div className="mb-4 flex items-start justify-between">
+          <div className="panel flex max-h-[90dvh] w-full max-w-md flex-col p-6 shadow-2xl">
+            <div className="mb-4 flex shrink-0 items-start justify-between">
               <div>
                 <p className="text-xs font-medium uppercase tracking-widest text-ink-faint">
                   Find a car that is…
@@ -362,14 +417,14 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
             </div>
 
             {lastResult === "incorrect" && (
-              <div className="mb-3 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2 text-sm text-stop-400">
+              <div className="mb-3 shrink-0 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2 text-sm text-stop-400">
                 Not quite — try another car.
               </div>
             )}
 
             <GuessInput onSelect={handleGuess} usedNameplates={usedNameplates} />
 
-            <p className="mt-4 text-center text-xs text-ink-faint">
+            <p className="mt-4 shrink-0 text-center text-xs text-ink-faint">
               {guessesLeft} guess{guessesLeft !== 1 ? "es" : ""} remaining
             </p>
           </div>

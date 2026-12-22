@@ -139,7 +139,10 @@ const PINNED_FILES = {
   "ferrari-roma-g1": "2021 Ferrari Roma in Rosso Fiorano, front right.jpg",
   "hyundai-elantra-g7": "2021 Hyundai Elantra SEL (Canada), front 8.28.21.jpg",
   "hyundai-santa-fe-g5": "2024 Hyundai Santa Fe 2.5 GLS AWD in Creamy Pearl White, front left, 05-18-2024.jpg",
-  "jaguar-s-type-g1": "Jaguar S-Type Front Left.jpg",
+  // Keyed to g2, not g1: this file is the 1999-2007 X200. It sat under
+  // `jaguar-s-type-g1` until the 1963 S-Type was imported and drew it, which
+  // put the same photo on both generations.
+  "jaguar-s-type-g2": "Jaguar S-Type Front Left.jpg",
   // X150 is the chassis code for the 2006-2014 car; "Jaguar XK" alone pulls
   // the 1996 XK8 and the 2005 show car.
   "jaguar-xk-g2": "Jaguar X150 front 20080223.jpg",

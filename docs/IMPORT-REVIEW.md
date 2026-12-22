@@ -446,3 +446,287 @@ generation come back.
 - Adding `engine_position` or `powertrains` without a citation (D2).
 - Re-pointing `image_url` at a file that does not exist.
 - Importing the Chinese brands the log removed, or re-removing our BYD records.
+
+## 5. Wave log — decisions taken as brands landed
+
+### Jaguar (2026-11-19) — 26 staged, 22 shipped, 4 parked
+
+**Two records excluded outright as competition cars**, under the "road cars
+only" rule: `jaguar-c-type-g1` (1951-53) and `jaguar-d-type-g1` (1954-57).
+The decisive evidence is a third record in the same wave — the **XKSS** exists
+precisely because the D-Type was *not* road legal, so Jaguar converted leftover
+chassis into road cars. `jaguar-xkss-g1` ships; the racers do not. This is the
+same reasoning that excluded `nissan-r390-gt1-g1`.
+
+**Three nameplates renamed before the wave landed**, all caught by reading the
+model strings rather than by a test:
+
+| staged as | shipped as | why |
+|---|---|---|
+| `Mark 1 (2.4 / 3.4)` | `Mark 1`, aliases `2.4 Litre`, `3.4 Litre` | a stray slash and an unreadable dropdown row |
+| `XJ-S / XJS` | `XJ-S`, alias `XJS` | both halves normalise to `xjs`, so the slash carried nothing |
+| `XK8 / XKR` | `XK` g1, aliases `XK8`, `XKR` | **the catalog already held `jaguar-xk-g2`** — numbering that asserts a g1 exists. The XK8 is that g1, so shipping it under its own name would have split one lineage across two dropdown rows |
+
+`XK` g1 also took `car_class: Coupe` from g2, per the GT → Coupe rule; one
+nameplate had been about to hold two classes. The folded XKR keeps the 290-400
+hp span — 1.4x, well inside the 2.2x un-folding signal in §2.7, and a
+supercharged engine option rather than a different machine.
+
+**A pinned file was keyed to the wrong generation.** `PINNED_FILES` mapped
+`jaguar-s-type-g1` to a photo of the 1999-2007 X200 — which `jaguar-s-type-g2`
+was already published with. It went unnoticed while the 1963 S-Type was still
+staged; importing it put one photo on two generations. Re-keyed to g2.
+
+**Parked (4):** `jaguar-mark-1-g1` (both rounds returned a grille close-up),
+`jaguar-mark-vii-g1` (only a coachbuilt Beutler convertible exists on Commons;
+the record is the saloon), `jaguar-xf-g2` (both rounds returned the Sportbrake
+estate, adjacent frames from the same motor show), `jaguar-xk-g1` (round 1 gave
+the 2007 X150, round 2 a rear three-quarter).
+
+**Round 1 was 14/26 (54%), round 2 took it to 22/26 (85%)** — the recovery the
+failure taxonomy predicts, because most round-1 faults were framing and wrong
+generation on a *searchable* name. The two that recurred identically were the
+XF Sportbrake and the Mark VII convertible: body-variant faults, where the wrong
+body is the better-photographed one.
+
+**Jaguar's Mark series is a worked example of the near-identical-name hazard.**
+Mark 1, Mark 2, Mark VII, Mark IX and Mark X are five different cars whose names
+differ by one token, and search cannot separate them: the Mark 1 record drew a
+Mark VIIM, and the Mark 2 record drew a Mark IX. Expect this wherever a marque
+numbers its models rather than naming them.
+
+### Chevrolet (2026-11-19) — 131 staged, 95 shipped, 36 parked
+
+The biggest wave so far, and it **unlocked `brand:GMC`** — not from GMC records,
+of which none were imported, but from Chevrolet's rebadged twins carrying GMC in
+`brands`. GMC reached 12 nameplates and now appears in 10 grids.
+`brand:Chevrolet` went from 21 nameplates to 74.
+
+**One record excluded:** `chevrolet-caprice-ppv-g1` (2011-2017). The Caprice PPV
+was sold to law-enforcement agencies and never to the public, so it fails
+"road cars only" the same way a race car does — and every photo of one is a
+police car, which pass 1 rejects anyway.
+
+**Four nameplate splits fixed before landing**, only one of which any test
+would have caught:
+
+| staged as | shipped as | caught by |
+|---|---|---|
+| `Chevy II / Nova` g1-g2 | `Nova` g1-g2, alias `Chevy II` | **the test** — slash variant of the existing `Nova` g3 |
+| `Bolt` g2 | `Bolt EV` g2, alias `Bolt` | reading the names: the catalog holds `Bolt EV` g1 |
+| `K5 Blazer` g2 (1973-91) | `Blazer` g2 | reading the years |
+| `Blazer` g2 (1995-2005) | `S-10 Blazer` g2, alias `Blazer` | reading the years |
+
+Blazer was the interesting one. Three unrelated vehicles sat under one
+continuous generation count: the full-size K5, the S-series, and the 2019
+crossover. The live `chevrolet-blazer-g1` (1969-72) is a K5, so the K5 lineage
+keeps the name and the S-series gets its own:
+
+- **Blazer** g1 1969-72 + g2 1973-91 (one real lineage) + g3 2019- (name reuse)
+- **S-10 Blazer** g1 1983-94 + g2 1995-2005 (one real lineage)
+
+**Renaming `Bolt` to `Bolt EV` is what exposed a wrong-generation photo.** Once
+the two generations shared a nameplate, the round-2 fetch for the 2026 car
+returned the *identical Commons file* already published on the 2017-2023 Bolt.
+Unifying a split name makes the duplicate-source test able to see the lineage.
+
+**I skipped the filename pass on round 2 and it cost five records.** Pass 1 ran
+properly on round 1 but not on round 2, where only the fetcher's *search terms*
+were read, not the filenames it came back with. Running it late caught five
+photos my eye had passed: a Malibu **wagon** on a Sedan record, a Caprice
+**Convertible**, an Impala **Sport Coupe**, a Monza **Towne Coupe** on a
+Hatchback record, and a Nova **Super Sport Coupe**. The wagon only became
+obvious when `recrop-wide-images` rendered the *whole* frame and the tailgate
+appeared — the contact-sheet crop had hidden it.
+
+**Both passes run on every round, not just the first.** That is the rule this
+wave was the counter-example to.
+
+**Round 1 was 77/131 (59%), round 2 took it to 95/131 (73%)** — below the usual
+70-90% band at round 1 because of two structural problems with this marque:
+
+- **Body style.** Chevrolet's 1950s-70s nameplates are recorded as `Sedan`, but
+  Commons overwhelmingly photographs the 2-door hardtops and convertibles,
+  because those are what enthusiasts keep. Bel Air lost 6 of 8 generations this
+  way, Impala 4 of 9, Caprice 3 of 4. These are **identity faults**: round 2
+  returned another coupe or convertible almost every time.
+- **Name ambiguity on short model names.** `Tracker` returned a Corvette in
+  front of a MiG, `Montana` a school bus (twice), `Silverado` an ambulance and
+  then a Suburban, `Trailblazer` a row of police pickups, and `Nova` a wedding
+  photograph.
+
+Also parked: `chevrolet-vega-g1` (a cutout illustration, then a partial crop)
+and `chevrolet-suburban-g10` (a presidential motorcade).
+
+### Dacia (2026-11-19) — 21 staged, 20 shipped, 1 parked
+
+**Picked for a new country, not for size.** Dacia was the only brand left in
+the queue that opens a `country_of_origin` axis — **Romanian**, at 14
+nameplates — alongside `brand:Dacia` at 15. CLAUDE.md calls the identity axis
+the game's bottleneck, so a whole new country from 21 records is the best
+value-per-record left in the queue. Both now appear in 11 grids. It beat
+Bentley (3 unlocks, but two at margin +0) and Audi/BMW/Hyundai/Opel, which
+unlock nothing between them.
+
+**Folded away the Sandero Stepway (3 records).** It is a raised trim, not a
+model: same `car_class`, same `body_style`, same `drivetrain`, same fuel and
+engines, and gens 1 and 2 were **spec-identical** to the Sandero records they
+shadowed while gen 3 was a strict subset. That is exactly CLAUDE.md's fold
+test. Keeping them would have added three nameplates that answer every square
+the Sandero answers — one car counted twice in `minSupport`, which is the
+fault the nameplate rule exists to stop. "Sandero Stepway" and "Stepway" live
+on as aliases, so search still finds them.
+
+This cost real eligibility and was still right: brand:Dacia fell from 17
+nameplates to 15 and Romanian from 16 to 14. **Margin is not a reason to keep
+a duplicate nameplate.**
+
+Also renamed `SupeRNova` → `SuperNova` (Dacia's stylised badge reads as a typo
+in a dropdown row), keeping the stylisation as an alias.
+
+**19 of 21 on round 1 — 90%, the best wave yet**, and the reason is the
+mirror image of Chevrolet's problem: Dacia is a modern, European, volume brand
+whose cars are photographed in car parks and at motor shows rather than
+preserved by collectors. No body-style drift, no near-identical model names,
+no race liveries. Only two faults: a rear three-quarter of the Nova and a
+Sandero buried under dealer advertising decals. The Sandero recovered on round
+2; the Nova returned the same photo and is parked.
+
+**A side effect of the fold worth noting:** `dacia-sandero-g2` is photographed
+as a Stepway. Under the fold that is accurate — the Stepway *is* the Sandero
+in this catalog — but it is the kind of thing that looks wrong to someone who
+does not know the records were merged.
+
+### Lada (2026-11-19) — 21 staged, 18 shipped, 3 parked
+
+The Dacia play again, and the last one available: **`country_of_origin:Russian`**
+at 17 nameplates, alongside `brand:Lada` at 17. Both margin +9. No other staged
+brand opens a country. A side benefit — `lada-largus-g1` carries Dacia in
+`brands` (it is a rebadged Logan MCV), so it lifted `brand:Dacia` to 16 as well.
+
+Renamed `2101 (Zhiguli)` → `2101`, keeping `Zhiguli` and `VAZ-2101` as aliases;
+parentheses in a model name read as a note rather than a name in the dropdown.
+
+**The 210x series was the test this wave was picked to fail, and it passed.**
+2101, 2103, 2104, 2105, 2106 and 2107 are six near-identical boxy saloons whose
+names differ by one digit — exactly the hazard that sank Mercedes-AMG's C/E/S/SL
+63. It worked because **they are separable by headlight**, which a contact sheet
+shows plainly even when the filename is useless:
+
+| model | tell |
+|---|---|
+| 2101, 2102 | single round headlights |
+| 2103, 2106 | quad round headlights |
+| 2104, 2105 | rectangular headlights |
+| 2107 | rectangular, plus the raised chrome radiator grille |
+
+Export names are the other half of it: Lada 1200 = 2101, 1500 = 2103,
+1600 = 2106, and "Nova" = the 2105/2107 family, so a filename naming one of
+those still identifies the car. Round 1 lost four of the six to **rear
+three-quarter shots** — a framing fault, not an identity fault — and round 2
+recovered 2103, 2106 and 2107.
+
+**Parked (3):** `lada-2102-g1` (both rounds returned one photo containing two
+cars, a Polski Fiat and a 2101 saloon, neither of them the wagon),
+`lada-samara-2-g1` (the same snowy rear shot twice), and —
+the real loss — **`lada-niva-niva-legend-g1`**. The Niva is Lada's most
+recognisable car and its only genuine off-roader, and search returned a trailer
+bed on round 1 and a 2104 estate on round 2. `Niva Travel` did ship, so the
+nameplate family is represented, but the original 2121 is worth a pinned
+`PINNED_FILES` entry rather than another search.
+
+**One photo of a lamp.** `lada-granta-g1` round 1 came back as a German
+technical illustration of a daytime running light with green arrows drawn on
+it — the filename said "Obere Tagfahrleuchte für Kraftfahrzeuge" and the
+contact sheet showed the arrows. Both passes caught it independently.
+
+**The Granta also shows why the four recrop options exist.** At 2.35:1 the
+`attention` strategy chose the car's *back half*; only `entropy` contained the
+grille and badge. A face identifies a car and a rear quarter does not, so the
+automatic winner was the wrong answer again.
+
+### Bugatti (2026-11-19) — 13 staged, 12 shipped, 1 parked
+
+**Picked to repair a fragile category, not just to add one.** With every
+country axis taken, the remaining value is in the THIN list from
+`generate-grids.mjs --report`, where `car_class:Hypercar` sat at 9 nameplates
+with only **3 partners** — one lost photo from falling out of the pool
+entirely. Bugatti was the single brand that both unlocks categories and fixes
+that:
+
+| category | before | after |
+|---|---|---|
+| `car_class:Hypercar` | 9 plates, 3 partners | **14 plates, 5 partners** |
+| `power_output:1000+` | 13 | **18** |
+| `brand:Bugatti` | — | **13** (new) |
+| `engine_layout:Inline-8` | — | **11** (new) |
+
+Two unlocks and a repair from 13 records. `Inline-8` is a genuinely new kind of
+axis — it exists because Bugatti's pre-war straight-eights (Types 35, 41, 43,
+55, 57, 101) arrived all at once.
+
+**Excluded `bugatti-bolide-g1`.** The Bolide is track-only and Bugatti does not
+sell it road-legal — the same class as Ferrari's FXX and the Aston Vulcan,
+which CLAUDE.md names explicitly.
+
+**Kept the Type 35, and the reasoning is worth recording because it cuts the
+other way from the Jaguar C-Type and D-Type.** All three are competition cars
+with a road sibling in the same wave (Type 43 here, XKSS there). The difference
+is a fact, not a judgment: the D-Type was **not road legal**, which is *why*
+Jaguar converted leftover chassis into the XKSS. No equivalent is true of the
+Type 35 — it predates type approval, and the detuned Type 35A was sold for road
+use. CLAUDE.md's test is "whether a road-legal version was sold", and for the
+Type 35 one was.
+
+**Its photo is parked anyway, on photo grounds.** Round 1 returned a blue GP car
+carrying race number 13; round 2 a yellow Type 35C carrying number 21. Every
+surviving Type 35 wears a roundel, because racing is what they are for. The
+record stays in the catalog's parked list and wants a pinned `PINNED_FILES`
+entry for a road-equipped car with wings and lamps, not a third search.
+
+**12 of 13 on round 1 — 92%.** Exotic cars are the best-photographed subjects
+on Commons: museum pieces shot in good light from the front three-quarter, and
+motor-show cars on turntables. The opposite of the Chevrolet problem.
+
+**The Type 55 is a clean case of pass 2 overturning pass 1.** Its filename reads
+"1932 Bugatti **Coupe** Type 55" against a `Convertible` record — a body
+mismatch on paper. The photograph is plainly an open roadster. "Coupé" in
+1930s French coachbuilding is not the modern body term.
+
+### VinFast (2026-11-19) — 12 staged, 10 shipped, 2 parked
+
+**`country_of_origin:Vietnamese`**, the last new country left in the queue, at
+10 nameplates alongside `brand:VinFast` at 10. In 9 and 6 grids.
+
+**Both sit at margin +2, and that is a standing risk, not a footnote.** Two
+lost photos and either category drops out of the pool and invalidates the
+grids built on it — the Tata Motors situation again, and worse, because the
+two parked records (`vinfast-vf-6-g1`, `vinfast-vf-e34-g1`) are the obvious
+restorations. **Restoring either one is worth more than it looks**: it is the
+difference between a fragile axis and a safe one.
+
+**A numeric model family needs a cross-model filename check, not a word list.**
+VF 3, 5, 6, 7, 8, 9 and e34 are seven names one character apart, and the
+generic "police / rally / interior" word list is blind to the fault that
+actually occurs — a photo of the *wrong sibling*. Checking each candidate's
+filename against **every other model name in the same wave** caught three
+faults in one pass that no amount of looking would have settled:
+
+- `vinfast-vf-6-g1` drew the identical file as `vinfast-vf-7-g1`
+- `vinfast-vf-5-g1` drew a photo captioned as holding a VF 5, a VF 8 *and* a
+  VF 9 — three cars, and nothing says which is which
+- `vinfast-vf-e34-g1` drew a Limo Green taxi
+
+This check is cheap and should be run for any marque whose models differ by a
+digit — Lada's 210x, Infiniti's Q/QX, Alpina's B3/B5/B7, BMW's 3/5/7.
+
+**VF 6 is parked as an identity fault, confirmed by the mechanism rather than
+guessed.** Round 1 returned a VF 7; round 2 returned a VF 8. A different wrong
+sibling each time is the signature of a search that cannot separate the
+candidates, and no third round fixes it. It needs a pinned file.
+
+**58% on round 1, 83% after round 2** — below Dacia's 90% despite both being
+modern volume brands, and the reason is instructive: VinFast's catalogue is
+*one model family of near-identical electric crossovers*, where Dacia's is a
+set of visually distinct cars with distinct names. **Model-name distinctiveness
+predicts attrition better than era or region does.**

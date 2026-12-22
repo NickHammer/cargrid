@@ -65,11 +65,26 @@
      off. A single clamp spanning both forced the wide value onto large phones
      that did not need it. */
   --label-w: clamp(4.75rem, 20vw, 5.75rem);
+
+  /* Everything on the board page that is not the grid: the header, the compact
+     footer and the page's own vertical padding. Grid.tsx sizes the board from
+     what is left of the viewport after this, so the page fits one screen
+     without scrolling. It is a single number here rather than a guess inside
+     the grid, because it is the thing that has to change if the header or
+     footer ever grows.
+
+     Measured, not guessed: below 640px the header wraps to two rows and the
+     header + compact footer + page padding come to ~160px, so 11rem leaves a
+     small margin. Above 640px the header is one row and the same three come
+     to 115px. */
+  --chrome-h: 11rem;
 }
 
 @media (min-width: 640px) {
   :root {
     --label-w: 8.75rem;
+    /* The header lays out on one row above 640px, so it costs less. */
+    --chrome-h: 8.5rem;
   }
 }
 

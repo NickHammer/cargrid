@@ -62,7 +62,11 @@ function AxisLabel({ label }: { label: string }) {
 }
 const GAP = "0.5rem";
 const HEADER_ROW = "3.25rem";
-const VERTICAL_BUDGET = "84dvh";
+// What is left of the viewport once the header, footer and page padding
+// have taken their share (--chrome-h, globals.css). This was a flat 84dvh,
+// which did not account for the chrome at all: 84dvh of board plus ~16rem
+// of everything else overflowed the screen and the page scrolled.
+const VERTICAL_BUDGET = "calc(100dvh - var(--chrome-h))";
 
 const gridSizing: React.CSSProperties = {
   // 3 tiles tall at 4:3 => grid width = 3 * (cellHeight * 4/3) + label + gaps
