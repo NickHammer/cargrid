@@ -730,3 +730,27 @@ modern volume brands, and the reason is instructive: VinFast's catalogue is
 *one model family of near-identical electric crossovers*, where Dacia's is a
 set of visually distinct cars with distinct names. **Model-name distinctiveness
 predicts attrition better than era or region does.**
+
+### Bentley and Rolls-Royce (2026-12-22): 34 + 26 staged, 60 shipped, 0 parked
+
+Unlocked `brand:Bentley`, `brand:Rolls-Royce` and `decade:1920s`. W12 stops at 7
+nameplates, one short, because folding the split Flying Spur name cost it one.
+
+**Names.** "Continental Flying Spur" and "Flying Spur" were one lineage under two
+names; now Flying Spur g1-g3 with an alias. "Continental (convertible)" is now
+"Continental": the bracket gave away the body style.
+
+**Class.** Continental GT g2-g4, Continental T, R Type Continental, Bacalar and
+Batur moved from Sports Car to Coupe, per the grand-tourer rule in CLAUDE.md.
+
+**Figures checked against Wikipedia.** Racing outputs removed from road cars
+(4 1/2 Litre 240 -> 175 hp, Speed Six 200 -> 180). Continental R and T max 420.
+T-Series matched to the Silver Shadow it is (172-200, 189-200). 8 Litre ends
+1932, Phantom II 1935, Silver Wraith 1958. The already-live Continental GT g1
+stopped at 552 hp; the Supersports made 621.
+
+**The fetcher was hiding failures.** Round 1 reported 26 of 34 Bentleys as having
+no free image. Commons search was overloaded and said so in an HTTP 200 body.
+With retries: 0 genuine misses. Earlier waves ran on the same code, so the 329
+parked cars are worth another pass, starting with the 14 that never recorded a
+single candidate.

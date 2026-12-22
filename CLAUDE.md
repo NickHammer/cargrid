@@ -371,6 +371,18 @@ npm run docs:refresh                              # CATALOG + PHOTO-CHECK + IMAG
 npm run lint && npm run data:test && npm run data:validate:grids && npm run build
 ```
 
+**Pick photos from candidates rather than taking the first search hit.**
+`scripts/pick-car-images.mjs` lays 12 options per car side by side and pins the
+chosen one. Bentley and Rolls-Royce shipped 60 of 60 this way, against 70-90%
+for blind rounds.
+
+**"LOOKUP FAILED" is not a miss; never park on it.** Overloaded Commons search
+answers HTTP 200 with an error body, which the fetcher used to log as "no free
+image found". Cars parked before 2026-12-22 may only be waiting on a retry.
+
+**Rebuild the schedule with `scripts/rebuild-schedule.mjs <date>`**, using a date
+after the next deploy rather than tomorrow, or live boards change on merge.
+
 **`npm run docs:refresh` is not optional.** Every car that passes verification
 and has a photo must appear in `docs/PHOTO-CHECK.md` — that file is the visual
 pass over the whole catalog, and a stale one silently omits the newest cars,

@@ -2428,6 +2428,481 @@
     "image_url": "/cars/audi-rs6-avant-g1.webp"
   },
   {
+    "id": "bentley-3-litre-g1",
+    "make": "Bentley",
+    "model": "3 Litre",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1921,
+    "production_end": 1929,
+    "decades": [
+      "1920s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 85,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-3-litre-g1.webp"
+  },
+  {
+    "id": "bentley-4-half-litre-g1",
+    "make": "Bentley",
+    "model": "4½ Litre",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1927,
+    "production_end": 1931,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-4-half-litre-g1.webp"
+  },
+  {
+    "id": "bentley-8-litre-g1",
+    "make": "Bentley",
+    "model": "8 Litre",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1930,
+    "production_end": 1932,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-8-litre-g1.webp"
+  },
+  {
+    "id": "bentley-arnage-g1",
+    "make": "Bentley",
+    "model": "Arnage",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1998,
+    "production_end": 2009,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 349,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-arnage-g1.webp"
+  },
+  {
+    "id": "bentley-azure-g1",
+    "make": "Bentley",
+    "model": "Azure",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1995,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 360,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-azure-g1.webp"
+  },
+  {
+    "id": "bentley-azure-g2",
+    "make": "Bentley",
+    "model": "Azure",
+    "generation": 2,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-azure-g2.webp"
+  },
+  {
+    "id": "bentley-bacalar-g1",
+    "make": "Bentley",
+    "model": "Bacalar",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2021,
+    "production_end": 2022,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "W12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 650,
+    "power_output_hp_max": 650,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-bacalar-g1.webp"
+  },
+  {
+    "id": "bentley-batur-g1",
+    "make": "Bentley",
+    "model": "Batur",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2023,
+    "production_end": 2025,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "W12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 730,
+    "power_output_hp_max": 730,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-batur-g1.webp"
+  },
+  {
+    "id": "bentley-bentayga-g1",
+    "make": "Bentley",
+    "model": "Bentayga",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2016,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "W12",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 429,
+    "power_output_hp_max": 641,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-bentayga-g1.webp"
+  },
+  {
+    "id": "bentley-brooklands-g1",
+    "make": "Bentley",
+    "model": "Brooklands",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1992,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 223,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-brooklands-g1.webp"
+  },
+  {
+    "id": "bentley-brooklands-g2",
+    "make": "Bentley",
+    "model": "Brooklands",
+    "generation": 2,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2008,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 530,
+    "power_output_hp_max": 530,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-brooklands-g2.webp"
+  },
+  {
+    "id": "bentley-continental-g1",
+    "make": "Bentley",
+    "model": "Continental",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1984,
+    "production_end": 1995,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 225,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-g1.webp",
+    "aliases": [
+      "Continental Convertible"
+    ]
+  },
+  {
     "id": "bentley-continental-gt-g1",
     "make": "Bentley",
     "model": "Continental GT",
@@ -2437,7 +2912,7 @@
     ],
     "country_of_origin": "British",
     "production_start": 2003,
-    "production_end": 2010,
+    "production_end": 2011,
     "decades": [
       "2000s",
       "2010s"
@@ -2451,9 +2926,10 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 552,
-    "power_output_hp_max": 552,
+    "power_output_hp_max": 621,
     "power_output_ranges": [
-      "501-600"
+      "501-600",
+      "601-700"
     ],
     "transmission": [
       "Automatic"
@@ -2465,6 +2941,891 @@
     "price_at_launch_usd": 149000,
     "manufacturer_still_active": true,
     "image_url": "/cars/bentley-continental-gt-g1.webp"
+  },
+  {
+    "id": "bentley-continental-gt-g2",
+    "make": "Bentley",
+    "model": "Continental GT",
+    "generation": 2,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2011,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "W12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 700,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-gt-g2.webp"
+  },
+  {
+    "id": "bentley-continental-gt-g3",
+    "make": "Bentley",
+    "model": "Continental GT",
+    "generation": 3,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "W12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 542,
+    "power_output_hp_max": 650,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-gt-g3.webp"
+  },
+  {
+    "id": "bentley-continental-gt-g4",
+    "make": "Bentley",
+    "model": "Continental GT",
+    "generation": 4,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD",
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 657,
+    "power_output_hp_max": 771,
+    "power_output_ranges": [
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-gt-g4.webp"
+  },
+  {
+    "id": "bentley-continental-r-g1",
+    "make": "Bentley",
+    "model": "Continental R",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1991,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 325,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-r-g1.webp"
+  },
+  {
+    "id": "bentley-continental-t-g1",
+    "make": "Bentley",
+    "model": "Continental T",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1996,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-continental-t-g1.webp"
+  },
+  {
+    "id": "bentley-corniche-g1",
+    "make": "Bentley",
+    "model": "Corniche",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1971,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-corniche-g1.webp"
+  },
+  {
+    "id": "bentley-eight-g1",
+    "make": "Bentley",
+    "model": "Eight",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1984,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-eight-g1.webp"
+  },
+  {
+    "id": "bentley-flying-spur-g1",
+    "make": "Bentley",
+    "model": "Flying Spur",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2005,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "W12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 552,
+    "power_output_hp_max": 616,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-flying-spur-g1.webp",
+    "aliases": [
+      "Continental Flying Spur"
+    ]
+  },
+  {
+    "id": "bentley-flying-spur-g2",
+    "make": "Bentley",
+    "model": "Flying Spur",
+    "generation": 2,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "W12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 626,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-flying-spur-g2.webp"
+  },
+  {
+    "id": "bentley-flying-spur-g3",
+    "make": "Bentley",
+    "model": "Flying Spur",
+    "generation": 3,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "W12",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 536,
+    "power_output_hp_max": 771,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-flying-spur-g3.webp"
+  },
+  {
+    "id": "bentley-mark-vi-g1",
+    "make": "Bentley",
+    "model": "Mark VI",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1946,
+    "production_end": 1952,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-mark-vi-g1.webp"
+  },
+  {
+    "id": "bentley-mulsanne-g1",
+    "make": "Bentley",
+    "model": "Mulsanne",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1980,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-mulsanne-g1.webp"
+  },
+  {
+    "id": "bentley-mulsanne-g2",
+    "make": "Bentley",
+    "model": "Mulsanne",
+    "generation": 2,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2010,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 505,
+    "power_output_hp_max": 530,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-mulsanne-g2.webp"
+  },
+  {
+    "id": "bentley-r-type-continental-g1",
+    "make": "Bentley",
+    "model": "R Type Continental",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1952,
+    "production_end": 1955,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-r-type-continental-g1.webp"
+  },
+  {
+    "id": "bentley-r-type-g1",
+    "make": "Bentley",
+    "model": "R Type",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1952,
+    "production_end": 1955,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-r-type-g1.webp"
+  },
+  {
+    "id": "bentley-s1-g1",
+    "make": "Bentley",
+    "model": "S1",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1955,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-s1-g1.webp"
+  },
+  {
+    "id": "bentley-s2-g1",
+    "make": "Bentley",
+    "model": "S2",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1959,
+    "production_end": 1962,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-s2-g1.webp"
+  },
+  {
+    "id": "bentley-s3-g1",
+    "make": "Bentley",
+    "model": "S3",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1962,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-s3-g1.webp"
+  },
+  {
+    "id": "bentley-speed-six-g1",
+    "make": "Bentley",
+    "model": "Speed Six",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1928,
+    "production_end": 1930,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-speed-six-g1.webp"
+  },
+  {
+    "id": "bentley-t-series-g1",
+    "make": "Bentley",
+    "model": "T-Series",
+    "generation": 1,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1965,
+    "production_end": 1977,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 172,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-t-series-g1.webp"
+  },
+  {
+    "id": "bentley-t-series-g2",
+    "make": "Bentley",
+    "model": "T-Series",
+    "generation": 2,
+    "brands": [
+      "Bentley",
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1977,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 189,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-t-series-g2.webp"
+  },
+  {
+    "id": "bentley-turbo-r-g1",
+    "make": "Bentley",
+    "model": "Turbo R",
+    "generation": 1,
+    "brands": [
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1985,
+    "production_end": 1997,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 298,
+    "power_output_hp_max": 385,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bentley-turbo-r-g1.webp"
   },
   {
     "id": "bmw-i3-g1",
@@ -66744,6 +68105,596 @@
     "power_output_hp_max": 1025
   },
   {
+    "id": "rolls-royce-20-25-g1",
+    "make": "Rolls-Royce",
+    "model": "20/25",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1929,
+    "production_end": 1936,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 60,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-20-25-g1.webp"
+  },
+  {
+    "id": "rolls-royce-camargue-g1",
+    "make": "Rolls-Royce",
+    "model": "Camargue",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1975,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-camargue-g1.webp"
+  },
+  {
+    "id": "rolls-royce-corniche-g1",
+    "make": "Rolls-Royce",
+    "model": "Corniche",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1971,
+    "production_end": 1995,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-corniche-g1.webp"
+  },
+  {
+    "id": "rolls-royce-corniche-g2",
+    "make": "Rolls-Royce",
+    "model": "Corniche",
+    "generation": 2,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2000,
+    "production_end": 2002,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 325,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-corniche-g2.webp"
+  },
+  {
+    "id": "rolls-royce-cullinan-g1",
+    "make": "Rolls-Royce",
+    "model": "Cullinan",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 592,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-cullinan-g1.webp"
+  },
+  {
+    "id": "rolls-royce-dawn-g1",
+    "make": "Rolls-Royce",
+    "model": "Dawn",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 592,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-dawn-g1.webp"
+  },
+  {
+    "id": "rolls-royce-ghost-g1",
+    "make": "Rolls-Royce",
+    "model": "Ghost",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2009,
+    "production_end": 2020,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 603,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-ghost-g1.webp"
+  },
+  {
+    "id": "rolls-royce-ghost-g2",
+    "make": "Rolls-Royce",
+    "model": "Ghost",
+    "generation": 2,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 592,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-ghost-g2.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-drophead-coupe-g7",
+    "make": "Rolls-Royce",
+    "model": "Phantom Drophead / Coupé",
+    "generation": 7,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2007,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 453,
+    "power_output_hp_max": 453,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-drophead-coupe-g7.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g1",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1925,
+    "production_end": 1931,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g1.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g2",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 2,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1929,
+    "production_end": 1935,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g2.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g3",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 3,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1936,
+    "production_end": 1939,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 165,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g3.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g4",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 4,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1950,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g4.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g5",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 5,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1959,
+    "production_end": 1968,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g5.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g6",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 6,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1968,
+    "production_end": 1990,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g6.webp"
+  },
+  {
     "id": "rolls-royce-phantom-g7",
     "make": "Rolls-Royce",
     "model": "Phantom",
@@ -66781,6 +68732,445 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/rolls-royce-phantom-g7.webp"
+  },
+  {
+    "id": "rolls-royce-phantom-g8",
+    "make": "Rolls-Royce",
+    "model": "Phantom",
+    "generation": 8,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 563,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-phantom-g8.webp"
+  },
+  {
+    "id": "rolls-royce-silver-cloud-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Cloud",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1955,
+    "production_end": 1966,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-cloud-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-dawn-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Dawn",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1949,
+    "production_end": 1955,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-dawn-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-ghost-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Ghost",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1907,
+    "production_end": 1926,
+    "decades": [
+      "1900s",
+      "1910s",
+      "1920s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 48,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-ghost-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-seraph-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Seraph",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1998,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 322,
+    "power_output_hp_max": 322,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-seraph-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-shadow-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Shadow",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1965,
+    "production_end": 1980,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 172,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-shadow-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-spirit-silver-spur-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Spirit / Silver Spur",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce",
+      "Bentley"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1980,
+    "production_end": 1998,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-spirit-silver-spur-g1.webp"
+  },
+  {
+    "id": "rolls-royce-silver-wraith-g1",
+    "make": "Rolls-Royce",
+    "model": "Silver Wraith",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1946,
+    "production_end": 1958,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-silver-wraith-g1.webp"
+  },
+  {
+    "id": "rolls-royce-spectre-g1",
+    "make": "Rolls-Royce",
+    "model": "Spectre",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 577,
+    "power_output_hp_max": 650,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-spectre-g1.webp"
+  },
+  {
+    "id": "rolls-royce-wraith-g1",
+    "make": "Rolls-Royce",
+    "model": "Wraith",
+    "generation": 1,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1938,
+    "production_end": 1939,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-wraith-g1.webp"
+  },
+  {
+    "id": "rolls-royce-wraith-g2",
+    "make": "Rolls-Royce",
+    "model": "Wraith",
+    "generation": 2,
+    "brands": [
+      "Rolls-Royce"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2013,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 624,
+    "power_output_hp_max": 624,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rolls-royce-wraith-g2.webp"
   },
   {
     "id": "skoda-100-110-g1",

@@ -45,6 +45,9 @@ const argOf = (n, d) => {
   return i >= 0 && argv[i + 1] ? argv[i + 1] : d;
 };
 const MIN_ASPECT = parseFloat(argOf("--min-aspect", "2.0"));
+// --only bentley-,rolls-royce- limits the run to ids starting with one of these.
+// Pair it with --min-aspect 1.5: a new photo well under 2:1 can still lose its nose.
+const ONLY = argOf("--only", "").split(",").filter(Boolean);
 const OUT_W = parseInt(argOf("--width", "640"), 10);
 const QUALITY = parseInt(argOf("--quality", "80"), 10);
 
@@ -64,6 +67,7 @@ async function wideCars() {
   for (const [id, credit] of Object.entries(credits)) {
     const file = path.join(DIR, id + ".webp");
     if (!credit.verified || !fs.existsSync(file)) continue;
+    if (ONLY.length && !ONLY.some((p) => id.startsWith(p))) continue;
     const m = await sharp(file).metadata();
     const aspect = m.width / m.height;
     if (aspect > MIN_ASPECT) out.push({ id, credit, aspect, w: m.width, h: m.height });

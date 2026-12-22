@@ -25309,5 +25309,650 @@
       "https://commons.wikimedia.org/wiki/File:A_VinFast_VF_e34_charging_at_Vincom%2B_K%E1%BB%B3_Anh,_H%C3%A0_T%C4%A9nh,_Vi%E1%BB%87t_Nam_2023.jpg"
     ],
     "rejected": true
+  },
+  "bentley-azure-g1": {
+    "file": "/cars/bentley-azure-g1.webp",
+    "article": "Commons search: Bentley Azure 1995",
+    "matched": "search",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Detectandpreserve",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_R_Azure_1995-2003_frontleft.jpg",
+    "verified": true
+  },
+  "bentley-batur-g1": {
+    "file": "/cars/bentley-batur-g1.webp",
+    "article": "Commons search: Bentley Batur 2023",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Bentley_Mulliner_Batur_HCC23.jpg",
+    "verified": true
+  },
+  "bentley-bentayga-g1": {
+    "file": "/cars/bentley-bentayga-g1.webp",
+    "article": "Bentley Bentayga",
+    "matched": "main-article",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Bentayga_V8_(FL)_IMG_0005.jpg",
+    "verified": true
+  },
+  "bentley-continental-gt-g4": {
+    "file": "/cars/bentley-continental-gt-g4.webp",
+    "article": "Commons file: Bentley Continental GT IV Hybrid Sequin Blue 01.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ethan Llamas",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_IV_Hybrid_Sequin_Blue_01.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_First_Edition_(49919050697)_(cropped)_(cropped).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-corniche-g1": {
+    "file": "/cars/bentley-corniche-g1.webp",
+    "article": "Commons file: 1974 Bentley Corniche DHC (US).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Bentley_Corniche_DHC_(US).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1973_Bentley_Corniche_(21720902389).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-s1-g1": {
+    "file": "/cars/bentley-s1-g1.webp",
+    "article": "Commons file: 1956 Bentley S1 Saloon (34610944402).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1956_Bentley_S1_Saloon_(34610944402).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1955_Bentley_S1.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-s3-g1": {
+    "file": "/cars/bentley-s3-g1.webp",
+    "article": "Commons search: Bentley S3 1962",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1964_Bentley_S3_Standard_Saloon_Front.jpg",
+    "verified": true
+  },
+  "bentley-turbo-r-g1": {
+    "file": "/cars/bentley-turbo-r-g1.webp",
+    "article": "Commons file: '90 Bentley Turbo R (Hudson).JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2790_Bentley_Turbo_R_(Hudson).JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1985_Bentley_Turbo_R_4-door_saloon_(01)_(33392644040).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-arnage-g1": {
+    "file": "/cars/bentley-arnage-g1.webp",
+    "article": "Commons search: Bentley Arnage 2000",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Niels de Wit from Lunteren, The Netherlands",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Bentley_Arnage_(9024424459).jpg",
+    "verified": true
+  },
+  "bentley-3-litre-g1": {
+    "file": "/cars/bentley-3-litre-g1.webp",
+    "article": "Commons file: 1924 Bentley 3-litre Sports Tourer by Park Ward.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1924_Bentley_3-litre_Sports_Tourer_by_Park_Ward.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Paris_-_Retromobile_2012_-_Bentley_TT_3_Litres_-_1921_-_001.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-4-half-litre-g1": {
+    "file": "/cars/bentley-4-half-litre-g1.webp",
+    "article": "Commons file: Bentley 4,5 Litre Open Speed Tourer 1928.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Lars-Göran Lindgren Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_4,5_Litre_Open_Speed_Tourer_1928.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Bentley_4%C2%BD_Litre_1929.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-8-litre-g1": {
+    "file": "/cars/bentley-8-litre-g1.webp",
+    "article": "Commons file: 1932 Bentley 8 Litre Sports Saloon HCC22.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1932_Bentley_8_Litre_Sports_Saloon_HCC22.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1932_Bentley_8_Litre_Coupe_by_Mayfair_HCC25.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-azure-g2": {
+    "file": "/cars/bentley-azure-g2.webp",
+    "article": "Commons search: Bentley Azure 2006",
+    "matched": "search",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Charles",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Azure_(2007)_(55682727071).jpg",
+    "verified": true
+  },
+  "bentley-bacalar-g1": {
+    "file": "/cars/bentley-bacalar-g1.webp",
+    "article": "Commons search: Bentley Bacalar 2021",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Bentley_Mulliner_Bacalar_HCC21.jpg",
+    "verified": true
+  },
+  "bentley-brooklands-g1": {
+    "file": "/cars/bentley-brooklands-g1.webp",
+    "article": "Commons search: Bentley Brooklands 1992",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Bentley_Brooklands_R_Auto.jpg",
+    "verified": true
+  },
+  "bentley-brooklands-g2": {
+    "file": "/cars/bentley-brooklands-g2.webp",
+    "article": "Commons search: Bentley Brooklands 2010",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Bentley_Brooklands_Auto.jpg",
+    "verified": true
+  },
+  "bentley-continental-g1": {
+    "file": "/cars/bentley-continental-g1.webp",
+    "article": "Commons file: Bentley - Flickr - exfordy (11).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Brian Snelson from Hockley, Essex, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_-_Flickr_-_exfordy_(11).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1986_%261996_Rolls_Royce_Silver_Spur_%26_1993_Bentley_Continental_R_(37127374671).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-continental-r-g1": {
+    "file": "/cars/bentley-continental-r-g1.webp",
+    "article": "Commons search: Bentley Continental R 1993",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Bentley_Continental_R_SCBZB03C6RCH52021.jpg",
+    "verified": true
+  },
+  "bentley-continental-t-g1": {
+    "file": "/cars/bentley-continental-t-g1.webp",
+    "article": "Commons search: Bentley Continental T 1998",
+    "matched": "search",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1998_Bentley_Continental_T_LHD.jpg",
+    "verified": true
+  },
+  "bentley-eight-g1": {
+    "file": "/cars/bentley-eight-g1.webp",
+    "article": "Commons file: Bentley Eight 6750cc registered August 1985.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Eight_6750cc_registered_August_1985.JPG",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1987_Bentley_Eight_at_Bonhams.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-flying-spur-g1": {
+    "file": "/cars/bentley-flying-spur-g1.webp",
+    "article": "Commons file: Bentley - Flying Spur - Mondial de l'Automobile de Paris 2012 - 202.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thesupermat",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_-_Flying_Spur_-_Mondial_de_l%27Automobile_de_Paris_2012_-_202.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:2007_Bentley_Continental_Flying_Spur_Auto.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-flying-spur-g2": {
+    "file": "/cars/bentley-flying-spur-g2.webp",
+    "article": "Commons search: Bentley Flying Spur 2013",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_%E2%80%93_Frontansicht_(2),_12._August_2013,_D%C3%BCsseldorf.jpg",
+    "verified": true
+  },
+  "bentley-flying-spur-g3": {
+    "file": "/cars/bentley-flying-spur-g3.webp",
+    "article": "Commons search: Bentley Flying Spur 2019",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Flying_Spur_Hybrid_(2019)_1X7A0376.jpg",
+    "verified": true
+  },
+  "bentley-mark-vi-g1": {
+    "file": "/cars/bentley-mark-vi-g1.webp",
+    "article": "Commons file: Bentley Mark VI 4-Door Saloon 1948.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Lars-Göran Lindgren",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Mark_VI_4-Door_Saloon_1948.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:Bentley_Mark_VI_Drophead_Coup%C3%A9_(1949)_(52956830077).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-mulsanne-g2": {
+    "file": "/cars/bentley-mulsanne-g2.webp",
+    "article": "Commons search: Bentley Mulsanne 2010",
+    "matched": "search",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Mulsanne_%E2%80%93_Frontansicht_(4),_30._August_2011,_D%C3%BCsseldorf.jpg",
+    "verified": true
+  },
+  "bentley-r-type-continental-g1": {
+    "file": "/cars/bentley-r-type-continental-g1.webp",
+    "article": "Commons search: Bentley R Type Continental 1952",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:1952_Bentley_R-Type_Continental_HCC25.jpg",
+    "verified": true
+  },
+  "bentley-r-type-g1": {
+    "file": "/cars/bentley-r-type-g1.webp",
+    "article": "Commons search: Bentley R Type 1952",
+    "matched": "search",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "ZidaneHartono",
+    "source": "https://commons.wikimedia.org/wiki/File:1952_Bentley_R_Type_EVG519_@_Granville_Park,Gingin.jpg",
+    "verified": true
+  },
+  "bentley-s2-g1": {
+    "file": "/cars/bentley-s2-g1.webp",
+    "article": "Commons file: 1961 Bentley S2 6.2 (1).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:1961_Bentley_S2_6.2_(1).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1959_Bentley_S2.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-speed-six-g1": {
+    "file": "/cars/bentley-speed-six-g1.webp",
+    "article": "Commons file: 1929 Bentley Speed Six dual cowl tourer 3828606987.jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Craig Howell",
+    "source": "https://commons.wikimedia.org/wiki/File:1929_Bentley_Speed_Six_dual_cowl_tourer_3828606987.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1928_Bentley_6.5_litre_Speed_Six_(46305290474).jpg"
+    ],
+    "verified": true
+  },
+  "bentley-t-series-g1": {
+    "file": "/cars/bentley-t-series-g1.webp",
+    "article": "Commons file: Bentley T1 first registered March 1970 6230cc.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_T1_first_registered_March_1970_6230cc.jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1965_Bentley_T-Series_Special_by_Lyncar_BS_O24.jpg"
+    ],
+    "verified": true
+  },
+  "bentley-t-series-g2": {
+    "file": "/cars/bentley-t-series-g2.webp",
+    "article": "Commons search: Bentley T-Series T2",
+    "matched": "search",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Bentley_T2_Saloon_(32711426730).jpg",
+    "verified": true
+  },
+  "bentley-continental-gt-g2": {
+    "file": "/cars/bentley-continental-gt-g2.webp",
+    "article": "Commons file: Bentley Continental GT (II) – Frontansicht (1), 30. August 2011, Düsseldorf.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Continental_GT_(II)_%E2%80%93_Frontansicht_(1),_30._August_2011,_D%C3%BCsseldorf.jpg",
+    "verified": true
+  },
+  "bentley-continental-gt-g3": {
+    "file": "/cars/bentley-continental-gt-g3.webp",
+    "article": "Commons file: Blue Bentley front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Wagon Master Johnson",
+    "source": "https://commons.wikimedia.org/wiki/File:Blue_Bentley_front.jpg",
+    "verified": true
+  },
+  "bentley-mulsanne-g1": {
+    "file": "/cars/bentley-mulsanne-g1.webp",
+    "article": "Commons file: Bentley Mulsanne Blue NEC.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Bentley_Mulsanne_Blue_NEC.JPG",
+    "verified": true
+  },
+  "rolls-royce-20-25-g1": {
+    "file": "/cars/rolls-royce-20-25-g1.webp",
+    "article": "Commons file: Rolls-Royce 20 25 HP Saloon 1933.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Lars-Göran Lindgren Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_20_25_HP_Saloon_1933.jpg",
+    "verified": true
+  },
+  "rolls-royce-camargue-g1": {
+    "file": "/cars/rolls-royce-camargue-g1.webp",
+    "article": "Commons file: Camargue.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "User Jagvar on en.wikipedia",
+    "source": "https://commons.wikimedia.org/wiki/File:Camargue.JPG",
+    "verified": true
+  },
+  "rolls-royce-corniche-g1": {
+    "file": "/cars/rolls-royce-corniche-g1.webp",
+    "article": "Commons file: '73 Rolls-Royce Corniche Convertible (Hudson).JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2773_Rolls-Royce_Corniche_Convertible_(Hudson).JPG",
+    "verified": true
+  },
+  "rolls-royce-corniche-g2": {
+    "file": "/cars/rolls-royce-corniche-g2.webp",
+    "article": "Commons file: 2000 Rolls-Royce Corniche V in White, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Rolls-Royce_Corniche_V_in_White,_front_left.jpg",
+    "verified": true
+  },
+  "rolls-royce-cullinan-g1": {
+    "file": "/cars/rolls-royce-cullinan-g1.webp",
+    "article": "Commons file: 2019 Rolls-Royce Cullinan V12 Automatic 6.75 Front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Rolls-Royce_Cullinan_V12_Automatic_6.75_Front.jpg",
+    "verified": true
+  },
+  "rolls-royce-dawn-g1": {
+    "file": "/cars/rolls-royce-dawn-g1.webp",
+    "article": "Commons file: 2016-03-01 Geneva Motor Show 0922.JPG",
+    "matched": "pinned",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Norbert Aepli, Switzerland (User:Noebu)",
+    "source": "https://commons.wikimedia.org/wiki/File:2016-03-01_Geneva_Motor_Show_0922.JPG",
+    "verified": true
+  },
+  "rolls-royce-ghost-g1": {
+    "file": "/cars/rolls-royce-ghost-g1.webp",
+    "article": "Commons file: Paris - Mondial de l'automobile - Rolls Royce - Ghost - 01.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thesupermat",
+    "source": "https://commons.wikimedia.org/wiki/File:Paris_-_Mondial_de_l%27automobile_-_Rolls_Royce_-_Ghost_-_01.JPG",
+    "verified": true
+  },
+  "rolls-royce-ghost-g2": {
+    "file": "/cars/rolls-royce-ghost-g2.webp",
+    "article": "Commons file: 2021 Rolls Royce Ghost V12 4x4 Auto.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Rolls_Royce_Ghost_V12_4x4_Auto.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-drophead-coupe-g7": {
+    "file": "/cars/rolls-royce-phantom-drophead-coupe-g7.webp",
+    "article": "Commons file: 2007 Rolls Royce Phantom Drophead (4852848996).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "The Car Spy",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Rolls_Royce_Phantom_Drophead_(4852848996).jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g1": {
+    "file": "/cars/rolls-royce-phantom-g1.webp",
+    "article": "Commons file: Rolls-Royce New Phantom Limousine 1926.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Lars-Göran Lindgren Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_New_Phantom_Limousine_1926.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g2": {
+    "file": "/cars/rolls-royce-phantom-g2.webp",
+    "article": "Commons file: 110 ans de l'automobile au Grand Palais - Rolls-Royce 40 50hp Phantom II Continental Sports Saloon - 1933 - 001.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thesupermat",
+    "source": "https://commons.wikimedia.org/wiki/File:110_ans_de_l%27automobile_au_Grand_Palais_-_Rolls-Royce_40_50hp_Phantom_II_Continental_Sports_Saloon_-_1933_-_001.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g3": {
+    "file": "/cars/rolls-royce-phantom-g3.webp",
+    "article": "Commons file: 1936 Rolls-Royce Phantom III, Arthur Mulliner RREC Annual Rally 1993A.jpg",
+    "matched": "pinned",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Anton van Luijk",
+    "source": "https://commons.wikimedia.org/wiki/File:1936_Rolls-Royce_Phantom_III,_Arthur_Mulliner_RREC_Annual_Rally_1993A.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g4": {
+    "file": "/cars/rolls-royce-phantom-g4.webp",
+    "article": "Commons file: Rolls Royce Phantom IV (Bj. 1954) 20110709 IMG 2018.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "JoachimKohler-HB",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Phantom_IV_(Bj._1954)_20110709_IMG_2018.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g5": {
+    "file": "/cars/rolls-royce-phantom-g5.webp",
+    "article": "Commons file: RR Phantom V James Young Sedanca de Ville.jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rex Gray from Southern California",
+    "source": "https://commons.wikimedia.org/wiki/File:RR_Phantom_V_James_Young_Sedanca_de_Ville.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g6": {
+    "file": "/cars/rolls-royce-phantom-g6.webp",
+    "article": "Commons file: Rolls-Royce Phantom VI Limousine.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Lars-Göran Lindgren Sweden",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VI_Limousine.jpg",
+    "verified": true
+  },
+  "rolls-royce-phantom-g8": {
+    "file": "/cars/rolls-royce-phantom-g8.webp",
+    "article": "Commons file: Rolls-Royce Phantom VIII Genf 2018.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Phantom_VIII_Genf_2018.jpg",
+    "verified": true
+  },
+  "rolls-royce-silver-cloud-g1": {
+    "file": "/cars/rolls-royce-silver-cloud-g1.webp",
+    "article": "Commons file: Rolls Royce Silver Cloud Series I 4857cc January 1959.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Charles01",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Silver_Cloud_Series_I_4857cc_January_1959.JPG",
+    "verified": true
+  },
+  "rolls-royce-silver-dawn-g1": {
+    "file": "/cars/rolls-royce-silver-dawn-g1.webp",
+    "article": "Commons file: Festival automobile international 2011 - Vente aux enchères - Rolls Royce Silver Dawn - 1955 - 001.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Thesupermat",
+    "source": "https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2011_-_Vente_aux_ench%C3%A8res_-_Rolls_Royce_Silver_Dawn_-_1955_-_001.jpg",
+    "verified": true
+  },
+  "rolls-royce-silver-ghost-g1": {
+    "file": "/cars/rolls-royce-silver-ghost-g1.webp",
+    "article": "Commons file: Rolls Royce (1391851917).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "allen watkin from London, UK",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_(1391851917).jpg",
+    "rejectedFiles": [
+      "https://commons.wikimedia.org/wiki/File:1923_Rolls_Royce_Silver_Ghost_-_Front.jpg"
+    ],
+    "verified": true
+  },
+  "rolls-royce-silver-seraph-g1": {
+    "file": "/cars/rolls-royce-silver-seraph-g1.webp",
+    "article": "Commons file: Rolls-Royce Silver Seraph 1999.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Jagvar",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls-Royce_Silver_Seraph_1999.jpg",
+    "verified": true
+  },
+  "rolls-royce-silver-shadow-g1": {
+    "file": "/cars/rolls-royce-silver-shadow-g1.webp",
+    "article": "Commons file: 1970 Rolls Royce Silver Shadow (4647120249).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "dave_7 from Lethbridge, Canada",
+    "source": "https://commons.wikimedia.org/wiki/File:1970_Rolls_Royce_Silver_Shadow_(4647120249).jpg",
+    "verified": true
+  },
+  "rolls-royce-silver-spirit-silver-spur-g1": {
+    "file": "/cars/rolls-royce-silver-spirit-silver-spur-g1.webp",
+    "article": "Commons file: 1982 Rolls-Royce Silver Spirit front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Rolls-Royce_Silver_Spirit_front_right.jpg",
+    "verified": true
+  },
+  "rolls-royce-silver-wraith-g1": {
+    "file": "/cars/rolls-royce-silver-wraith-g1.webp",
+    "article": "Commons file: MHV Rolls-Royce Silver Wraith 1948 01.jpg",
+    "matched": "pinned",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "MartinHansV",
+    "source": "https://commons.wikimedia.org/wiki/File:MHV_Rolls-Royce_Silver_Wraith_1948_01.jpg",
+    "verified": true
+  },
+  "rolls-royce-spectre-g1": {
+    "file": "/cars/rolls-royce-spectre-g1.webp",
+    "article": "Commons file: Rolls Royce Spectre 002.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "JustAnotherCarDesigner",
+    "source": "https://commons.wikimedia.org/wiki/File:Rolls_Royce_Spectre_002.jpg",
+    "verified": true
+  },
+  "rolls-royce-wraith-g1": {
+    "file": "/cars/rolls-royce-wraith-g1.webp",
+    "article": "Commons file: SC06 1939 Rolls-Royce Wraith Limousine.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.5",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+    "artist": "Brett Weinstein (Wikipedia User: Nrbelex)",
+    "source": "https://commons.wikimedia.org/wiki/File:SC06_1939_Rolls-Royce_Wraith_Limousine.jpg",
+    "verified": true
+  },
+  "rolls-royce-wraith-g2": {
+    "file": "/cars/rolls-royce-wraith-g2.webp",
+    "article": "Commons file: 2013-03-05 Geneva Motor Show 8199.JPG",
+    "matched": "pinned",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Norbert Aepli, Switzerland (User:Noebu)",
+    "source": "https://commons.wikimedia.org/wiki/File:2013-03-05_Geneva_Motor_Show_8199.JPG",
+    "verified": true
   }
 }
