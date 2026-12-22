@@ -624,26 +624,67 @@
       "date": "2026-11-06",
       "rows": [
         {
+          "type": "power_output",
+          "value": "0-100",
+          "label": "0–100 hp"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        },
+        {
           "type": "transmission",
           "value": "Manual",
           "label": "Manual"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "1970s",
+          "label": "1970s"
         },
         {
-          "type": "car_class",
-          "value": "Sports Car",
-          "label": "Sports Car"
+          "type": "brand",
+          "value": "Peugeot",
+          "label": "Peugeot"
         },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        }
+      ],
+      "featured": "1970s",
+      "minCandidates": 29,
+      "avgCandidates": 99.8
+    },
+    {
+      "id": "grid-2026-11-07",
+      "date": "2026-11-07",
+      "rows": [
         {
           "type": "power_output",
-          "value": "201-300",
-          "label": "201–300 hp"
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        },
+        {
+          "type": "transmission",
+          "value": "Manual",
+          "label": "Manual"
         }
       ],
       "columns": [
         {
           "type": "brand",
-          "value": "Ferrari",
-          "label": "Ferrari"
+          "value": "Pontiac",
+          "label": "Pontiac"
         },
         {
           "type": "brand",
@@ -651,197 +692,33 @@
           "label": "Mitsubishi"
         },
         {
-          "type": "region",
-          "value": "European",
-          "label": "European"
+          "type": "decade",
+          "value": "1980s",
+          "label": "1980s"
         }
       ],
-      "featured": "Ferrari",
-      "minCandidates": 12,
-      "avgCandidates": 64.1
-    },
-    {
-      "id": "grid-2026-11-07",
-      "date": "2026-11-07",
-      "rows": [
-        {
-          "type": "parent_group",
-          "value": "VW Group",
-          "label": "VW Group"
-        },
-        {
-          "type": "parent_group",
-          "value": "Renault-Nissan-Mitsubishi",
-          "label": "Renault-Nissan-Mitsubishi"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        }
-      ],
-      "columns": [
-        {
-          "type": "car_class",
-          "value": "Sedan",
-          "label": "Sedan"
-        },
-        {
-          "type": "body_style",
-          "value": "Coupe",
-          "label": "Coupe"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        }
-      ],
-      "featured": "Sedan",
-      "minCandidates": 14,
-      "avgCandidates": 90.6
+      "featured": "Pontiac",
+      "minCandidates": 6,
+      "avgCandidates": 43
     },
     {
       "id": "grid-2026-11-08",
       "date": "2026-11-08",
       "rows": [
         {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "car_class",
-          "value": "Sedan",
-          "label": "Sedan"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        }
-      ],
-      "columns": [
-        {
           "type": "decade",
-          "value": "1930s",
-          "label": "1930s"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "German",
-          "label": "German"
-        },
-        {
-          "type": "decade",
-          "value": "1990s",
-          "label": "1990s"
-        }
-      ],
-      "featured": "1930s",
-      "minCandidates": 3,
-      "avgCandidates": 60.3
-    },
-    {
-      "id": "grid-2026-11-09",
-      "date": "2026-11-09",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Vauxhall",
-          "label": "Vauxhall"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "French",
-          "label": "French"
-        },
-        {
-          "type": "decade",
-          "value": "1990s",
-          "label": "1990s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
-        }
-      ],
-      "featured": "Vauxhall",
-      "minCandidates": 8,
-      "avgCandidates": 87.7
-    },
-    {
-      "id": "grid-2026-11-10",
-      "date": "2026-11-10",
-      "rows": [
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        },
-        {
-          "type": "parent_group",
-          "value": "Honda Motor",
-          "label": "Honda Motor"
-        },
-        {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
-        }
-      ],
-      "columns": [
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "body_style",
-          "value": "Hatchback",
-          "label": "Hatchback"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        }
-      ],
-      "featured": "1980s",
-      "minCandidates": 11,
-      "avgCandidates": 55
-    },
-    {
-      "id": "grid-2026-11-11",
-      "date": "2026-11-11",
-      "rows": [
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "Italian",
-          "label": "Italian"
+          "value": "2010s",
+          "label": "2010s"
         },
         {
           "type": "region",
           "value": "European",
           "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
         }
       ],
       "columns": [
@@ -851,50 +728,566 @@
           "label": "0–100 hp"
         },
         {
+          "type": "fuel_type",
+          "value": "Plug-in Hybrid",
+          "label": "Plug-in Hybrid"
+        },
+        {
+          "type": "aspiration",
+          "value": "Turbocharged",
+          "label": "Turbocharged"
+        }
+      ],
+      "featured": "0-100",
+      "minCandidates": 19,
+      "avgCandidates": 45.8
+    },
+    {
+      "id": "grid-2026-11-09",
+      "date": "2026-11-09",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Hyundai",
+          "label": "Hyundai"
+        },
+        {
+          "type": "brand",
+          "value": "Dodge",
+          "label": "Dodge"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        },
+        {
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        }
+      ],
+      "featured": "Hyundai",
+      "minCandidates": 7,
+      "avgCandidates": 59.1
+    },
+    {
+      "id": "grid-2026-11-10",
+      "date": "2026-11-10",
+      "rows": [
+        {
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "6",
+          "label": "6 cylinders"
+        }
+      ],
+      "columns": [
+        {
+          "type": "region",
+          "value": "Oceanian",
+          "label": "Oceanian"
+        },
+        {
+          "type": "brand",
+          "value": "Chevrolet",
+          "label": "Chevrolet"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "featured": "Oceanian",
+      "minCandidates": 10,
+      "avgCandidates": 43.6
+    },
+    {
+      "id": "grid-2026-11-11",
+      "date": "2026-11-11",
+      "rows": [
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "brand",
+          "value": "Ferrari",
+          "label": "Ferrari"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
           "type": "engine_layout",
           "value": "V12",
           "label": "V12"
         },
         {
-          "type": "body_style",
-          "value": "Sedan",
-          "label": "Sedan"
+          "type": "power_output",
+          "value": "601-700",
+          "label": "601–700 hp"
+        },
+        {
+          "type": "transmission",
+          "value": "Manual",
+          "label": "Manual"
         }
       ],
-      "featured": "0-100",
-      "minCandidates": 6,
-      "avgCandidates": 55.4
+      "featured": "V12",
+      "minCandidates": 8,
+      "avgCandidates": 69.2
     },
     {
       "id": "grid-2026-11-12",
       "date": "2026-11-12",
       "rows": [
         {
-          "type": "brand",
-          "value": "Fiat",
-          "label": "Fiat"
+          "type": "transmission",
+          "value": "Manual",
+          "label": "Manual"
         },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Mercedes-Benz",
+          "label": "Mercedes-Benz"
+        },
+        {
+          "type": "brand",
+          "value": "Vauxhall",
+          "label": "Vauxhall"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "featured": "Mercedes-Benz",
+      "minCandidates": 5,
+      "avgCandidates": 68.7
+    },
+    {
+      "id": "grid-2026-11-13",
+      "date": "2026-11-13",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Volkswagen",
+          "label": "Volkswagen"
+        },
+        {
+          "type": "brand",
+          "value": "Renault",
+          "label": "Renault"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "featured": "Volkswagen",
+      "minCandidates": 7,
+      "avgCandidates": 79
+    },
+    {
+      "id": "grid-2026-11-14",
+      "date": "2026-11-14",
+      "rows": [
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "power_output",
+          "value": "701-800",
+          "label": "701–800 hp"
+        },
+        {
+          "type": "transmission",
+          "value": "CVT",
+          "label": "CVT"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        }
+      ],
+      "featured": "701-800",
+      "minCandidates": 11,
+      "avgCandidates": 83.1
+    },
+    {
+      "id": "grid-2026-11-15",
+      "date": "2026-11-15",
+      "rows": [
         {
           "type": "region",
           "value": "North American",
           "label": "North American"
         },
         {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
         }
       ],
       "columns": [
         {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        },
+        {
+          "type": "power_output",
+          "value": "701-800",
+          "label": "701–800 hp"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "featured": "RWD",
+      "minCandidates": 9,
+      "avgCandidates": 130.1
+    },
+    {
+      "id": "grid-2026-11-16",
+      "date": "2026-11-16",
+      "rows": [
+        {
+          "type": "power_output",
+          "value": "0-100",
+          "label": "0–100 hp"
+        },
+        {
           "type": "body_style",
-          "value": "Sedan",
-          "label": "Sedan"
+          "value": "Hatchback",
+          "label": "Hatchback"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Renault",
+          "label": "Renault"
+        },
+        {
+          "type": "brand",
+          "value": "Citroën",
+          "label": "Citroën"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        }
+      ],
+      "featured": "Renault",
+      "minCandidates": 20,
+      "avgCandidates": 64
+    },
+    {
+      "id": "grid-2026-11-17",
+      "date": "2026-11-17",
+      "rows": [
+        {
+          "type": "engine_layout",
+          "value": "Flat-4",
+          "label": "Flat-4"
+        },
+        {
+          "type": "power_output",
+          "value": "0-100",
+          "label": "0–100 hp"
         },
         {
           "type": "fuel_type",
           "value": "Diesel",
           "label": "Diesel"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
+        }
+      ],
+      "featured": "Flat-4",
+      "minCandidates": 7,
+      "avgCandidates": 51.6
+    },
+    {
+      "id": "grid-2026-11-18",
+      "date": "2026-11-18",
+      "rows": [
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "6",
+          "label": "6 cylinders"
+        },
+        {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        }
+      ],
+      "columns": [
+        {
+          "type": "parent_group",
+          "value": "Hyundai Motor Group",
+          "label": "Hyundai Motor Group"
+        },
+        {
+          "type": "decade",
+          "value": "1950s",
+          "label": "1950s"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "featured": "Hyundai Motor Group",
+      "minCandidates": 4,
+      "avgCandidates": 37.3
+    },
+    {
+      "id": "grid-2026-11-19",
+      "date": "2026-11-19",
+      "rows": [
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        },
+        {
+          "type": "brand",
+          "value": "Hyundai",
+          "label": "Hyundai"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        }
+      ],
+      "featured": "2000s",
+      "minCandidates": 8,
+      "avgCandidates": 130.3
+    },
+    {
+      "id": "grid-2026-11-20",
+      "date": "2026-11-20",
+      "rows": [
+        {
+          "type": "cylinder_count",
+          "value": "8",
+          "label": "8 cylinders"
+        },
+        {
+          "type": "car_class",
+          "value": "Hot Hatch",
+          "label": "Hot Hatch"
+        },
+        {
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        }
+      ],
+      "featured": "8",
+      "minCandidates": 6,
+      "avgCandidates": 130.6
+    },
+    {
+      "id": "grid-2026-11-21",
+      "date": "2026-11-21",
+      "rows": [
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "body_style",
+          "value": "Wagon",
+          "label": "Wagon"
+        },
+        {
+          "type": "power_output",
+          "value": "701-800",
+          "label": "701–800 hp"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "featured": "Wagon",
+      "minCandidates": 3,
+      "avgCandidates": 106.3
+    },
+    {
+      "id": "grid-2026-11-22",
+      "date": "2026-11-22",
+      "rows": [
+        {
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
+        },
+        {
+          "type": "power_output",
+          "value": "0-100",
+          "label": "0–100 hp"
         },
         {
           "type": "engine_layout",
@@ -902,23 +1295,122 @@
           "label": "Inline-4"
         }
       ],
-      "featured": "Fiat",
-      "minCandidates": 9,
-      "avgCandidates": 81
+      "columns": [
+        {
+          "type": "decade",
+          "value": "1960s",
+          "label": "1960s"
+        },
+        {
+          "type": "brand",
+          "value": "Opel",
+          "label": "Opel"
+        },
+        {
+          "type": "parent_group",
+          "value": "Renault-Nissan-Mitsubishi",
+          "label": "Renault-Nissan-Mitsubishi"
+        }
+      ],
+      "featured": "1960s",
+      "minCandidates": 7,
+      "avgCandidates": 54.6
     },
     {
-      "id": "grid-2026-11-13",
-      "date": "2026-11-13",
+      "id": "grid-2026-11-23",
+      "date": "2026-11-23",
       "rows": [
         {
-          "type": "transmission",
-          "value": "CVT",
-          "label": "CVT"
+          "type": "brand",
+          "value": "Cadillac",
+          "label": "Cadillac"
         },
+        {
+          "type": "region",
+          "value": "Asian",
+          "label": "Asian"
+        },
+        {
+          "type": "decade",
+          "value": "1970s",
+          "label": "1970s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "car_class",
+          "value": "Sedan",
+          "label": "Sedan"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "8",
+          "label": "8 cylinders"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        }
+      ],
+      "featured": "Sedan",
+      "minCandidates": 9,
+      "avgCandidates": 42.3
+    },
+    {
+      "id": "grid-2026-11-24",
+      "date": "2026-11-24",
+      "rows": [
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "body_style",
+          "value": "Hatchback",
+          "label": "Hatchback"
+        },
+        {
+          "type": "car_class",
+          "value": "Supercar",
+          "label": "Supercar"
+        },
+        {
+          "type": "power_output",
+          "value": "301-400",
+          "label": "301–400 hp"
+        }
+      ],
+      "featured": "Hatchback",
+      "minCandidates": 18,
+      "avgCandidates": 53.8
+    },
+    {
+      "id": "grid-2026-11-25",
+      "date": "2026-11-25",
+      "rows": [
         {
           "type": "power_output",
           "value": "501-600",
           "label": "501–600 hp"
+        },
+        {
+          "type": "transmission",
+          "value": "Manual",
+          "label": "Manual"
         },
         {
           "type": "cylinder_count",
@@ -943,76 +1435,59 @@
           "label": "2010s"
         }
       ],
-      "featured": "CVT",
-      "minCandidates": 13,
-      "avgCandidates": 36
+      "featured": "501-600",
+      "minCandidates": 10,
+      "avgCandidates": 83.6
     },
     {
-      "id": "grid-2026-11-14",
-      "date": "2026-11-14",
+      "id": "grid-2026-11-26",
+      "date": "2026-11-26",
       "rows": [
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        }
-      ],
-      "columns": [
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "brand",
-          "value": "Mazda",
-          "label": "Mazda"
-        },
         {
           "type": "decade",
           "value": "1990s",
           "label": "1990s"
-        }
-      ],
-      "featured": "2020s",
-      "minCandidates": 18,
-      "avgCandidates": 150.3
-    },
-    {
-      "id": "grid-2026-11-15",
-      "date": "2026-11-15",
-      "rows": [
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
         },
         {
           "type": "brand",
-          "value": "Renault",
-          "label": "Renault"
+          "value": "Mitsubishi",
+          "label": "Mitsubishi"
         },
         {
-          "type": "country_of_origin",
-          "value": "French",
-          "label": "French"
+          "type": "parent_group",
+          "value": "Geely",
+          "label": "Geely"
         }
       ],
       "columns": [
         {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
+          "type": "fuel_type",
+          "value": "Diesel",
+          "label": "Diesel"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        }
+      ],
+      "featured": "1990s",
+      "minCandidates": 13,
+      "avgCandidates": 49.3
+    },
+    {
+      "id": "grid-2026-11-27",
+      "date": "2026-11-27",
+      "rows": [
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
         },
         {
           "type": "engine_layout",
@@ -1020,69 +1495,62 @@
           "label": "Inline-4"
         },
         {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
         }
       ],
-      "featured": "1970s",
-      "minCandidates": 35,
-      "avgCandidates": 72.8
+      "columns": [
+        {
+          "type": "country_of_origin",
+          "value": "Swedish",
+          "label": "Swedish"
+        },
+        {
+          "type": "brand",
+          "value": "Toyota",
+          "label": "Toyota"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
+        }
+      ],
+      "featured": "Swedish",
+      "minCandidates": 16,
+      "avgCandidates": 58.3
     },
     {
-      "id": "grid-2026-11-16",
-      "date": "2026-11-16",
+      "id": "grid-2026-11-28",
+      "date": "2026-11-28",
       "rows": [
         {
-          "type": "car_class",
-          "value": "Sedan",
-          "label": "Sedan"
+          "type": "power_output",
+          "value": "301-400",
+          "label": "301–400 hp"
         },
         {
-          "type": "engine_layout",
-          "value": "V6",
-          "label": "V6"
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
         },
         {
-          "type": "car_class",
-          "value": "Pickup Truck",
-          "label": "Pickup Truck"
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         }
       ],
       "columns": [
         {
           "type": "parent_group",
-          "value": "Ford Motor Company",
-          "label": "Ford Motor Company"
-        },
-        {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
-        },
-        {
-          "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
-        }
-      ],
-      "featured": "Sedan",
-      "minCandidates": 12,
-      "avgCandidates": 66.2
-    },
-    {
-      "id": "grid-2026-11-17",
-      "date": "2026-11-17",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Kia",
-          "label": "Kia"
+          "value": "Tata Motors",
+          "label": "Tata Motors"
         },
         {
           "type": "brand",
-          "value": "Lincoln",
-          "label": "Lincoln"
+          "value": "Volvo",
+          "label": "Volvo"
         },
         {
           "type": "decade",
@@ -1090,204 +1558,23 @@
           "label": "2020s"
         }
       ],
-      "columns": [
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        },
-        {
-          "type": "body_style",
-          "value": "SUV",
-          "label": "SUV"
-        },
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        }
-      ],
-      "featured": "Kia",
-      "minCandidates": 3,
-      "avgCandidates": 71.8
+      "featured": "Tata Motors",
+      "minCandidates": 4,
+      "avgCandidates": 51.2
     },
     {
-      "id": "grid-2026-11-18",
-      "date": "2026-11-18",
+      "id": "grid-2026-11-29",
+      "date": "2026-11-29",
       "rows": [
         {
-          "type": "parent_group",
-          "value": "Geely",
-          "label": "Geely"
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
         },
-        {
-          "type": "brand",
-          "value": "Dodge",
-          "label": "Dodge"
-        },
-        {
-          "type": "region",
-          "value": "Asian",
-          "label": "Asian"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        },
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        }
-      ],
-      "featured": "Geely",
-      "minCandidates": 10,
-      "avgCandidates": 86.4
-    },
-    {
-      "id": "grid-2026-11-19",
-      "date": "2026-11-19",
-      "rows": [
         {
           "type": "region",
           "value": "European",
           "label": "European"
-        },
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        },
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "engine_layout",
-          "value": "Flat-4",
-          "label": "Flat-4"
-        },
-        {
-          "type": "car_class",
-          "value": "Sports Car",
-          "label": "Sports Car"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "featured": "European",
-      "minCandidates": 9,
-      "avgCandidates": 84.6
-    },
-    {
-      "id": "grid-2026-11-20",
-      "date": "2026-11-20",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Nissan",
-          "label": "Nissan"
-        },
-        {
-          "type": "brand",
-          "value": "Citroën",
-          "label": "Citroën"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "French",
-          "label": "French"
-        }
-      ],
-      "columns": [
-        {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "featured": "Nissan",
-      "minCandidates": 34,
-      "avgCandidates": 63.7
-    },
-    {
-      "id": "grid-2026-11-21",
-      "date": "2026-11-21",
-      "rows": [
-        {
-          "type": "car_class",
-          "value": "Sports Car",
-          "label": "Sports Car"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-6",
-          "label": "Inline-6"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Hybrid",
-          "label": "Hybrid"
-        }
-      ],
-      "columns": [
-        {
-          "type": "region",
-          "value": "North American",
-          "label": "North American"
-        },
-        {
-          "type": "region",
-          "value": "Asian",
-          "label": "Asian"
-        },
-        {
-          "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
-        }
-      ],
-      "featured": "Sports Car",
-      "minCandidates": 12,
-      "avgCandidates": 39.2
-    },
-    {
-      "id": "grid-2026-11-22",
-      "date": "2026-11-22",
-      "rows": [
-        {
-          "type": "country_of_origin",
-          "value": "Italian",
-          "label": "Italian"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "German",
-          "label": "German"
         },
         {
           "type": "decade",
@@ -1307,69 +1594,28 @@
           "label": "Inline-5"
         },
         {
-          "type": "body_style",
-          "value": "Sedan",
-          "label": "Sedan"
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
         }
       ],
       "featured": "V8",
-      "minCandidates": 8,
-      "avgCandidates": 42
+      "minCandidates": 11,
+      "avgCandidates": 68.9
     },
     {
-      "id": "grid-2026-11-23",
-      "date": "2026-11-23",
+      "id": "grid-2026-11-30",
+      "date": "2026-11-30",
       "rows": [
         {
-          "type": "region",
-          "value": "North American",
-          "label": "North American"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "German",
-          "label": "German"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "501-600",
-          "label": "501–600 hp"
-        },
-        {
-          "type": "body_style",
-          "value": "Hatchback",
-          "label": "Hatchback"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Plug-in Hybrid",
-          "label": "Plug-in Hybrid"
-        }
-      ],
-      "featured": "501-600",
-      "minCandidates": 12,
-      "avgCandidates": 36
-    },
-    {
-      "id": "grid-2026-11-24",
-      "date": "2026-11-24",
-      "rows": [
-        {
-          "type": "body_style",
+          "type": "car_class",
           "value": "SUV",
           "label": "SUV"
         },
         {
-          "type": "engine_layout",
-          "value": "Inline-3",
-          "label": "Inline-3"
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
         },
         {
           "type": "transmission",
@@ -1379,14 +1625,14 @@
       ],
       "columns": [
         {
-          "type": "brand",
-          "value": "Toyota",
-          "label": "Toyota"
+          "type": "parent_group",
+          "value": "Renault-Nissan-Mitsubishi",
+          "label": "Renault-Nissan-Mitsubishi"
         },
         {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
+          "type": "brand",
+          "value": "Citroën",
+          "label": "Citroën"
         },
         {
           "type": "decade",
@@ -1394,269 +1640,146 @@
           "label": "2000s"
         }
       ],
-      "featured": "SUV",
-      "minCandidates": 14,
-      "avgCandidates": 157.9
-    },
-    {
-      "id": "grid-2026-11-25",
-      "date": "2026-11-25",
-      "rows": [
-        {
-          "type": "power_output",
-          "value": "701-800",
-          "label": "701–800 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "columns": [
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "region",
-          "value": "North American",
-          "label": "North American"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "featured": "701-800",
-      "minCandidates": 13,
-      "avgCandidates": 227.3
-    },
-    {
-      "id": "grid-2026-11-26",
-      "date": "2026-11-26",
-      "rows": [
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "0-100",
-          "label": "0–100 hp"
-        },
-        {
-          "type": "car_class",
-          "value": "Supercar",
-          "label": "Supercar"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "8",
-          "label": "8 cylinders"
-        }
-      ],
-      "featured": "0-100",
-      "minCandidates": 22,
-      "avgCandidates": 86.6
-    },
-    {
-      "id": "grid-2026-11-27",
-      "date": "2026-11-27",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Ferrari",
-          "label": "Ferrari"
-        },
-        {
-          "type": "brand",
-          "value": "Aston Martin",
-          "label": "Aston Martin"
-        },
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "body_style",
-          "value": "Coupe",
-          "label": "Coupe"
-        },
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        },
-        {
-          "type": "drivetrain",
-          "value": "RWD",
-          "label": "RWD"
-        }
-      ],
-      "featured": "Ferrari",
-      "minCandidates": 3,
-      "avgCandidates": 63.6
-    },
-    {
-      "id": "grid-2026-11-28",
-      "date": "2026-11-28",
-      "rows": [
-        {
-          "type": "cylinder_count",
-          "value": "6",
-          "label": "6 cylinders"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
-          "type": "brand",
-          "value": "Lexus",
-          "label": "Lexus"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "Australian",
-          "label": "Australian"
-        },
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        }
-      ],
-      "featured": "Lexus",
-      "minCandidates": 12,
-      "avgCandidates": 68.2
-    },
-    {
-      "id": "grid-2026-11-29",
-      "date": "2026-11-29",
-      "rows": [
-        {
-          "type": "displacement",
-          "value": "3000-4000",
-          "label": "Over 3.0–4.0 L"
-        },
-        {
-          "type": "body_style",
-          "value": "Sedan",
-          "label": "Sedan"
-        },
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "British",
-          "label": "British"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "featured": "3000-4000",
-      "minCandidates": 8,
-      "avgCandidates": 77.7
-    },
-    {
-      "id": "grid-2026-11-30",
-      "date": "2026-11-30",
-      "rows": [
-        {
-          "type": "engine_layout",
-          "value": "Inline-8",
-          "label": "Inline-8"
-        },
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "columns": [
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "decade",
-          "value": "1950s",
-          "label": "1950s"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "American",
-          "label": "American"
-        }
-      ],
-      "featured": "Inline-8",
-      "minCandidates": 5,
-      "avgCandidates": 128.7
+      "featured": "Renault-Nissan-Mitsubishi",
+      "minCandidates": 6,
+      "avgCandidates": 77.4
     },
     {
       "id": "grid-2026-12-01",
       "date": "2026-12-01",
       "rows": [
         {
-          "type": "parent_group",
-          "value": "Renault-Nissan-Mitsubishi",
-          "label": "Renault-Nissan-Mitsubishi"
+          "type": "brand",
+          "value": "Jaguar",
+          "label": "Jaguar"
+        },
+        {
+          "type": "brand",
+          "value": "Fiat",
+          "label": "Fiat"
         },
         {
           "type": "decade",
           "value": "2010s",
           "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "car_class",
+          "value": "Sedan",
+          "label": "Sedan"
+        },
+        {
+          "type": "engine_layout",
+          "value": "V6",
+          "label": "V6"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Diesel",
+          "label": "Diesel"
+        }
+      ],
+      "featured": "Jaguar",
+      "minCandidates": 4,
+      "avgCandidates": 39.2
+    },
+    {
+      "id": "grid-2026-12-02",
+      "date": "2026-12-02",
+      "rows": [
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Skoda",
+          "label": "Skoda"
+        },
+        {
+          "type": "brand",
+          "value": "Hyundai",
+          "label": "Hyundai"
+        },
+        {
+          "type": "decade",
+          "value": "1990s",
+          "label": "1990s"
+        }
+      ],
+      "featured": "Skoda",
+      "minCandidates": 8,
+      "avgCandidates": 64.1
+    },
+    {
+      "id": "grid-2026-12-03",
+      "date": "2026-12-03",
+      "rows": [
+        {
+          "type": "engine_layout",
+          "value": "V8",
+          "label": "V8"
+        },
+        {
+          "type": "car_class",
+          "value": "Sedan",
+          "label": "Sedan"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "6",
+          "label": "6 cylinders"
+        }
+      ],
+      "columns": [
+        {
+          "type": "country_of_origin",
+          "value": "German",
+          "label": "German"
+        },
+        {
+          "type": "brand",
+          "value": "Cadillac",
+          "label": "Cadillac"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "featured": "German",
+      "minCandidates": 12,
+      "avgCandidates": 35.4
+    },
+    {
+      "id": "grid-2026-12-04",
+      "date": "2026-12-04",
+      "rows": [
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
         },
         {
           "type": "region",
@@ -1666,14 +1789,38 @@
       ],
       "columns": [
         {
-          "type": "body_style",
-          "value": "Van",
-          "label": "Van"
+          "type": "car_class",
+          "value": "Minivan",
+          "label": "Minivan"
         },
         {
-          "type": "power_output",
-          "value": "0-100",
-          "label": "0–100 hp"
+          "type": "body_style",
+          "value": "Wagon",
+          "label": "Wagon"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        }
+      ],
+      "featured": "Minivan",
+      "minCandidates": 7,
+      "avgCandidates": 68
+    },
+    {
+      "id": "grid-2026-12-05",
+      "date": "2026-12-05",
+      "rows": [
+        {
+          "type": "engine_layout",
+          "value": "Inline-5",
+          "label": "Inline-5"
+        },
+        {
+          "type": "body_style",
+          "value": "Sedan",
+          "label": "Sedan"
         },
         {
           "type": "manufacturer_still_active",
@@ -1681,122 +1828,16 @@
           "label": "Brand still active"
         }
       ],
-      "featured": "Van",
-      "minCandidates": 3,
-      "avgCandidates": 183.2
-    },
-    {
-      "id": "grid-2026-12-02",
-      "date": "2026-12-02",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Toyota",
-          "label": "Toyota"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "British",
-          "label": "British"
-        },
+      "columns": [
         {
           "type": "decade",
-          "value": "1950s",
-          "label": "1950s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "body_style",
-          "value": "Coupe",
-          "label": "Coupe"
+          "value": "2000s",
+          "label": "2000s"
         },
-        {
-          "type": "drivetrain",
-          "value": "RWD",
-          "label": "RWD"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "6",
-          "label": "6 cylinders"
-        }
-      ],
-      "featured": "Toyota",
-      "minCandidates": 13,
-      "avgCandidates": 31.6
-    },
-    {
-      "id": "grid-2026-12-03",
-      "date": "2026-12-03",
-      "rows": [
-        {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "parent_group",
-          "value": "Toyota Motor",
-          "label": "Toyota Motor"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "0-100",
-          "label": "0–100 hp"
-        },
-        {
-          "type": "car_class",
-          "value": "Hatchback",
-          "label": "Hatchback"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "featured": "Stellantis",
-      "minCandidates": 14,
-      "avgCandidates": 129.9
-    },
-    {
-      "id": "grid-2026-12-04",
-      "date": "2026-12-04",
-      "rows": [
-        {
-          "type": "car_class",
-          "value": "Hot Hatch",
-          "label": "Hot Hatch"
-        },
-        {
-          "type": "body_style",
-          "value": "Sedan",
-          "label": "Sedan"
-        },
-        {
-          "type": "power_output",
-          "value": "701-800",
-          "label": "701–800 hp"
-        }
-      ],
-      "columns": [
         {
           "type": "decade",
           "value": "2010s",
           "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
         },
         {
           "type": "region",
@@ -1804,64 +1845,40 @@
           "label": "European"
         }
       ],
-      "featured": "Hot Hatch",
-      "minCandidates": 8,
-      "avgCandidates": 43.8
-    },
-    {
-      "id": "grid-2026-12-05",
-      "date": "2026-12-05",
-      "rows": [
-        {
-          "type": "car_class",
-          "value": "Sedan",
-          "label": "Sedan"
-        },
-        {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "German",
-          "label": "German"
-        },
-        {
-          "type": "brand",
-          "value": "Chevrolet",
-          "label": "Chevrolet"
-        },
-        {
-          "type": "brand",
-          "value": "Lada",
-          "label": "Lada"
-        }
-      ],
-      "featured": "German",
-      "minCandidates": 10,
-      "avgCandidates": 28.2
+      "featured": "Inline-5",
+      "minCandidates": 11,
+      "avgCandidates": 131.3
     },
     {
       "id": "grid-2026-12-06",
       "date": "2026-12-06",
       "rows": [
         {
-          "type": "region",
-          "value": "European",
-          "label": "European"
+          "type": "body_style",
+          "value": "Sedan",
+          "label": "Sedan"
         },
         {
+          "type": "engine_layout",
+          "value": "V8",
+          "label": "V8"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        }
+      ],
+      "columns": [
+        {
           "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
+          "value": "2000s",
+          "label": "2000s"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
         },
         {
           "type": "decade",
@@ -1869,154 +1886,19 @@
           "label": "2020s"
         }
       ],
-      "columns": [
-        {
-          "type": "engine_layout",
-          "value": "V12",
-          "label": "V12"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        },
-        {
-          "type": "engine_position",
-          "value": "Mid-engine",
-          "label": "Mid-engine"
-        }
-      ],
-      "featured": "V12",
-      "minCandidates": 10,
-      "avgCandidates": 169
+      "featured": "Sedan",
+      "minCandidates": 16,
+      "avgCandidates": 77.9
     },
     {
       "id": "grid-2026-12-07",
       "date": "2026-12-07",
       "rows": [
         {
-          "type": "fuel_type",
-          "value": "Hybrid",
-          "label": "Hybrid"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "aspiration",
-          "value": "Turbocharged",
-          "label": "Turbocharged"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "Italian",
-          "label": "Italian"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "featured": "Hybrid",
-      "minCandidates": 7,
-      "avgCandidates": 103.1
-    },
-    {
-      "id": "grid-2026-12-08",
-      "date": "2026-12-08",
-      "rows": [
-        {
-          "type": "engine_layout",
-          "value": "V6",
-          "label": "V6"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
-        },
-        {
           "type": "brand",
-          "value": "Dodge",
-          "label": "Dodge"
+          "value": "Aston Martin",
+          "label": "Aston Martin"
         },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "featured": "1970s",
-      "minCandidates": 24,
-      "avgCandidates": 154
-    },
-    {
-      "id": "grid-2026-12-09",
-      "date": "2026-12-09",
-      "rows": [
-        {
-          "type": "cylinder_count",
-          "value": "10",
-          "label": "10 cylinders"
-        },
-        {
-          "type": "car_class",
-          "value": "Coupe",
-          "label": "Coupe"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "American",
-          "label": "American"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
-        }
-      ],
-      "featured": "10",
-      "minCandidates": 4,
-      "avgCandidates": 140.9
-    },
-    {
-      "id": "grid-2026-12-10",
-      "date": "2026-12-10",
-      "rows": [
         {
           "type": "country_of_origin",
           "value": "Japanese",
@@ -2026,18 +1908,54 @@
           "type": "country_of_origin",
           "value": "American",
           "label": "American"
-        },
-        {
-          "type": "parent_group",
-          "value": "BMW Group",
-          "label": "BMW Group"
         }
       ],
       "columns": [
         {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
+          "type": "car_class",
+          "value": "Coupe",
+          "label": "Coupe"
+        },
+        {
+          "type": "engine_layout",
+          "value": "V8",
+          "label": "V8"
+        },
+        {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        }
+      ],
+      "featured": "Aston Martin",
+      "minCandidates": 3,
+      "avgCandidates": 30.6
+    },
+    {
+      "id": "grid-2026-12-08",
+      "date": "2026-12-08",
+      "rows": [
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "region",
+          "value": "Asian",
+          "label": "Asian"
+        }
+      ],
+      "columns": [
+        {
+          "type": "cylinder_count",
+          "value": "3",
+          "label": "3 cylinders"
         },
         {
           "type": "power_output",
@@ -2045,638 +1963,105 @@
           "label": "301–400 hp"
         },
         {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
         }
       ],
-      "featured": "Japanese",
-      "minCandidates": 5,
-      "avgCandidates": 131
+      "featured": "3",
+      "minCandidates": 18,
+      "avgCandidates": 85.8
+    },
+    {
+      "id": "grid-2026-12-09",
+      "date": "2026-12-09",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Fiat",
+          "label": "Fiat"
+        },
+        {
+          "type": "brand",
+          "value": "Audi",
+          "label": "Audi"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "body_style",
+          "value": "SUV",
+          "label": "SUV"
+        },
+        {
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        }
+      ],
+      "featured": "Fiat",
+      "minCandidates": 4,
+      "avgCandidates": 76.3
+    },
+    {
+      "id": "grid-2026-12-10",
+      "date": "2026-12-10",
+      "rows": [
+        {
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Opel",
+          "label": "Opel"
+        },
+        {
+          "type": "decade",
+          "value": "1960s",
+          "label": "1960s"
+        },
+        {
+          "type": "parent_group",
+          "value": "Renault-Nissan-Mitsubishi",
+          "label": "Renault-Nissan-Mitsubishi"
+        }
+      ],
+      "featured": "Opel",
+      "minCandidates": 9,
+      "avgCandidates": 57.3
     },
     {
       "id": "grid-2026-12-11",
       "date": "2026-12-11",
       "rows": [
         {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
-        }
-      ],
-      "columns": [
-        {
-          "type": "brand",
-          "value": "Kia",
-          "label": "Kia"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "Vietnamese",
-          "label": "Vietnamese"
-        },
-        {
           "type": "decade",
           "value": "2010s",
           "label": "2010s"
-        }
-      ],
-      "featured": "Kia",
-      "minCandidates": 3,
-      "avgCandidates": 133.4
-    },
-    {
-      "id": "grid-2026-12-12",
-      "date": "2026-12-12",
-      "rows": [
-        {
-          "type": "power_output",
-          "value": "901-1000",
-          "label": "901–1000 hp"
-        },
-        {
-          "type": "power_output",
-          "value": "501-600",
-          "label": "501–600 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "featured": "901-1000",
-      "minCandidates": 5,
-      "avgCandidates": 166.1
-    },
-    {
-      "id": "grid-2026-12-13",
-      "date": "2026-12-13",
-      "rows": [
-        {
-          "type": "parent_group",
-          "value": "Hyundai Motor Group",
-          "label": "Hyundai Motor Group"
-        },
-        {
-          "type": "brand",
-          "value": "Kia",
-          "label": "Kia"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "German",
-          "label": "German"
-        }
-      ],
-      "columns": [
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        },
-        {
-          "type": "car_class",
-          "value": "SUV",
-          "label": "SUV"
-        }
-      ],
-      "featured": "Hyundai Motor Group",
-      "minCandidates": 4,
-      "avgCandidates": 21.4
-    },
-    {
-      "id": "grid-2026-12-14",
-      "date": "2026-12-14",
-      "rows": [
-        {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Diesel",
-          "label": "Diesel"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        }
-      ],
-      "columns": [
-        {
-          "type": "region",
-          "value": "Oceanian",
-          "label": "Oceanian"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        }
-      ],
-      "featured": "Oceanian",
-      "minCandidates": 5,
-      "avgCandidates": 148.2
-    },
-    {
-      "id": "grid-2026-12-15",
-      "date": "2026-12-15",
-      "rows": [
-        {
-          "type": "parent_group",
-          "value": "Renault-Nissan-Mitsubishi",
-          "label": "Renault-Nissan-Mitsubishi"
-        },
-        {
-          "type": "brand",
-          "value": "Renault",
-          "label": "Renault"
-        },
-        {
-          "type": "decade",
-          "value": "1960s",
-          "label": "1960s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "body_style",
-          "value": "SUV",
-          "label": "SUV"
-        },
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        }
-      ],
-      "featured": "Renault-Nissan-Mitsubishi",
-      "minCandidates": 8,
-      "avgCandidates": 66
-    },
-    {
-      "id": "grid-2026-12-16",
-      "date": "2026-12-16",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Pontiac",
-          "label": "Pontiac"
-        },
-        {
-          "type": "brand",
-          "value": "Honda",
-          "label": "Honda"
-        },
-        {
-          "type": "country_of_origin",
-          "value": "Japanese",
-          "label": "Japanese"
-        }
-      ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        },
-        {
-          "type": "drivetrain",
-          "value": "RWD",
-          "label": "RWD"
-        }
-      ],
-      "featured": "Pontiac",
-      "minCandidates": 7,
-      "avgCandidates": 69.9
-    },
-    {
-      "id": "grid-2026-12-17",
-      "date": "2026-12-17",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Cadillac",
-          "label": "Cadillac"
-        },
-        {
-          "type": "brand",
-          "value": "Ferrari",
-          "label": "Ferrari"
-        },
-        {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
-        }
-      ],
-      "columns": [
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "8",
-          "label": "8 cylinders"
-        },
-        {
-          "type": "drivetrain",
-          "value": "RWD",
-          "label": "RWD"
-        }
-      ],
-      "featured": "Cadillac",
-      "minCandidates": 16,
-      "avgCandidates": 67.1
-    },
-    {
-      "id": "grid-2026-12-18",
-      "date": "2026-12-18",
-      "rows": [
-        {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
-        },
-        {
-          "type": "power_output",
-          "value": "201-300",
-          "label": "201–300 hp"
-        },
-        {
-          "type": "engine_position",
-          "value": "Mid-engine",
-          "label": "Mid-engine"
-        }
-      ],
-      "columns": [
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        }
-      ],
-      "featured": "Manual",
-      "minCandidates": 10,
-      "avgCandidates": 179.6
-    },
-    {
-      "id": "grid-2026-12-19",
-      "date": "2026-12-19",
-      "rows": [
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "parent_group",
-          "value": "Stellantis",
-          "label": "Stellantis"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "engine_layout",
-          "value": "Inline-6",
-          "label": "Inline-6"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "power_output",
-          "value": "701-800",
-          "label": "701–800 hp"
-        }
-      ],
-      "featured": "Inline-6",
-      "minCandidates": 5,
-      "avgCandidates": 108.4
-    },
-    {
-      "id": "grid-2026-12-20",
-      "date": "2026-12-20",
-      "rows": [
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "engine_layout",
-          "value": "V6",
-          "label": "V6"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
-          "type": "brand",
-          "value": "Lancia",
-          "label": "Lancia"
-        },
-        {
-          "type": "brand",
-          "value": "Lexus",
-          "label": "Lexus"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        }
-      ],
-      "featured": "Lancia",
-      "minCandidates": 7,
-      "avgCandidates": 104.2
-    },
-    {
-      "id": "grid-2026-12-21",
-      "date": "2026-12-21",
-      "rows": [
-        {
-          "type": "country_of_origin",
-          "value": "Japanese",
-          "label": "Japanese"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
-        },
-        {
-          "type": "body_style",
-          "value": "SUV",
-          "label": "SUV"
-        },
-        {
-          "type": "car_class",
-          "value": "Pickup Truck",
-          "label": "Pickup Truck"
-        }
-      ],
-      "featured": "4",
-      "minCandidates": 20,
-      "avgCandidates": 155.1
-    },
-    {
-      "id": "grid-2026-12-22",
-      "date": "2026-12-22",
-      "rows": [
-        {
-          "type": "cylinder_count",
-          "value": "6",
-          "label": "6 cylinders"
-        },
-        {
-          "type": "car_class",
-          "value": "SUV",
-          "label": "SUV"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "French",
-          "label": "French"
-        },
-        {
-          "type": "brand",
-          "value": "Cadillac",
-          "label": "Cadillac"
-        },
-        {
-          "type": "decade",
-          "value": "1990s",
-          "label": "1990s"
-        }
-      ],
-      "featured": "French",
-      "minCandidates": 9,
-      "avgCandidates": 85.9
-    },
-    {
-      "id": "grid-2026-12-23",
-      "date": "2026-12-23",
-      "rows": [
-        {
-          "type": "power_output",
-          "value": "0-100",
-          "label": "0–100 hp"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Diesel",
-          "label": "Diesel"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "Czech",
-          "label": "Czech"
-        },
-        {
-          "type": "brand",
-          "value": "Mitsubishi",
-          "label": "Mitsubishi"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        }
-      ],
-      "featured": "Czech",
-      "minCandidates": 11,
-      "avgCandidates": 92.3
-    },
-    {
-      "id": "grid-2026-12-24",
-      "date": "2026-12-24",
-      "rows": [
-        {
-          "type": "brand",
-          "value": "Holden",
-          "label": "Holden"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        }
-      ],
-      "columns": [
-        {
-          "type": "cylinder_count",
-          "value": "6",
-          "label": "6 cylinders"
-        },
-        {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
-        },
-        {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
-        }
-      ],
-      "featured": "Holden",
-      "minCandidates": 16,
-      "avgCandidates": 223.3
-    },
-    {
-      "id": "grid-2026-12-25",
-      "date": "2026-12-25",
-      "rows": [
-        {
-          "type": "fuel_type",
-          "value": "Diesel",
-          "label": "Diesel"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
-        }
-      ],
-      "columns": [
-        {
-          "type": "country_of_origin",
-          "value": "Japanese",
-          "label": "Japanese"
-        },
-        {
-          "type": "brand",
-          "value": "Nissan",
-          "label": "Nissan"
-        },
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        }
-      ],
-      "featured": "Diesel",
-      "minCandidates": 20,
-      "avgCandidates": 89.1
-    },
-    {
-      "id": "grid-2026-12-26",
-      "date": "2026-12-26",
-      "rows": [
-        {
-          "type": "decade",
-          "value": "1990s",
-          "label": "1990s"
         },
         {
           "type": "decade",
@@ -2691,50 +2076,50 @@
       ],
       "columns": [
         {
-          "type": "car_class",
-          "value": "Hatchback",
-          "label": "Hatchback"
+          "type": "cylinder_count",
+          "value": "12",
+          "label": "12 cylinders"
         },
         {
-          "type": "engine_layout",
-          "value": "V12",
-          "label": "V12"
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
         },
         {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         }
       ],
-      "featured": "Hatchback",
-      "minCandidates": 8,
-      "avgCandidates": 181.9
+      "featured": "12",
+      "minCandidates": 9,
+      "avgCandidates": 129.7
     },
     {
-      "id": "grid-2026-12-27",
-      "date": "2026-12-27",
+      "id": "grid-2026-12-12",
+      "date": "2026-12-12",
       "rows": [
         {
           "type": "brand",
-          "value": "Toyota",
-          "label": "Toyota"
-        },
-        {
-          "type": "brand",
-          "value": "Lincoln",
-          "label": "Lincoln"
+          "value": "Volvo",
+          "label": "Volvo"
         },
         {
           "type": "country_of_origin",
-          "value": "American",
-          "label": "American"
+          "value": "South Korean",
+          "label": "South Korean"
+        },
+        {
+          "type": "parent_group",
+          "value": "Stellantis",
+          "label": "Stellantis"
         }
       ],
       "columns": [
         {
           "type": "engine_layout",
-          "value": "V6",
-          "label": "V6"
+          "value": "Inline-4",
+          "label": "Inline-4"
         },
         {
           "type": "drivetrain",
@@ -2743,27 +2128,437 @@
         },
         {
           "type": "power_output",
-          "value": "201-300",
-          "label": "201–300 hp"
+          "value": "101-200",
+          "label": "101–200 hp"
         }
       ],
-      "featured": "V6",
-      "minCandidates": 8,
-      "avgCandidates": 69.3
+      "featured": "Volvo",
+      "minCandidates": 13,
+      "avgCandidates": 29
     },
     {
-      "id": "grid-2026-12-28",
-      "date": "2026-12-28",
+      "id": "grid-2026-12-13",
+      "date": "2026-12-13",
       "rows": [
         {
-          "type": "country_of_origin",
-          "value": "Romanian",
-          "label": "Romanian"
+          "type": "brand",
+          "value": "BMW",
+          "label": "BMW"
         },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "columns": [
+        {
+          "type": "cylinder_count",
+          "value": "6",
+          "label": "6 cylinders"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "featured": "BMW",
+      "minCandidates": 5,
+      "avgCandidates": 96.9
+    },
+    {
+      "id": "grid-2026-12-14",
+      "date": "2026-12-14",
+      "rows": [
+        {
+          "type": "body_style",
+          "value": "Convertible",
+          "label": "Convertible"
+        },
+        {
+          "type": "drivetrain",
+          "value": "AWD",
+          "label": "AWD"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "8",
+          "label": "8 cylinders"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "region",
+          "value": "Asian",
+          "label": "Asian"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        }
+      ],
+      "featured": "Convertible",
+      "minCandidates": 10,
+      "avgCandidates": 54.8
+    },
+    {
+      "id": "grid-2026-12-15",
+      "date": "2026-12-15",
+      "rows": [
+        {
+          "type": "decade",
+          "value": "1990s",
+          "label": "1990s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "cylinder_count",
+          "value": "2",
+          "label": "2 cylinders"
+        },
+        {
+          "type": "power_output",
+          "value": "401-500",
+          "label": "401–500 hp"
+        },
+        {
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
+        }
+      ],
+      "featured": "2",
+      "minCandidates": 3,
+      "avgCandidates": 101.2
+    },
+    {
+      "id": "grid-2026-12-16",
+      "date": "2026-12-16",
+      "rows": [
         {
           "type": "parent_group",
           "value": "Renault-Nissan-Mitsubishi",
           "label": "Renault-Nissan-Mitsubishi"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "car_class",
+          "value": "SUV",
+          "label": "SUV"
+        },
+        {
+          "type": "power_output",
+          "value": "301-400",
+          "label": "301–400 hp"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "3",
+          "label": "3 cylinders"
+        }
+      ],
+      "featured": "SUV",
+      "minCandidates": 15,
+      "avgCandidates": 41
+    },
+    {
+      "id": "grid-2026-12-17",
+      "date": "2026-12-17",
+      "rows": [
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        },
+        {
+          "type": "car_class",
+          "value": "Sedan",
+          "label": "Sedan"
+        },
+        {
+          "type": "drivetrain",
+          "value": "AWD",
+          "label": "AWD"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "brand",
+          "value": "Cadillac",
+          "label": "Cadillac"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "German",
+          "label": "German"
+        }
+      ],
+      "featured": "2020s",
+      "minCandidates": 12,
+      "avgCandidates": 51.4
+    },
+    {
+      "id": "grid-2026-12-18",
+      "date": "2026-12-18",
+      "rows": [
+        {
+          "type": "engine_position",
+          "value": "Front-engine",
+          "label": "Front-engine"
+        },
+        {
+          "type": "engine_layout",
+          "value": "V6",
+          "label": "V6"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        }
+      ],
+      "featured": "Front-engine",
+      "minCandidates": 11,
+      "avgCandidates": 91
+    },
+    {
+      "id": "grid-2026-12-19",
+      "date": "2026-12-19",
+      "rows": [
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        },
+        {
+          "type": "engine_layout",
+          "value": "Electric",
+          "label": "Electric"
+        },
+        {
+          "type": "car_class",
+          "value": "Sedan",
+          "label": "Sedan"
+        }
+      ],
+      "columns": [
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "featured": "4",
+      "minCandidates": 18,
+      "avgCandidates": 82.3
+    },
+    {
+      "id": "grid-2026-12-20",
+      "date": "2026-12-20",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Nissan",
+          "label": "Nissan"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Italian",
+          "label": "Italian"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "columns": [
+        {
+          "type": "engine_layout",
+          "value": "Electric",
+          "label": "Electric"
+        },
+        {
+          "type": "power_output",
+          "value": "301-400",
+          "label": "301–400 hp"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "8",
+          "label": "8 cylinders"
+        }
+      ],
+      "featured": "Electric",
+      "minCandidates": 4,
+      "avgCandidates": 23.6
+    },
+    {
+      "id": "grid-2026-12-21",
+      "date": "2026-12-21",
+      "rows": [
+        {
+          "type": "car_class",
+          "value": "Pickup Truck",
+          "label": "Pickup Truck"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
+        }
+      ],
+      "columns": [
+        {
+          "type": "parent_group",
+          "value": "General Motors",
+          "label": "General Motors"
+        },
+        {
+          "type": "decade",
+          "value": "2000s",
+          "label": "2000s"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        }
+      ],
+      "featured": "Pickup Truck",
+      "minCandidates": 4,
+      "avgCandidates": 123.3
+    },
+    {
+      "id": "grid-2026-12-22",
+      "date": "2026-12-22",
+      "rows": [
+        {
+          "type": "fuel_type",
+          "value": "Diesel",
+          "label": "Diesel"
+        },
+        {
+          "type": "body_style",
+          "value": "SUV",
+          "label": "SUV"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Kia",
+          "label": "Kia"
+        },
+        {
+          "type": "brand",
+          "value": "Peugeot",
+          "label": "Peugeot"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        }
+      ],
+      "featured": "Kia",
+      "minCandidates": 5,
+      "avgCandidates": 53.3
+    },
+    {
+      "id": "grid-2026-12-23",
+      "date": "2026-12-23",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Subaru",
+          "label": "Subaru"
+        },
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
         },
         {
           "type": "parent_group",
@@ -2773,38 +2568,202 @@
       ],
       "columns": [
         {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         },
         {
-          "type": "power_output",
-          "value": "0-100",
-          "label": "0–100 hp"
+          "type": "drivetrain",
+          "value": "AWD",
+          "label": "AWD"
         },
         {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
         }
       ],
-      "featured": "Romanian",
+      "featured": "Subaru",
       "minCandidates": 13,
-      "avgCandidates": 57
+      "avgCandidates": 76.6
     },
     {
-      "id": "grid-2026-12-29",
-      "date": "2026-12-29",
+      "id": "grid-2026-12-24",
+      "date": "2026-12-24",
       "rows": [
         {
-          "type": "manufacturer_still_active",
-          "value": "false",
-          "label": "Brand defunct"
+          "type": "brand",
+          "value": "Peugeot",
+          "label": "Peugeot"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        },
+        {
+          "type": "decade",
+          "value": "1980s",
+          "label": "1980s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Diesel",
+          "label": "Diesel"
         },
         {
           "type": "drivetrain",
           "value": "FWD",
           "label": "FWD"
+        }
+      ],
+      "featured": "Peugeot",
+      "minCandidates": 8,
+      "avgCandidates": 77.7
+    },
+    {
+      "id": "grid-2026-12-25",
+      "date": "2026-12-25",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Cadillac",
+          "label": "Cadillac"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "columns": [
+        {
+          "type": "power_output",
+          "value": "301-400",
+          "label": "301–400 hp"
+        },
+        {
+          "type": "drivetrain",
+          "value": "AWD",
+          "label": "AWD"
+        },
+        {
+          "type": "body_style",
+          "value": "Sedan",
+          "label": "Sedan"
+        }
+      ],
+      "featured": "Cadillac",
+      "minCandidates": 17,
+      "avgCandidates": 54.1
+    },
+    {
+      "id": "grid-2026-12-26",
+      "date": "2026-12-26",
+      "rows": [
+        {
+          "type": "displacement",
+          "value": "2000-3000",
+          "label": "Over 2.0–3.0 L"
+        },
+        {
+          "type": "drivetrain",
+          "value": "FWD",
+          "label": "FWD"
+        },
+        {
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
+        }
+      ],
+      "columns": [
+        {
+          "type": "decade",
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "German",
+          "label": "German"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
+        }
+      ],
+      "featured": "2000-3000",
+      "minCandidates": 3,
+      "avgCandidates": 111.7
+    },
+    {
+      "id": "grid-2026-12-27",
+      "date": "2026-12-27",
+      "rows": [
+        {
+          "type": "brand",
+          "value": "Audi",
+          "label": "Audi"
+        },
+        {
+          "type": "brand",
+          "value": "Nissan",
+          "label": "Nissan"
+        },
+        {
+          "type": "region",
+          "value": "European",
+          "label": "European"
+        }
+      ],
+      "columns": [
+        {
+          "type": "engine_layout",
+          "value": "V6",
+          "label": "V6"
+        },
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "transmission",
+          "value": "Manual",
+          "label": "Manual"
+        }
+      ],
+      "featured": "Audi",
+      "minCandidates": 5,
+      "avgCandidates": 69.6
+    },
+    {
+      "id": "grid-2026-12-28",
+      "date": "2026-12-28",
+      "rows": [
+        {
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "body_style",
+          "value": "Convertible",
+          "label": "Convertible"
         },
         {
           "type": "car_class",
@@ -2815,23 +2774,64 @@
       "columns": [
         {
           "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
+          "value": "2020s",
+          "label": "2020s"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Japanese",
+          "label": "Japanese"
         },
         {
           "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
+          "value": "1990s",
+          "label": "1990s"
+        }
+      ],
+      "featured": "101-200",
+      "minCandidates": 10,
+      "avgCandidates": 60.7
+    },
+    {
+      "id": "grid-2026-12-29",
+      "date": "2026-12-29",
+      "rows": [
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         },
+        {
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "columns": [
         {
           "type": "country_of_origin",
           "value": "American",
           "label": "American"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "Swedish",
+          "label": "Swedish"
+        },
+        {
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
         }
       ],
-      "featured": "false",
-      "minCandidates": 9,
-      "avgCandidates": 65.4
+      "featured": "American",
+      "minCandidates": 16,
+      "avgCandidates": 112.4
     },
     {
       "id": "grid-2026-12-30",
