@@ -393,7 +393,9 @@ test("category support counts nameplates, not records", () => {
  */
 test("one car is one nameplate: no make has two names for the same model", () => {
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const parts = (n) => n.split("/").map((x) => norm(x.trim()));
+  // The slash is part of the name here: a DB2/4 is a different car from a DB2.
+  const ONE_NAME = new Set(["DB2/4"]);
+  const parts = (n) => (ONE_NAME.has(n) ? [norm(n)] : n.split("/").map((x) => norm(x.trim())));
   const byMake = new Map();
   for (const car of cars) {
     if (!byMake.has(car.make)) byMake.set(car.make, new Set());

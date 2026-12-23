@@ -848,3 +848,80 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `audi-s4-g1`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
 - `audi-rs-5-g2`: Ends 2025 while a5-g2 and s5-g2 end 2024; not confirmed.
 - `audi-80-g3`: Inline-5 kept: the European table lists only four-cylinder 80s; five-cylinder 80s are believed North American only.
+
+### Aston Martin, Lamborghini, Lancia, Lotus, McLaren (2026-12-22): 111 added, 1 without a photo, 2 dropped
+
+**No usable photo, parked**
+
+- `mclaren-625c-g1`: Searched 'McLaren 625C', '"625C" McLaren', 'McLaren 625 C Singapore Hong Kong' and 625 in the 650S category. No 625C category. Only hit was 'SLY 5625', a 650S-shaped car whose match is just its number plate.
+
+**Dropped**
+
+- `lamborghini-sesto-elemento-g1`: Track-only car, not sold for road use (Wikipedia: Lamborghini Sesto Elemento, 20 cars for track use only; two later converted by owners). Same rule as the FXX.
+- `mclaren-solus-gt-g1`: Track-only single-seater, never road legal (Wikipedia: McLaren Solus GT).
+
+**Corrected before adding**
+
+- `aston-martin-db-mark-iii-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB Mark III.
+- `aston-martin-db2-4-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB2/4.
+- `aston-martin-db2-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB2.
+- `aston-martin-db4-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB4.
+- `aston-martin-db6-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB6.
+- `aston-martin-db7-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DB7.
+- `aston-martin-dbs-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DBS.
+- `aston-martin-dbs-g2`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin DBS (live DBS g3 is already Coupe).
+- `aston-martin-v12-vanquish-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin Vanquish. Same nameplate as live vanquish-g2 and batch vanquish-g3; Wikipedia (Aston Martin Vanquish) lists it as first generation, 2001-2007.
+- `aston-martin-vanquish-g3`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin Vanquish (live g2 is already Coupe).
+- `aston-martin-v8-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin V8.
+- `aston-martin-virage-g1`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin Virage. Wikipedia (Aston Martin Virage): Virage Coupe 1989-1996.
+- `aston-martin-virage-g2`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin Virage.
+- `lamborghini-350-gt-g1`: Wikipedia (Lamborghini 350 GT) classes it as a grand tourer; project puts GTs in Coupe, as the live Espada is.
+- `lamborghini-400-gt-g1`: Wikipedia (Lamborghini 400 GT) classes it as a grand tourer; project puts GTs in Coupe, as the live Espada is.
+- `lamborghini-islero-g1`: Wikipedia (Lamborghini Islero) classes it as a grand tourer; project puts GTs in Coupe, as the live Espada is.
+- `lamborghini-jarama-g1`: Wikipedia (Lamborghini Jarama) classes it as a grand tourer; project puts GTs in Coupe, as the live Espada is.
+- `aston-martin-2-litre-sports-db1-g1`: Two names in one model field; moved the second to aliases.
+- `aston-martin-vantage-v550-v600-g1`: Two names in one model field.
+- `mclaren-mp4-12c-12c-g1`: Two names in one model field.
+- `lancia-beta-montecarlo-montecarlo-g1`: Two names in one model field. Wikipedia: Lancia Montecarlo.
+- `lancia-lambda-g1`: Wikipedia (Lancia Lambda): torpedo (open tourer) for all nine series, closed saloon only on series 8-9. car_class left as Sedan, see unsure.
+- `lancia-prisma-g1`: 143 hp is not in Wikipedia's Prisma engine table; strongest is the 115 PS (113 hp) 4WD.
+- `lancia-rally-037-g1`: Wikipedia (Lancia Rally 037): the road Stradale made 205 PS (202 hp); no 212 hp version listed.
+- `lancia-thesis-g1`: Wikipedia (Lancia Thesis): 6-speed manual or 5-speed automatic.
+- `lancia-ypsilon-g3`: Sold as the Chrysler Ypsilon in the UK, Ireland and Japan. Wikipedia: Lancia Ypsilon.
+- `lancia-delta-g3`: Sold as the Chrysler Delta in the UK and Ireland. Wikipedia: Lancia Delta.
+- `lancia-ypsilon-g4`: 276 hp is the Ypsilon HF, a separate performance version; the normal EV makes 115 kW (154 hp). Wikipedia: Lancia Ypsilon.
+- `lotus-3-eleven-g1`: 460 hp and the sequential gearbox belong to the race version; road cars made 410 and 430 hp, 2015-2019. Wikipedia: Lotus 3-Eleven.
+- `lotus-evija-g1`: Wikipedia (Lotus Evija): production from July 2023, 1,500 kW (2,012 hp).
+- `lotus-esprit-g3`: g1 and g2 are Sports Car and Wikipedia (Lotus Esprit) classes the whole line so; 350 hp is well under the 500 hp Supercar tiebreaker.
+- `aston-martin-v8-g2`: Grand tourer, so class Coupe under the project's Aston Martin rule. Wikipedia: Aston Martin Virage, section V8 Coupe. Renamed from V8 Coupe, which gave away the body style; it is the second car named V8.
+
+**Corrected in cars already live**
+
+- `aston-martin-db11-g1`: V8 (503, later 528 hp) sold from 2017 alongside the V12 (600 hp, then 630 hp in the AMR that replaced it). Wikipedia: Aston Martin DB11.
+- `aston-martin-db12-g1`: DB12 S (2025) makes 700 PS (690 hp). Wikipedia: Aston Martin DB12.
+- `aston-martin-db9-g1`: 456 PS (450 hp) at launch, 517 PS (510 hp) from 2012, 547 PS (540 hp) in the 2015 DB9 GT. Wikipedia: Aston Martin DB9.
+- `aston-martin-dbs-g3`: 770 Ultimate makes 770 PS (759 hp), same 100 hp band. Wikipedia: Aston Martin DBS Superleggera.
+- `aston-martin-dbx-g1`: China-only 435 PS (429 hp) straight-six added. DBX707 and DBX S (697-717 hp) left out as a separate performance version. Wikipedia: Aston Martin DBX.
+- `aston-martin-vanquish-g2`: Vanquish S makes 603 PS (595 hp), same band. Wikipedia: Aston Martin Vanquish.
+- `aston-martin-vantage-g1`: V8 Vantage went from 380 to 420 hp in 2008, 430 hp in the S. V12 Vantage (510-565 hp) left out as a different machine. Wikipedia: Aston Martin Vantage (2005).
+- `aston-martin-vantage-g2`: Wikipedia (Aston Martin Vantage (2018)) has one generation, 2018-present: the 2024 facelift makes 665 PS (656 hp) and the Vantage S 680 PS (671 hp). A 7-speed manual was offered. V12 Vantage left out.
+- `lamborghini-aventador-g1`: Aventador S 740 PS (730 hp), SV, SVJ and Ultimae up to 780 PS (769 hp), all in the band the S already reaches. Wikipedia: Lamborghini Aventador.
+- `lamborghini-countach-g1`: 1974-1978 is only the LP400; the later LP400 S, LP500 S, 5000 QV and 25th Anniversary have no record. Built to 1990; 350 PS (345 hp) LP400 S to 335 kW (449 hp) QV. Wikipedia: Lamborghini Countach.
+- `lamborghini-gallardo-g1`: 500 PS (493 hp) at launch, 560 PS (552 hp) LP 560-4, 570 PS (562 hp) LP 570-4; LP 550-2 was rear-wheel drive. Wikipedia: Lamborghini Gallardo.
+- `lamborghini-huracan-g1`: 580 PS (572 hp) rear-drive LP 580-2 up to 640 PS (631 hp) Evo. The 602 hp main car was recorded as 610, its PS figure. Wikipedia: Lamborghini Huracán.
+- `lamborghini-miura-g1`: 1966-1969 is only the P400; the S and SV have no record. Built to 1973; SV makes 385 PS (380 hp). Wikipedia: Lamborghini Miura.
+- `lamborghini-revuelto-g1`: Sold only as a plug-in hybrid. Wikipedia: Lamborghini Revuelto.
+- `lamborghini-temerario-g1`: Sold only as a plug-in hybrid. Wikipedia: Lamborghini Temerario.
+- `lamborghini-urus-g1`: Urus S/Performante 657 hp; the 2024 Urus SE is a plug-in hybrid with 603 kW (809 hp). Wikipedia: Lamborghini Urus.
+- `lancia-delta-hf-integrale-g1`: 1991-1992 covers only the Evoluzione. The integrale began in September 1987 (8v 185 PS, catalyst 8v 177 PS / 175 hp) and ended with the 215 PS (212 hp) Evoluzione II. Wikipedia: Lancia Delta.
+- `mclaren-artura-g1`: Sold only as a plug-in hybrid. Wikipedia: McLaren Artura.
+- `mclaren-f1-g1`: 627 is the PS figure; 461 kW is 618 hp. Wikipedia: McLaren F1.
+
+**Still unsure**
+
+- `aston-martin-v8-vantage-g1`: Name holds an engine. The 2005 car is live as 'Vantage' g1 and was also sold as V8 Vantage, so a player typing V8 Vantage gets only this 1977 car. Joining them needs the Vantage generations and ids renumbered.
+- `aston-martin-vantage-v550-v600-g1`: Belongs to the Vantage nameplate; same renumbering problem as aston-martin-v8-vantage-g1.
+- `mclaren-w1-g1`: Fuel is Hybrid; Wikipedia mentions a charging port and 80% charge in 22 minutes, so it may be Plug-in Hybrid. Not stated outright.
+- `lancia-lambda-g1`: No car_class fits an open 1920s tourer; Sedan kept.
+- `lotus-eleven-g1`: 141 hp maximum looks like a race engine; Wikipedia gives no outputs. Mostly a racing car, though road-trim cars were sold.
+- `lotus-2-eleven-g1`: Wikipedia gives only 252 hp; 266 hp maximum unconfirmed.

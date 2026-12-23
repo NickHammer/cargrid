@@ -36,5 +36,43 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": ""
+  },
+  {
+    "id": "mclaren-625c-g1",
+    "make": "McLaren",
+    "model": "625C",
+    "generation": 1,
+    "brands": [
+      "McLaren"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2014,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 616,
+    "power_output_hp_max": 616,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
   }
 ]
