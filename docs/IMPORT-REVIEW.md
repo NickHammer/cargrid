@@ -788,3 +788,63 @@ crop cut off the nose or tail.
 
 **Names unified:** "S40 / V50" is now S40 g2 (alias V50), and "Type 2 / Vanagon" is
 Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
+
+### Audi (2026-12-22): 107 added, 0 without a photo, 0 dropped
+
+**Corrected before adding**
+
+- `audi-100-g3`: 2.0 diesel makes 70 PS (69 hp). Wikipedia: Audi 100
+- `audi-100-g4`: Floor missed the 2.4 D diesel, 60 kW (80 hp). Wikipedia: Audi 100
+- `audi-80-g3`: 168 hp is the Audi 90 20V; the strongest European Audi 80 B3 is the 2.0 16V at 137 PS. Wikipedia: Audi 80
+- `audi-80-g4`: 2.3 E five-cylinder was missing; 1.6 export engine is 71 PS. Wikipedia: Audi 80
+- `audi-90-g1`: 1.6 turbodiesel four-cylinder (70 PS) was missing. Wikipedia: Audi 80
+- `audi-90-g2`: 1.6 turbodiesel four-cylinder (80 PS) was missing. Wikipedia: Audi 80
+- `audi-a1-g1`: 252 hp and AWD belong to the A1 quattro (333 built) and S1, different machines; ordinary A1 tops out at 192 PS, front-drive. Wikipedia: Audi A1
+- `audi-a1-g2`: Production ended April 2026. Wikipedia: Audi A1
+- `audi-a3-g2`: 1.6 TDI came in a 90 PS version. Wikipedia: Audi A3
+- `audi-a4-g2`: 1.9 TDI came in a 100 PS (99 hp) version. Wikipedia: Audi A4
+- `audi-a5-g3`: e-hybrid quattro (299 and 367 PS) added March 2025. Wikipedia: Audi A5
+- `audi-a6-allroad-g4`: allroad C8 ran 2019-2025. Wikipedia: Audi A6
+- `audi-a6-e-tron-g1`: Floor missed the 210 kW base model; ceiling was the S6 e-tron. quattro is 340 kW with boost. Wikipedia: Audi A6 e-tron
+- `audi-a6-g5`: C8 ended 2025 (C9 since April 2025). Wikipedia: Audi A6
+- `audi-a7-g2`: Global production ended 2025; only the China-only A7L continues. Wikipedia: Audi A7
+- `audi-a8-g4`: Production ended October 2026. Wikipedia: Audi A8
+- `audi-coupe-g2`: 230 hp is the S2, a separate model with its own article; 2.8 V6 is 128 kW. Four-cylinder 2.0E and 2.0 16V were missing. Wikipedia: Audi Coupé, Audi 80 (2.8 E output)
+- `audi-e-tron-gt-g1`: 912 hp is the RS e-tron GT performance; base quattro is 390 kW with boost. Four-door, and its twin the live porsche-taycan-g1 is classed Sedan. Wikipedia: Audi e-tron GT
+- `audi-e-tron-q8-e-tron-g1`: Two names in one; 496 hp is the S / SQ8 version, the 55 makes 300 kW with boost. Wikipedia: Audi Q8 e-tron
+- `audi-q2-g1`: 296 hp is the SQ2; ordinary Q2 tops out at 140 kW. Production ended April 2026. Wikipedia: Audi Q2
+- `audi-q6-e-tron-g1`: Floor missed the base model (210 kW peak); ceiling was the SQ6. quattro is 285 kW. Wikipedia: Audi Q6 e-tron
+- `audi-q7-g2`: Second generation ran May 2015-2026. Wikipedia: Audi Q7
+- `audi-rs-2-avant-g1`: Body style in the name gives away the Wagon answer. Naming rule, no article needed
+- `audi-rs-3-g3`: Performance Edition is 407 PS and the 2024 refresh US car 401 hp. Wikipedia: Audi A3
+- `audi-rs-4-g4`: Article gives an end year of 2025. Wikipedia: Audi RS 4
+- `audi-rs-6-g4`: C8 RS 6 ran 2019-2025. Wikipedia: Audi RS 6
+- `audi-rs-7-g2`: Second-generation A7 family ended 2025 globally. Wikipedia: Audi A7
+- `audi-s6-g5`: S6 C8 ran 2019-2025. Wikipedia: Audi S6, Audi A6
+- `audi-s7-g2`: Second-generation A7 family ended 2025 globally. Wikipedia: Audi A7
+- `audi-s8-g4`: Production ended 2026. Wikipedia: Audi S8, Audi A8
+- `audi-sq8-g1`: SQ8 TDI launched June 2019, deliveries from September 2019. Wikipedia: Audi Q8
+- `audi-sq7-g1`: Ended with the second-generation Q7. Wikipedia: Audi Q7
+
+**Corrected in cars already live**
+
+- `audi-a3-g1`: 1.9 TDI diesels missing (90-130 PS); top non-S3 engine is the 1.8T at 180 PS = 178 hp. Wikipedia: Audi A3
+- `audi-a4-g1`: 1.9 diesel starts at 75 PS; 2.8 30v V6 makes 193 PS. S4/RS 4 left out. Wikipedia: Audi A4
+- `audi-a5-g1`: Only the 3.2 V6 was recorded. Adds 1.8/2.0 TFSI and 2.0 TDI fours, V6 diesels, non-quattro versions; 100 kW (2.0 TDIe) to 200 kW (3.0 TFSI). S5/RS 5 left out. Wikipedia: Audi A5
+- `audi-a6-g1`: 1.9 TDI is 66 kW; 2.8 30v V6 is 142 kW. S6 left out. Wikipedia: Audi A6
+- `audi-a7-g1`: Only the US 3.0 TFSI was recorded. Adds 2.0 TFSI four, 2.8 FSI, V6 diesels and front-drive; 204 to 340 PS. S7/RS 7 left out. Wikipedia: Audi A7
+- `audi-a8-g1`: 6.0 W12 (420 PS) and the V6/V8 TDI diesels (from 150 PS) were missing. S8 left out. Wikipedia: Audi A8
+- `audi-q3-g1`: quattro, manual and 2.0 TDI were missing; 120 PS to 220 PS. RS Q3 left out. Wikipedia: Audi Q3
+- `audi-q5-g1`: 2.0/3.0 TDI and the 2.0 TFSI hybrid were missing, as was front-drive (non-quattro 2.0 TDI); 143 PS to 272 PS. SQ5 left out. Wikipedia: Audi Q5
+- `audi-q7-g1`: Production began November 2005; 6.0 V12 TDI (500 PS, an engine option rather than a separate model) and the manual were missing; floor is 233 PS = 230 hp. Wikipedia: Audi Q7
+- `audi-q8-g1`: 45/50 TDI and 55/60 TFSI e were missing; 170 kW to 456 PS, all V6. SQ8/RS Q8 left out. Wikipedia: Audi Q8
+- `audi-r8-g1`: 5.2 V10 was missing. 420 PS V8 to 550 PS V10 plus; the limited GT/LMX (560-570 PS) left out, same power bracket. Wikipedia: Audi R8 (Type 42)
+- `audi-rs4-avant-g1`: Same name as its later generations; other facts match. Wikipedia: Audi RS 4
+- `audi-rs6-avant-g1`: Same name as its later generations; 2004 RS 6 Plus made 353 kW. Wikipedia: Audi RS 6
+
+**Still unsure**
+
+- `audi-e-tron-gt-g1`: The 2024 facelift (S e-tron GT, stronger base car) is not in the Wikipedia article, so the true ceiling of the non-RS car may be above 523 hp.
+- `audi-s4-g1`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
+- `audi-rs-5-g2`: Ends 2025 while a5-g2 and s5-g2 end 2024; not confirmed.
+- `audi-80-g3`: Inline-5 kept: the European table lists only four-cylinder 80s; five-cylinder 80s are believed North American only.

@@ -39,7 +39,7 @@ const queries = read(queryFile);
 fs.mkdirSync(out, { recursive: true });
 const credits = read("data/image-credits.json");
 const records = new Map(
-  [...read("data/incoming/needs-photo.json"), ...read("data/cars.json")].map((c) => [c.id, c]),
+  ["data/incoming/cargrid-import.json", "data/incoming/needs-photo.json", "data/cars.json"].flatMap(read).map((c) => [c.id, c]),
 );
 // A file already on another car would put one photo on two cars.
 const inUse = new Set(Object.values(credits).filter((c) => c.verified).map((c) => c.source));

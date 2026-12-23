@@ -2147,6 +2147,685 @@
     ]
   },
   {
+    "id": "audi-100-g1",
+    "make": "Audi",
+    "model": "100",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1968,
+    "production_end": 1976,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 112,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-100-g1.webp"
+  },
+  {
+    "id": "audi-100-g2",
+    "make": "Audi",
+    "model": "100",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1976,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-100-g2.webp"
+  },
+  {
+    "id": "audi-100-g3",
+    "make": "Audi",
+    "model": "100",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1982,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-100-g3.webp"
+  },
+  {
+    "id": "audi-100-g4",
+    "make": "Audi",
+    "model": "100",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1990,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-100-g4.webp"
+  },
+  {
+    "id": "audi-200-g1",
+    "make": "Audi",
+    "model": "200",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1979,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 136,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-200-g1.webp"
+  },
+  {
+    "id": "audi-200-g2",
+    "make": "Audi",
+    "model": "200",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1983,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 165,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-200-g2.webp"
+  },
+  {
+    "id": "audi-50-g1",
+    "make": "Audi",
+    "model": "50",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1974,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 60,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-50-g1.webp"
+  },
+  {
+    "id": "audi-80-g1",
+    "make": "Audi",
+    "model": "80",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1972,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 55,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-80-g1.webp"
+  },
+  {
+    "id": "audi-80-g2",
+    "make": "Audi",
+    "model": "80",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1978,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-80-g2.webp"
+  },
+  {
+    "id": "audi-80-g3",
+    "make": "Audi",
+    "model": "80",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1986,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-80-g3.webp"
+  },
+  {
+    "id": "audi-80-g4",
+    "make": "Audi",
+    "model": "80",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1991,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 174,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-80-g4.webp"
+  },
+  {
+    "id": "audi-90-g1",
+    "make": "Audi",
+    "model": "90",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1984,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-90-g1.webp"
+  },
+  {
+    "id": "audi-90-g2",
+    "make": "Audi",
+    "model": "90",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1987,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-90-g2.webp"
+  },
+  {
+    "id": "audi-a1-g1",
+    "make": "Audi",
+    "model": "A1",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 189,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a1-g1.webp"
+  },
+  {
+    "id": "audi-a1-g2",
+    "make": "Audi",
+    "model": "A1",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 204,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a1-g2.webp"
+  },
+  {
+    "id": "audi-a2-g1",
+    "make": "Audi",
+    "model": "A2",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 61,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a2-g1.webp"
+  },
+  {
     "id": "audi-a3-g1",
     "make": "Audi",
     "model": "A3",
@@ -2170,9 +2849,10 @@
       "AWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 101,
-    "power_output_hp_max": 180,
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 178,
     "power_output_ranges": [
+      "0-100",
       "101-200"
     ],
     "transmission": [
@@ -2180,12 +2860,147 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-a3-g1.webp"
+  },
+  {
+    "id": "audi-a3-g2",
+    "make": "Audi",
+    "model": "A3",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a3-g2.webp"
+  },
+  {
+    "id": "audi-a3-g3",
+    "make": "Audi",
+    "model": "A3",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a3-g3.webp"
+  },
+  {
+    "id": "audi-a3-g4",
+    "make": "Audi",
+    "model": "A3",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 242,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a3-g4.webp"
   },
   {
     "id": "audi-a4-g1",
@@ -2212,8 +3027,8 @@
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 90,
-    "power_output_hp_max": 174,
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 190,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -2232,6 +3047,184 @@
     "image_url": "/cars/audi-a4-g1.webp"
   },
   {
+    "id": "audi-a4-g2",
+    "make": "Audi",
+    "model": "A4",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a4-g2.webp"
+  },
+  {
+    "id": "audi-a4-g3",
+    "make": "Audi",
+    "model": "A4",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 252,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a4-g3.webp"
+  },
+  {
+    "id": "audi-a4-g4",
+    "make": "Audi",
+    "model": "A4",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2007,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a4-g4.webp"
+  },
+  {
+    "id": "audi-a4-g5",
+    "make": "Audi",
+    "model": "A4",
+    "generation": 5,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 282,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a4-g5.webp"
+  },
+  {
     "id": "audi-a5-g1",
     "make": "Audi",
     "model": "A5",
@@ -2247,16 +3240,19 @@
       "2010s"
     ],
     "engine_layouts": [
+      "Inline-4",
       "V6"
     ],
     "body_style": "Coupe",
     "drivetrain": [
+      "FWD",
       "AWD"
     ],
     "car_class": "Coupe",
-    "power_output_hp_min": 265,
-    "power_output_hp_max": 265,
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 268,
     "power_output_ranges": [
+      "101-200",
       "201-300"
     ],
     "transmission": [
@@ -2264,12 +3260,308 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-a5-g1.webp"
+  },
+  {
+    "id": "audi-a5-g2",
+    "make": "Audi",
+    "model": "A5",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 282,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a5-g2.webp"
+  },
+  {
+    "id": "audi-a5-g3",
+    "make": "Audi",
+    "model": "A5",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a5-g3.webp"
+  },
+  {
+    "id": "audi-a6-allroad-g1",
+    "make": "Audi",
+    "model": "A6 allroad",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 177,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-allroad-g1.webp"
+  },
+  {
+    "id": "audi-a6-allroad-g2",
+    "make": "Audi",
+    "model": "A6 allroad",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-allroad-g2.webp"
+  },
+  {
+    "id": "audi-a6-allroad-g3",
+    "make": "Audi",
+    "model": "A6 allroad",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 315,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-allroad-g3.webp"
+  },
+  {
+    "id": "audi-a6-allroad-g4",
+    "make": "Audi",
+    "model": "A6 allroad",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 339,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-allroad-g4.webp"
+  },
+  {
+    "id": "audi-a6-e-tron-g1",
+    "make": "Audi",
+    "model": "A6 e-tron",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 282,
+    "power_output_hp_max": 456,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-e-tron-g1.webp"
   },
   {
     "id": "audi-a6-g1",
@@ -2296,8 +3588,8 @@
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 90,
-    "power_output_hp_max": 174,
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 190,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -2316,6 +3608,190 @@
     "image_url": "/cars/audi-a6-g1.webp"
   },
   {
+    "id": "audi-a6-g2",
+    "make": "Audi",
+    "model": "A6",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1997,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 108,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-g2.webp"
+  },
+  {
+    "id": "audi-a6-g3",
+    "make": "Audi",
+    "model": "A6",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 138,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-g3.webp"
+  },
+  {
+    "id": "audi-a6-g4",
+    "make": "Audi",
+    "model": "A6",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-g4.webp"
+  },
+  {
+    "id": "audi-a6-g5",
+    "make": "Audi",
+    "model": "A6",
+    "generation": 5,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 161,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a6-g5.webp"
+  },
+  {
     "id": "audi-a7-g1",
     "make": "Audi",
     "model": "A7",
@@ -2330,28 +3806,76 @@
       "2010s"
     ],
     "engine_layouts": [
+      "Inline-4",
       "V6"
     ],
     "body_style": "Sedan",
     "drivetrain": [
+      "FWD",
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 310,
-    "power_output_hp_max": 310,
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 335,
     "power_output_ranges": [
+      "201-300",
       "301-400"
     ],
     "transmission": [
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-a7-g1.webp"
+  },
+  {
+    "id": "audi-a7-g2",
+    "make": "Audi",
+    "model": "A7",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a7-g2.webp"
   },
   {
     "id": "audi-a8-g1",
@@ -2370,7 +3894,8 @@
     ],
     "engine_layouts": [
       "V6",
-      "V8"
+      "V8",
+      "W12"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -2378,11 +3903,193 @@
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 174,
-    "power_output_hp_max": 300,
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 414,
     "power_output_ranges": [
       "101-200",
-      "201-300"
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a8-g1.webp"
+  },
+  {
+    "id": "audi-a8-g2",
+    "make": "Audi",
+    "model": "A8",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2002,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "W12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 217,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a8-g2.webp"
+  },
+  {
+    "id": "audi-a8-g3",
+    "make": "Audi",
+    "model": "A8",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "W12",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 493,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a8-g3.webp"
+  },
+  {
+    "id": "audi-a8-g4",
+    "make": "Audi",
+    "model": "A8",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "W12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 282,
+    "power_output_hp_max": 577,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-a8-g4.webp"
+  },
+  {
+    "id": "audi-coupe-g1",
+    "make": "Audi",
+    "model": "Coupe",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1980,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -2394,7 +4101,175 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/audi-a8-g1.webp"
+    "image_url": "/cars/audi-coupe-g1.webp"
+  },
+  {
+    "id": "audi-coupe-g2",
+    "make": "Audi",
+    "model": "Coupe",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1988,
+    "production_end": 1996,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 172,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-coupe-g2.webp"
+  },
+  {
+    "id": "audi-e-tron-gt-g1",
+    "make": "Audi",
+    "model": "e-tron GT",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 469,
+    "power_output_hp_max": 523,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-e-tron-gt-g1.webp"
+  },
+  {
+    "id": "audi-e-tron-q8-e-tron-g1",
+    "make": "Audi",
+    "model": "e-tron",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 308,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-e-tron-q8-e-tron-g1.webp",
+    "aliases": [
+      "Q8 e-tron"
+    ]
+  },
+  {
+    "id": "audi-q2-g1",
+    "make": "Audi",
+    "model": "Q2",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 188,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q2-g1.webp"
   },
   {
     "id": "audi-q3-g1",
@@ -2415,11 +4290,98 @@
     ],
     "body_style": "SUV",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 170,
-    "power_output_hp_max": 211,
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q3-g1.webp"
+  },
+  {
+    "id": "audi-q3-g2",
+    "make": "Audi",
+    "model": "Q3",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 242,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q3-g2.webp"
+  },
+  {
+    "id": "audi-q3-g3",
+    "make": "Audi",
+    "model": "Q3",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 268,
     "power_output_ranges": [
       "101-200",
       "201-300"
@@ -2428,12 +4390,55 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/audi-q3-g1.webp"
+    "image_url": "/cars/audi-q3-g3.webp"
+  },
+  {
+    "id": "audi-q4-e-tron-g1",
+    "make": "Audi",
+    "model": "Q4 e-tron",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q4-e-tron-g1.webp"
   },
   {
     "id": "audi-q5-g1",
@@ -2456,12 +4461,14 @@
     ],
     "body_style": "SUV",
     "drivetrain": [
+      "FWD",
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 211,
-    "power_output_hp_max": 270,
+    "power_output_hp_min": 141,
+    "power_output_hp_max": 268,
     "power_output_ranges": [
+      "101-200",
       "201-300"
     ],
     "transmission": [
@@ -2469,12 +4476,142 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-q5-g1.webp"
+  },
+  {
+    "id": "audi-q5-g2",
+    "make": "Audi",
+    "model": "Q5",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q5-g2.webp"
+  },
+  {
+    "id": "audi-q5-g3",
+    "make": "Audi",
+    "model": "Q5",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q5-g3.webp"
+  },
+  {
+    "id": "audi-q6-e-tron-g1",
+    "make": "Audi",
+    "model": "Q6 e-tron",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 282,
+    "power_output_hp_max": 382,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q6-e-tron-g1.webp"
   },
   {
     "id": "audi-q7-g1",
@@ -2485,7 +4622,7 @@
       "Audi"
     ],
     "country_of_origin": "German",
-    "production_start": 2006,
+    "production_start": 2005,
     "production_end": 2015,
     "decades": [
       "2000s",
@@ -2493,20 +4630,23 @@
     ],
     "engine_layouts": [
       "V6",
-      "V8"
+      "V8",
+      "V12"
     ],
     "body_style": "SUV",
     "drivetrain": [
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 233,
-    "power_output_hp_max": 350,
+    "power_output_hp_min": 230,
+    "power_output_hp_max": 493,
     "power_output_ranges": [
       "201-300",
-      "301-400"
+      "301-400",
+      "401-500"
     ],
     "transmission": [
+      "Manual",
       "Automatic"
     ],
     "fuel_type": [
@@ -2517,6 +4657,50 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-q7-g1.webp"
+  },
+  {
+    "id": "audi-q7-g2",
+    "make": "Audi",
+    "model": "Q7",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 228,
+    "power_output_hp_max": 450,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q7-g2.webp"
   },
   {
     "id": "audi-q8-g1",
@@ -2541,13 +4725,57 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 335,
-    "power_output_hp_max": 335,
+    "power_output_hp_min": 228,
+    "power_output_hp_max": 450,
     "power_output_ranges": [
-      "301-400"
+      "201-300",
+      "301-400",
+      "401-500"
     ],
     "transmission": [
       "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-q8-g1.webp"
+  },
+  {
+    "id": "audi-quattro-g1",
+    "make": "Audi",
+    "model": "Quattro",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1980,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
     ],
     "fuel_type": [
       "Gasoline"
@@ -2555,7 +4783,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/audi-q8-g1.webp"
+    "image_url": "/cars/audi-quattro-g1.webp"
   },
   {
     "id": "audi-r8-g1",
@@ -2573,17 +4801,19 @@
       "2010s"
     ],
     "engine_layouts": [
-      "V8"
+      "V8",
+      "V10"
     ],
     "body_style": "Coupe",
     "drivetrain": [
       "AWD"
     ],
     "car_class": "Supercar",
-    "power_output_hp_min": 420,
-    "power_output_hp_max": 420,
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 542,
     "power_output_ranges": [
-      "401-500"
+      "401-500",
+      "501-600"
     ],
     "transmission": [
       "Manual",
@@ -2598,9 +4828,749 @@
     "image_url": "/cars/audi-r8-g1.webp"
   },
   {
+    "id": "audi-r8-g2",
+    "make": "Audi",
+    "model": "R8",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD",
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 532,
+    "power_output_hp_max": 611,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-r8-g2.webp"
+  },
+  {
+    "id": "audi-rs-2-avant-g1",
+    "make": "Audi",
+    "model": "RS 2",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1994,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 311,
+    "power_output_hp_max": 311,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-2-avant-g1.webp",
+    "aliases": [
+      "RS 2 Avant"
+    ]
+  },
+  {
+    "id": "audi-rs-3-g1",
+    "make": "Audi",
+    "model": "RS 3",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2012,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-3-g1.webp"
+  },
+  {
+    "id": "audi-rs-3-g2",
+    "make": "Audi",
+    "model": "RS 3",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 394,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-3-g2.webp"
+  },
+  {
+    "id": "audi-rs-3-g3",
+    "make": "Audi",
+    "model": "RS 3",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 394,
+    "power_output_hp_max": 401,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-3-g3.webp"
+  },
+  {
+    "id": "audi-rs-4-g2",
+    "make": "Audi",
+    "model": "RS 4",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 414,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-4-g2.webp"
+  },
+  {
+    "id": "audi-rs-4-g3",
+    "make": "Audi",
+    "model": "RS 4",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 444,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-4-g3.webp"
+  },
+  {
+    "id": "audi-rs-4-g4",
+    "make": "Audi",
+    "model": "RS 4",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 444,
+    "power_output_hp_max": 463,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-4-g4.webp"
+  },
+  {
+    "id": "audi-rs-5-g1",
+    "make": "Audi",
+    "model": "RS 5",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 444,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-5-g1.webp"
+  },
+  {
+    "id": "audi-rs-5-g2",
+    "make": "Audi",
+    "model": "RS 5",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 444,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-5-g2.webp"
+  },
+  {
+    "id": "audi-rs-5-g3",
+    "make": "Audi",
+    "model": "RS 5",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 630,
+    "power_output_hp_max": 630,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-5-g3.webp"
+  },
+  {
+    "id": "audi-rs-6-g2",
+    "make": "Audi",
+    "model": "RS 6",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2008,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 572,
+    "power_output_hp_max": 572,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-6-g2.webp"
+  },
+  {
+    "id": "audi-rs-6-g3",
+    "make": "Audi",
+    "model": "RS 6",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 552,
+    "power_output_hp_max": 597,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-6-g3.webp"
+  },
+  {
+    "id": "audi-rs-6-g4",
+    "make": "Audi",
+    "model": "RS 6",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 591,
+    "power_output_hp_max": 621,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-6-g4.webp"
+  },
+  {
+    "id": "audi-rs-7-g1",
+    "make": "Audi",
+    "model": "RS 7",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 552,
+    "power_output_hp_max": 597,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-7-g1.webp"
+  },
+  {
+    "id": "audi-rs-7-g2",
+    "make": "Audi",
+    "model": "RS 7",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 591,
+    "power_output_hp_max": 621,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-7-g2.webp"
+  },
+  {
+    "id": "audi-rs-q3-g1",
+    "make": "Audi",
+    "model": "RS Q3",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 306,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-q3-g1.webp"
+  },
+  {
+    "id": "audi-rs-q3-g2",
+    "make": "Audi",
+    "model": "RS Q3",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 394,
+    "power_output_hp_max": 394,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-q3-g2.webp"
+  },
+  {
+    "id": "audi-rs-q8-g1",
+    "make": "Audi",
+    "model": "RS Q8",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 591,
+    "power_output_hp_max": 631,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs-q8-g1.webp"
+  },
+  {
     "id": "audi-rs4-avant-g1",
     "make": "Audi",
-    "model": "RS 4 Avant",
+    "model": "RS 4",
     "generation": 1,
     "brands": [
       "Audi"
@@ -2634,12 +5604,15 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/audi-rs4-avant-g1.webp"
+    "image_url": "/cars/audi-rs4-avant-g1.webp",
+    "aliases": [
+      "RS 4 Avant"
+    ]
   },
   {
     "id": "audi-rs6-avant-g1",
     "make": "Audi",
-    "model": "RS 6 Avant",
+    "model": "RS 6",
     "generation": 1,
     "brands": [
       "Audi"
@@ -2659,6 +5632,642 @@
     ],
     "car_class": "Wagon",
     "power_output_hp_min": 444,
+    "power_output_hp_max": 473,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-rs6-avant-g1.webp",
+    "aliases": [
+      "RS 6 Avant"
+    ]
+  },
+  {
+    "id": "audi-s3-g1",
+    "make": "Audi",
+    "model": "S3",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 222,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s3-g1.webp"
+  },
+  {
+    "id": "audi-s3-g2",
+    "make": "Audi",
+    "model": "S3",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 261,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s3-g2.webp"
+  },
+  {
+    "id": "audi-s3-g3",
+    "make": "Audi",
+    "model": "S3",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 288,
+    "power_output_hp_max": 306,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s3-g3.webp"
+  },
+  {
+    "id": "audi-s3-g4",
+    "make": "Audi",
+    "model": "S3",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 306,
+    "power_output_hp_max": 328,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s3-g4.webp"
+  },
+  {
+    "id": "audi-s4-g1",
+    "make": "Audi",
+    "model": "S4",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1997,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s4-g1.webp"
+  },
+  {
+    "id": "audi-s4-g2",
+    "make": "Audi",
+    "model": "S4",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s4-g2.webp"
+  },
+  {
+    "id": "audi-s4-g3",
+    "make": "Audi",
+    "model": "S4",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s4-g3.webp"
+  },
+  {
+    "id": "audi-s4-g4",
+    "make": "Audi",
+    "model": "S4",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 333,
+    "power_output_hp_max": 333,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s4-g4.webp"
+  },
+  {
+    "id": "audi-s4-g5",
+    "make": "Audi",
+    "model": "S4",
+    "generation": 5,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 341,
+    "power_output_hp_max": 349,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s4-g5.webp"
+  },
+  {
+    "id": "audi-s5-g1",
+    "make": "Audi",
+    "model": "S5",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2007,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 333,
+    "power_output_hp_max": 349,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s5-g1.webp"
+  },
+  {
+    "id": "audi-s5-g2",
+    "make": "Audi",
+    "model": "S5",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 341,
+    "power_output_hp_max": 349,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s5-g2.webp"
+  },
+  {
+    "id": "audi-s5-g3",
+    "make": "Audi",
+    "model": "S5",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s5-g3.webp"
+  },
+  {
+    "id": "audi-s6-g1",
+    "make": "Audi",
+    "model": "S6",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1994,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 227,
+    "power_output_hp_max": 322,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s6-g1.webp"
+  },
+  {
+    "id": "audi-s6-g2",
+    "make": "Audi",
+    "model": "S6",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s6-g2.webp"
+  },
+  {
+    "id": "audi-s6-g3",
+    "make": "Audi",
+    "model": "S6",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 429,
+    "power_output_hp_max": 429,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s6-g3.webp"
+  },
+  {
+    "id": "audi-s6-g4",
+    "make": "Audi",
+    "model": "S6",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 414,
     "power_output_hp_max": 444,
     "power_output_ranges": [
       "401-500"
@@ -2672,7 +6281,848 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/audi-rs6-avant-g1.webp"
+    "image_url": "/cars/audi-s6-g4.webp"
+  },
+  {
+    "id": "audi-s6-g5",
+    "make": "Audi",
+    "model": "S6",
+    "generation": 5,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 344,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s6-g5.webp"
+  },
+  {
+    "id": "audi-s7-g1",
+    "make": "Audi",
+    "model": "S7",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s7-g1.webp"
+  },
+  {
+    "id": "audi-s7-g2",
+    "make": "Audi",
+    "model": "S7",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 344,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s7-g2.webp"
+  },
+  {
+    "id": "audi-s8-g1",
+    "make": "Audi",
+    "model": "S8",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1996,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s8-g1.webp"
+  },
+  {
+    "id": "audi-s8-g2",
+    "make": "Audi",
+    "model": "S8",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 444,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s8-g2.webp"
+  },
+  {
+    "id": "audi-s8-g3",
+    "make": "Audi",
+    "model": "S8",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 513,
+    "power_output_hp_max": 597,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s8-g3.webp"
+  },
+  {
+    "id": "audi-s8-g4",
+    "make": "Audi",
+    "model": "S8",
+    "generation": 4,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 563,
+    "power_output_hp_max": 563,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-s8-g4.webp"
+  },
+  {
+    "id": "audi-sport-quattro-g1",
+    "make": "Audi",
+    "model": "Sport Quattro",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1984,
+    "production_end": 1985,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 302,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sport-quattro-g1.webp"
+  },
+  {
+    "id": "audi-sq5-g1",
+    "make": "Audi",
+    "model": "SQ5",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 309,
+    "power_output_hp_max": 354,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sq5-g1.webp"
+  },
+  {
+    "id": "audi-sq5-g2",
+    "make": "Audi",
+    "model": "SQ5",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 341,
+    "power_output_hp_max": 349,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sq5-g2.webp"
+  },
+  {
+    "id": "audi-sq5-g3",
+    "make": "Audi",
+    "model": "SQ5",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sq5-g3.webp"
+  },
+  {
+    "id": "audi-sq7-g1",
+    "make": "Audi",
+    "model": "SQ7",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 429,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sq7-g1.webp"
+  },
+  {
+    "id": "audi-sq8-g1",
+    "make": "Audi",
+    "model": "SQ8",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 429,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-sq8-g1.webp"
+  },
+  {
+    "id": "audi-tt-g1",
+    "make": "Audi",
+    "model": "TT",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1998,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 247,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tt-g1.webp"
+  },
+  {
+    "id": "audi-tt-g2",
+    "make": "Audi",
+    "model": "TT",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 158,
+    "power_output_hp_max": 247,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tt-g2.webp"
+  },
+  {
+    "id": "audi-tt-g3",
+    "make": "Audi",
+    "model": "TT",
+    "generation": 3,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2014,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 241,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tt-g3.webp"
+  },
+  {
+    "id": "audi-tt-rs-g1",
+    "make": "Audi",
+    "model": "TT RS",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tt-rs-g1.webp"
+  },
+  {
+    "id": "audi-tt-rs-g2",
+    "make": "Audi",
+    "model": "TT RS",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 394,
+    "power_output_hp_max": 394,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tt-rs-g2.webp"
+  },
+  {
+    "id": "audi-tts-g1",
+    "make": "Audi",
+    "model": "TTS",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2008,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tts-g1.webp"
+  },
+  {
+    "id": "audi-tts-g2",
+    "make": "Audi",
+    "model": "TTS",
+    "generation": 2,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 288,
+    "power_output_hp_max": 316,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-tts-g2.webp"
+  },
+  {
+    "id": "audi-v8-g1",
+    "make": "Audi",
+    "model": "V8",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1988,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 247,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-v8-g1.webp"
   },
   {
     "id": "bentley-3-litre-g1",
