@@ -1044,3 +1044,62 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 (the old one showed an NSX-R). **Search now finds a car under its other badge**, so
 "Acura Integra" reaches the Honda Integra. **`nameplate`** is a new optional field
 joining generations whose badge changed: Integra g5, and AMG GT g1.
+
+### Mercury, Plymouth, GMC, Daewoo (2026-12-22): 118 added, 0 without a photo, 2 dropped
+
+**Dropped**
+
+- `plymouth-neon-g1`: Same car, same name as the live dodge-neon-g1 (1994-1999) and dodge-neon-g2 (2000-2005, already lists Plymouth). See live note for dodge-neon-g1.
+- `plymouth-prowler-g1`: Same car, same name as the live chrysler-prowler-g1 (already lists Plymouth in brands). See live note: the live record should take over this record's earlier years.
+
+**Corrected before adding**
+
+- `daewoo-arcadia-g1`: Said 200 hp; the Arcadia used the 220 hp 3.2 V6 (Wikipedia: Honda Legend)
+- `daewoo-lacetti-g1`: Korean production ran to 2009 (Wikipedia: Daewoo Lacetti)
+- `daewoo-lemans-racer-g1`: Two names in one; built July 1986 to February 1997 (Wikipedia: Daewoo LeMans)
+- `daewoo-matiz-g2`: Second Matiz built in Korea 2005-2009 (Wikipedia: Chevrolet Spark)
+- `daewoo-nexia-cielo-g1`: Two names for one car (Wikipedia: Daewoo LeMans)
+- `daewoo-tacuma-rezzo-g1`: Two names for one car (Wikipedia: Daewoo Tacuma)
+- `daewoo-magnus-g1`: Sold as Evanda in Europe; search alias added (Wikipedia: Daewoo Magnus)
+- `daewoo-nubira-g3`: Third Nubira is the Lacetti sold in Europe 2002-2005 (Wikipedia: Daewoo Lacetti)
+- `daewoo-korando-g1`: Badged Daewoo 1999-2001 (Wikipedia: SsangYong Korando)
+- `daewoo-musso-g1`: Badged Daewoo from 1999, ended in 2002 (Wikipedia: SsangYong Musso)
+- `daewoo-royale-g1`: Missed the 44 kW (59 hp) Royale XQ and the Royale Diesel (Wikipedia: Daewoo Royale)
+- `daewoo-prince-g1`: Missed the 136 PS 2.0 DOHC; 95 PS is 94 hp (Wikipedia: Daewoo Prince)
+- `gmc-s-15-jimmy-jimmy-g1`: Two names in one; the first generation ran model years 1983-1994 (Wikipedia: Chevrolet S-10 Blazer)
+- `gmc-jimmy-g2`: Second generation began 1995; 160 hp belonged to the first (Wikipedia: Chevrolet S-10 Blazer)
+- `mercury-cougar-g1`: Missed the 390 hp 427 in the 1968 GT-E (Wikipedia: Mercury Cougar)
+- `mercury-cougar-g5`: 2.3 four missing (Wikipedia: Mercury Cougar)
+- `mercury-cyclone-g1`: 200 hp base V8 and 375 hp 429 Super Cobra Jet were outside the range (Wikipedia: Mercury Cyclone)
+- `mercury-montclair-g1`: Returned for 1964-1968; the 1955 base V8 made 195 hp and the 1964 427 V8 up to 425 hp (Wikipedia: Mercury Montclair)
+- `mercury-monterey-g1`: Missed the 223 six (Monterey 6, 1962) and the 425 hp 427 (Wikipedia: Mercury Monterey)
+- `mercury-marquis-g1`: 200 cu in six missing (1983) (Wikipedia: Mercury Marquis)
+- `mercury-sable-g1`: Missed the 90 hp 2.5 four of 1986 (Wikipedia: Mercury Sable)
+- `mercury-tracer-g1`: First model year was 1987 (Wikipedia: Mercury Tracer)
+- `plymouth-fury-g1`: Missed the 390 hp 440 six-barrel of 1970 (Wikipedia: Plymouth Fury)
+- `plymouth-road-runner-g1`: Slant Six was standard by 1979; 145 hp 318 in 1975 (Wikipedia: Plymouth Road Runner)
+- `plymouth-tc3-turismo-g1`: Two names for one car (Wikipedia: Dodge Omni 024)
+- `mercury-monterey-g2`: Renamed from Monterey (minivan), which gave away the body style; it is the second car of that name.
+
+**Corrected in cars already live**
+
+- `plymouth-barracuda-g3`: 1972 225 six was 110 hp net (Wikipedia: Plymouth Barracuda)
+- `chrysler-prowler-g1`: Built 1997-2002, first with a 214 hp 3.5 V6, as a Plymouth before it was a Chrysler (Wikipedia: Plymouth Prowler)
+- `dodge-neon-g1`: Same car sold as Plymouth Neon, and as Chrysler Neon outside the US (Wikipedia: Chrysler Neon)
+- `chevrolet-express-g1`: CLAUDE.md names the Express as a Van, like its twin the Savana.
+- `dodge-super-bee-g1`: dodge-coronet-super-bee-g1 was the same car and is removed.
+
+**Still unsure**
+
+- `daewoo-damas-g1`: production_end is null; Korean production is believed to have ended about 2021, not confirmed on Wikipedia.
+- `daewoo-lemans-racer-g1`: 150 hp maximum looks too high; no source found either way.
+- `daewoo-tosca-g1`: Wikipedia lists a 110 kW diesel four and manual gearboxes, but does not say which were sold in Korea. Not added.
+- `daewoo-winstorm-g1`: 227 hp V6 is a Captiva engine; not confirmed for the Korean Winstorm. Captiva 2.4 four is 138 hp, below the record's 148 minimum.
+- `daewoo-nexia-cielo-g1`: The Nexia continues the LeMans; its end year 2016 is Uzbek production.
+- `gmc-hummer-ev-pickup-g1`: Name contains the body style, but both Hummer EVs are g1 so both cannot be 'Hummer EV'. 570 hp minimum vs Wikipedia's 625.
+- `gmc-hummer-ev-suv-g1`: Name contains the body style, see the pickup. 570 hp minimum not confirmed.
+- `mercury-comet-g1`: A few 1966-67 Comets had a 427 of 410/425 hp; left out as very limited.
+- `plymouth-plaza-g1`: 230 hp maximum not confirmed.
+- `plymouth-voyager-g3`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
+
+**`dodge-coronet-super-bee-g1` removed** as a second copy of `dodge-super-bee-g1`.

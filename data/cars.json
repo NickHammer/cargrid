@@ -20458,11 +20458,11 @@
       "V6",
       "V8"
     ],
-    "body_style": "Minivan",
+    "body_style": "Van",
     "drivetrain": [
       "RWD"
     ],
-    "car_class": "Minivan",
+    "car_class": "Van",
     "power_output_hp_min": 200,
     "power_output_hp_max": 290,
     "power_output_ranges": [
@@ -25219,9 +25219,10 @@
       "Plymouth"
     ],
     "country_of_origin": "American",
-    "production_start": 2001,
+    "production_start": 1997,
     "production_end": 2002,
     "decades": [
+      "1990s",
       "2000s"
     ],
     "engine_layouts": [
@@ -25232,7 +25233,7 @@
       "RWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 253,
+    "power_output_hp_min": 214,
     "power_output_hp_max": 253,
     "power_output_ranges": [
       "201-300"
@@ -28784,6 +28785,1052 @@
     ]
   },
   {
+    "id": "daewoo-arcadia-g1",
+    "make": "Daewoo",
+    "model": "Arcadia",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Honda"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1994,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-arcadia-g1.webp"
+  },
+  {
+    "id": "daewoo-brougham-g1",
+    "make": "Daewoo",
+    "model": "Brougham",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1991,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-brougham-g1.webp"
+  },
+  {
+    "id": "daewoo-damas-g1",
+    "make": "Daewoo",
+    "model": "Damas",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1991,
+    "production_end": null,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 37,
+    "power_output_hp_max": 48,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-damas-g1.webp"
+  },
+  {
+    "id": "daewoo-espero-g1",
+    "make": "Daewoo",
+    "model": "Espero",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1990,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-espero-g1.webp"
+  },
+  {
+    "id": "daewoo-gentra-g1",
+    "make": "Daewoo",
+    "model": "Gentra",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 107,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-gentra-g1.webp"
+  },
+  {
+    "id": "daewoo-kalos-g1",
+    "make": "Daewoo",
+    "model": "Kalos",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2002,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 94,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-kalos-g1.webp"
+  },
+  {
+    "id": "daewoo-korando-g1",
+    "make": "Daewoo",
+    "model": "Korando",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "SsangYong"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1999,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "Inline-5"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 98,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-korando-g1.webp"
+  },
+  {
+    "id": "daewoo-lacetti-g1",
+    "make": "Daewoo",
+    "model": "Lacetti",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet",
+      "Suzuki"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2002,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 93,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-lacetti-g1.webp"
+  },
+  {
+    "id": "daewoo-lanos-g1",
+    "make": "Daewoo",
+    "model": "Lanos",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1997,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 105,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-lanos-g1.webp"
+  },
+  {
+    "id": "daewoo-leganza-g1",
+    "make": "Daewoo",
+    "model": "Leganza",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1997,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 116,
+    "power_output_hp_max": 131,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-leganza-g1.webp"
+  },
+  {
+    "id": "daewoo-lemans-racer-g1",
+    "make": "Daewoo",
+    "model": "LeMans",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Pontiac"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1986,
+    "production_end": 1997,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-lemans-racer-g1.webp",
+    "aliases": [
+      "Racer"
+    ]
+  },
+  {
+    "id": "daewoo-magnus-g1",
+    "make": "Daewoo",
+    "model": "Magnus",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet",
+      "Suzuki"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 131,
+    "power_output_hp_max": 153,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-magnus-g1.webp",
+    "aliases": [
+      "Evanda"
+    ]
+  },
+  {
+    "id": "daewoo-matiz-g1",
+    "make": "Daewoo",
+    "model": "Matiz",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1998,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 63,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-matiz-g1.webp"
+  },
+  {
+    "id": "daewoo-matiz-g2",
+    "make": "Daewoo",
+    "model": "Matiz",
+    "generation": 2,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 65,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-matiz-g2.webp"
+  },
+  {
+    "id": "daewoo-musso-g1",
+    "make": "Daewoo",
+    "model": "Musso",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "SsangYong"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1999,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "Inline-5"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 98,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-musso-g1.webp"
+  },
+  {
+    "id": "daewoo-nexia-cielo-g1",
+    "make": "Daewoo",
+    "model": "Nexia",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1994,
+    "production_end": 2016,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 107,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-nexia-cielo-g1.webp",
+    "aliases": [
+      "Cielo"
+    ]
+  },
+  {
+    "id": "daewoo-nubira-g1",
+    "make": "Daewoo",
+    "model": "Nubira",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1997,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 131,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-nubira-g1.webp"
+  },
+  {
+    "id": "daewoo-nubira-g2",
+    "make": "Daewoo",
+    "model": "Nubira",
+    "generation": 2,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1999,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 131,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-nubira-g2.webp"
+  },
+  {
+    "id": "daewoo-nubira-g3",
+    "make": "Daewoo",
+    "model": "Nubira",
+    "generation": 3,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2002,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 121,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-nubira-g3.webp"
+  },
+  {
+    "id": "daewoo-prince-g1",
+    "make": "Daewoo",
+    "model": "Prince",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1991,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 134,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-prince-g1.webp"
+  },
+  {
+    "id": "daewoo-royale-g1",
+    "make": "Daewoo",
+    "model": "Royale",
+    "generation": 1,
+    "brands": [
+      "Daewoo"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1980,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 59,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-royale-g1.webp"
+  },
+  {
+    "id": "daewoo-tacuma-rezzo-g1",
+    "make": "Daewoo",
+    "model": "Tacuma",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2000,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-tacuma-rezzo-g1.webp",
+    "aliases": [
+      "Rezzo"
+    ]
+  },
+  {
+    "id": "daewoo-tico-g1",
+    "make": "Daewoo",
+    "model": "Tico",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Suzuki"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1991,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 41,
+    "power_output_hp_max": 41,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-tico-g1.webp"
+  },
+  {
+    "id": "daewoo-tosca-g1",
+    "make": "Daewoo",
+    "model": "Tosca",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 142,
+    "power_output_hp_max": 156,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-tosca-g1.webp"
+  },
+  {
+    "id": "daewoo-winstorm-g1",
+    "make": "Daewoo",
+    "model": "Winstorm",
+    "generation": 1,
+    "brands": [
+      "Daewoo",
+      "Chevrolet"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 227,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/daewoo-winstorm-g1.webp"
+  },
+  {
     "id": "datsun-1200-g1",
     "make": "Datsun",
     "model": "1200",
@@ -30898,47 +31945,6 @@
     "image_url": "/cars/dodge-coronet-g1.webp"
   },
   {
-    "id": "dodge-coronet-super-bee-g1",
-    "make": "Dodge",
-    "model": "Coronet Super Bee",
-    "generation": 1,
-    "brands": [
-      "Dodge"
-    ],
-    "country_of_origin": "American",
-    "production_start": 1968,
-    "production_end": 1970,
-    "decades": [
-      "1960s",
-      "1970s"
-    ],
-    "engine_layouts": [
-      "V8"
-    ],
-    "body_style": "Coupe",
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Muscle Car",
-    "power_output_hp_min": 335,
-    "power_output_hp_max": 425,
-    "power_output_ranges": [
-      "301-400",
-      "401-500"
-    ],
-    "transmission": [
-      "Manual",
-      "Automatic"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": 3027,
-    "manufacturer_still_active": true,
-    "image_url": "/cars/dodge-coronet-super-bee-g1.webp"
-  },
-  {
     "id": "dodge-d-series-g1",
     "make": "Dodge",
     "model": "D-Series",
@@ -31912,7 +32918,9 @@
     "model": "Neon",
     "generation": 1,
     "brands": [
-      "Dodge"
+      "Dodge",
+      "Plymouth",
+      "Chrysler"
     ],
     "country_of_origin": "American",
     "production_start": 1994,
@@ -32719,7 +33727,10 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/dodge-super-bee-g1.webp"
+    "image_url": "/cars/dodge-super-bee-g1.webp",
+    "aliases": [
+      "Coronet Super Bee"
+    ]
   },
   {
     "id": "dodge-viper-g1",
@@ -47358,6 +48369,418 @@
     "image_url": "/cars/genesis-gv80-g1.webp"
   },
   {
+    "id": "gmc-acadia-g1",
+    "make": "GMC",
+    "model": "Acadia",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-acadia-g1.webp"
+  },
+  {
+    "id": "gmc-acadia-g2",
+    "make": "GMC",
+    "model": "Acadia",
+    "generation": 2,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 193,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-acadia-g2.webp"
+  },
+  {
+    "id": "gmc-acadia-g3",
+    "make": "GMC",
+    "model": "Acadia",
+    "generation": 3,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 328,
+    "power_output_hp_max": 328,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-acadia-g3.webp"
+  },
+  {
+    "id": "gmc-canyon-g1",
+    "make": "GMC",
+    "model": "Canyon",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet",
+      "Isuzu"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-canyon-g1.webp"
+  },
+  {
+    "id": "gmc-canyon-g3",
+    "make": "GMC",
+    "model": "Canyon",
+    "generation": 3,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 310,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-canyon-g3.webp"
+  },
+  {
+    "id": "gmc-envoy-g1",
+    "make": "GMC",
+    "model": "Envoy",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-envoy-g1.webp"
+  },
+  {
+    "id": "gmc-envoy-g2",
+    "make": "GMC",
+    "model": "Envoy",
+    "generation": 2,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 270,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-envoy-g2.webp"
+  },
+  {
+    "id": "gmc-envoy-xuv-g1",
+    "make": "GMC",
+    "model": "Envoy XUV",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-envoy-xuv-g1.webp"
+  },
+  {
+    "id": "gmc-hummer-ev-pickup-g1",
+    "make": "GMC",
+    "model": "Hummer EV Pickup",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 570,
+    "power_output_hp_max": 1000,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900",
+      "901-1000"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-hummer-ev-pickup-g1.webp"
+  },
+  {
+    "id": "gmc-hummer-ev-suv-g1",
+    "make": "GMC",
+    "model": "Hummer EV SUV",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 570,
+    "power_output_hp_max": 830,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-hummer-ev-suv-g1.webp"
+  },
+  {
     "id": "gmc-jimmy-g1",
     "make": "GMC",
     "model": "Jimmy",
@@ -47398,6 +48821,862 @@
     "price_at_launch_usd": 3042,
     "manufacturer_still_active": true,
     "image_url": "/cars/gmc-jimmy-g1.webp"
+  },
+  {
+    "id": "gmc-jimmy-g2",
+    "make": "GMC",
+    "model": "Jimmy",
+    "generation": 2,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-jimmy-g2.webp"
+  },
+  {
+    "id": "gmc-s-15-jimmy-jimmy-g1",
+    "make": "GMC",
+    "model": "S-15 Jimmy",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1983,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 83,
+    "power_output_hp_max": 160,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-s-15-jimmy-jimmy-g1.webp"
+  },
+  {
+    "id": "gmc-safari-g1",
+    "make": "GMC",
+    "model": "Safari",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 2005,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 98,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-safari-g1.webp"
+  },
+  {
+    "id": "gmc-savana-g1",
+    "make": "GMC",
+    "model": "Savana",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": null,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 181,
+    "power_output_hp_max": 401,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-savana-g1.webp"
+  },
+  {
+    "id": "gmc-sierra-ev-g1",
+    "make": "GMC",
+    "model": "Sierra EV",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 625,
+    "power_output_hp_max": 760,
+    "power_output_ranges": [
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-ev-g1.webp"
+  },
+  {
+    "id": "gmc-sierra-g1",
+    "make": "GMC",
+    "model": "Sierra",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1998,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-g1.webp"
+  },
+  {
+    "id": "gmc-sierra-g2",
+    "make": "GMC",
+    "model": "Sierra",
+    "generation": 2,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-g2.webp"
+  },
+  {
+    "id": "gmc-sprint-g1",
+    "make": "GMC",
+    "model": "Sprint",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sprint-g1.webp"
+  },
+  {
+    "id": "gmc-syclone-g1",
+    "make": "GMC",
+    "model": "Syclone",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1991,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-syclone-g1.webp"
+  },
+  {
+    "id": "gmc-terrain-g1",
+    "make": "GMC",
+    "model": "Terrain",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 182,
+    "power_output_hp_max": 301,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-terrain-g1.webp"
+  },
+  {
+    "id": "gmc-terrain-g2",
+    "make": "GMC",
+    "model": "Terrain",
+    "generation": 2,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 252,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-terrain-g2.webp"
+  },
+  {
+    "id": "gmc-terrain-g3",
+    "make": "GMC",
+    "model": "Terrain",
+    "generation": 3,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-terrain-g3.webp"
+  },
+  {
+    "id": "gmc-typhoon-g1",
+    "make": "GMC",
+    "model": "Typhoon",
+    "generation": 1,
+    "brands": [
+      "GMC"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-typhoon-g1.webp"
+  },
+  {
+    "id": "gmc-vandura-g1",
+    "make": "GMC",
+    "model": "Vandura",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1996,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-vandura-g1.webp"
+  },
+  {
+    "id": "gmc-yukon-g1",
+    "make": "GMC",
+    "model": "Yukon",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-g1.webp"
+  },
+  {
+    "id": "gmc-yukon-g2",
+    "make": "GMC",
+    "model": "Yukon",
+    "generation": 2,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-g2.webp"
+  },
+  {
+    "id": "gmc-yukon-g3",
+    "make": "GMC",
+    "model": "Yukon",
+    "generation": 3,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 403,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-g3.webp"
+  },
+  {
+    "id": "gmc-yukon-g5",
+    "make": "GMC",
+    "model": "Yukon",
+    "generation": 5,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 277,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-g5.webp"
+  },
+  {
+    "id": "gmc-yukon-xl-g2",
+    "make": "GMC",
+    "model": "Yukon XL",
+    "generation": 2,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 310,
+    "power_output_hp_max": 403,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-xl-g2.webp"
+  },
+  {
+    "id": "gmc-yukon-xl-g4",
+    "make": "GMC",
+    "model": "Yukon XL",
+    "generation": 4,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 277,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-xl-g4.webp"
   },
   {
     "id": "holden-48-215-fj-g1",
@@ -75173,6 +77452,1591 @@
     "image_url": "/cars/mercedes-benz-s-class-g1.webp"
   },
   {
+    "id": "mercury-bobcat-g1",
+    "make": "Mercury",
+    "model": "Bobcat",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 83,
+    "power_output_hp_max": 103,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-bobcat-g1.webp"
+  },
+  {
+    "id": "mercury-capri-g1",
+    "make": "Mercury",
+    "model": "Capri",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1979,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-capri-g1.webp"
+  },
+  {
+    "id": "mercury-capri-g2",
+    "make": "Mercury",
+    "model": "Capri",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 132,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-capri-g2.webp"
+  },
+  {
+    "id": "mercury-comet-g1",
+    "make": "Mercury",
+    "model": "Comet",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1977,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-comet-g1.webp"
+  },
+  {
+    "id": "mercury-cougar-g1",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g1.webp"
+  },
+  {
+    "id": "mercury-cougar-g2",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 2,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1973,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g2.webp"
+  },
+  {
+    "id": "mercury-cougar-g3",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 3,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g3.webp"
+  },
+  {
+    "id": "mercury-cougar-g4",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 4,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g4.webp"
+  },
+  {
+    "id": "mercury-cougar-g5",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 5,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1982,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 131,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g5.webp"
+  },
+  {
+    "id": "mercury-cougar-g6",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 6,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1983,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g6.webp"
+  },
+  {
+    "id": "mercury-cougar-g7",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 7,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1989,
+    "production_end": 1997,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g7.webp"
+  },
+  {
+    "id": "mercury-cougar-g8",
+    "make": "Mercury",
+    "model": "Cougar",
+    "generation": 8,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 123,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cougar-g8.webp"
+  },
+  {
+    "id": "mercury-cyclone-g1",
+    "make": "Mercury",
+    "model": "Cyclone",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-cyclone-g1.webp"
+  },
+  {
+    "id": "mercury-eight-g1",
+    "make": "Mercury",
+    "model": "Eight",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1939,
+    "production_end": 1951,
+    "decades": [
+      "1930s",
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 112,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-eight-g1.webp"
+  },
+  {
+    "id": "mercury-grand-marquis-g1",
+    "make": "Mercury",
+    "model": "Grand Marquis",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 216,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-grand-marquis-g1.webp"
+  },
+  {
+    "id": "mercury-grand-marquis-g4",
+    "make": "Mercury",
+    "model": "Grand Marquis",
+    "generation": 4,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2011,
+    "decades": [
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 224,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-grand-marquis-g4.webp"
+  },
+  {
+    "id": "mercury-ln7-g1",
+    "make": "Mercury",
+    "model": "LN7",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1983,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 88,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-ln7-g1.webp"
+  },
+  {
+    "id": "mercury-lynx-g1",
+    "make": "Mercury",
+    "model": "Lynx",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1981,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 52,
+    "power_output_hp_max": 115,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-lynx-g1.webp"
+  },
+  {
+    "id": "mercury-marauder-g1",
+    "make": "Mercury",
+    "model": "Marauder",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1963,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-marauder-g1.webp"
+  },
+  {
+    "id": "mercury-marauder-g2",
+    "make": "Mercury",
+    "model": "Marauder",
+    "generation": 2,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 360,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-marauder-g2.webp"
+  },
+  {
+    "id": "mercury-marauder-g3",
+    "make": "Mercury",
+    "model": "Marauder",
+    "generation": 3,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 302,
+    "power_output_hp_max": 302,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-marauder-g3.webp"
+  },
+  {
+    "id": "mercury-mariner-g1",
+    "make": "Mercury",
+    "model": "Mariner",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford",
+      "Mazda"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 153,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-mariner-g1.webp"
+  },
+  {
+    "id": "mercury-marquis-g1",
+    "make": "Mercury",
+    "model": "Marquis",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1986,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 360,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-marquis-g1.webp"
+  },
+  {
+    "id": "mercury-milan-g1",
+    "make": "Mercury",
+    "model": "Milan",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-milan-g1.webp"
+  },
+  {
+    "id": "mercury-monarch-g1",
+    "make": "Mercury",
+    "model": "Monarch",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 154,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-monarch-g1.webp"
+  },
+  {
+    "id": "mercury-montclair-g1",
+    "make": "Mercury",
+    "model": "Montclair",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1968,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-montclair-g1.webp"
+  },
+  {
+    "id": "mercury-montego-g1",
+    "make": "Mercury",
+    "model": "Montego",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1976,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-montego-g1.webp"
+  },
+  {
+    "id": "mercury-monterey-g1",
+    "make": "Mercury",
+    "model": "Monterey",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1950,
+    "production_end": 1974,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-monterey-g1.webp"
+  },
+  {
+    "id": "mercury-monterey-g2",
+    "make": "Mercury",
+    "model": "Monterey",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-monterey-g2.webp"
+  },
+  {
+    "id": "mercury-mountaineer-g1",
+    "make": "Mercury",
+    "model": "Mountaineer",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 205,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-mountaineer-g1.webp"
+  },
+  {
+    "id": "mercury-mystique-g1",
+    "make": "Mercury",
+    "model": "Mystique",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-mystique-g1.webp"
+  },
+  {
+    "id": "mercury-park-lane-g1",
+    "make": "Mercury",
+    "model": "Park Lane",
+    "generation": 1,
+    "brands": [
+      "Mercury"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1958,
+    "production_end": 1968,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-park-lane-g1.webp"
+  },
+  {
+    "id": "mercury-sable-g1",
+    "make": "Mercury",
+    "model": "Sable",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1986,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-sable-g1.webp"
+  },
+  {
+    "id": "mercury-sable-g2",
+    "make": "Mercury",
+    "model": "Sable",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-sable-g2.webp"
+  },
+  {
+    "id": "mercury-sable-g3",
+    "make": "Mercury",
+    "model": "Sable",
+    "generation": 3,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-sable-g3.webp"
+  },
+  {
+    "id": "mercury-sable-g4",
+    "make": "Mercury",
+    "model": "Sable",
+    "generation": 4,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 153,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-sable-g4.webp"
+  },
+  {
+    "id": "mercury-tracer-g1",
+    "make": "Mercury",
+    "model": "Tracer",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1999,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 82,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-tracer-g1.webp"
+  },
+  {
+    "id": "mercury-villager-g1",
+    "make": "Mercury",
+    "model": "Villager",
+    "generation": 1,
+    "brands": [
+      "Mercury",
+      "Nissan"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1993,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 151,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-villager-g1.webp"
+  },
+  {
     "id": "mg-1100-1300-g1",
     "make": "MG",
     "model": "1100 / 1300",
@@ -87666,6 +91530,174 @@
     "image_url": "/cars/peugeot-rifter-g1.webp"
   },
   {
+    "id": "plymouth-acclaim-g1",
+    "make": "Plymouth",
+    "model": "Acclaim",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1989,
+    "production_end": 1995,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 141,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-acclaim-g1.webp"
+  },
+  {
+    "id": "plymouth-arrow-g1",
+    "make": "Plymouth",
+    "model": "Arrow",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Mitsubishi"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1976,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 105,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-arrow-g1.webp"
+  },
+  {
+    "id": "plymouth-barracuda-g1",
+    "make": "Plymouth",
+    "model": "Barracuda",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-barracuda-g1.webp"
+  },
+  {
+    "id": "plymouth-barracuda-g2",
+    "make": "Plymouth",
+    "model": "Barracuda",
+    "generation": 2,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-barracuda-g2.webp"
+  },
+  {
     "id": "plymouth-barracuda-g3",
     "make": "Plymouth",
     "model": "Barracuda",
@@ -87688,7 +91720,7 @@
       "RWD"
     ],
     "car_class": "Muscle Car",
-    "power_output_hp_min": 125,
+    "power_output_hp_min": 110,
     "power_output_hp_max": 425,
     "power_output_ranges": [
       "101-200",
@@ -87707,6 +91739,908 @@
     "price_at_launch_usd": 3164,
     "manufacturer_still_active": false,
     "image_url": "/cars/plymouth-barracuda-g3.webp"
+  },
+  {
+    "id": "plymouth-belvedere-g1",
+    "make": "Plymouth",
+    "model": "Belvedere",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1954,
+    "production_end": 1970,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-belvedere-g1.webp"
+  },
+  {
+    "id": "plymouth-breeze-g1",
+    "make": "Plymouth",
+    "model": "Breeze",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Chrysler",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 132,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-breeze-g1.webp"
+  },
+  {
+    "id": "plymouth-caravelle-g1",
+    "make": "Plymouth",
+    "model": "Caravelle",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 96,
+    "power_output_hp_max": 146,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-caravelle-g1.webp"
+  },
+  {
+    "id": "plymouth-duster-g1",
+    "make": "Plymouth",
+    "model": "Duster",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1970,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-duster-g1.webp"
+  },
+  {
+    "id": "plymouth-fury-g1",
+    "make": "Plymouth",
+    "model": "Fury",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1956,
+    "production_end": 1978,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-fury-g1.webp"
+  },
+  {
+    "id": "plymouth-gran-fury-g1",
+    "make": "Plymouth",
+    "model": "Gran Fury",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1989,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-gran-fury-g1.webp"
+  },
+  {
+    "id": "plymouth-gtx-g1",
+    "make": "Plymouth",
+    "model": "GTX",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-gtx-g1.webp"
+  },
+  {
+    "id": "plymouth-horizon-g1",
+    "make": "Plymouth",
+    "model": "Horizon",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1990,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-horizon-g1.webp"
+  },
+  {
+    "id": "plymouth-laser-g1",
+    "make": "Plymouth",
+    "model": "Laser",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Mitsubishi",
+      "Eagle"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 92,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-laser-g1.webp"
+  },
+  {
+    "id": "plymouth-plaza-g1",
+    "make": "Plymouth",
+    "model": "Plaza",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1954,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-plaza-g1.webp"
+  },
+  {
+    "id": "plymouth-road-runner-g1",
+    "make": "Plymouth",
+    "model": "Road Runner",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1980,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-road-runner-g1.webp"
+  },
+  {
+    "id": "plymouth-satellite-g1",
+    "make": "Plymouth",
+    "model": "Satellite",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1974,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-satellite-g1.webp"
+  },
+  {
+    "id": "plymouth-savoy-g1",
+    "make": "Plymouth",
+    "model": "Savoy",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1951,
+    "production_end": 1964,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 97,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-savoy-g1.webp"
+  },
+  {
+    "id": "plymouth-sundance-g1",
+    "make": "Plymouth",
+    "model": "Sundance",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 93,
+    "power_output_hp_max": 152,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-sundance-g1.webp"
+  },
+  {
+    "id": "plymouth-superbird-g1",
+    "make": "Plymouth",
+    "model": "Superbird",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1970,
+    "production_end": 1970,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-superbird-g1.webp"
+  },
+  {
+    "id": "plymouth-tc3-turismo-g1",
+    "make": "Plymouth",
+    "model": "Turismo",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1979,
+    "production_end": 1987,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 63,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-tc3-turismo-g1.webp",
+    "aliases": [
+      "TC3",
+      "Horizon TC3"
+    ]
+  },
+  {
+    "id": "plymouth-trailduster-g1",
+    "make": "Plymouth",
+    "model": "Trailduster",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-trailduster-g1.webp"
+  },
+  {
+    "id": "plymouth-valiant-g1",
+    "make": "Plymouth",
+    "model": "Valiant",
+    "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1962,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-valiant-g1.webp"
+  },
+  {
+    "id": "plymouth-valiant-g2",
+    "make": "Plymouth",
+    "model": "Valiant",
+    "generation": 2,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1963,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-valiant-g2.webp"
+  },
+  {
+    "id": "plymouth-valiant-g3",
+    "make": "Plymouth",
+    "model": "Valiant",
+    "generation": 3,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1976,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 95,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-valiant-g3.webp"
+  },
+  {
+    "id": "plymouth-voyager-g3",
+    "make": "Plymouth",
+    "model": "Voyager",
+    "generation": 3,
+    "brands": [
+      "Plymouth",
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-voyager-g3.webp"
   },
   {
     "id": "pontiac-firebird-g2",
