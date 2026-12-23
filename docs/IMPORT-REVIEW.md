@@ -1588,3 +1588,101 @@ first and Y60 generations are missing.
 - Nissan Patrol was renumbered to the true generations: old g1 is g2, g4 is g5, g5 is g6, g6 is g7. `nissan-patrol-g2` got a new photo.
 - Removed as duplicates of Opel records that list the badge: `buick-cascada-g1`, `holden-astra-g3`, `-g4`, `-g5`, `-g6`.
 - "Single-cylinder" now counts as 1 cylinder.
+
+### Porsche 911 Turbo and GT cars: 28 added, 0 without a photo, 0 dropped
+
+**Still unsure**
+
+- `porsche-911-gt2-g1`: Wikipedia GT2 infobox says 1993, but the 993 only entered production in January 1994; 1995 follows the 964 article.
+- `porsche-911-gt2-g3`: End year 2009 not confirmed: Wikipedia gives 2007-2012 for GT2 and GT2 RS together.
+- `porsche-911-gt3-rs-g4`: End year 2024 is the Wikipedia table entry; production may have run longer.
+- `porsche-911-turbo-g4`: Wikipedia gives 2005 or 2006 as the last year of the Turbo S.
+- `porsche-cayman-gt4-g2`: Wikipedia table says 2019-2023 for the 420 PS car; the text has GT4/Spyder models running to October 2025.
+- `porsche-boxster-spyder-g3`: Same 2023 versus 2025 end-year question as cayman-gt4-g2.
+- `porsche-taycan-turbo-gt-g1`: 1019 hp is the short Launch Control peak.
+
+### Tesla, Koenigsegg, Polestar, Rivian and other small makers: 40 added, 2 without a photo, 12 dropped
+
+**No usable photo, parked**
+
+- `ariel-atom-1-g1`: Commons cat:Ariel Atom (164 files) plus searches: nothing identified as the 2000-2003 Rover-engined car. '2003 Ariel Atom 2.jpg' is the Atom 2; 'Ariel Atom 1.jpg' is only a serial number, not the generation.
+- `spyker-c4-g1`: Set aside for data, not the photo: the 80 hp figure has no source.
+
+**Dropped**
+
+- `apollo-apollo-n-g1`: Not a separate car: Wikipedia (Gumpert Apollo) lists Apollo N as another name for the Gumpert Apollo; no evidence of customer sales.
+- `apollo-intensa-emozione-ie-g1`: Track-focused car; road legality not supported by Wikipedia (Apollo Intensa Emozione). Reverse only if a road-registered customer car is documented.
+- `ariel-atom-3-5-g1`: The Atom 3.5 is an update of the Atom 3: same body, class, drivetrain and engine family. Folded into ariel-atom-3-g1 (years extended, alias added).
+- `bac-mono-r-g1`: 30-car version of the second-generation Mono, same body, class, drivetrain and 301-400 hp bucket. Folded into bac-mono-g2 (alias added).
+- `ktm-x-bow-gt-g1`: X-Bow with a windscreen: same engine, body style, class and 201-300 hp bucket. Folded into ktm-x-bow-g1 (alias added).
+- `ktm-x-bow-gt4-g1`: Race car built for the SRO GT4 class (Wikipedia: KTM X-Bow).
+- `ktm-x-bow-gtx-g1`: Track-only race car (Wikipedia: KTM X-Bow). The street-legal version is ktm-x-bow-gt-xr-g1.
+- `rimac-nevera-r-g1`: Same body, class, drivetrain and 1000+ hp bucket as live rimac-nevera-g1. Folded there (alias, higher hp max in live-fixes.json).
+- `spyker-c12-zagato-g1`: One car built, never a production model (Wikipedia: Spyker C12 Zagato).
+- `spyker-c8-preliator-g1`: Announced 2016, but no customer deliveries could be confirmed; press reports say only a couple were built, and the 2026 Preliator XXV is due to customers in 2027.
+- `tesla-semi-g1`: A Class 8 tractor unit, not a van or a car; no body_style or car_class value fits.
+- `zenvo-aurora-g1`: Not delivered: Wikipedia (Zenvo Aurora) says production is to commence in 2027.
+
+**Corrected before adding**
+
+- `apollo-gumpert-apollo-g1`: Sold as the Gumpert Apollo; 'Apollo Gumpert Apollo' was the make twice. Production 2005-2012 (Gumpert Apollo infobox). Company renamed Apollo Automobil in 2016.
+- `ariel-atom-1-g1`: One nameplate across generations; production from 2000 (Ariel Atom). RENAME id to ariel-atom-g1 if a photo is ever found.
+- `bac-mono-g1`: First generation ran 2011-2020 (German Wikipedia, BAC Mono).
+- `bac-mono-g2`: Second generation since 2019 with the Mono R; base car 248 kW, R 343 bhp. 305 hp was the old engine (German Wikipedia BAC Mono; Briggs Automotive Company).
+- `czinger-21c-g1`: 1,250 hp, not PS converted twice (Czinger 21C).
+- `delorean-dmc-12-g1`: Brand spelling; last car built 24 December 1982 (DMC DeLorean). scripts/make-names.mjs has no delorean entry and would turn it back into 'Delorean': add delorean: 'DeLorean'.
+- `fisker-ocean-g1`: One/Extreme make 564 hp (Fisker Ocean).
+- `koenigsegg-ccx-ccxr-g1`: One name; 806 and 1018 are PS, so 795 and 1004 hp (Koenigsegg CCX).
+- `koenigsegg-gemera-g1`: Production 2026-present; the 3-cylinder was cancelled in 2024; 2,300 hp (Koenigsegg Gemera). First customer cars reported in 2026.
+- `koenigsegg-regera-g1`: Plug-in hybrid (Koenigsegg Regera).
+- `ktm-x-bow-g1`: X-Bow GT folded in (KTM X-Bow).
+- `ktm-x-bow-gt-xr-g1`: 493 hp from a non-exotic maker is under the 500 hp Supercar tiebreaker; matches the other X-Bow.
+- `polestar-1-g1`: Production ended in 2022; Wikipedia classes it as a grand tourer, which the class list puts under Coupe (Polestar 1).
+- `polestar-2-g1`: Front-wheel drive until the 2024 model year; 221-469 hp; production 2020-2026 (Polestar 2).
+- `polestar-3-g1`: Single motor 220 kW, 2026 Performance 500 kW; old figures were PS (German Wikipedia, Polestar 3).
+- `polestar-4-g1`: Production from November 2023 (Polestar 4).
+- `polestar-5-g1`: Production 2026; 2025 was the reveal (Polestar 5). Trade press reports deliveries began in Q3 2026.
+- `rivian-edv-commercial-van-g1`: Name only; AWD version not produced; single-motor rated 320 hp (Rivian EDV).
+- `rivian-r1s-g2`: Second generation launched in 2024 as an early 2025 model (Rivian R1T: IIHS table 'Gen 2 - 2024').
+- `rivian-r1t-g2`: Second generation launched in 2024 as an early 2025 model (Rivian R1T: IIHS table 'Gen 2 - 2024').
+- `rivian-r2-g1`: Performance model is 656 hp (Rivian R2).
+- `spyker-c4-g1`: Built 1920-1926 (Spyker). The photographed car and the Dutch article's lead car are the open Torpedo Cabriolet.
+- `spyker-c8-aileron-g1`: Aileron 2009-2016 (Spyker C8).
+- `zenvo-st1-g1`: 1104 is PS = 1089 hp (Zenvo ST1).
+- `zenvo-ts1-gt-g1`: 823 kW = 1104 hp (Zenvo TS1 GT).
+- `zenvo-tsr-s-g1`: TSR family production ended 2025 (Zenvo TS1 GT).
+- `koenigsegg-cc8s-g1`: CLAUDE.md names Koenigsegg as Hypercar.
+- `koenigsegg-ccr-g1`: CLAUDE.md names Koenigsegg as Hypercar.
+- `ariel-atom-g2`: One nameplate across generations (Ariel Atom). RENAME id to ariel-atom-g2.
+- `ariel-atom-g3`: One nameplate; absorbs the 3.5 (to 2018). The V8/500 hp was the separate 25-car Atom 500. Max 365 hp is the turbo 3S (Ariel Atom). RENAME id to ariel-atom-g3.
+- `ariel-atom-g4`: One nameplate across generations (Ariel Atom). RENAME id to ariel-atom-g4.
+
+**Corrected in cars already live**
+
+- `tesla-model-s-g1`: Production June 2012 - May 2026; dual-motor AWD from 2014; Long Range 670 hp. The P-series and the 1,020 hp Plaid are left out as performance versions (Tesla Model S).
+- `rivian-r1s-g1`: Generation 2 replaced it in 2024; 1,025 hp is the Gen 2 quad motor. Gen 1 versions made 533, 665 and 835 hp; the 402 hp version was only planned (Rivian R1S, Rivian R1T). Apply only together with rivian-r1s-g2.
+- `rivian-r1t-g1`: Generation 2 replaced it in 2024; 1,025 hp is labelled 'Quad Motor Gen 2' (Rivian R1T). Apply only together with rivian-r1t-g2.
+- `rimac-nevera-g1`: Production ended in 2026; the Nevera R (2,107 PS = 2,078 hp) is folded in as it changes no category (Rimac Nevera).
+
+**Still unsure**
+
+- `apollo-gumpert-apollo-g1`: The 789 hp maximum is the 'Race' engine option; Wikipedia lists it as available but does not say it was road legal. manufacturer_still_active left true because the company continues as Apollo Automobil.
+- `koenigsegg-cc8s-g1`: Class is Supercar while CLAUDE.md names Koenigsegg as Hypercar. Same for koenigsegg-ccr-g1.
+- `koenigsegg-jesko-g1`: Start 2021 kept; Wikipedia says 2020 and first customer cars may be 2022. Same decade.
+- `lucid-gravity-g1`: 450 hp minimum unconfirmed: the Wikipedia infobox says 480, apparently copied from the Air.
+- `rivian-edv-commercial-van-g1`: The dual-motor version's output is not given on Wikipedia, so only the 320 hp figure is recorded.
+- `spyker-c4-g1`: 80 hp not found on Wikipedia, which gives only the 30/40 HP rating. Consider parking it if that is not good enough. car_class Sedan is a poor fit for an open tourer.
+- `ariel-nomad-g2`: 300 hp and the 2024 start are not covered by Wikipedia.
+- `spyker-c8-spyder-g1`: manufacturer_still_active false on all Spykers: bankrupt 2021, but the brand showed a new car in August 2026.
+
+### Subaru: 38 added, 0 without a photo, 0 dropped
+
+**Corrected before adding**
+
+- `subaru-leone-gl-loyale-g3`: slash name; live.txt already uses Leone
+- `subaru-brat-g2`: Subaru_BRAT: second generation 1981-1994 (MY1982 on)
+- `subaru-justy-g1`: de_Subaru_Justy: weakest engine 37 kW (50 PS) = 49 hp
+- `subaru-wrx-sti-g1`: same nameplate as live 'Subaru WRX STI' (subaru-wrx-sti-g1)
+- `subaru-wrx-sti-g2`: same nameplate as live 'Subaru WRX STI' (subaru-wrx-sti-g1)
+- `subaru-wrx-sti-g3`: same nameplate as live 'Subaru WRX STI' (subaru-wrx-sti-g1)
+- `subaru-impreza-g2`: The Saab 9-2X is its own record.

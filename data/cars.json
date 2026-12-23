@@ -4611,6 +4611,252 @@
     "image_url": "/cars/alpina-xd4-g1.webp"
   },
   {
+    "id": "apollo-gumpert-apollo-g1",
+    "make": "Gumpert",
+    "model": "Apollo",
+    "generation": 1,
+    "brands": [
+      "Gumpert"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2005,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 641,
+    "power_output_hp_max": 789,
+    "power_output_ranges": [
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/apollo-gumpert-apollo-g1.webp"
+  },
+  {
+    "id": "ariel-atom-g2",
+    "make": "Ariel",
+    "model": "Atom",
+    "generation": 2,
+    "brands": [
+      "Ariel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2003,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ariel-atom-g2.webp",
+    "aliases": [
+      "Atom 2"
+    ]
+  },
+  {
+    "id": "ariel-atom-g3",
+    "make": "Ariel",
+    "model": "Atom",
+    "generation": 3,
+    "brands": [
+      "Ariel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2007,
+    "production_end": 2018,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 245,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ariel-atom-g3.webp",
+    "aliases": [
+      "Atom 3",
+      "Atom 3.5"
+    ]
+  },
+  {
+    "id": "ariel-atom-g4",
+    "make": "Ariel",
+    "model": "Atom",
+    "generation": 4,
+    "brands": [
+      "Ariel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 320,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ariel-atom-g4.webp",
+    "aliases": [
+      "Atom 4"
+    ]
+  },
+  {
+    "id": "ariel-nomad-g1",
+    "make": "Ariel",
+    "model": "Nomad",
+    "generation": 1,
+    "brands": [
+      "Ariel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 235,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ariel-nomad-g1.webp"
+  },
+  {
+    "id": "ariel-nomad-g2",
+    "make": "Ariel",
+    "model": "Nomad",
+    "generation": 2,
+    "brands": [
+      "Ariel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ariel-nomad-g2.webp"
+  },
+  {
     "id": "aston-martin-2-litre-sports-db1-g1",
     "make": "Aston Martin",
     "model": "DB1",
@@ -11015,6 +11261,88 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/audi-v8-g1.webp"
+  },
+  {
+    "id": "bac-mono-g1",
+    "make": "BAC",
+    "model": "Mono",
+    "generation": 1,
+    "brands": [
+      "BAC"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2011,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bac-mono-g1.webp"
+  },
+  {
+    "id": "bac-mono-g2",
+    "make": "BAC",
+    "model": "Mono",
+    "generation": 2,
+    "brands": [
+      "BAC"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 332,
+    "power_output_hp_max": 343,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/bac-mono-g2.webp",
+    "aliases": [
+      "Mono R"
+    ]
   },
   {
     "id": "bentley-3-litre-g1",
@@ -34231,6 +34559,44 @@
     "image_url": "/cars/citroen-zx-g1.webp"
   },
   {
+    "id": "czinger-21c-g1",
+    "make": "Czinger",
+    "model": "21C",
+    "generation": 1,
+    "brands": [
+      "Czinger"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1250,
+    "power_output_hp_max": 1350,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/czinger-21c-g1.webp"
+  },
+  {
     "id": "dacia-1100-g1",
     "make": "Dacia",
     "model": "1100",
@@ -37197,6 +37563,45 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/datsun-sunny-g1.webp"
+  },
+  {
+    "id": "delorean-dmc-12-g1",
+    "make": "DeLorean",
+    "model": "DMC-12",
+    "generation": 1,
+    "brands": [
+      "DeLorean"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1981,
+    "production_end": 1982,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/delorean-dmc-12-g1.webp"
   },
   {
     "id": "dodge-aries-g1",
@@ -45434,6 +45839,86 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/fiat-x1-9-g1.webp"
+  },
+  {
+    "id": "fisker-karma-g1",
+    "make": "Fisker",
+    "model": "Karma",
+    "generation": 1,
+    "brands": [
+      "Fisker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": 2012,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 403,
+    "power_output_hp_max": 403,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/fisker-karma-g1.webp"
+  },
+  {
+    "id": "fisker-ocean-g1",
+    "make": "Fisker",
+    "model": "Ocean",
+    "generation": 1,
+    "brands": [
+      "Fisker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 564,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/fisker-ocean-g1.webp"
   },
   {
     "id": "ford-aerostar-g1",
@@ -72071,6 +72556,401 @@
     ]
   },
   {
+    "id": "koenigsegg-cc850-g1",
+    "make": "Koenigsegg",
+    "model": "CC850",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1365,
+    "power_output_hp_max": 1365,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-cc850-g1.webp"
+  },
+  {
+    "id": "koenigsegg-cc8s-g1",
+    "make": "Koenigsegg",
+    "model": "CC8S",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2002,
+    "production_end": 2003,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 655,
+    "power_output_hp_max": 655,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-cc8s-g1.webp"
+  },
+  {
+    "id": "koenigsegg-ccr-g1",
+    "make": "Koenigsegg",
+    "model": "CCR",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2004,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 806,
+    "power_output_hp_max": 806,
+    "power_output_ranges": [
+      "801-900"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-ccr-g1.webp"
+  },
+  {
+    "id": "koenigsegg-ccx-ccxr-g1",
+    "make": "Koenigsegg",
+    "model": "CCX",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 795,
+    "power_output_hp_max": 1004,
+    "power_output_ranges": [
+      "701-800",
+      "801-900",
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-ccx-ccxr-g1.webp",
+    "aliases": [
+      "CCXR"
+    ]
+  },
+  {
+    "id": "koenigsegg-gemera-g1",
+    "make": "Koenigsegg",
+    "model": "Gemera",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 2300,
+    "power_output_hp_max": 2300,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-gemera-g1.webp"
+  },
+  {
+    "id": "koenigsegg-jesko-g1",
+    "make": "Koenigsegg",
+    "model": "Jesko",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1262,
+    "power_output_hp_max": 1578,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-jesko-g1.webp"
+  },
+  {
+    "id": "koenigsegg-one-1-g1",
+    "make": "Koenigsegg",
+    "model": "One:1",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2014,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1341,
+    "power_output_hp_max": 1341,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-one-1-g1.webp"
+  },
+  {
+    "id": "koenigsegg-regera-g1",
+    "make": "Koenigsegg",
+    "model": "Regera",
+    "generation": 1,
+    "brands": [
+      "Koenigsegg"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2016,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1479,
+    "power_output_hp_max": 1479,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/koenigsegg-regera-g1.webp"
+  },
+  {
+    "id": "ktm-x-bow-g1",
+    "make": "KTM",
+    "model": "X-Bow",
+    "generation": 1,
+    "brands": [
+      "KTM"
+    ],
+    "country_of_origin": "Austrian",
+    "production_start": 2008,
+    "production_end": null,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 237,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ktm-x-bow-g1.webp",
+    "aliases": [
+      "X-Bow GT"
+    ]
+  },
+  {
+    "id": "ktm-x-bow-gt-xr-g1",
+    "make": "KTM",
+    "model": "X-Bow GT-XR",
+    "generation": 1,
+    "brands": [
+      "KTM"
+    ],
+    "country_of_origin": "Austrian",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 493,
+    "power_output_hp_max": 493,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ktm-x-bow-gt-xr-g1.webp"
+  },
+  {
     "id": "lada-110-g1",
     "make": "Lada",
     "model": "110",
@@ -80291,6 +81171,93 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/lotus-seven-g1.webp"
+  },
+  {
+    "id": "lucid-air-g1",
+    "make": "Lucid",
+    "model": "Air",
+    "generation": 1,
+    "brands": [
+      "Lucid"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 430,
+    "power_output_hp_max": 1234,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900",
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lucid-air-g1.webp"
+  },
+  {
+    "id": "lucid-gravity-g1",
+    "make": "Lucid",
+    "model": "Gravity",
+    "generation": 1,
+    "brands": [
+      "Lucid"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 828,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/lucid-gravity-g1.webp"
   },
   {
     "id": "maserati-3200-gt-g1",
@@ -110504,6 +111471,211 @@
     "image_url": "/cars/plymouth-voyager-g3.webp"
   },
   {
+    "id": "polestar-1-g1",
+    "make": "Polestar",
+    "model": "1",
+    "generation": 1,
+    "brands": [
+      "Polestar"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2019,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 609,
+    "power_output_hp_max": 609,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/polestar-1-g1.webp"
+  },
+  {
+    "id": "polestar-2-g1",
+    "make": "Polestar",
+    "model": "2",
+    "generation": 1,
+    "brands": [
+      "Polestar"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2020,
+    "production_end": 2026,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 221,
+    "power_output_hp_max": 469,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/polestar-2-g1.webp"
+  },
+  {
+    "id": "polestar-3-g1",
+    "make": "Polestar",
+    "model": "3",
+    "generation": 1,
+    "brands": [
+      "Polestar"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 295,
+    "power_output_hp_max": 671,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/polestar-3-g1.webp"
+  },
+  {
+    "id": "polestar-4-g1",
+    "make": "Polestar",
+    "model": "4",
+    "generation": 1,
+    "brands": [
+      "Polestar"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 536,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/polestar-4-g1.webp"
+  },
+  {
+    "id": "polestar-5-g1",
+    "make": "Polestar",
+    "model": "5",
+    "generation": 1,
+    "brands": [
+      "Polestar"
+    ],
+    "country_of_origin": "Swedish",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 737,
+    "power_output_hp_max": 872,
+    "power_output_ranges": [
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/polestar-5-g1.webp"
+  },
+  {
     "id": "pontiac-firebird-g2",
     "make": "Pontiac",
     "model": "Firebird",
@@ -111126,6 +112298,47 @@
     "image_url": "/cars/porsche-904-g1.webp"
   },
   {
+    "id": "porsche-911-carrera-rs-g1",
+    "make": "Porsche",
+    "model": "911 Carrera RS",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1972,
+    "production_end": 1973,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-carrera-rs-g1.webp",
+    "aliases": [
+      "Carrera RS 2.7"
+    ]
+  },
+  {
     "id": "porsche-911-g1",
     "make": "Porsche",
     "model": "911",
@@ -111463,6 +112676,784 @@
     "image_url": "/cars/porsche-911-g8.webp"
   },
   {
+    "id": "porsche-911-gt2-g1",
+    "make": "Porsche",
+    "model": "911 GT2",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1995,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 424,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt2-g1.webp"
+  },
+  {
+    "id": "porsche-911-gt2-g2",
+    "make": "Porsche",
+    "model": "911 GT2",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2001,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 456,
+    "power_output_hp_max": 476,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt2-g2.webp"
+  },
+  {
+    "id": "porsche-911-gt2-g3",
+    "make": "Porsche",
+    "model": "911 GT2",
+    "generation": 3,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 523,
+    "power_output_hp_max": 523,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt2-g3.webp"
+  },
+  {
+    "id": "porsche-911-gt2-rs-g1",
+    "make": "Porsche",
+    "model": "911 GT2 RS",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2012,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 612,
+    "power_output_hp_max": 612,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt2-rs-g1.webp"
+  },
+  {
+    "id": "porsche-911-gt2-rs-g2",
+    "make": "Porsche",
+    "model": "911 GT2 RS",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2017,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 690,
+    "power_output_hp_max": 690,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt2-rs-g2.webp"
+  },
+  {
+    "id": "porsche-911-gt3-g1",
+    "make": "Porsche",
+    "model": "911 GT3",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-g1.webp"
+  },
+  {
+    "id": "porsche-911-gt3-g2",
+    "make": "Porsche",
+    "model": "911 GT3",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 409,
+    "power_output_hp_max": 429,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-g2.webp"
+  },
+  {
+    "id": "porsche-911-gt3-g3",
+    "make": "Porsche",
+    "model": "911 GT3",
+    "generation": 3,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 468,
+    "power_output_hp_max": 493,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-g3.webp"
+  },
+  {
+    "id": "porsche-911-gt3-g4",
+    "make": "Porsche",
+    "model": "911 GT3",
+    "generation": 4,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 503,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-g4.webp"
+  },
+  {
+    "id": "porsche-911-gt3-rs-g1",
+    "make": "Porsche",
+    "model": "911 GT3 RS",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 376,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-rs-g1.webp"
+  },
+  {
+    "id": "porsche-911-gt3-rs-g2",
+    "make": "Porsche",
+    "model": "911 GT3 RS",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 409,
+    "power_output_hp_max": 493,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-rs-g2.webp"
+  },
+  {
+    "id": "porsche-911-gt3-rs-g3",
+    "make": "Porsche",
+    "model": "911 GT3 RS",
+    "generation": 3,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 493,
+    "power_output_hp_max": 513,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-rs-g3.webp"
+  },
+  {
+    "id": "porsche-911-gt3-rs-g4",
+    "make": "Porsche",
+    "model": "911 GT3 RS",
+    "generation": 4,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2022,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 518,
+    "power_output_hp_max": 518,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-gt3-rs-g4.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g1",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1975,
+    "production_end": 1989,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 234,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g1.webp",
+    "aliases": [
+      "930"
+    ]
+  },
+  {
+    "id": "porsche-911-turbo-g2",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1990,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 316,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g2.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g3",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 3,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1995,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 402,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g3.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g4",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 4,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 444,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g4.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g5",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 5,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 473,
+    "power_output_hp_max": 523,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g5.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g6",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 6,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 513,
+    "power_output_hp_max": 599,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g6.webp"
+  },
+  {
+    "id": "porsche-911-turbo-g7",
+    "make": "Porsche",
+    "model": "911 Turbo",
+    "generation": 7,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 572,
+    "power_output_hp_max": 701,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-911-turbo-g7.webp"
+  },
+  {
     "id": "porsche-912-g1",
     "make": "Porsche",
     "model": "912",
@@ -111579,6 +113570,44 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/porsche-918-spyder-g1.webp"
+  },
+  {
+    "id": "porsche-924-carrera-gts-g1",
+    "make": "Porsche",
+    "model": "924 Carrera GTS",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1981,
+    "production_end": 1981,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 242,
+    "power_output_hp_max": 266,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-924-carrera-gts-g1.webp"
   },
   {
     "id": "porsche-924-g1",
@@ -111964,6 +113993,126 @@
         "aspiration": "Naturally aspirated",
         "displacement_cc": 3995
       }
+    ]
+  },
+  {
+    "id": "porsche-boxster-spyder-g1",
+    "make": "Porsche",
+    "model": "Boxster Spyder",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2010,
+    "production_end": 2012,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 316,
+    "power_output_hp_max": 316,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-boxster-spyder-g1.webp"
+  },
+  {
+    "id": "porsche-boxster-spyder-g2",
+    "make": "Porsche",
+    "model": "Boxster Spyder",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 370,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-boxster-spyder-g2.webp"
+  },
+  {
+    "id": "porsche-boxster-spyder-g3",
+    "make": "Porsche",
+    "model": "Boxster Spyder",
+    "generation": 3,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 414,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-boxster-spyder-g3.webp",
+    "aliases": [
+      "718 Spyder"
     ]
   },
   {
@@ -112393,6 +114542,87 @@
     ]
   },
   {
+    "id": "porsche-cayman-gt4-g1",
+    "make": "Porsche",
+    "model": "Cayman GT4",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2015,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 380,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-cayman-gt4-g1.webp"
+  },
+  {
+    "id": "porsche-cayman-gt4-g2",
+    "make": "Porsche",
+    "model": "Cayman GT4",
+    "generation": 2,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2019,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 414,
+    "power_output_hp_max": 414,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-cayman-gt4-g2.webp",
+    "aliases": [
+      "718 Cayman GT4"
+    ]
+  },
+  {
     "id": "porsche-macan-electric-g1",
     "make": "Porsche",
     "model": "Macan Electric",
@@ -112659,6 +114889,44 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/porsche-taycan-g1.webp"
+  },
+  {
+    "id": "porsche-taycan-turbo-gt-g1",
+    "make": "Porsche",
+    "model": "Taycan Turbo GT",
+    "generation": 1,
+    "brands": [
+      "Porsche"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 1019,
+    "power_output_hp_max": 1019,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/porsche-taycan-turbo-gt-g1.webp"
   },
   {
     "id": "renault-10-g1",
@@ -116080,14 +118348,59 @@
     ],
     "country_of_origin": "Croatian",
     "production_start": 2022,
-    "production_end": null,
+    "production_end": 2026,
     "body_style": "Coupe",
     "drivetrain": [
       "AWD"
     ],
     "car_class": "Hypercar",
     "power_output_hp_min": 1888,
-    "power_output_hp_max": 1888
+    "power_output_hp_max": 2078,
+    "aliases": [
+      "Nevera R"
+    ]
+  },
+  {
+    "id": "rivian-edv-commercial-van-g1",
+    "make": "Rivian",
+    "model": "EDV",
+    "generation": 1,
+    "brands": [
+      "Rivian"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 320,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rivian-edv-commercial-van-g1.webp",
+    "aliases": [
+      "Commercial Van",
+      "Delivery"
+    ]
   },
   {
     "engine_layouts": [
@@ -116106,13 +118419,10 @@
       "2020s"
     ],
     "power_output_ranges": [
-      "401-500",
       "501-600",
       "601-700",
       "701-800",
-      "801-900",
-      "901-1000",
-      "1000+"
+      "801-900"
     ],
     "image_url": "/cars/rivian-r1s-g1.webp",
     "id": "rivian-r1s-g1",
@@ -116124,14 +118434,57 @@
     ],
     "country_of_origin": "American",
     "production_start": 2022,
-    "production_end": null,
+    "production_end": 2024,
     "body_style": "SUV",
     "drivetrain": [
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 402,
-    "power_output_hp_max": 1025
+    "power_output_hp_min": 533,
+    "power_output_hp_max": 835
+  },
+  {
+    "id": "rivian-r1s-g2",
+    "make": "Rivian",
+    "model": "R1S",
+    "generation": 2,
+    "brands": [
+      "Rivian"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 533,
+    "power_output_hp_max": 1025,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900",
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rivian-r1s-g2.webp"
   },
   {
     "engine_layouts": [
@@ -116153,9 +118506,7 @@
       "501-600",
       "601-700",
       "701-800",
-      "801-900",
-      "901-1000",
-      "1000+"
+      "801-900"
     ],
     "image_url": "/cars/rivian-r1t-g1.webp",
     "id": "rivian-r1t-g1",
@@ -116167,14 +118518,99 @@
     ],
     "country_of_origin": "American",
     "production_start": 2021,
-    "production_end": null,
+    "production_end": 2024,
     "body_style": "Pickup Truck",
     "drivetrain": [
       "AWD"
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 533,
-    "power_output_hp_max": 1025
+    "power_output_hp_max": 835
+  },
+  {
+    "id": "rivian-r1t-g2",
+    "make": "Rivian",
+    "model": "R1T",
+    "generation": 2,
+    "brands": [
+      "Rivian"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 533,
+    "power_output_hp_max": 1025,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900",
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rivian-r1t-g2.webp"
+  },
+  {
+    "id": "rivian-r2-g1",
+    "make": "Rivian",
+    "model": "R2",
+    "generation": 1,
+    "brands": [
+      "Rivian"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 656,
+    "power_output_ranges": [
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/rivian-r2-g1.webp"
   },
   {
     "id": "rolls-royce-20-25-g1",
@@ -120727,6 +123163,160 @@
     "image_url": "/cars/smart-roadster-g1.webp"
   },
   {
+    "id": "spyker-c8-aileron-g1",
+    "make": "Spyker",
+    "model": "C8 Aileron",
+    "generation": 1,
+    "brands": [
+      "Spyker"
+    ],
+    "country_of_origin": "Dutch",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/spyker-c8-aileron-g1.webp"
+  },
+  {
+    "id": "spyker-c8-laviolette-g1",
+    "make": "Spyker",
+    "model": "C8 Laviolette",
+    "generation": 1,
+    "brands": [
+      "Spyker"
+    ],
+    "country_of_origin": "Dutch",
+    "production_start": 2001,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/spyker-c8-laviolette-g1.webp"
+  },
+  {
+    "id": "spyker-c8-spyder-g1",
+    "make": "Spyker",
+    "model": "C8 Spyder",
+    "generation": 1,
+    "brands": [
+      "Spyker"
+    ],
+    "country_of_origin": "Dutch",
+    "production_start": 2001,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/spyker-c8-spyder-g1.webp"
+  },
+  {
+    "id": "subaru-1000-g1",
+    "make": "Subaru",
+    "model": "1000",
+    "generation": 1,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1966,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 66,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-1000-g1.webp"
+  },
+  {
     "id": "subaru-360-g1",
     "make": "Subaru",
     "model": "360",
@@ -120889,6 +123479,46 @@
     ]
   },
   {
+    "id": "subaru-brat-g2",
+    "make": "Subaru",
+    "model": "BRAT",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 73,
+    "power_output_hp_max": 94,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-brat-g2.webp"
+  },
+  {
     "id": "subaru-brz-g1",
     "make": "Subaru",
     "model": "BRZ",
@@ -120927,6 +123557,46 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/subaru-brz-g1.webp"
+  },
+  {
+    "id": "subaru-brz-g2",
+    "make": "Subaru",
+    "model": "BRZ",
+    "generation": 2,
+    "brands": [
+      "Subaru",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 228,
+    "power_output_hp_max": 228,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-brz-g2.webp"
   },
   {
     "id": "subaru-crosstrek-g1",
@@ -121047,6 +123717,87 @@
     "image_url": "/cars/subaru-crosstrek-g3.webp"
   },
   {
+    "id": "subaru-exiga-g1",
+    "make": "Subaru",
+    "model": "Exiga",
+    "generation": 1,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2018,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 146,
+    "power_output_hp_max": 222,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-exiga-g1.webp"
+  },
+  {
+    "id": "subaru-ff-1-g1",
+    "make": "Subaru",
+    "model": "ff-1",
+    "generation": 1,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1969,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 61,
+    "power_output_hp_max": 79,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-ff-1-g1.webp"
+  },
+  {
     "id": "subaru-forester-g1",
     "make": "Subaru",
     "model": "Forester",
@@ -121085,6 +123836,210 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/subaru-forester-g1.webp"
+  },
+  {
+    "id": "subaru-forester-g2",
+    "make": "Subaru",
+    "model": "Forester",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 123,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-forester-g2.webp"
+  },
+  {
+    "id": "subaru-forester-g3",
+    "make": "Subaru",
+    "model": "Forester",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-forester-g3.webp"
+  },
+  {
+    "id": "subaru-forester-g4",
+    "make": "Subaru",
+    "model": "Forester",
+    "generation": 4,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-forester-g4.webp"
+  },
+  {
+    "id": "subaru-forester-g5",
+    "make": "Subaru",
+    "model": "Forester",
+    "generation": 5,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-forester-g5.webp"
+  },
+  {
+    "id": "subaru-forester-g6",
+    "make": "Subaru",
+    "model": "Forester",
+    "generation": 6,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 194,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-forester-g6.webp"
   },
   {
     "id": "subaru-impreza-g1",
@@ -121129,6 +124084,254 @@
     "image_url": "/cars/subaru-impreza-g1.webp"
   },
   {
+    "id": "subaru-impreza-g2",
+    "make": "Subaru",
+    "model": "Impreza",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 247,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-impreza-g2.webp"
+  },
+  {
+    "id": "subaru-impreza-g3",
+    "make": "Subaru",
+    "model": "Impreza",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-impreza-g3.webp"
+  },
+  {
+    "id": "subaru-impreza-g4",
+    "make": "Subaru",
+    "model": "Impreza",
+    "generation": 4,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2011,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-impreza-g4.webp"
+  },
+  {
+    "id": "subaru-impreza-g5",
+    "make": "Subaru",
+    "model": "Impreza",
+    "generation": 5,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 152,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-impreza-g5.webp"
+  },
+  {
+    "id": "subaru-impreza-g6",
+    "make": "Subaru",
+    "model": "Impreza",
+    "generation": 6,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 152,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-impreza-g6.webp"
+  },
+  {
+    "id": "subaru-justy-g1",
+    "make": "Subaru",
+    "model": "Justy",
+    "generation": 1,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1984,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 49,
+    "power_output_hp_max": 73,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-justy-g1.webp"
+  },
+  {
     "id": "subaru-legacy-g1",
     "make": "Subaru",
     "model": "Legacy",
@@ -121168,6 +124371,255 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/subaru-legacy-g1.webp"
+  },
+  {
+    "id": "subaru-legacy-g2",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1993,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g2.webp"
+  },
+  {
+    "id": "subaru-legacy-g3",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 123,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g3.webp"
+  },
+  {
+    "id": "subaru-legacy-g4",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 4,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 136,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g4.webp"
+  },
+  {
+    "id": "subaru-legacy-g5",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 5,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g5.webp"
+  },
+  {
+    "id": "subaru-legacy-g6",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 6,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 256,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g6.webp"
+  },
+  {
+    "id": "subaru-legacy-g7",
+    "make": "Subaru",
+    "model": "Legacy",
+    "generation": 7,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 182,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-legacy-g7.webp"
   },
   {
     "id": "subaru-legacy-touring-wagon-g2",
@@ -121252,6 +124704,94 @@
     "image_url": "/cars/subaru-leone-g1.webp"
   },
   {
+    "id": "subaru-leone-g2",
+    "make": "Subaru",
+    "model": "Leone",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1979,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-leone-g2.webp"
+  },
+  {
+    "id": "subaru-leone-gl-loyale-g3",
+    "make": "Subaru",
+    "model": "Leone",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1984,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 134,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-leone-gl-loyale-g3.webp",
+    "aliases": [
+      "GL",
+      "Loyale"
+    ]
+  },
+  {
     "id": "subaru-levorg-g1",
     "make": "Subaru",
     "model": "Levorg",
@@ -121292,6 +124832,45 @@
     "image_url": "/cars/subaru-levorg-g1.webp"
   },
   {
+    "id": "subaru-levorg-g2",
+    "make": "Subaru",
+    "model": "Levorg",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 271,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-levorg-g2.webp"
+  },
+  {
     "id": "subaru-outback-g1",
     "make": "Subaru",
     "model": "Outback",
@@ -121329,6 +124908,254 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/subaru-outback-g1.webp"
+  },
+  {
+    "id": "subaru-outback-g2",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1999,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 156,
+    "power_output_hp_max": 212,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g2.webp"
+  },
+  {
+    "id": "subaru-outback-g3",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g3.webp"
+  },
+  {
+    "id": "subaru-outback-g4",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 4,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 256,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g4.webp"
+  },
+  {
+    "id": "subaru-outback-g5",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 5,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4",
+      "Flat-6"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 256,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g5.webp"
+  },
+  {
+    "id": "subaru-outback-g6",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 6,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 169,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g6.webp"
+  },
+  {
+    "id": "subaru-outback-g7",
+    "make": "Subaru",
+    "model": "Outback",
+    "generation": 7,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-outback-g7.webp"
   },
   {
     "id": "subaru-solterra-g1",
@@ -121413,6 +125240,45 @@
     ]
   },
   {
+    "id": "subaru-trailseeker-g1",
+    "make": "Subaru",
+    "model": "Trailseeker",
+    "generation": 1,
+    "brands": [
+      "Subaru",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-trailseeker-g1.webp"
+  },
+  {
     "id": "subaru-tribeca-g1",
     "make": "Subaru",
     "model": "Tribeca",
@@ -121456,6 +125322,47 @@
     ]
   },
   {
+    "id": "subaru-uncharted-g1",
+    "make": "Subaru",
+    "model": "Uncharted",
+    "generation": 1,
+    "brands": [
+      "Subaru",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 221,
+    "power_output_hp_max": 338,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-uncharted-g1.webp"
+  },
+  {
     "id": "subaru-wrx-g1",
     "make": "Subaru",
     "model": "WRX",
@@ -121494,6 +125401,212 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/subaru-wrx-g1.webp"
+  },
+  {
+    "id": "subaru-wrx-g2",
+    "make": "Subaru",
+    "model": "WRX",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 271,
+    "power_output_hp_max": 271,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-wrx-g2.webp"
+  },
+  {
+    "id": "subaru-wrx-sti-g1",
+    "make": "Subaru",
+    "model": "WRX STI",
+    "generation": 1,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1994,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 247,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-wrx-sti-g1.webp",
+    "aliases": [
+      "Impreza WRX STI"
+    ]
+  },
+  {
+    "id": "subaru-wrx-sti-g2",
+    "make": "Subaru",
+    "model": "WRX STI",
+    "generation": 2,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 261,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-wrx-sti-g2.webp",
+    "aliases": [
+      "Impreza WRX STI"
+    ]
+  },
+  {
+    "id": "subaru-wrx-sti-g3",
+    "make": "Subaru",
+    "model": "WRX STI",
+    "generation": 3,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 295,
+    "power_output_hp_max": 316,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-wrx-sti-g3.webp",
+    "aliases": [
+      "Impreza WRX STI"
+    ]
+  },
+  {
+    "id": "subaru-wrx-sti-g4",
+    "make": "Subaru",
+    "model": "WRX STI",
+    "generation": 4,
+    "brands": [
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 341,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/subaru-wrx-sti-g4.webp"
   },
   {
     "id": "subaru-xt-g1",
@@ -123481,7 +127594,7 @@
     ],
     "country_of_origin": "American",
     "production_start": 2012,
-    "production_end": null,
+    "production_end": 2026,
     "decades": [
       "2010s",
       "2020s"
@@ -123491,14 +127604,17 @@
     ],
     "body_style": "Sedan",
     "drivetrain": [
-      "RWD"
+      "RWD",
+      "AWD"
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 302,
-    "power_output_hp_max": 416,
+    "power_output_hp_max": 670,
     "power_output_ranges": [
       "301-400",
-      "401-500"
+      "401-500",
+      "501-600",
+      "601-700"
     ],
     "transmission": [
       "Automatic"
@@ -123594,6 +127710,45 @@
     "car_class": "SUV",
     "power_output_hp_min": 280,
     "power_output_hp_max": 456
+  },
+  {
+    "id": "tesla-roadster-g1",
+    "make": "Tesla",
+    "model": "Roadster",
+    "generation": 1,
+    "brands": [
+      "Tesla"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 248,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tesla-roadster-g1.webp"
   },
   {
     "id": "toyota-2000gt-g1",
@@ -138598,5 +142753,122 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/volvo-xc90-g2.webp"
+  },
+  {
+    "id": "zenvo-st1-g1",
+    "make": "Zenvo",
+    "model": "ST1",
+    "generation": 1,
+    "brands": [
+      "Zenvo"
+    ],
+    "country_of_origin": "Danish",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1089,
+    "power_output_hp_max": 1089,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/zenvo-st1-g1.webp"
+  },
+  {
+    "id": "zenvo-ts1-gt-g1",
+    "make": "Zenvo",
+    "model": "TS1 GT",
+    "generation": 1,
+    "brands": [
+      "Zenvo"
+    ],
+    "country_of_origin": "Danish",
+    "production_start": 2016,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1104,
+    "power_output_hp_max": 1104,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/zenvo-ts1-gt-g1.webp"
+  },
+  {
+    "id": "zenvo-tsr-s-g1",
+    "make": "Zenvo",
+    "model": "TSR-S",
+    "generation": 1,
+    "brands": [
+      "Zenvo"
+    ],
+    "country_of_origin": "Danish",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1177,
+    "power_output_hp_max": 1177,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/zenvo-tsr-s-g1.webp"
   }
 ]
