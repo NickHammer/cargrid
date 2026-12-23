@@ -1103,3 +1103,17 @@ joining generations whose badge changed: Integra g5, and AMG GT g1.
 - `plymouth-voyager-g3`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
 
 **`dodge-coronet-super-bee-g1` removed** as a second copy of `dodge-super-bee-g1`.
+
+## Live Honda and Nissan check (2026-12-23)
+
+All 235 live Honda and Nissan records were compared with Wikipedia; 136 were corrected
+(63 Honda, 72 Nissan, and the Infiniti Q60). Most were US model years standing in for
+the global launch, or Japanese and European engines, AWD and diesels left out. Power
+belonging to a performance version (Integra and Accord Type R, Ariya and Patrol Nismo,
+Micra Super Turbo) came out of the ordinary car. "Pulsar NX / NX" had merged two cars
+and is now the Pulsar NX only. New photos: Integra g3 and g4 (were Type Rs), Maxima g1
+(was a wagon).
+
+Open: `nissan-stanza-g1` covers three generations; `nissan-patrol-g1` shows the 1958
+Patrol before it; Patrol generation numbers are one or more too low, because the
+first and Y60 generations are missing.

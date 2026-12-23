@@ -3282,7 +3282,7 @@
       ],
       "featured": "Vietnamese",
       "minCandidates": 3,
-      "avgCandidates": 133.2
+      "avgCandidates": 133.4
     },
     {
       "id": "grid-2027-01-10",
@@ -3405,7 +3405,7 @@
       ],
       "featured": "North American",
       "minCandidates": 14,
-      "avgCandidates": 193.4
+      "avgCandidates": 193.6
     },
     {
       "id": "grid-2027-01-13",
@@ -3446,7 +3446,7 @@
       ],
       "featured": "Rotary",
       "minCandidates": 3,
-      "avgCandidates": 172.1
+      "avgCandidates": 172.7
     },
     {
       "id": "grid-2027-01-14",
@@ -3487,7 +3487,7 @@
       ],
       "featured": "8",
       "minCandidates": 6,
-      "avgCandidates": 142.1
+      "avgCandidates": 142.2
     },
     {
       "id": "grid-2027-01-15",
@@ -3569,7 +3569,7 @@
       ],
       "featured": "Inline-8",
       "minCandidates": 7,
-      "avgCandidates": 103.8
+      "avgCandidates": 103.7
     },
     {
       "id": "grid-2027-01-17",
@@ -3651,7 +3651,7 @@
       ],
       "featured": "Peugeot",
       "minCandidates": 7,
-      "avgCandidates": 108.4
+      "avgCandidates": 108.3
     },
     {
       "id": "grid-2027-01-19",
@@ -3692,7 +3692,7 @@
       ],
       "featured": "Bentley",
       "minCandidates": 8,
-      "avgCandidates": 159.8
+      "avgCandidates": 159.9
     },
     {
       "id": "grid-2027-01-20",
@@ -3815,7 +3815,7 @@
       ],
       "featured": "Audi",
       "minCandidates": 8,
-      "avgCandidates": 154.9
+      "avgCandidates": 155.3
     },
     {
       "id": "grid-2027-01-23",
@@ -3856,7 +3856,7 @@
       ],
       "featured": "2000s",
       "minCandidates": 22,
-      "avgCandidates": 168.2
+      "avgCandidates": 168.6
     },
     {
       "id": "grid-2027-01-24",
@@ -3897,7 +3897,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 10,
-      "avgCandidates": 95
+      "avgCandidates": 95.2
     },
     {
       "id": "grid-2027-01-25",
@@ -3938,7 +3938,7 @@
       ],
       "featured": "Sports Car",
       "minCandidates": 5,
-      "avgCandidates": 148.1
+      "avgCandidates": 148.2
     },
     {
       "id": "grid-2027-01-26",
@@ -4061,7 +4061,7 @@
       ],
       "featured": "1950s",
       "minCandidates": 27,
-      "avgCandidates": 185
+      "avgCandidates": 185.3
     },
     {
       "id": "grid-2027-01-29",
@@ -4143,7 +4143,7 @@
       ],
       "featured": "2010s",
       "minCandidates": 13,
-      "avgCandidates": 142.8
+      "avgCandidates": 143
     },
     {
       "id": "grid-2027-01-31",
@@ -4265,8 +4265,8 @@
         }
       ],
       "featured": "Sedan",
-      "minCandidates": 13,
-      "avgCandidates": 125.9
+      "minCandidates": 14,
+      "avgCandidates": 126.4
     },
     {
       "id": "grid-2027-02-03",
@@ -4348,7 +4348,7 @@
       ],
       "featured": "Romanian",
       "minCandidates": 4,
-      "avgCandidates": 112.4
+      "avgCandidates": 112.3
     },
     {
       "id": "grid-2027-02-05",
@@ -4389,7 +4389,7 @@
       ],
       "featured": "MG",
       "minCandidates": 3,
-      "avgCandidates": 171.2
+      "avgCandidates": 171.7
     },
     {
       "id": "grid-2027-02-06",
@@ -4430,7 +4430,7 @@
       ],
       "featured": "Diesel",
       "minCandidates": 11,
-      "avgCandidates": 103.7
+      "avgCandidates": 103.8
     },
     {
       "id": "grid-2027-02-07",
@@ -4471,7 +4471,7 @@
       ],
       "featured": "0-100",
       "minCandidates": 21,
-      "avgCandidates": 69.8
+      "avgCandidates": 70.1
     },
     {
       "id": "grid-2027-02-08",
@@ -4512,7 +4512,7 @@
       ],
       "featured": "Manual",
       "minCandidates": 11,
-      "avgCandidates": 193.8
+      "avgCandidates": 194.1
     },
     {
       "id": "grid-2027-02-09",
@@ -4553,7 +4553,7 @@
       ],
       "featured": "Mitsubishi",
       "minCandidates": 10,
-      "avgCandidates": 154.4
+      "avgCandidates": 155.1
     },
     {
       "id": "grid-2027-02-10",
@@ -4594,7 +4594,7 @@
       ],
       "featured": "3000-4000",
       "minCandidates": 8,
-      "avgCandidates": 154.8
+      "avgCandidates": 155.1
     },
     {
       "id": "grid-2027-02-11",
@@ -4635,7 +4635,7 @@
       ],
       "featured": "Holden",
       "minCandidates": 13,
-      "avgCandidates": 170.6
+      "avgCandidates": 170.4
     },
     {
       "id": "grid-2027-02-12",
@@ -4799,7 +4799,7 @@
       ],
       "featured": "1990s",
       "minCandidates": 10,
-      "avgCandidates": 132.3
+      "avgCandidates": 132.4
     },
     {
       "id": "grid-2027-02-16",
@@ -5004,7 +5004,7 @@
       ],
       "featured": "1940s",
       "minCandidates": 6,
-      "avgCandidates": 72.3
+      "avgCandidates": 72.7
     },
     {
       "id": "grid-2027-02-21",
@@ -5045,7 +5045,7 @@
       ],
       "featured": "SUV",
       "minCandidates": 11,
-      "avgCandidates": 154.6
+      "avgCandidates": 155.2
     },
     {
       "id": "grid-2027-02-22",
@@ -5086,7 +5086,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 17,
-      "avgCandidates": 100.2
+      "avgCandidates": 100.3
     },
     {
       "id": "grid-2027-02-23",
@@ -5168,7 +5168,7 @@
       ],
       "featured": "Pontiac",
       "minCandidates": 4,
-      "avgCandidates": 142.9
+      "avgCandidates": 143.1
     },
     {
       "id": "grid-2027-02-25",
@@ -5332,7 +5332,7 @@
       ],
       "featured": "101-200",
       "minCandidates": 9,
-      "avgCandidates": 192.3
+      "avgCandidates": 193
     },
     {
       "id": "grid-2027-03-01",
@@ -5455,7 +5455,7 @@
       ],
       "featured": "SEAT",
       "minCandidates": 6,
-      "avgCandidates": 121.4
+      "avgCandidates": 121.7
     },
     {
       "id": "grid-2027-03-04",
@@ -5496,7 +5496,7 @@
       ],
       "featured": "Opel",
       "minCandidates": 5,
-      "avgCandidates": 121.9
+      "avgCandidates": 122.3
     },
     {
       "id": "grid-2027-03-05",
@@ -5537,7 +5537,7 @@
       ],
       "featured": "Muscle Car",
       "minCandidates": 4,
-      "avgCandidates": 135.1
+      "avgCandidates": 135.2
     },
     {
       "id": "grid-2027-03-06",
@@ -5578,7 +5578,7 @@
       ],
       "featured": "CVT",
       "minCandidates": 14,
-      "avgCandidates": 58.2
+      "avgCandidates": 58.4
     },
     {
       "id": "grid-2027-03-07",
@@ -5619,7 +5619,7 @@
       ],
       "featured": "Plug-in Hybrid",
       "minCandidates": 11,
-      "avgCandidates": 146.9
+      "avgCandidates": 147.2
     },
     {
       "id": "grid-2027-03-08",
@@ -5660,7 +5660,7 @@
       ],
       "featured": "Acura",
       "minCandidates": 3,
-      "avgCandidates": 197.1
+      "avgCandidates": 197.9
     },
     {
       "id": "grid-2027-03-09",
@@ -5783,7 +5783,7 @@
       ],
       "featured": "Ferrari",
       "minCandidates": 9,
-      "avgCandidates": 141.2
+      "avgCandidates": 141.6
     },
     {
       "id": "grid-2027-03-12",
@@ -5824,7 +5824,7 @@
       ],
       "featured": "Lancia",
       "minCandidates": 4,
-      "avgCandidates": 102.3
+      "avgCandidates": 102.9
     },
     {
       "id": "grid-2027-03-13",
@@ -5906,7 +5906,7 @@
       ],
       "featured": "W12",
       "minCandidates": 5,
-      "avgCandidates": 213.3
+      "avgCandidates": 213.6
     },
     {
       "id": "grid-2027-03-15",
@@ -5988,7 +5988,7 @@
       ],
       "featured": "BMW Group",
       "minCandidates": 6,
-      "avgCandidates": 59.2
+      "avgCandidates": 59.3
     },
     {
       "id": "grid-2027-03-17",
@@ -6070,7 +6070,7 @@
       ],
       "featured": "Toyota",
       "minCandidates": 9,
-      "avgCandidates": 138.8
+      "avgCandidates": 139
     },
     {
       "id": "grid-2027-03-19",
@@ -6111,7 +6111,7 @@
       ],
       "featured": "GMC",
       "minCandidates": 15,
-      "avgCandidates": 85.3
+      "avgCandidates": 85.4
     },
     {
       "id": "grid-2027-03-20",
@@ -6193,7 +6193,7 @@
       ],
       "featured": "Swedish",
       "minCandidates": 18,
-      "avgCandidates": 107
+      "avgCandidates": 107.1
     },
     {
       "id": "grid-2027-03-22",
@@ -6234,7 +6234,7 @@
       ],
       "featured": "Honda Motor",
       "minCandidates": 16,
-      "avgCandidates": 37.1
+      "avgCandidates": 37.2
     },
     {
       "id": "grid-2027-03-23",
@@ -6275,7 +6275,7 @@
       ],
       "featured": "Van",
       "minCandidates": 5,
-      "avgCandidates": 182.3
+      "avgCandidates": 183.2
     },
     {
       "id": "grid-2027-03-24",
@@ -6316,7 +6316,7 @@
       ],
       "featured": "Dacia",
       "minCandidates": 16,
-      "avgCandidates": 125.9
+      "avgCandidates": 126.1
     },
     {
       "id": "grid-2027-03-25",
@@ -6398,7 +6398,7 @@
       ],
       "featured": "European",
       "minCandidates": 9,
-      "avgCandidates": 273.4
+      "avgCandidates": 273.7
     },
     {
       "id": "grid-2027-03-27",
@@ -6480,7 +6480,7 @@
       ],
       "featured": "Czech",
       "minCandidates": 5,
-      "avgCandidates": 143
+      "avgCandidates": 144
     },
     {
       "id": "grid-2027-03-29",
@@ -6521,7 +6521,7 @@
       ],
       "featured": "Subaru",
       "minCandidates": 11,
-      "avgCandidates": 126.1
+      "avgCandidates": 127.4
     },
     {
       "id": "grid-2027-03-30",
@@ -6603,7 +6603,7 @@
       ],
       "featured": "901-1000",
       "minCandidates": 6,
-      "avgCandidates": 135.1
+      "avgCandidates": 135.3
     },
     {
       "id": "grid-2027-04-01",
@@ -6644,7 +6644,7 @@
       ],
       "featured": "5",
       "minCandidates": 9,
-      "avgCandidates": 110.8
+      "avgCandidates": 111.2
     },
     {
       "id": "grid-2027-04-02",
@@ -6726,7 +6726,7 @@
       ],
       "featured": "Suzuki",
       "minCandidates": 7,
-      "avgCandidates": 78.8
+      "avgCandidates": 78.9
     },
     {
       "id": "grid-2027-04-04",
@@ -6767,7 +6767,7 @@
       ],
       "featured": "Rolls-Royce",
       "minCandidates": 6,
-      "avgCandidates": 83.6
+      "avgCandidates": 83.9
     },
     {
       "id": "grid-2027-04-05",
@@ -6808,7 +6808,7 @@
       ],
       "featured": "Jeep",
       "minCandidates": 9,
-      "avgCandidates": 166.4
+      "avgCandidates": 166.8
     },
     {
       "id": "grid-2027-04-06",
@@ -6849,7 +6849,7 @@
       ],
       "featured": "Daewoo",
       "minCandidates": 15,
-      "avgCandidates": 34.8
+      "avgCandidates": 34.7
     },
     {
       "id": "grid-2027-04-07",
@@ -6890,7 +6890,7 @@
       ],
       "featured": "V8",
       "minCandidates": 5,
-      "avgCandidates": 134
+      "avgCandidates": 134.2
     },
     {
       "id": "grid-2027-04-08",
@@ -6972,7 +6972,7 @@
       ],
       "featured": "Automatic",
       "minCandidates": 11,
-      "avgCandidates": 223.7
+      "avgCandidates": 223.9
     },
     {
       "id": "grid-2027-04-10",
@@ -7013,7 +7013,7 @@
       ],
       "featured": "Italian",
       "minCandidates": 82,
-      "avgCandidates": 178.4
+      "avgCandidates": 178.8
     },
     {
       "id": "grid-2027-04-11",
@@ -7095,7 +7095,7 @@
       ],
       "featured": "British",
       "minCandidates": 13,
-      "avgCandidates": 123.8
+      "avgCandidates": 124.2
     },
     {
       "id": "grid-2027-04-13",
@@ -7136,7 +7136,7 @@
       ],
       "featured": "Wagon",
       "minCandidates": 6,
-      "avgCandidates": 125
+      "avgCandidates": 125.2
     },
     {
       "id": "grid-2027-04-14",
@@ -7259,7 +7259,7 @@
       ],
       "featured": "Renault-Nissan-Mitsubishi",
       "minCandidates": 5,
-      "avgCandidates": 205.8
+      "avgCandidates": 206.1
     },
     {
       "id": "grid-2027-04-17",
@@ -7300,7 +7300,7 @@
       ],
       "featured": "2020s",
       "minCandidates": 9,
-      "avgCandidates": 201.2
+      "avgCandidates": 201.8
     },
     {
       "id": "grid-2027-04-18",
@@ -7341,7 +7341,7 @@
       ],
       "featured": "AWD",
       "minCandidates": 4,
-      "avgCandidates": 132.3
+      "avgCandidates": 134
     },
     {
       "id": "grid-2027-04-19",
@@ -7423,7 +7423,7 @@
       ],
       "featured": "Inline-3",
       "minCandidates": 8,
-      "avgCandidates": 182.1
+      "avgCandidates": 182.3
     },
     {
       "id": "grid-2027-04-21",
@@ -7505,7 +7505,7 @@
       ],
       "featured": "Oceanian",
       "minCandidates": 11,
-      "avgCandidates": 152.9
+      "avgCandidates": 153
     },
     {
       "id": "grid-2027-04-23",
@@ -7546,7 +7546,7 @@
       ],
       "featured": "V12",
       "minCandidates": 11,
-      "avgCandidates": 99.8
+      "avgCandidates": 99.9
     },
     {
       "id": "grid-2027-04-24",
@@ -7587,7 +7587,7 @@
       ],
       "featured": "Kia",
       "minCandidates": 3,
-      "avgCandidates": 128.1
+      "avgCandidates": 128.4
     },
     {
       "id": "grid-2027-04-25",
@@ -7628,7 +7628,7 @@
       ],
       "featured": "Japanese",
       "minCandidates": 17,
-      "avgCandidates": 197.7
+      "avgCandidates": 197.8
     },
     {
       "id": "grid-2027-04-26",
@@ -7669,7 +7669,7 @@
       ],
       "featured": "Lexus",
       "minCandidates": 10,
-      "avgCandidates": 184.8
+      "avgCandidates": 185.1
     },
     {
       "id": "grid-2027-04-27",
@@ -7710,7 +7710,7 @@
       ],
       "featured": "Scion",
       "minCandidates": 9,
-      "avgCandidates": 125.4
+      "avgCandidates": 125.3
     },
     {
       "id": "grid-2027-04-28",
@@ -7751,7 +7751,7 @@
       ],
       "featured": "1920s",
       "minCandidates": 5,
-      "avgCandidates": 122.2
+      "avgCandidates": 122.3
     },
     {
       "id": "grid-2027-04-29",
@@ -7792,7 +7792,7 @@
       ],
       "featured": "Electric",
       "minCandidates": 4,
-      "avgCandidates": 169.8
+      "avgCandidates": 169.9
     },
     {
       "id": "grid-2027-04-30",
@@ -7833,7 +7833,7 @@
       ],
       "featured": "Skoda",
       "minCandidates": 9,
-      "avgCandidates": 136
+      "avgCandidates": 135.9
     },
     {
       "id": "grid-2027-05-01",
@@ -7874,7 +7874,7 @@
       ],
       "featured": "BMW",
       "minCandidates": 6,
-      "avgCandidates": 155.4
+      "avgCandidates": 155.8
     },
     {
       "id": "grid-2027-05-02",
@@ -7915,7 +7915,7 @@
       ],
       "featured": "Hot Hatch",
       "minCandidates": 6,
-      "avgCandidates": 76.2
+      "avgCandidates": 76.4
     },
     {
       "id": "grid-2027-05-03",
@@ -7956,7 +7956,7 @@
       ],
       "featured": "Pickup Truck",
       "minCandidates": 17,
-      "avgCandidates": 82.2
+      "avgCandidates": 82.1
     },
     {
       "id": "grid-2027-05-04",
@@ -8161,7 +8161,7 @@
       ],
       "featured": "false",
       "minCandidates": 27,
-      "avgCandidates": 118
+      "avgCandidates": 118.2
     },
     {
       "id": "grid-2027-05-09",
@@ -8202,7 +8202,7 @@
       ],
       "featured": "3",
       "minCandidates": 17,
-      "avgCandidates": 109.9
+      "avgCandidates": 110.6
     },
     {
       "id": "grid-2027-05-10",
@@ -8243,7 +8243,7 @@
       ],
       "featured": "V10",
       "minCandidates": 5,
-      "avgCandidates": 190.6
+      "avgCandidates": 190.7
     },
     {
       "id": "grid-2027-05-11",
@@ -8284,7 +8284,7 @@
       ],
       "featured": "Lada",
       "minCandidates": 5,
-      "avgCandidates": 147.4
+      "avgCandidates": 147.8
     },
     {
       "id": "grid-2027-05-12",
@@ -8325,7 +8325,7 @@
       ],
       "featured": "1000+",
       "minCandidates": 6,
-      "avgCandidates": 205.8
+      "avgCandidates": 206.4
     },
     {
       "id": "grid-2027-05-13",
@@ -8366,7 +8366,7 @@
       ],
       "featured": "1930s",
       "minCandidates": 8,
-      "avgCandidates": 94.1
+      "avgCandidates": 94.2
     },
     {
       "id": "grid-2027-05-14",
@@ -8448,7 +8448,7 @@
       ],
       "featured": "10",
       "minCandidates": 5,
-      "avgCandidates": 215.4
+      "avgCandidates": 215.6
     },
     {
       "id": "grid-2027-05-16",
@@ -8489,7 +8489,7 @@
       ],
       "featured": "VinFast",
       "minCandidates": 3,
-      "avgCandidates": 136.6
+      "avgCandidates": 136.9
     },
     {
       "id": "grid-2027-05-17",
@@ -8530,7 +8530,7 @@
       ],
       "featured": "Convertible",
       "minCandidates": 5,
-      "avgCandidates": 166.8
+      "avgCandidates": 167
     },
     {
       "id": "grid-2027-05-18",
@@ -8612,7 +8612,7 @@
       ],
       "featured": "Hybrid",
       "minCandidates": 10,
-      "avgCandidates": 76.2
+      "avgCandidates": 76.6
     },
     {
       "id": "grid-2027-05-20",
@@ -8858,7 +8858,7 @@
       ],
       "featured": "1980s",
       "minCandidates": 12,
-      "avgCandidates": 107.4
+      "avgCandidates": 107.7
     },
     {
       "id": "grid-2027-05-26",
@@ -9022,7 +9022,7 @@
       ],
       "featured": "Front-engine",
       "minCandidates": 11,
-      "avgCandidates": 270.6
+      "avgCandidates": 270.7
     },
     {
       "id": "grid-2027-05-30",
@@ -9063,7 +9063,7 @@
       ],
       "featured": "Naturally aspirated",
       "minCandidates": 5,
-      "avgCandidates": 132.6
+      "avgCandidates": 132.9
     },
     {
       "id": "grid-2027-05-31",
@@ -9104,7 +9104,7 @@
       ],
       "featured": "Inline-4",
       "minCandidates": 3,
-      "avgCandidates": 218.2
+      "avgCandidates": 218.4
     },
     {
       "id": "grid-2027-06-01",
@@ -9145,7 +9145,7 @@
       ],
       "featured": "Russian",
       "minCandidates": 7,
-      "avgCandidates": 95.4
+      "avgCandidates": 95.7
     },
     {
       "id": "grid-2027-06-02",
@@ -9186,7 +9186,7 @@
       ],
       "featured": "Buick",
       "minCandidates": 15,
-      "avgCandidates": 185.6
+      "avgCandidates": 186
     },
     {
       "id": "grid-2027-06-03",
@@ -9309,7 +9309,7 @@
       ],
       "featured": "Flat-4",
       "minCandidates": 10,
-      "avgCandidates": 68.9
+      "avgCandidates": 69
     },
     {
       "id": "grid-2027-06-06",
@@ -9432,7 +9432,7 @@
       ],
       "featured": "601-700",
       "minCandidates": 9,
-      "avgCandidates": 75
+      "avgCandidates": 75.1
     },
     {
       "id": "grid-2027-06-09",
@@ -9473,7 +9473,7 @@
       ],
       "featured": "Mercedes-Benz Group",
       "minCandidates": 5,
-      "avgCandidates": 134.4
+      "avgCandidates": 134.8
     },
     {
       "id": "grid-2027-06-10",
@@ -9514,7 +9514,7 @@
       ],
       "featured": "Van",
       "minCandidates": 6,
-      "avgCandidates": 105
+      "avgCandidates": 105.1
     },
     {
       "id": "grid-2027-06-11",
@@ -9555,7 +9555,7 @@
       ],
       "featured": "Inline-6",
       "minCandidates": 19,
-      "avgCandidates": 81.6
+      "avgCandidates": 81.7
     },
     {
       "id": "grid-2027-06-12",
@@ -9596,7 +9596,7 @@
       ],
       "featured": "Pickup Truck",
       "minCandidates": 6,
-      "avgCandidates": 151.2
+      "avgCandidates": 151.3
     },
     {
       "id": "grid-2027-06-13",
@@ -9637,7 +9637,7 @@
       ],
       "featured": "Jaguar",
       "minCandidates": 3,
-      "avgCandidates": 128.9
+      "avgCandidates": 129
     },
     {
       "id": "grid-2027-06-14",
@@ -9678,7 +9678,7 @@
       ],
       "featured": "501-600",
       "minCandidates": 4,
-      "avgCandidates": 68.7
+      "avgCandidates": 68.8
     },
     {
       "id": "grid-2027-06-15",
@@ -9760,7 +9760,7 @@
       ],
       "featured": "Alfa Romeo",
       "minCandidates": 20,
-      "avgCandidates": 144
+      "avgCandidates": 143.9
     },
     {
       "id": "grid-2027-06-17",
@@ -9801,7 +9801,7 @@
       ],
       "featured": "401-500",
       "minCandidates": 21,
-      "avgCandidates": 156.7
+      "avgCandidates": 156.9
     },
     {
       "id": "grid-2027-06-18",
@@ -9842,7 +9842,7 @@
       ],
       "featured": "Electric",
       "minCandidates": 17,
-      "avgCandidates": 93.7
+      "avgCandidates": 94.1
     },
     {
       "id": "grid-2027-06-19",
@@ -9883,7 +9883,7 @@
       ],
       "featured": "Bugatti",
       "minCandidates": 6,
-      "avgCandidates": 141.4
+      "avgCandidates": 141.7
     },
     {
       "id": "grid-2027-06-20",
@@ -9924,7 +9924,7 @@
       ],
       "featured": "Renault",
       "minCandidates": 16,
-      "avgCandidates": 119.8
+      "avgCandidates": 120.1
     },
     {
       "id": "grid-2027-06-21",
@@ -9965,7 +9965,7 @@
       ],
       "featured": "2",
       "minCandidates": 5,
-      "avgCandidates": 228.6
+      "avgCandidates": 228.7
     },
     {
       "id": "grid-2027-06-22",
@@ -10047,7 +10047,7 @@
       ],
       "featured": "Aston Martin",
       "minCandidates": 4,
-      "avgCandidates": 138.3
+      "avgCandidates": 138.4
     },
     {
       "id": "grid-2027-06-24",
@@ -10211,7 +10211,7 @@
       ],
       "featured": "201-300",
       "minCandidates": 3,
-      "avgCandidates": 189.9
+      "avgCandidates": 190.4
     },
     {
       "id": "grid-2027-06-28",
@@ -10252,7 +10252,7 @@
       ],
       "featured": "Turbocharged",
       "minCandidates": 6,
-      "avgCandidates": 143.3
+      "avgCandidates": 143.7
     },
     {
       "id": "grid-2027-06-29",
@@ -10293,7 +10293,7 @@
       ],
       "featured": "Stellantis",
       "minCandidates": 84,
-      "avgCandidates": 224.6
+      "avgCandidates": 225
     },
     {
       "id": "grid-2027-06-30",
@@ -10334,7 +10334,7 @@
       ],
       "featured": "Off-Road",
       "minCandidates": 3,
-      "avgCandidates": 148.2
+      "avgCandidates": 149
     },
     {
       "id": "grid-2027-07-01",
@@ -10416,7 +10416,7 @@
       ],
       "featured": "Volvo",
       "minCandidates": 6,
-      "avgCandidates": 166.8
+      "avgCandidates": 167.1
     },
     {
       "id": "grid-2027-07-03",
@@ -10457,7 +10457,7 @@
       ],
       "featured": "4",
       "minCandidates": 8,
-      "avgCandidates": 175.2
+      "avgCandidates": 175.6
     },
     {
       "id": "grid-2027-07-04",
@@ -10498,7 +10498,7 @@
       ],
       "featured": "Vauxhall",
       "minCandidates": 6,
-      "avgCandidates": 115.8
+      "avgCandidates": 115.9
     },
     {
       "id": "grid-2027-07-05",
@@ -10580,7 +10580,7 @@
       ],
       "featured": "Nissan",
       "minCandidates": 28,
-      "avgCandidates": 135.6
+      "avgCandidates": 136
     },
     {
       "id": "grid-2027-07-07",
@@ -10621,7 +10621,7 @@
       ],
       "featured": "VW Group",
       "minCandidates": 48,
-      "avgCandidates": 269.3
+      "avgCandidates": 269.6
     },
     {
       "id": "grid-2027-07-08",
@@ -10703,7 +10703,7 @@
       ],
       "featured": "Rotary",
       "minCandidates": 8,
-      "avgCandidates": 100.6
+      "avgCandidates": 100.9
     },
     {
       "id": "grid-2027-07-10",
@@ -10785,7 +10785,7 @@
       ],
       "featured": "Chevrolet",
       "minCandidates": 28,
-      "avgCandidates": 178.1
+      "avgCandidates": 178.4
     },
     {
       "id": "grid-2027-07-12",
@@ -10867,7 +10867,7 @@
       ],
       "featured": "Wagon",
       "minCandidates": 3,
-      "avgCandidates": 102.3
+      "avgCandidates": 102.6
     },
     {
       "id": "grid-2027-07-14",
@@ -10908,7 +10908,7 @@
       ],
       "featured": "Peugeot",
       "minCandidates": 12,
-      "avgCandidates": 120.3
+      "avgCandidates": 120.8
     },
     {
       "id": "grid-2027-07-15",
@@ -10949,7 +10949,7 @@
       ],
       "featured": "Bentley",
       "minCandidates": 8,
-      "avgCandidates": 115.3
+      "avgCandidates": 115.4
     },
     {
       "id": "grid-2027-07-16",
@@ -11031,7 +11031,7 @@
       ],
       "featured": "Lotus",
       "minCandidates": 4,
-      "avgCandidates": 185.3
+      "avgCandidates": 185.7
     },
     {
       "id": "grid-2027-07-18",
@@ -11072,7 +11072,7 @@
       ],
       "featured": "Audi",
       "minCandidates": 19,
-      "avgCandidates": 154.6
+      "avgCandidates": 155.3
     },
     {
       "id": "grid-2027-07-19",
@@ -11113,7 +11113,7 @@
       ],
       "featured": "2000s",
       "minCandidates": 27,
-      "avgCandidates": 131.2
+      "avgCandidates": 131.6
     },
     {
       "id": "grid-2027-07-20",
@@ -11154,7 +11154,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 23,
-      "avgCandidates": 129.8
+      "avgCandidates": 129.9
     },
     {
       "id": "grid-2027-07-21",
@@ -11195,7 +11195,7 @@
       ],
       "featured": "Sports Car",
       "minCandidates": 15,
-      "avgCandidates": 92.7
+      "avgCandidates": 92.9
     },
     {
       "id": "grid-2027-07-22",
@@ -11277,7 +11277,7 @@
       ],
       "featured": "Porsche",
       "minCandidates": 4,
-      "avgCandidates": 134
+      "avgCandidates": 134.4
     },
     {
       "id": "grid-2027-07-24",
@@ -11318,7 +11318,7 @@
       ],
       "featured": "1950s",
       "minCandidates": 6,
-      "avgCandidates": 54.3
+      "avgCandidates": 54.1
     },
     {
       "id": "grid-2027-07-25",
@@ -11359,7 +11359,7 @@
       ],
       "featured": "General Motors",
       "minCandidates": 7,
-      "avgCandidates": 42.4
+      "avgCandidates": 42.6
     },
     {
       "id": "grid-2027-07-26",
@@ -11400,7 +11400,7 @@
       ],
       "featured": "2010s",
       "minCandidates": 6,
-      "avgCandidates": 210.7
+      "avgCandidates": 211.1
     },
     {
       "id": "grid-2027-07-27",
@@ -11441,7 +11441,7 @@
       ],
       "featured": "Genesis",
       "minCandidates": 4,
-      "avgCandidates": 68.3
+      "avgCandidates": 68.4
     },
     {
       "id": "grid-2027-07-28",
@@ -11481,8 +11481,8 @@
         }
       ],
       "featured": "Honda",
-      "minCandidates": 14,
-      "avgCandidates": 68
+      "minCandidates": 15,
+      "avgCandidates": 68.3
     },
     {
       "id": "grid-2027-07-29",
@@ -11646,7 +11646,7 @@
       ],
       "featured": "MG",
       "minCandidates": 6,
-      "avgCandidates": 64.9
+      "avgCandidates": 65
     },
     {
       "id": "grid-2027-08-02",
@@ -11687,7 +11687,7 @@
       ],
       "featured": "Diesel",
       "minCandidates": 8,
-      "avgCandidates": 104.7
+      "avgCandidates": 104.9
     },
     {
       "id": "grid-2027-08-03",
@@ -11728,7 +11728,7 @@
       ],
       "featured": "0-100",
       "minCandidates": 5,
-      "avgCandidates": 188
+      "avgCandidates": 188.1
     },
     {
       "id": "grid-2027-08-04",
@@ -11769,7 +11769,7 @@
       ],
       "featured": "Manual",
       "minCandidates": 8,
-      "avgCandidates": 174.2
+      "avgCandidates": 174.3
     },
     {
       "id": "grid-2027-08-05",
@@ -11851,7 +11851,7 @@
       ],
       "featured": "3000-4000",
       "minCandidates": 8,
-      "avgCandidates": 110.3
+      "avgCandidates": 110.7
     },
     {
       "id": "grid-2027-08-07",
@@ -11892,7 +11892,7 @@
       ],
       "featured": "Holden",
       "minCandidates": 23,
-      "avgCandidates": 128.6
+      "avgCandidates": 128.7
     },
     {
       "id": "grid-2027-08-08",
@@ -11933,7 +11933,7 @@
       ],
       "featured": "Dodge",
       "minCandidates": 8,
-      "avgCandidates": 122.1
+      "avgCandidates": 122.2
     },
     {
       "id": "grid-2027-08-09",
@@ -11974,7 +11974,7 @@
       ],
       "featured": "Citroën",
       "minCandidates": 11,
-      "avgCandidates": 151.8
+      "avgCandidates": 152.2
     },
     {
       "id": "grid-2027-08-10",
@@ -12056,7 +12056,7 @@
       ],
       "featured": "1990s",
       "minCandidates": 4,
-      "avgCandidates": 225.4
+      "avgCandidates": 225.6
     },
     {
       "id": "grid-2027-08-12",
@@ -12097,7 +12097,7 @@
       ],
       "featured": "Mercedes-AMG",
       "minCandidates": 4,
-      "avgCandidates": 96.9
+      "avgCandidates": 97
     },
     {
       "id": "grid-2027-08-13",
@@ -12138,7 +12138,7 @@
       ],
       "featured": "Hypercar",
       "minCandidates": 9,
-      "avgCandidates": 250.6
+      "avgCandidates": 250.9
     },
     {
       "id": "grid-2027-08-14",
@@ -12220,7 +12220,7 @@
       ],
       "featured": "Inline-2",
       "minCandidates": 3,
-      "avgCandidates": 161.3
+      "avgCandidates": 161.7
     },
     {
       "id": "grid-2027-08-16",
@@ -12343,7 +12343,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 3,
-      "avgCandidates": 110.3
+      "avgCandidates": 110.6
     },
     {
       "id": "grid-2027-08-19",
@@ -12548,7 +12548,7 @@
       ],
       "featured": "Hyundai",
       "minCandidates": 8,
-      "avgCandidates": 98.1
+      "avgCandidates": 98.2
     },
     {
       "id": "grid-2027-08-24",
@@ -12712,7 +12712,7 @@
       ],
       "featured": "SEAT",
       "minCandidates": 6,
-      "avgCandidates": 126.4
+      "avgCandidates": 127.1
     },
     {
       "id": "grid-2027-08-28",
@@ -12794,7 +12794,7 @@
       ],
       "featured": "Muscle Car",
       "minCandidates": 4,
-      "avgCandidates": 125.7
+      "avgCandidates": 125.9
     },
     {
       "id": "grid-2027-08-30",
@@ -12876,7 +12876,7 @@
       ],
       "featured": "Plug-in Hybrid",
       "minCandidates": 6,
-      "avgCandidates": 139.2
+      "avgCandidates": 139.4
     },
     {
       "id": "grid-2027-09-01",
@@ -12916,8 +12916,8 @@
         }
       ],
       "featured": "Acura",
-      "minCandidates": 10,
-      "avgCandidates": 63.7
+      "minCandidates": 11,
+      "avgCandidates": 63.8
     },
     {
       "id": "grid-2027-09-02",
@@ -13040,7 +13040,7 @@
       ],
       "featured": "Ferrari",
       "minCandidates": 6,
-      "avgCandidates": 105.8
+      "avgCandidates": 106.7
     },
     {
       "id": "grid-2027-09-05",
@@ -13081,7 +13081,7 @@
       ],
       "featured": "Lancia",
       "minCandidates": 10,
-      "avgCandidates": 105
+      "avgCandidates": 105.1
     },
     {
       "id": "grid-2027-09-06",
@@ -13163,7 +13163,7 @@
       ],
       "featured": "W12",
       "minCandidates": 5,
-      "avgCandidates": 170.9
+      "avgCandidates": 171.6
     },
     {
       "id": "grid-2027-09-08",
@@ -13409,7 +13409,7 @@
       ],
       "featured": "801-900",
       "minCandidates": 5,
-      "avgCandidates": 240.7
+      "avgCandidates": 241
     },
     {
       "id": "grid-2027-09-14",
@@ -13450,7 +13450,7 @@
       ],
       "featured": "Swedish",
       "minCandidates": 7,
-      "avgCandidates": 62.4
+      "avgCandidates": 62.6
     },
     {
       "id": "grid-2027-09-15",
@@ -13491,7 +13491,7 @@
       ],
       "featured": "Honda Motor",
       "minCandidates": 14,
-      "avgCandidates": 59.2
+      "avgCandidates": 59.3
     },
     {
       "id": "grid-2027-09-16",
@@ -13573,7 +13573,7 @@
       ],
       "featured": "Dacia",
       "minCandidates": 16,
-      "avgCandidates": 134.3
+      "avgCandidates": 134.6
     },
     {
       "id": "grid-2027-09-18",
@@ -13696,7 +13696,7 @@
       ],
       "featured": "Datsun",
       "minCandidates": 5,
-      "avgCandidates": 115.1
+      "avgCandidates": 115.4
     },
     {
       "id": "grid-2027-09-21",
@@ -13778,7 +13778,7 @@
       ],
       "featured": "Subaru",
       "minCandidates": 5,
-      "avgCandidates": 173
+      "avgCandidates": 173.1
     },
     {
       "id": "grid-2027-09-23",
@@ -13860,7 +13860,7 @@
       ],
       "featured": "901-1000",
       "minCandidates": 5,
-      "avgCandidates": 138.2
+      "avgCandidates": 138.3
     },
     {
       "id": "grid-2027-09-25",
@@ -13942,7 +13942,7 @@
       ],
       "featured": "Chrysler",
       "minCandidates": 7,
-      "avgCandidates": 144.8
+      "avgCandidates": 145.4
     },
     {
       "id": "grid-2027-09-27",
@@ -13983,7 +13983,7 @@
       ],
       "featured": "Suzuki",
       "minCandidates": 11,
-      "avgCandidates": 59.9
+      "avgCandidates": 60.1
     },
     {
       "id": "grid-2027-09-28",
@@ -14147,7 +14147,7 @@
       ],
       "featured": "V8",
       "minCandidates": 12,
-      "avgCandidates": 184.1
+      "avgCandidates": 184.6
     },
     {
       "id": "grid-2027-10-02",
@@ -14188,7 +14188,7 @@
       ],
       "featured": "Australian",
       "minCandidates": 13,
-      "avgCandidates": 120.8
+      "avgCandidates": 120.9
     },
     {
       "id": "grid-2027-10-03",
@@ -14229,7 +14229,7 @@
       ],
       "featured": "Automatic",
       "minCandidates": 21,
-      "avgCandidates": 150.8
+      "avgCandidates": 151
     },
     {
       "id": "grid-2027-10-04",
@@ -14270,7 +14270,7 @@
       ],
       "featured": "Italian",
       "minCandidates": 10,
-      "avgCandidates": 61.3
+      "avgCandidates": 61.4
     },
     {
       "id": "grid-2027-10-05",
@@ -14311,7 +14311,7 @@
       ],
       "featured": "Hatchback",
       "minCandidates": 11,
-      "avgCandidates": 136.2
+      "avgCandidates": 137.7
     },
     {
       "id": "grid-2027-10-06",
@@ -14393,7 +14393,7 @@
       ],
       "featured": "Wagon",
       "minCandidates": 10,
-      "avgCandidates": 136.6
+      "avgCandidates": 136.9
     },
     {
       "id": "grid-2027-10-08",
@@ -14516,7 +14516,7 @@
       ],
       "featured": "Renault-Nissan-Mitsubishi",
       "minCandidates": 18,
-      "avgCandidates": 118.7
+      "avgCandidates": 119.2
     },
     {
       "id": "grid-2027-10-11",
@@ -14557,7 +14557,7 @@
       ],
       "featured": "2020s",
       "minCandidates": 5,
-      "avgCandidates": 142.4
+      "avgCandidates": 143
     },
     {
       "id": "grid-2027-10-12",
@@ -14598,7 +14598,7 @@
       ],
       "featured": "AWD",
       "minCandidates": 14,
-      "avgCandidates": 228.7
+      "avgCandidates": 228.9
     },
     {
       "id": "grid-2027-10-13",
@@ -14639,7 +14639,7 @@
       ],
       "featured": "Inline-5",
       "minCandidates": 12,
-      "avgCandidates": 212.1
+      "avgCandidates": 212.4
     },
     {
       "id": "grid-2027-10-14",
@@ -14680,7 +14680,7 @@
       ],
       "featured": "Inline-3",
       "minCandidates": 9,
-      "avgCandidates": 247.4
+      "avgCandidates": 247.7
     },
     {
       "id": "grid-2027-10-15",
@@ -14721,7 +14721,7 @@
       ],
       "featured": "FWD",
       "minCandidates": 6,
-      "avgCandidates": 186.6
+      "avgCandidates": 186.9
     },
     {
       "id": "grid-2027-10-16",
@@ -14844,7 +14844,7 @@
       ],
       "featured": "Kia",
       "minCandidates": 3,
-      "avgCandidates": 167.9
+      "avgCandidates": 168.3
     },
     {
       "id": "grid-2027-10-19",
@@ -14885,7 +14885,7 @@
       ],
       "featured": "Japanese",
       "minCandidates": 8,
-      "avgCandidates": 184.7
+      "avgCandidates": 184.9
     },
     {
       "id": "grid-2027-10-20",
@@ -14967,7 +14967,7 @@
       ],
       "featured": "Scion",
       "minCandidates": 5,
-      "avgCandidates": 133.8
+      "avgCandidates": 134.1
     },
     {
       "id": "grid-2027-10-22",
@@ -15090,7 +15090,7 @@
       ],
       "featured": "Skoda",
       "minCandidates": 11,
-      "avgCandidates": 97.6
+      "avgCandidates": 97.8
     },
     {
       "id": "grid-2027-10-25",
@@ -15131,7 +15131,7 @@
       ],
       "featured": "BMW",
       "minCandidates": 5,
-      "avgCandidates": 152.8
+      "avgCandidates": 152.9
     },
     {
       "id": "grid-2027-10-26",
@@ -15172,7 +15172,7 @@
       ],
       "featured": "Hot Hatch",
       "minCandidates": 7,
-      "avgCandidates": 94.6
+      "avgCandidates": 95.7
     },
     {
       "id": "grid-2027-10-27",
@@ -15254,7 +15254,7 @@
       ],
       "featured": "Asian",
       "minCandidates": 11,
-      "avgCandidates": 102.9
+      "avgCandidates": 103
     },
     {
       "id": "grid-2027-10-29",
@@ -15336,7 +15336,7 @@
       ],
       "featured": "Isuzu",
       "minCandidates": 12,
-      "avgCandidates": 102.3
+      "avgCandidates": 102.9
     },
     {
       "id": "grid-2027-10-31",
@@ -15377,7 +15377,7 @@
       ],
       "featured": "Fiat",
       "minCandidates": 11,
-      "avgCandidates": 122.2
+      "avgCandidates": 122.3
     },
     {
       "id": "grid-2027-11-01",
@@ -15418,7 +15418,7 @@
       ],
       "featured": "false",
       "minCandidates": 8,
-      "avgCandidates": 105.4
+      "avgCandidates": 105.7
     },
     {
       "id": "grid-2027-11-02",
@@ -15459,7 +15459,7 @@
       ],
       "featured": "3",
       "minCandidates": 8,
-      "avgCandidates": 182
+      "avgCandidates": 182.8
     },
     {
       "id": "grid-2027-11-03",
@@ -15500,7 +15500,7 @@
       ],
       "featured": "V10",
       "minCandidates": 5,
-      "avgCandidates": 138.4
+      "avgCandidates": 138.6
     },
     {
       "id": "grid-2027-11-04",
@@ -15623,7 +15623,7 @@
       ],
       "featured": "1930s",
       "minCandidates": 8,
-      "avgCandidates": 125.1
+      "avgCandidates": 125.2
     },
     {
       "id": "grid-2027-11-07",
@@ -15705,7 +15705,7 @@
       ],
       "featured": "10",
       "minCandidates": 3,
-      "avgCandidates": 132
+      "avgCandidates": 132.6
     },
     {
       "id": "grid-2027-11-09",
@@ -15746,7 +15746,7 @@
       ],
       "featured": "VinFast",
       "minCandidates": 3,
-      "avgCandidates": 132.3
+      "avgCandidates": 132.4
     },
     {
       "id": "grid-2027-11-10",
@@ -15828,7 +15828,7 @@
       ],
       "featured": "Mid-engine",
       "minCandidates": 9,
-      "avgCandidates": 147.8
+      "avgCandidates": 148.1
     },
     {
       "id": "grid-2027-11-12",
@@ -15869,7 +15869,7 @@
       ],
       "featured": "Hybrid",
       "minCandidates": 28,
-      "avgCandidates": 186.1
+      "avgCandidates": 186.2
     },
     {
       "id": "grid-2027-11-13",
@@ -15951,7 +15951,7 @@
       ],
       "featured": "French",
       "minCandidates": 10,
-      "avgCandidates": 49.9
+      "avgCandidates": 50
     },
     {
       "id": "grid-2027-11-15",
@@ -15992,7 +15992,7 @@
       ],
       "featured": "Coupe",
       "minCandidates": 3,
-      "avgCandidates": 222.7
+      "avgCandidates": 222.8
     },
     {
       "id": "grid-2027-11-16",
@@ -16074,7 +16074,7 @@
       ],
       "featured": "Hatchback",
       "minCandidates": 20,
-      "avgCandidates": 122.2
+      "avgCandidates": 122.6
     },
     {
       "id": "grid-2027-11-18",
@@ -16115,7 +16115,7 @@
       ],
       "featured": "1980s",
       "minCandidates": 8,
-      "avgCandidates": 199.6
+      "avgCandidates": 199.7
     },
     {
       "id": "grid-2027-11-19",
@@ -16197,7 +16197,7 @@
       ],
       "featured": "SUV",
       "minCandidates": 12,
-      "avgCandidates": 138.1
+      "avgCandidates": 138.4
     },
     {
       "id": "grid-2027-11-21",
@@ -16238,7 +16238,7 @@
       ],
       "featured": "Plymouth",
       "minCandidates": 5,
-      "avgCandidates": 137.3
+      "avgCandidates": 137.4
     },
     {
       "id": "grid-2027-11-22",
@@ -16279,7 +16279,7 @@
       ],
       "featured": "Front-engine",
       "minCandidates": 11,
-      "avgCandidates": 155.6
+      "avgCandidates": 156.1
     },
     {
       "id": "grid-2027-11-23",
@@ -16320,7 +16320,7 @@
       ],
       "featured": "Naturally aspirated",
       "minCandidates": 5,
-      "avgCandidates": 106.4
+      "avgCandidates": 106.6
     },
     {
       "id": "grid-2027-11-24",
@@ -16361,7 +16361,7 @@
       ],
       "featured": "Inline-4",
       "minCandidates": 11,
-      "avgCandidates": 161.2
+      "avgCandidates": 161.6
     },
     {
       "id": "grid-2027-11-25",
@@ -16402,7 +16402,7 @@
       ],
       "featured": "Russian",
       "minCandidates": 7,
-      "avgCandidates": 44.2
+      "avgCandidates": 44.3
     },
     {
       "id": "grid-2027-11-26",
@@ -16484,7 +16484,7 @@
       ],
       "featured": "5000+",
       "minCandidates": 3,
-      "avgCandidates": 230.9
+      "avgCandidates": 232.2
     },
     {
       "id": "grid-2027-11-28",
@@ -16648,7 +16648,7 @@
       ],
       "featured": "true",
       "minCandidates": 12,
-      "avgCandidates": 294.9
+      "avgCandidates": 295.1
     },
     {
       "id": "grid-2027-12-02",
@@ -16689,7 +16689,7 @@
       ],
       "featured": "601-700",
       "minCandidates": 19,
-      "avgCandidates": 127.7
+      "avgCandidates": 127.9
     },
     {
       "id": "grid-2027-12-03",
@@ -16771,7 +16771,7 @@
       ],
       "featured": "Van",
       "minCandidates": 3,
-      "avgCandidates": 143
+      "avgCandidates": 143.7
     },
     {
       "id": "grid-2027-12-05",
@@ -16812,7 +16812,7 @@
       ],
       "featured": "Inline-6",
       "minCandidates": 26,
-      "avgCandidates": 73.4
+      "avgCandidates": 73.6
     },
     {
       "id": "grid-2027-12-06",
@@ -16830,8 +16830,8 @@
         },
         {
           "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
+          "value": "2020s",
+          "label": "2020s"
         }
       ],
       "columns": [
@@ -17017,7 +17017,7 @@
       ],
       "featured": "Alfa Romeo",
       "minCandidates": 11,
-      "avgCandidates": 107.4
+      "avgCandidates": 107.6
     },
     {
       "id": "grid-2027-12-11",
@@ -17058,7 +17058,7 @@
       ],
       "featured": "401-500",
       "minCandidates": 23,
-      "avgCandidates": 131.7
+      "avgCandidates": 132.1
     },
     {
       "id": "grid-2027-12-12",
@@ -17181,7 +17181,7 @@
       ],
       "featured": "Renault",
       "minCandidates": 5,
-      "avgCandidates": 143.7
+      "avgCandidates": 143.9
     },
     {
       "id": "grid-2027-12-15",
@@ -17222,7 +17222,7 @@
       ],
       "featured": "2",
       "minCandidates": 5,
-      "avgCandidates": 90.1
+      "avgCandidates": 90.2
     },
     {
       "id": "grid-2027-12-16",
@@ -17262,8 +17262,8 @@
         }
       ],
       "featured": "Coupe",
-      "minCandidates": 23,
-      "avgCandidates": 67.9
+      "minCandidates": 24,
+      "avgCandidates": 68
     },
     {
       "id": "grid-2027-12-17",
@@ -17304,7 +17304,7 @@
       ],
       "featured": "Aston Martin",
       "minCandidates": 10,
-      "avgCandidates": 107
+      "avgCandidates": 107.2
     },
     {
       "id": "grid-2027-12-18",
@@ -17386,7 +17386,7 @@
       ],
       "featured": "Gasoline",
       "minCandidates": 23,
-      "avgCandidates": 195.1
+      "avgCandidates": 195.2
     },
     {
       "id": "grid-2027-12-20",
@@ -17468,7 +17468,7 @@
       ],
       "featured": "201-300",
       "minCandidates": 10,
-      "avgCandidates": 129.1
+      "avgCandidates": 129.7
     },
     {
       "id": "grid-2027-12-22",
@@ -17550,7 +17550,7 @@
       ],
       "featured": "Stellantis",
       "minCandidates": 5,
-      "avgCandidates": 175.6
+      "avgCandidates": 175.8
     },
     {
       "id": "grid-2027-12-24",
@@ -17591,7 +17591,7 @@
       ],
       "featured": "Off-Road",
       "minCandidates": 7,
-      "avgCandidates": 247.4
+      "avgCandidates": 247.6
     },
     {
       "id": "grid-2027-12-25",
@@ -17673,7 +17673,7 @@
       ],
       "featured": "Volvo",
       "minCandidates": 22,
-      "avgCandidates": 124.7
+      "avgCandidates": 125
     },
     {
       "id": "grid-2027-12-27",
@@ -17714,7 +17714,7 @@
       ],
       "featured": "4",
       "minCandidates": 6,
-      "avgCandidates": 215.3
+      "avgCandidates": 216.2
     },
     {
       "id": "grid-2027-12-28",
@@ -17796,7 +17796,7 @@
       ],
       "featured": "Vietnamese",
       "minCandidates": 6,
-      "avgCandidates": 106.1
+      "avgCandidates": 106.3
     },
     {
       "id": "grid-2027-12-30",
@@ -17837,7 +17837,7 @@
       ],
       "featured": "Nissan",
       "minCandidates": 11,
-      "avgCandidates": 63
+      "avgCandidates": 63.2
     },
     {
       "id": "grid-2027-12-31",
@@ -17960,7 +17960,7 @@
       ],
       "featured": "Rotary",
       "minCandidates": 3,
-      "avgCandidates": 179.2
+      "avgCandidates": 179.3
     },
     {
       "id": "grid-2028-01-03",
@@ -18165,7 +18165,7 @@
       ],
       "featured": "Peugeot",
       "minCandidates": 40,
-      "avgCandidates": 157.4
+      "avgCandidates": 157.7
     },
     {
       "id": "grid-2028-01-08",
@@ -18247,7 +18247,7 @@
       ],
       "featured": "12",
       "minCandidates": 4,
-      "avgCandidates": 171.3
+      "avgCandidates": 171.7
     },
     {
       "id": "grid-2028-01-10",
@@ -18288,7 +18288,7 @@
       ],
       "featured": "Lotus",
       "minCandidates": 4,
-      "avgCandidates": 140.4
+      "avgCandidates": 140.6
     },
     {
       "id": "grid-2028-01-11",
@@ -18370,7 +18370,7 @@
       ],
       "featured": "2000s",
       "minCandidates": 14,
-      "avgCandidates": 201.7
+      "avgCandidates": 201.9
     },
     {
       "id": "grid-2028-01-13",
@@ -18493,7 +18493,7 @@
       ],
       "featured": "Mazda",
       "minCandidates": 6,
-      "avgCandidates": 85.2
+      "avgCandidates": 85.3
     },
     {
       "id": "grid-2028-01-16",
@@ -18575,7 +18575,7 @@
       ],
       "featured": "1950s",
       "minCandidates": 37,
-      "avgCandidates": 129.4
+      "avgCandidates": 129.3
     },
     {
       "id": "grid-2028-01-18",
@@ -18657,7 +18657,7 @@
       ],
       "featured": "2010s",
       "minCandidates": 9,
-      "avgCandidates": 162.1
+      "avgCandidates": 162.3
     },
     {
       "id": "grid-2028-01-20",
@@ -18944,7 +18944,7 @@
       ],
       "featured": "Diesel",
       "minCandidates": 4,
-      "avgCandidates": 197.7
+      "avgCandidates": 198.6
     },
     {
       "id": "grid-2028-01-27",
@@ -18985,7 +18985,7 @@
       ],
       "featured": "0-100",
       "minCandidates": 10,
-      "avgCandidates": 290
+      "avgCandidates": 290.1
     },
     {
       "id": "grid-2028-01-28",
@@ -19026,7 +19026,7 @@
       ],
       "featured": "Manual",
       "minCandidates": 9,
-      "avgCandidates": 131.3
+      "avgCandidates": 131.4
     },
     {
       "id": "grid-2028-01-29",
@@ -19108,7 +19108,7 @@
       ],
       "featured": "3000-4000",
       "minCandidates": 6,
-      "avgCandidates": 115.9
+      "avgCandidates": 116.3
     },
     {
       "id": "grid-2028-01-31",
@@ -19190,7 +19190,7 @@
       ],
       "featured": "Dodge",
       "minCandidates": 8,
-      "avgCandidates": 117.3
+      "avgCandidates": 117.8
     },
     {
       "id": "grid-2028-02-02",
@@ -19207,9 +19207,9 @@
           "label": "AWD"
         },
         {
-          "type": "drivetrain",
-          "value": "FWD",
-          "label": "FWD"
+          "type": "engine_layout",
+          "value": "Inline-4",
+          "label": "Inline-4"
         }
       ],
       "columns": [
@@ -19231,7 +19231,7 @@
       ],
       "featured": "Citroën",
       "minCandidates": 6,
-      "avgCandidates": 112.1
+      "avgCandidates": 115
     },
     {
       "id": "grid-2028-02-03",
@@ -19354,7 +19354,7 @@
       ],
       "featured": "Mercedes-AMG",
       "minCandidates": 12,
-      "avgCandidates": 23.8
+      "avgCandidates": 24.2
     },
     {
       "id": "grid-2028-02-06",
@@ -19395,7 +19395,7 @@
       ],
       "featured": "Hypercar",
       "minCandidates": 5,
-      "avgCandidates": 101.7
+      "avgCandidates": 102
     },
     {
       "id": "grid-2028-02-07",
@@ -19477,7 +19477,7 @@
       ],
       "featured": "Inline-2",
       "minCandidates": 3,
-      "avgCandidates": 137.1
+      "avgCandidates": 137.2
     },
     {
       "id": "grid-2028-02-09",
@@ -19600,7 +19600,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 6,
-      "avgCandidates": 145.7
+      "avgCandidates": 145.8
     },
     {
       "id": "grid-2028-02-12",
@@ -19682,7 +19682,7 @@
       ],
       "featured": "Pontiac",
       "minCandidates": 4,
-      "avgCandidates": 95.8
+      "avgCandidates": 95.9
     },
     {
       "id": "grid-2028-02-14",
@@ -19723,7 +19723,7 @@
       ],
       "featured": "Ford",
       "minCandidates": 34,
-      "avgCandidates": 88.6
+      "avgCandidates": 88.9
     },
     {
       "id": "grid-2028-02-15",
@@ -19805,7 +19805,7 @@
       ],
       "featured": "Hyundai",
       "minCandidates": 4,
-      "avgCandidates": 130
+      "avgCandidates": 130.2
     },
     {
       "id": "grid-2028-02-17",
@@ -19846,7 +19846,7 @@
       ],
       "featured": "101-200",
       "minCandidates": 13,
-      "avgCandidates": 110
+      "avgCandidates": 110.1
     },
     {
       "id": "grid-2028-02-18",
@@ -19887,7 +19887,7 @@
       ],
       "featured": "1960s",
       "minCandidates": 22,
-      "avgCandidates": 169.4
+      "avgCandidates": 169.8
     },
     {
       "id": "grid-2028-02-19",
@@ -19969,7 +19969,7 @@
       ],
       "featured": "SEAT",
       "minCandidates": 6,
-      "avgCandidates": 145.7
+      "avgCandidates": 146.4
     },
     {
       "id": "grid-2028-02-21",
@@ -20010,7 +20010,7 @@
       ],
       "featured": "Opel",
       "minCandidates": 13,
-      "avgCandidates": 228.1
+      "avgCandidates": 228.8
     },
     {
       "id": "grid-2028-02-22",
@@ -20051,7 +20051,7 @@
       ],
       "featured": "Muscle Car",
       "minCandidates": 4,
-      "avgCandidates": 169.3
+      "avgCandidates": 169.4
     },
     {
       "id": "grid-2028-02-23",
@@ -20092,7 +20092,7 @@
       ],
       "featured": "CVT",
       "minCandidates": 14,
-      "avgCandidates": 198.6
+      "avgCandidates": 198.9
     },
     {
       "id": "grid-2028-02-24",
@@ -20133,7 +20133,7 @@
       ],
       "featured": "Plug-in Hybrid",
       "minCandidates": 3,
-      "avgCandidates": 75.2
+      "avgCandidates": 75.3
     },
     {
       "id": "grid-2028-02-25",
@@ -20174,7 +20174,7 @@
       ],
       "featured": "Acura",
       "minCandidates": 3,
-      "avgCandidates": 156
+      "avgCandidates": 156.4
     },
     {
       "id": "grid-2028-02-26",
@@ -20420,7 +20420,7 @@
       ],
       "featured": "W12",
       "minCandidates": 5,
-      "avgCandidates": 212
+      "avgCandidates": 212.2
     },
     {
       "id": "grid-2028-03-03",
@@ -20461,7 +20461,7 @@
       ],
       "featured": "Mercedes-Benz",
       "minCandidates": 5,
-      "avgCandidates": 124
+      "avgCandidates": 123.9
     },
     {
       "id": "grid-2028-03-04",
@@ -20789,7 +20789,7 @@
       ],
       "featured": "Van",
       "minCandidates": 3,
-      "avgCandidates": 104.9
+      "avgCandidates": 105.7
     },
     {
       "id": "grid-2028-03-12",
@@ -20871,7 +20871,7 @@
       ],
       "featured": "Geely",
       "minCandidates": 12,
-      "avgCandidates": 144.1
+      "avgCandidates": 144.3
     },
     {
       "id": "grid-2028-03-14",
@@ -20994,7 +20994,7 @@
       ],
       "featured": "Czech",
       "minCandidates": 7,
-      "avgCandidates": 131.9
+      "avgCandidates": 132.9
     },
     {
       "id": "grid-2028-03-17",
@@ -21035,7 +21035,7 @@
       ],
       "featured": "Subaru",
       "minCandidates": 14,
-      "avgCandidates": 148.7
+      "avgCandidates": 149.7
     },
     {
       "id": "grid-2028-03-18",
@@ -21158,7 +21158,7 @@
       ],
       "featured": "5",
       "minCandidates": 15,
-      "avgCandidates": 181.8
+      "avgCandidates": 181.9
     },
     {
       "id": "grid-2028-03-21",
@@ -21240,7 +21240,7 @@
       ],
       "featured": "Suzuki",
       "minCandidates": 13,
-      "avgCandidates": 105.4
+      "avgCandidates": 105.9
     },
     {
       "id": "grid-2028-03-23",
@@ -21281,7 +21281,7 @@
       ],
       "featured": "Rolls-Royce",
       "minCandidates": 6,
-      "avgCandidates": 131
+      "avgCandidates": 131.2
     },
     {
       "id": "grid-2028-03-24",
@@ -21322,7 +21322,7 @@
       ],
       "featured": "Jeep",
       "minCandidates": 14,
-      "avgCandidates": 110.7
+      "avgCandidates": 110.6
     },
     {
       "id": "grid-2028-03-25",
@@ -21363,7 +21363,7 @@
       ],
       "featured": "Daewoo",
       "minCandidates": 5,
-      "avgCandidates": 145
+      "avgCandidates": 145.2
     },
     {
       "id": "grid-2028-03-26",
@@ -21404,7 +21404,7 @@
       ],
       "featured": "V8",
       "minCandidates": 20,
-      "avgCandidates": 140.7
+      "avgCandidates": 140.9
     },
     {
       "id": "grid-2028-03-27",
@@ -21445,7 +21445,7 @@
       ],
       "featured": "Australian",
       "minCandidates": 16,
-      "avgCandidates": 228.2
+      "avgCandidates": 228.1
     },
     {
       "id": "grid-2028-03-28",
@@ -21486,7 +21486,7 @@
       ],
       "featured": "Automatic",
       "minCandidates": 11,
-      "avgCandidates": 184.6
+      "avgCandidates": 184.8
     },
     {
       "id": "grid-2028-03-29",
@@ -21609,7 +21609,7 @@
       ],
       "featured": "British",
       "minCandidates": 5,
-      "avgCandidates": 122.2
+      "avgCandidates": 122.4
     },
     {
       "id": "grid-2028-04-01",
@@ -21650,7 +21650,7 @@
       ],
       "featured": "Wagon",
       "minCandidates": 4,
-      "avgCandidates": 162.2
+      "avgCandidates": 162.4
     },
     {
       "id": "grid-2028-04-02",
@@ -21732,7 +21732,7 @@
       ],
       "featured": "Volkswagen",
       "minCandidates": 3,
-      "avgCandidates": 94.2
+      "avgCandidates": 94.3
     },
     {
       "id": "grid-2028-04-04",
@@ -21773,7 +21773,7 @@
       ],
       "featured": "Renault-Nissan-Mitsubishi",
       "minCandidates": 8,
-      "avgCandidates": 55.1
+      "avgCandidates": 55.3
     },
     {
       "id": "grid-2028-04-05",
@@ -21896,7 +21896,7 @@
       ],
       "featured": "Inline-5",
       "minCandidates": 3,
-      "avgCandidates": 126
+      "avgCandidates": 126.4
     },
     {
       "id": "grid-2028-04-08",
@@ -21937,7 +21937,7 @@
       ],
       "featured": "Inline-3",
       "minCandidates": 14,
-      "avgCandidates": 63.6
+      "avgCandidates": 63.8
     },
     {
       "id": "grid-2028-04-09",
@@ -21978,7 +21978,7 @@
       ],
       "featured": "FWD",
       "minCandidates": 14,
-      "avgCandidates": 110.7
+      "avgCandidates": 110.8
     },
     {
       "id": "grid-2028-04-10",
@@ -22060,7 +22060,7 @@
       ],
       "featured": "V12",
       "minCandidates": 11,
-      "avgCandidates": 150.9
+      "avgCandidates": 151.2
     },
     {
       "id": "grid-2028-04-12",
@@ -22101,7 +22101,7 @@
       ],
       "featured": "Kia",
       "minCandidates": 3,
-      "avgCandidates": 110.7
+      "avgCandidates": 110.6
     },
     {
       "id": "grid-2028-04-13",
@@ -22142,7 +22142,7 @@
       ],
       "featured": "Japanese",
       "minCandidates": 23,
-      "avgCandidates": 103.6
+      "avgCandidates": 103.8
     },
     {
       "id": "grid-2028-04-14",
@@ -22183,7 +22183,7 @@
       ],
       "featured": "Lexus",
       "minCandidates": 16,
-      "avgCandidates": 216.7
+      "avgCandidates": 217.6
     },
     {
       "id": "grid-2028-04-15",
@@ -22265,7 +22265,7 @@
       ],
       "featured": "1920s",
       "minCandidates": 6,
-      "avgCandidates": 79.3
+      "avgCandidates": 79.7
     },
     {
       "id": "grid-2028-04-17",
@@ -22306,7 +22306,7 @@
       ],
       "featured": "Electric",
       "minCandidates": 11,
-      "avgCandidates": 113.9
+      "avgCandidates": 114.1
     },
     {
       "id": "grid-2028-04-18",
@@ -22446,9 +22446,9 @@
           "label": "General Motors"
         },
         {
-          "type": "country_of_origin",
-          "value": "Japanese",
-          "label": "Japanese"
+          "type": "region",
+          "value": "Asian",
+          "label": "Asian"
         }
       ],
       "columns": [
@@ -22470,7 +22470,7 @@
       ],
       "featured": "Pickup Truck",
       "minCandidates": 22,
-      "avgCandidates": 41.7
+      "avgCandidates": 42.8
     },
     {
       "id": "grid-2028-04-22",
@@ -22634,7 +22634,7 @@
       ],
       "featured": "Fiat",
       "minCandidates": 17,
-      "avgCandidates": 86.7
+      "avgCandidates": 86.9
     },
     {
       "id": "grid-2028-04-26",
@@ -22674,7 +22674,7 @@
         }
       ],
       "featured": "false",
-      "minCandidates": 9,
+      "minCandidates": 8,
       "avgCandidates": 119.2
     },
     {
@@ -22716,7 +22716,7 @@
       ],
       "featured": "3",
       "minCandidates": 13,
-      "avgCandidates": 89.7
+      "avgCandidates": 89.9
     },
     {
       "id": "grid-2028-04-28",
@@ -22757,7 +22757,7 @@
       ],
       "featured": "V10",
       "minCandidates": 5,
-      "avgCandidates": 115.7
+      "avgCandidates": 115.9
     },
     {
       "id": "grid-2028-04-29",
@@ -22798,7 +22798,7 @@
       ],
       "featured": "Lada",
       "minCandidates": 11,
-      "avgCandidates": 103.6
+      "avgCandidates": 103.7
     },
     {
       "id": "grid-2028-04-30",
@@ -22880,7 +22880,7 @@
       ],
       "featured": "1930s",
       "minCandidates": 11,
-      "avgCandidates": 94.6
+      "avgCandidates": 94.7
     },
     {
       "id": "grid-2028-05-02",
@@ -22921,7 +22921,7 @@
       ],
       "featured": "Cadillac",
       "minCandidates": 16,
-      "avgCandidates": 52.2
+      "avgCandidates": 52.4
     },
     {
       "id": "grid-2028-05-03",
@@ -22962,7 +22962,7 @@
       ],
       "featured": "10",
       "minCandidates": 4,
-      "avgCandidates": 129.2
+      "avgCandidates": 129.4
     },
     {
       "id": "grid-2028-05-04",
@@ -23003,7 +23003,7 @@
       ],
       "featured": "VinFast",
       "minCandidates": 6,
-      "avgCandidates": 145.8
+      "avgCandidates": 146.3
     },
     {
       "id": "grid-2028-05-05",
@@ -23044,7 +23044,7 @@
       ],
       "featured": "Convertible",
       "minCandidates": 19,
-      "avgCandidates": 140.9
+      "avgCandidates": 141
     },
     {
       "id": "grid-2028-05-06",
@@ -23125,8 +23125,8 @@
         }
       ],
       "featured": "Hybrid",
-      "minCandidates": 13,
-      "avgCandidates": 100.1
+      "minCandidates": 14,
+      "avgCandidates": 100.3
     },
     {
       "id": "grid-2028-05-08",
@@ -23249,7 +23249,7 @@
       ],
       "featured": "Coupe",
       "minCandidates": 6,
-      "avgCandidates": 210.9
+      "avgCandidates": 211.6
     },
     {
       "id": "grid-2028-05-11",
@@ -23372,7 +23372,7 @@
       ],
       "featured": "1980s",
       "minCandidates": 18,
-      "avgCandidates": 98.8
+      "avgCandidates": 99
     },
     {
       "id": "grid-2028-05-14",
@@ -23412,8 +23412,8 @@
         }
       ],
       "featured": "6",
-      "minCandidates": 23,
-      "avgCandidates": 152.4
+      "minCandidates": 24,
+      "avgCandidates": 152.8
     },
     {
       "id": "grid-2028-05-15",
@@ -23454,7 +23454,7 @@
       ],
       "featured": "SUV",
       "minCandidates": 9,
-      "avgCandidates": 121.4
+      "avgCandidates": 121.7
     },
     {
       "id": "grid-2028-05-16",
@@ -23536,7 +23536,7 @@
       ],
       "featured": "Front-engine",
       "minCandidates": 11,
-      "avgCandidates": 128.4
+      "avgCandidates": 128.6
     },
     {
       "id": "grid-2028-05-18",
@@ -23577,7 +23577,7 @@
       ],
       "featured": "Naturally aspirated",
       "minCandidates": 9,
-      "avgCandidates": 114
+      "avgCandidates": 114.3
     },
     {
       "id": "grid-2028-05-19",
@@ -23618,7 +23618,7 @@
       ],
       "featured": "Inline-4",
       "minCandidates": 8,
-      "avgCandidates": 138
+      "avgCandidates": 138.2
     },
     {
       "id": "grid-2028-05-20",
@@ -23659,7 +23659,7 @@
       ],
       "featured": "Russian",
       "minCandidates": 10,
-      "avgCandidates": 120.1
+      "avgCandidates": 120.2
     },
     {
       "id": "grid-2028-05-21",
@@ -23782,7 +23782,7 @@
       ],
       "featured": "Maserati",
       "minCandidates": 3,
-      "avgCandidates": 147.3
+      "avgCandidates": 147.7
     },
     {
       "id": "grid-2028-05-24",
@@ -23864,7 +23864,7 @@
       ],
       "featured": "South Korean",
       "minCandidates": 7,
-      "avgCandidates": 116.7
+      "avgCandidates": 116.8
     },
     {
       "id": "grid-2028-05-26",
@@ -23905,7 +23905,7 @@
       ],
       "featured": "true",
       "minCandidates": 19,
-      "avgCandidates": 302.3
+      "avgCandidates": 302.9
     },
     {
       "id": "grid-2028-05-27",
@@ -23946,7 +23946,7 @@
       ],
       "featured": "601-700",
       "minCandidates": 18,
-      "avgCandidates": 121.9
+      "avgCandidates": 122.6
     },
     {
       "id": "grid-2028-05-28",
@@ -24028,7 +24028,7 @@
       ],
       "featured": "Van",
       "minCandidates": 7,
-      "avgCandidates": 98.2
+      "avgCandidates": 98.6
     },
     {
       "id": "grid-2028-05-30",
@@ -24068,8 +24068,8 @@
         }
       ],
       "featured": "Inline-6",
-      "minCandidates": 23,
-      "avgCandidates": 206.4
+      "minCandidates": 24,
+      "avgCandidates": 206.6
     },
     {
       "id": "grid-2028-05-31",
@@ -24151,7 +24151,7 @@
       ],
       "featured": "Jaguar",
       "minCandidates": 5,
-      "avgCandidates": 155
+      "avgCandidates": 155.8
     },
     {
       "id": "grid-2028-06-02",
@@ -24274,7 +24274,7 @@
       ],
       "featured": "Alfa Romeo",
       "minCandidates": 13,
-      "avgCandidates": 122.8
+      "avgCandidates": 123.1
     },
     {
       "id": "grid-2028-06-05",
@@ -24315,7 +24315,7 @@
       ],
       "featured": "401-500",
       "minCandidates": 4,
-      "avgCandidates": 201.3
+      "avgCandidates": 201.4
     },
     {
       "id": "grid-2028-06-06",
@@ -24438,7 +24438,7 @@
       ],
       "featured": "Renault",
       "minCandidates": 23,
-      "avgCandidates": 156.2
+      "avgCandidates": 156.4
     },
     {
       "id": "grid-2028-06-09",
@@ -24601,8 +24601,8 @@
         }
       ],
       "featured": "Infiniti",
-      "minCandidates": 10,
-      "avgCandidates": 28.7
+      "minCandidates": 11,
+      "avgCandidates": 28.8
     },
     {
       "id": "grid-2028-06-13",
@@ -24725,7 +24725,7 @@
       ],
       "featured": "201-300",
       "minCandidates": 13,
-      "avgCandidates": 89
+      "avgCandidates": 89.4
     },
     {
       "id": "grid-2028-06-16",
@@ -24766,7 +24766,7 @@
       ],
       "featured": "Turbocharged",
       "minCandidates": 19,
-      "avgCandidates": 157.4
+      "avgCandidates": 158
     },
     {
       "id": "grid-2028-06-17",
@@ -24848,7 +24848,7 @@
       ],
       "featured": "Off-Road",
       "minCandidates": 14,
-      "avgCandidates": 73.9
+      "avgCandidates": 74.7
     },
     {
       "id": "grid-2028-06-19",
@@ -24971,7 +24971,7 @@
       ],
       "featured": "4",
       "minCandidates": 46,
-      "avgCandidates": 107.2
+      "avgCandidates": 107.4
     },
     {
       "id": "grid-2028-06-22",
@@ -25012,7 +25012,7 @@
       ],
       "featured": "Vauxhall",
       "minCandidates": 5,
-      "avgCandidates": 136
+      "avgCandidates": 136.3
     },
     {
       "id": "grid-2028-06-23",
@@ -25053,7 +25053,7 @@
       ],
       "featured": "Vietnamese",
       "minCandidates": 5,
-      "avgCandidates": 110.6
+      "avgCandidates": 111.1
     },
     {
       "id": "grid-2028-06-24",
@@ -25094,7 +25094,7 @@
       ],
       "featured": "Nissan",
       "minCandidates": 23,
-      "avgCandidates": 97
+      "avgCandidates": 97.1
     },
     {
       "id": "grid-2028-06-25",
@@ -25135,7 +25135,7 @@
       ],
       "featured": "VW Group",
       "minCandidates": 24,
-      "avgCandidates": 60.7
+      "avgCandidates": 60.8
     },
     {
       "id": "grid-2028-06-26",
@@ -25217,7 +25217,7 @@
       ],
       "featured": "Rotary",
       "minCandidates": 8,
-      "avgCandidates": 74.9
+      "avgCandidates": 75
     },
     {
       "id": "grid-2028-06-28",
@@ -25299,7 +25299,7 @@
       ],
       "featured": "Chevrolet",
       "minCandidates": 6,
-      "avgCandidates": 174.1
+      "avgCandidates": 174.4
     },
     {
       "id": "grid-2028-06-30",
@@ -25381,7 +25381,7 @@
       ],
       "featured": "Wagon",
       "minCandidates": 6,
-      "avgCandidates": 177.2
+      "avgCandidates": 177.3
     },
     {
       "id": "grid-2028-07-02",
@@ -25422,7 +25422,7 @@
       ],
       "featured": "Peugeot",
       "minCandidates": 8,
-      "avgCandidates": 125.9
+      "avgCandidates": 126
     },
     {
       "id": "grid-2028-07-03",
@@ -25463,7 +25463,7 @@
       ],
       "featured": "Bentley",
       "minCandidates": 10,
-      "avgCandidates": 113.2
+      "avgCandidates": 113.4
     },
     {
       "id": "grid-2028-07-04",
@@ -25545,7 +25545,7 @@
       ],
       "featured": "Lotus",
       "minCandidates": 3,
-      "avgCandidates": 162.7
+      "avgCandidates": 162.9
     },
     {
       "id": "grid-2028-07-06",
@@ -25627,7 +25627,7 @@
       ],
       "featured": "2000s",
       "minCandidates": 16,
-      "avgCandidates": 139
+      "avgCandidates": 139.2
     },
     {
       "id": "grid-2028-07-08",
@@ -25750,7 +25750,7 @@
       ],
       "featured": "Mazda",
       "minCandidates": 26,
-      "avgCandidates": 120.6
+      "avgCandidates": 120.8
     },
     {
       "id": "grid-2028-07-11",
@@ -25873,7 +25873,7 @@
       ],
       "featured": "General Motors",
       "minCandidates": 5,
-      "avgCandidates": 97.7
+      "avgCandidates": 97.8
     },
     {
       "id": "grid-2028-07-14",
@@ -25914,7 +25914,7 @@
       ],
       "featured": "2010s",
       "minCandidates": 13,
-      "avgCandidates": 138
+      "avgCandidates": 138.9
     },
     {
       "id": "grid-2028-07-15",
@@ -25996,7 +25996,7 @@
       ],
       "featured": "Honda",
       "minCandidates": 12,
-      "avgCandidates": 129.7
+      "avgCandidates": 129.9
     },
     {
       "id": "grid-2028-07-17",
@@ -26160,7 +26160,7 @@
       ],
       "featured": "MG",
       "minCandidates": 7,
-      "avgCandidates": 230.7
+      "avgCandidates": 230.9
     },
     {
       "id": "grid-2028-07-21",
@@ -26201,7 +26201,7 @@
       ],
       "featured": "Diesel",
       "minCandidates": 33,
-      "avgCandidates": 166.9
+      "avgCandidates": 167.1
     },
     {
       "id": "grid-2028-07-22",
@@ -26283,7 +26283,7 @@
       ],
       "featured": "Manual",
       "minCandidates": 25,
-      "avgCandidates": 189
+      "avgCandidates": 189.3
     },
     {
       "id": "grid-2028-07-24",
@@ -26296,35 +26296,35 @@
         },
         {
           "type": "brand",
-          "value": "Porsche",
-          "label": "Porsche"
+          "value": "Infiniti",
+          "label": "Infiniti"
         },
         {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
+          "type": "parent_group",
+          "value": "Stellantis",
+          "label": "Stellantis"
         }
       ],
       "columns": [
         {
-          "type": "drivetrain",
-          "value": "AWD",
-          "label": "AWD"
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
         },
         {
           "type": "cylinder_count",
-          "value": "6",
-          "label": "6 cylinders"
+          "value": "4",
+          "label": "4 cylinders"
         },
         {
-          "type": "fuel_type",
-          "value": "Gasoline",
-          "label": "Gasoline"
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
         }
       ],
       "featured": "Mitsubishi",
-      "minCandidates": 5,
-      "avgCandidates": 139.8
+      "minCandidates": 11,
+      "avgCandidates": 89.6
     },
     {
       "id": "grid-2028-07-25",
@@ -26365,7 +26365,7 @@
       ],
       "featured": "3000-4000",
       "minCandidates": 8,
-      "avgCandidates": 116.9
+      "avgCandidates": 117.2
     },
     {
       "id": "grid-2028-07-26",
@@ -26418,36 +26418,36 @@
           "label": "Dodge"
         },
         {
-          "type": "decade",
-          "value": "1950s",
-          "label": "1950s"
+          "type": "brand",
+          "value": "Dacia",
+          "label": "Dacia"
         },
         {
-          "type": "region",
-          "value": "Asian",
-          "label": "Asian"
+          "type": "country_of_origin",
+          "value": "American",
+          "label": "American"
         }
       ],
       "columns": [
         {
-          "type": "body_style",
-          "value": "Pickup Truck",
-          "label": "Pickup Truck"
+          "type": "car_class",
+          "value": "Hatchback",
+          "label": "Hatchback"
         },
         {
-          "type": "body_style",
-          "value": "SUV",
-          "label": "SUV"
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         },
         {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
         }
       ],
       "featured": "Dodge",
-      "minCandidates": 6,
-      "avgCandidates": 61.6
+      "minCandidates": 5,
+      "avgCandidates": 84.6
     },
     {
       "id": "grid-2028-07-28",
@@ -26488,7 +26488,7 @@
       ],
       "featured": "Citroën",
       "minCandidates": 12,
-      "avgCandidates": 102.9
+      "avgCandidates": 102.8
     },
     {
       "id": "grid-2028-07-29",
@@ -26611,7 +26611,7 @@
       ],
       "featured": "Mercedes-AMG",
       "minCandidates": 5,
-      "avgCandidates": 130.2
+      "avgCandidates": 130.7
     },
     {
       "id": "grid-2028-08-01",
@@ -26775,7 +26775,7 @@
       ],
       "featured": "1940s",
       "minCandidates": 12,
-      "avgCandidates": 118.9
+      "avgCandidates": 119.3
     },
     {
       "id": "grid-2028-08-05",
@@ -26857,7 +26857,7 @@
       ],
       "featured": "Minivan",
       "minCandidates": 8,
-      "avgCandidates": 78.3
+      "avgCandidates": 78.9
     },
     {
       "id": "grid-2028-08-07",
@@ -27103,7 +27103,7 @@
       ],
       "featured": "101-200",
       "minCandidates": 6,
-      "avgCandidates": 166.1
+      "avgCandidates": 166.2
     },
     {
       "id": "grid-2028-08-13",
@@ -27144,7 +27144,7 @@
       ],
       "featured": "1960s",
       "minCandidates": 13,
-      "avgCandidates": 168
+      "avgCandidates": 168.3
     },
     {
       "id": "grid-2028-08-14",
@@ -27185,7 +27185,7 @@
       ],
       "featured": "Tata Motors",
       "minCandidates": 3,
-      "avgCandidates": 142.1
+      "avgCandidates": 142.3
     },
     {
       "id": "grid-2028-08-15",
@@ -27226,7 +27226,7 @@
       ],
       "featured": "SEAT",
       "minCandidates": 6,
-      "avgCandidates": 156.1
+      "avgCandidates": 156.6
     },
     {
       "id": "grid-2028-08-16",
@@ -27267,7 +27267,7 @@
       ],
       "featured": "Opel",
       "minCandidates": 6,
-      "avgCandidates": 114.2
+      "avgCandidates": 114.6
     },
     {
       "id": "grid-2028-08-17",
@@ -27349,7 +27349,7 @@
       ],
       "featured": "CVT",
       "minCandidates": 8,
-      "avgCandidates": 118
+      "avgCandidates": 118.2
     },
     {
       "id": "grid-2028-08-19",
@@ -27390,7 +27390,7 @@
       ],
       "featured": "Plug-in Hybrid",
       "minCandidates": 14,
-      "avgCandidates": 92.7
+      "avgCandidates": 92.8
     },
     {
       "id": "grid-2028-08-20",
@@ -27431,7 +27431,7 @@
       ],
       "featured": "Acura",
       "minCandidates": 10,
-      "avgCandidates": 94.8
+      "avgCandidates": 94.9
     },
     {
       "id": "grid-2028-08-21",
@@ -27513,7 +27513,7 @@
       ],
       "featured": "Supercar",
       "minCandidates": 3,
-      "avgCandidates": 109.3
+      "avgCandidates": 109.4
     },
     {
       "id": "grid-2028-08-23",
@@ -27554,7 +27554,7 @@
       ],
       "featured": "Ferrari",
       "minCandidates": 23,
-      "avgCandidates": 208.7
+      "avgCandidates": 208.9
     },
     {
       "id": "grid-2028-08-24",
@@ -27677,7 +27677,7 @@
       ],
       "featured": "W12",
       "minCandidates": 5,
-      "avgCandidates": 212
+      "avgCandidates": 212.2
     },
     {
       "id": "grid-2028-08-27",
@@ -27718,7 +27718,7 @@
       ],
       "featured": "Mercedes-Benz",
       "minCandidates": 5,
-      "avgCandidates": 142.4
+      "avgCandidates": 143.2
     },
     {
       "id": "grid-2028-08-28",
@@ -27800,7 +27800,7 @@
       ],
       "featured": "V6",
       "minCandidates": 58,
-      "avgCandidates": 236.8
+      "avgCandidates": 237
     },
     {
       "id": "grid-2028-08-30",
@@ -27882,7 +27882,7 @@
       ],
       "featured": "GMC",
       "minCandidates": 12,
-      "avgCandidates": 103.7
+      "avgCandidates": 103.8
     },
     {
       "id": "grid-2028-09-01",
@@ -27964,7 +27964,7 @@
       ],
       "featured": "Swedish",
       "minCandidates": 13,
-      "avgCandidates": 95
+      "avgCandidates": 95.1
     },
     {
       "id": "grid-2028-09-03",
@@ -28046,7 +28046,7 @@
       ],
       "featured": "Van",
       "minCandidates": 5,
-      "avgCandidates": 114.9
+      "avgCandidates": 116.2
     },
     {
       "id": "grid-2028-09-05",
@@ -28169,7 +28169,7 @@
       ],
       "featured": "European",
       "minCandidates": 7,
-      "avgCandidates": 211
+      "avgCandidates": 210.9
     },
     {
       "id": "grid-2028-09-08",
@@ -28210,7 +28210,7 @@
       ],
       "featured": "Datsun",
       "minCandidates": 4,
-      "avgCandidates": 121.7
+      "avgCandidates": 122
     },
     {
       "id": "grid-2028-09-09",
@@ -28251,7 +28251,7 @@
       ],
       "featured": "Czech",
       "minCandidates": 11,
-      "avgCandidates": 148.1
+      "avgCandidates": 148
     },
     {
       "id": "grid-2028-09-10",
@@ -28374,7 +28374,7 @@
       ],
       "featured": "901-1000",
       "minCandidates": 6,
-      "avgCandidates": 118.7
+      "avgCandidates": 119.1
     },
     {
       "id": "grid-2028-09-13",
@@ -28497,7 +28497,7 @@
       ],
       "featured": "Suzuki",
       "minCandidates": 4,
-      "avgCandidates": 103.2
+      "avgCandidates": 103.4
     },
     {
       "id": "grid-2028-09-16",
@@ -28579,7 +28579,7 @@
       ],
       "featured": "Jeep",
       "minCandidates": 11,
-      "avgCandidates": 72.7
+      "avgCandidates": 72.8
     },
     {
       "id": "grid-2028-09-18",
@@ -28661,7 +28661,7 @@
       ],
       "featured": "V8",
       "minCandidates": 15,
-      "avgCandidates": 144.1
+      "avgCandidates": 144.2
     },
     {
       "id": "grid-2028-09-20",
@@ -28743,7 +28743,7 @@
       ],
       "featured": "Automatic",
       "minCandidates": 19,
-      "avgCandidates": 187.3
+      "avgCandidates": 187.8
     },
     {
       "id": "grid-2028-09-22",
@@ -28784,7 +28784,7 @@
       ],
       "featured": "Italian",
       "minCandidates": 46,
-      "avgCandidates": 158.2
+      "avgCandidates": 158.7
     },
     {
       "id": "grid-2028-09-23",
@@ -28989,7 +28989,7 @@
       ],
       "featured": "Volkswagen",
       "minCandidates": 21,
-      "avgCandidates": 124.6
+      "avgCandidates": 124.4
     },
     {
       "id": "grid-2028-09-28",
@@ -29030,7 +29030,7 @@
       ],
       "featured": "Renault-Nissan-Mitsubishi",
       "minCandidates": 7,
-      "avgCandidates": 149.9
+      "avgCandidates": 150.4
     },
     {
       "id": "grid-2028-09-29",
@@ -29071,7 +29071,7 @@
       ],
       "featured": "2020s",
       "minCandidates": 9,
-      "avgCandidates": 108.9
+      "avgCandidates": 109.4
     },
     {
       "id": "grid-2028-09-30",
@@ -29112,7 +29112,7 @@
       ],
       "featured": "AWD",
       "minCandidates": 17,
-      "avgCandidates": 114.1
+      "avgCandidates": 115.2
     },
     {
       "id": "grid-2028-10-01",
@@ -29153,7 +29153,7 @@
       ],
       "featured": "Inline-5",
       "minCandidates": 13,
-      "avgCandidates": 80.1
+      "avgCandidates": 80.2
     },
     {
       "id": "grid-2028-10-02",
@@ -29194,7 +29194,7 @@
       ],
       "featured": "Inline-3",
       "minCandidates": 21,
-      "avgCandidates": 70.6
+      "avgCandidates": 70.7
     },
     {
       "id": "grid-2028-10-03",
@@ -29235,7 +29235,7 @@
       ],
       "featured": "FWD",
       "minCandidates": 9,
-      "avgCandidates": 156.3
+      "avgCandidates": 156.4
     },
     {
       "id": "grid-2028-10-04",
@@ -29317,7 +29317,7 @@
       ],
       "featured": "V12",
       "minCandidates": 19,
-      "avgCandidates": 101.7
+      "avgCandidates": 102.2
     },
     {
       "id": "grid-2028-10-06",
@@ -29358,7 +29358,7 @@
       ],
       "featured": "Kia",
       "minCandidates": 9,
-      "avgCandidates": 165.3
+      "avgCandidates": 165.7
     },
     {
       "id": "grid-2028-10-07",
@@ -29399,7 +29399,7 @@
       ],
       "featured": "Japanese",
       "minCandidates": 12,
-      "avgCandidates": 144.2
+      "avgCandidates": 144.8
     },
     {
       "id": "grid-2028-10-08",
@@ -29481,7 +29481,7 @@
       ],
       "featured": "Scion",
       "minCandidates": 8,
-      "avgCandidates": 140
+      "avgCandidates": 140.1
     },
     {
       "id": "grid-2028-10-10",
@@ -29522,7 +29522,7 @@
       ],
       "featured": "1920s",
       "minCandidates": 5,
-      "avgCandidates": 129.6
+      "avgCandidates": 129.8
     },
     {
       "id": "grid-2028-10-11",
@@ -29563,7 +29563,7 @@
       ],
       "featured": "Electric",
       "minCandidates": 7,
-      "avgCandidates": 122.7
+      "avgCandidates": 122.8
     },
     {
       "id": "grid-2028-10-12",
@@ -29604,7 +29604,7 @@
       ],
       "featured": "Skoda",
       "minCandidates": 10,
-      "avgCandidates": 71.9
+      "avgCandidates": 72.2
     },
     {
       "id": "grid-2028-10-13",
@@ -29645,7 +29645,7 @@
       ],
       "featured": "BMW",
       "minCandidates": 5,
-      "avgCandidates": 164.9
+      "avgCandidates": 165.2
     },
     {
       "id": "grid-2028-10-14",
@@ -29768,7 +29768,7 @@
       ],
       "featured": "Asian",
       "minCandidates": 10,
-      "avgCandidates": 107.2
+      "avgCandidates": 107.6
     },
     {
       "id": "grid-2028-10-17",
@@ -29891,7 +29891,7 @@
       ],
       "featured": "Fiat",
       "minCandidates": 11,
-      "avgCandidates": 114.8
+      "avgCandidates": 115
     },
     {
       "id": "grid-2028-10-20",
@@ -29973,7 +29973,7 @@
       ],
       "featured": "3",
       "minCandidates": 15,
-      "avgCandidates": 66.4
+      "avgCandidates": 66.6
     },
     {
       "id": "grid-2028-10-22",
@@ -30014,7 +30014,7 @@
       ],
       "featured": "V10",
       "minCandidates": 5,
-      "avgCandidates": 184
+      "avgCandidates": 184.2
     },
     {
       "id": "grid-2028-10-23",
@@ -30055,7 +30055,7 @@
       ],
       "featured": "Lada",
       "minCandidates": 10,
-      "avgCandidates": 105.7
+      "avgCandidates": 105.9
     },
     {
       "id": "grid-2028-10-24",
@@ -30096,7 +30096,7 @@
       ],
       "featured": "1000+",
       "minCandidates": 5,
-      "avgCandidates": 205.4
+      "avgCandidates": 206
     },
     {
       "id": "grid-2028-10-25",
@@ -30178,7 +30178,7 @@
       ],
       "featured": "Cadillac",
       "minCandidates": 11,
-      "avgCandidates": 121.6
+      "avgCandidates": 121.8
     },
     {
       "id": "grid-2028-10-27",
@@ -30219,7 +30219,7 @@
       ],
       "featured": "10",
       "minCandidates": 3,
-      "avgCandidates": 143.7
+      "avgCandidates": 144.1
     },
     {
       "id": "grid-2028-10-28",
@@ -30301,7 +30301,7 @@
       ],
       "featured": "Convertible",
       "minCandidates": 3,
-      "avgCandidates": 121.8
+      "avgCandidates": 122
     },
     {
       "id": "grid-2028-10-30",
@@ -30342,7 +30342,7 @@
       ],
       "featured": "Mid-engine",
       "minCandidates": 9,
-      "avgCandidates": 108.7
+      "avgCandidates": 108.8
     },
     {
       "id": "grid-2028-10-31",
@@ -30383,7 +30383,7 @@
       ],
       "featured": "Hybrid",
       "minCandidates": 6,
-      "avgCandidates": 79.2
+      "avgCandidates": 79.3
     },
     {
       "id": "grid-2028-11-01",
@@ -30424,7 +30424,7 @@
       ],
       "featured": "German",
       "minCandidates": 4,
-      "avgCandidates": 141.8
+      "avgCandidates": 142
     },
     {
       "id": "grid-2028-11-02",
@@ -30465,7 +30465,7 @@
       ],
       "featured": "French",
       "minCandidates": 5,
-      "avgCandidates": 154.3
+      "avgCandidates": 154.6
     },
     {
       "id": "grid-2028-11-03",
@@ -30547,7 +30547,7 @@
       ],
       "featured": "Mercury",
       "minCandidates": 21,
-      "avgCandidates": 108.7
+      "avgCandidates": 109.1
     },
     {
       "id": "grid-2028-11-05",
@@ -30629,7 +30629,7 @@
       ],
       "featured": "1980s",
       "minCandidates": 38,
-      "avgCandidates": 130.3
+      "avgCandidates": 130.2
     },
     {
       "id": "grid-2028-11-07",
@@ -30670,7 +30670,7 @@
       ],
       "featured": "6",
       "minCandidates": 8,
-      "avgCandidates": 146
+      "avgCandidates": 146.3
     },
     {
       "id": "grid-2028-11-08",
@@ -30711,7 +30711,7 @@
       ],
       "featured": "SUV",
       "minCandidates": 63,
-      "avgCandidates": 119.3
+      "avgCandidates": 119.4
     },
     {
       "id": "grid-2028-11-09",
@@ -30875,7 +30875,7 @@
       ],
       "featured": "Inline-4",
       "minCandidates": 33,
-      "avgCandidates": 168.7
+      "avgCandidates": 169
     },
     {
       "id": "grid-2028-11-13",
@@ -30916,7 +30916,7 @@
       ],
       "featured": "Russian",
       "minCandidates": 7,
-      "avgCandidates": 143.4
+      "avgCandidates": 143.8
     },
     {
       "id": "grid-2028-11-14",
@@ -30957,7 +30957,7 @@
       ],
       "featured": "Buick",
       "minCandidates": 12,
-      "avgCandidates": 123.8
+      "avgCandidates": 124.1
     },
     {
       "id": "grid-2028-11-15",
@@ -30998,7 +30998,7 @@
       ],
       "featured": "5000+",
       "minCandidates": 4,
-      "avgCandidates": 124.7
+      "avgCandidates": 124.9
     },
     {
       "id": "grid-2028-11-16",
@@ -31080,7 +31080,7 @@
       ],
       "featured": "Flat-4",
       "minCandidates": 7,
-      "avgCandidates": 156.8
+      "avgCandidates": 157.4
     }
   ]
 }

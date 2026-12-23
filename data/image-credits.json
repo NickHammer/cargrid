@@ -797,11 +797,12 @@
   },
   "nissan-maxima-g1": {
     "file": "/cars/nissan-maxima-g1.webp",
-    "article": "Commons file: Datsun 810 Maxima Wagon Diesel.jpg",
+    "article": "Commons file: 1982 Datsun Maxima in Light Blue Metallic, front left.jpg",
     "matched": "pinned",
-    "license": "CC BY-SA 4.0",
-    "artist": "TKOIII",
-    "source": "https://commons.wikimedia.org/wiki/File:Datsun_810_Maxima_Wagon_Diesel.jpg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1982_Datsun_Maxima_in_Light_Blue_Metallic,_front_left.jpg",
     "verified": true
   },
   "nissan-sentra-g1": {
@@ -12085,12 +12086,12 @@
   },
   "honda-integra-g3": {
     "file": "/cars/honda-integra-g3.webp",
-    "article": "Commons search: Honda Integra 1995",
-    "matched": "search",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "Calreyn88",
-    "source": "https://commons.wikimedia.org/wiki/File:Honda_Integra_Type_R_1998.jpg",
+    "article": "Commons file: 1993-1997 Honda Integra GSi coupe (2011-04-28) 01.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:1993-1997_Honda_Integra_GSi_coupe_(2011-04-28)_01.jpg",
     "rejectedFiles": [
       "https://commons.wikimedia.org/wiki/File:1992-1993_Honda_Integra_(DA9)_LS_hatchback_(5351816602).jpg"
     ],
@@ -12098,12 +12099,12 @@
   },
   "honda-integra-g4": {
     "file": "/cars/honda-integra-g4.webp",
-    "article": "Commons search: Honda Integra 2001",
-    "matched": "search",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Rutger van der Maar",
-    "source": "https://commons.wikimedia.org/wiki/File:2001_Honda_Integra_Type_R_JDM_front.jpg",
+    "article": "Commons file: Honda INTEGRA iS (LA-DC5) front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_INTEGRA_iS_(LA-DC5)_front.jpg",
     "verified": true
   },
   "honda-legend-g1": {

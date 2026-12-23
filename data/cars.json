@@ -51484,7 +51484,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 68,
-    "power_output_hp_max": 72,
+    "power_output_hp_max": 79,
     "power_output_ranges": [
       "0-100"
     ],
@@ -51509,7 +51509,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2018,
+    "production_start": 2017,
     "production_end": 2022,
     "decades": [
       "2010s",
@@ -51576,7 +51576,8 @@
     ],
     "fuel_type": [
       "Gasoline",
-      "Hybrid"
+      "Hybrid",
+      "Plug-in Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -51592,7 +51593,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1982,
+    "production_start": 1981,
     "production_end": 1985,
     "decades": [
       "1980s"
@@ -51606,7 +51607,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 75,
-    "power_output_hp_max": 110,
+    "power_output_hp_max": 128,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -51632,7 +51633,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1986,
+    "production_start": 1985,
     "production_end": 1989,
     "decades": [
       "1980s"
@@ -51672,9 +51673,10 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1990,
+    "production_start": 1989,
     "production_end": 1993,
     "decades": [
+      "1980s",
       "1990s"
     ],
     "engine_layouts": [
@@ -51711,7 +51713,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1994,
+    "production_start": 1993,
     "production_end": 1997,
     "decades": [
       "1990s"
@@ -51726,7 +51728,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 113,
-    "power_output_hp_max": 170,
+    "power_output_hp_max": 187,
     "power_output_ranges": [
       "101-200"
     ],
@@ -51735,7 +51737,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -51751,7 +51754,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1998,
+    "production_start": 1997,
     "production_end": 2002,
     "decades": [
       "1990s",
@@ -51763,21 +51766,22 @@
     ],
     "body_style": "Sedan",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 135,
-    "power_output_hp_max": 209,
+    "power_output_hp_max": 200,
     "power_output_ranges": [
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Manual",
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -51793,8 +51797,8 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2003,
-    "production_end": 2007,
+    "production_start": 2002,
+    "production_end": 2008,
     "decades": [
       "2000s"
     ],
@@ -51804,7 +51808,8 @@
     ],
     "body_style": "Sedan",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 138,
@@ -51836,8 +51841,8 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2008,
-    "production_end": 2012,
+    "production_start": 2007,
+    "production_end": 2015,
     "decades": [
       "2000s",
       "2010s"
@@ -51879,7 +51884,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2013,
+    "production_start": 2012,
     "production_end": 2017,
     "decades": [
       "2010s"
@@ -51975,7 +51980,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 50,
-    "power_output_hp_max": 53,
+    "power_output_hp_max": 75,
     "power_output_ranges": [
       "0-100"
     ],
@@ -52633,9 +52638,10 @@
       "FWD"
     ],
     "car_class": "Hot Hatch",
-    "power_output_hp_min": 315,
+    "power_output_hp_min": 293,
     "power_output_hp_max": 325,
     "power_output_ranges": [
+      "201-300",
       "301-400"
     ],
     "transmission": [
@@ -52658,7 +52664,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2017,
+    "production_start": 2016,
     "production_end": 2021,
     "decades": [
       "2010s",
@@ -52716,7 +52722,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 126,
-    "power_output_hp_max": 126,
+    "power_output_hp_max": 147,
     "power_output_ranges": [
       "101-200"
     ],
@@ -52741,7 +52747,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2002,
+    "production_start": 2001,
     "production_end": 2006,
     "decades": [
       "2000s"
@@ -52755,7 +52761,7 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 140,
+    "power_output_hp_min": 138,
     "power_output_hp_max": 160,
     "power_output_ranges": [
       "101-200"
@@ -52782,8 +52788,8 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2007,
-    "production_end": 2011,
+    "production_start": 2006,
+    "production_end": 2012,
     "decades": [
       "2000s",
       "2010s"
@@ -52797,7 +52803,7 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 148,
+    "power_output_hp_min": 138,
     "power_output_hp_max": 180,
     "power_output_ranges": [
       "101-200"
@@ -52824,8 +52830,8 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2012,
-    "production_end": 2016,
+    "production_start": 2011,
+    "production_end": 2018,
     "decades": [
       "2010s"
     ],
@@ -52866,8 +52872,8 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2017,
-    "production_end": 2022,
+    "production_start": 2016,
+    "production_end": 2023,
     "decades": [
       "2010s",
       "2020s"
@@ -52889,12 +52895,14 @@
     ],
     "transmission": [
       "Manual",
-      "CVT"
+      "CVT",
+      "Automatic"
     ],
     "fuel_type": [
       "Gasoline",
       "Diesel",
-      "Hybrid"
+      "Hybrid",
+      "Plug-in Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -52910,7 +52918,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2023,
+    "production_start": 2022,
     "production_end": null,
     "decades": [
       "2020s"
@@ -52968,7 +52976,7 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 102,
-    "power_output_hp_max": 160,
+    "power_output_hp_max": 168,
     "power_output_ranges": [
       "101-200"
     ],
@@ -53007,9 +53015,10 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 58,
-    "power_output_hp_max": 91,
+    "power_output_hp_max": 138,
     "power_output_ranges": [
-      "0-100"
+      "0-100",
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -53032,7 +53041,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1988,
+    "production_start": 1987,
     "production_end": 1991,
     "decades": [
       "1980s",
@@ -53112,9 +53121,10 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2010,
+    "production_start": 2009,
     "production_end": 2015,
     "decades": [
+      "2000s",
       "2010s"
     ],
     "engine_layouts": [
@@ -53191,7 +53201,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2003,
+    "production_start": 2002,
     "production_end": 2011,
     "decades": [
       "2000s",
@@ -53242,7 +53252,8 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 86,
@@ -53283,7 +53294,8 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 87,
@@ -53330,22 +53342,25 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 99,
-    "power_output_hp_max": 130,
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 135,
     "power_output_ranges": [
       "0-100",
       "101-200"
     ],
     "transmission": [
       "Manual",
-      "CVT"
+      "CVT",
+      "Automatic"
     ],
     "fuel_type": [
       "Gasoline",
-      "Hybrid"
+      "Hybrid",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -53375,7 +53390,8 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 97,
@@ -53450,7 +53466,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2015,
+    "production_start": 2013,
     "production_end": 2022,
     "decades": [
       "2010s",
@@ -53466,17 +53482,19 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 118,
-    "power_output_hp_max": 180,
+    "power_output_hp_max": 182,
     "power_output_ranges": [
       "101-200"
     ],
     "transmission": [
       "Manual",
-      "CVT"
+      "CVT",
+      "Automatic"
     ],
     "fuel_type": [
       "Gasoline",
-      "Diesel"
+      "Diesel",
+      "Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -53492,7 +53510,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2022,
+    "production_start": 2021,
     "production_end": null,
     "decades": [
       "2020s"
@@ -53506,8 +53524,8 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 129,
-    "power_output_hp_max": 158,
+    "power_output_hp_min": 117,
+    "power_output_hp_max": 174,
     "power_output_ranges": [
       "101-200"
     ],
@@ -53664,9 +53682,10 @@
       "FWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 113,
-    "power_output_hp_max": 118,
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 133,
     "power_output_ranges": [
+      "0-100",
       "101-200"
     ],
     "transmission": [
@@ -53706,7 +53725,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 130,
-    "power_output_hp_max": 158,
+    "power_output_hp_max": 168,
     "power_output_ranges": [
       "101-200"
     ],
@@ -53743,11 +53762,12 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 140,
-    "power_output_hp_max": 197,
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 178,
     "power_output_ranges": [
       "101-200"
     ],
@@ -53787,7 +53807,7 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 158,
-    "power_output_hp_max": 217,
+    "power_output_hp_max": 210,
     "power_output_ranges": [
       "101-200",
       "201-300"
@@ -53828,8 +53848,8 @@
       "FWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 151,
-    "power_output_hp_max": 161,
+    "power_output_hp_min": 143,
+    "power_output_hp_max": 187,
     "power_output_ranges": [
       "101-200"
     ],
@@ -53870,7 +53890,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 200,
-    "power_output_hp_max": 230,
+    "power_output_hp_max": 232,
     "power_output_ranges": [
       "101-200",
       "201-300"
@@ -53897,7 +53917,7 @@
       "Acura"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1996,
+    "production_start": 1995,
     "production_end": 2004,
     "decades": [
       "1990s",
@@ -53977,8 +53997,8 @@
       "Acura"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2015,
-    "production_end": 2022,
+    "production_start": 2014,
+    "production_end": 2021,
     "decades": [
       "2010s",
       "2020s"
@@ -54128,7 +54148,7 @@
   {
     "id": "honda-n360-n600-g1",
     "make": "Honda",
-    "model": "N360 / N600",
+    "model": "N360",
     "generation": 1,
     "brands": [
       "Honda"
@@ -54162,7 +54182,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/honda-n360-n600-g1.webp"
+    "image_url": "/cars/honda-n360-n600-g1.webp",
+    "aliases": [
+      "N600",
+      "Honda N600"
+    ]
   },
   {
     "id": "honda-nsx-g1",
@@ -54230,9 +54254,10 @@
     ],
     "car_class": "Supercar",
     "power_output_hp_min": 573,
-    "power_output_hp_max": 600,
+    "power_output_hp_max": 602,
     "power_output_ranges": [
-      "501-600"
+      "501-600",
+      "601-700"
     ],
     "transmission": [
       "Automatic"
@@ -54255,20 +54280,22 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 1994,
-    "production_end": 1998,
+    "production_end": 1999,
     "decades": [
       "1990s"
     ],
     "engine_layouts": [
-      "Inline-4"
+      "Inline-4",
+      "V6"
     ],
     "body_style": "Minivan",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Minivan",
-    "power_output_hp_min": 140,
-    "power_output_hp_max": 140,
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 197,
     "power_output_ranges": [
       "101-200"
     ],
@@ -54292,7 +54319,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1999,
+    "production_start": 1998,
     "production_end": 2004,
     "decades": [
       "1990s",
@@ -54331,7 +54358,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2005,
+    "production_start": 2004,
     "production_end": 2010,
     "decades": [
       "2000s",
@@ -54370,7 +54397,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2011,
+    "production_start": 2010,
     "production_end": 2017,
     "decades": [
       "2010s"
@@ -54408,7 +54435,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2018,
+    "production_start": 2017,
     "production_end": null,
     "decades": [
       "2010s",
@@ -54464,7 +54491,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 120,
-    "power_output_hp_max": 175,
+    "power_output_hp_max": 190,
     "power_output_ranges": [
       "101-200"
     ],
@@ -54490,7 +54517,7 @@
       "Isuzu"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1998,
+    "production_start": 1997,
     "production_end": 2002,
     "decades": [
       "1990s",
@@ -54531,7 +54558,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2019,
+    "production_start": 2018,
     "production_end": 2025,
     "decades": [
       "2010s",
@@ -54571,7 +54598,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2026,
+    "production_start": 2025,
     "production_end": null,
     "decades": [
       "2020s"
@@ -54619,11 +54646,12 @@
     ],
     "body_style": "SUV",
     "drivetrain": [
-      "AWD"
+      "AWD",
+      "FWD"
     ],
     "car_class": "SUV",
     "power_output_hp_min": 240,
-    "power_output_hp_max": 240,
+    "power_output_hp_max": 255,
     "power_output_ranges": [
       "201-300"
     ],
@@ -54647,7 +54675,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2009,
+    "production_start": 2008,
     "production_end": 2015,
     "decades": [
       "2000s",
@@ -54687,7 +54715,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2016,
+    "production_start": 2015,
     "production_end": 2022,
     "decades": [
       "2010s",
@@ -54727,7 +54755,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2023,
+    "production_start": 2022,
     "production_end": null,
     "decades": [
       "2020s"
@@ -54781,7 +54809,7 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 72,
-    "power_output_hp_max": 80,
+    "power_output_hp_max": 89,
     "power_output_ranges": [
       "0-100"
     ],
@@ -54806,7 +54834,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1983,
+    "production_start": 1982,
     "production_end": 1987,
     "decades": [
       "1980s"
@@ -54820,7 +54848,7 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 100,
-    "power_output_hp_max": 110,
+    "power_output_hp_max": 158,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -54846,7 +54874,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1988,
+    "production_start": 1987,
     "production_end": 1991,
     "decades": [
       "1980s",
@@ -54861,7 +54889,7 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 104,
-    "power_output_hp_max": 140,
+    "power_output_hp_max": 148,
     "power_output_ranges": [
       "101-200"
     ],
@@ -54886,7 +54914,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1992,
+    "production_start": 1991,
     "production_end": 1996,
     "decades": [
       "1990s"
@@ -54899,7 +54927,7 @@
       "FWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 135,
+    "power_output_hp_min": 129,
     "power_output_hp_max": 197,
     "power_output_ranges": [
       "101-200"
@@ -54925,7 +54953,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1997,
+    "production_start": 1996,
     "production_end": 2001,
     "decades": [
       "1990s",
@@ -54939,7 +54967,7 @@
       "FWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 195,
+    "power_output_hp_min": 158,
     "power_output_hp_max": 217,
     "power_output_ranges": [
       "101-200",
@@ -55058,7 +55086,7 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 247,
-    "power_output_hp_max": 247,
+    "power_output_hp_max": 250,
     "power_output_ranges": [
       "201-300"
     ],
@@ -55082,7 +55110,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2017,
+    "production_start": 2016,
     "production_end": null,
     "decades": [
       "2010s",
@@ -55161,7 +55189,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2004,
+    "production_start": 2003,
     "production_end": 2009,
     "decades": [
       "2000s"
@@ -55392,7 +55420,7 @@
       "Honda"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2023,
+    "production_start": 2022,
     "production_end": null,
     "decades": [
       "2020s"
@@ -56758,7 +56786,7 @@
       "Infiniti"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2017,
+    "production_start": 2016,
     "production_end": 2022,
     "decades": [
       "2010s",
@@ -83666,7 +83694,7 @@
       "RWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 173,
+    "power_output_hp_min": 138,
     "power_output_hp_max": 202,
     "power_output_ranges": [
       "101-200",
@@ -83939,7 +83967,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1993,
+    "production_start": 1992,
     "production_end": 1997,
     "decades": [
       "1990s"
@@ -83978,7 +84006,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1998,
+    "production_start": 1997,
     "production_end": 2001,
     "decades": [
       "1990s",
@@ -84018,7 +84046,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2002,
+    "production_start": 2001,
     "production_end": 2006,
     "decades": [
       "2000s"
@@ -84059,7 +84087,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2007,
+    "production_start": 2006,
     "production_end": 2012,
     "decades": [
       "2000s",
@@ -84103,7 +84131,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2013,
+    "production_start": 2012,
     "production_end": 2018,
     "decades": [
       "2010s"
@@ -84143,7 +84171,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2019,
+    "production_start": 2018,
     "production_end": null,
     "decades": [
       "2010s",
@@ -84199,11 +84227,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 214,
-    "power_output_hp_max": 429,
+    "power_output_hp_max": 389,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -84225,7 +84252,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2004,
+    "production_start": 2003,
     "production_end": 2015,
     "decades": [
       "2000s",
@@ -84241,7 +84268,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 305,
-    "power_output_hp_max": 305,
+    "power_output_hp_max": 317,
     "power_output_ranges": [
       "301-400"
     ],
@@ -84307,7 +84334,7 @@
       "Infiniti"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2025,
+    "production_start": 2024,
     "production_end": null,
     "decades": [
       "2020s"
@@ -84492,7 +84519,8 @@
       "CVT"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -84593,7 +84621,7 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 2010,
-    "production_end": 2025,
+    "production_end": 2026,
     "decades": [
       "2010s",
       "2020s"
@@ -84636,7 +84664,7 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 1991,
-    "production_end": 1991,
+    "production_end": 1992,
     "decades": [
       "1990s"
     ],
@@ -84673,7 +84701,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1998,
+    "production_start": 1997,
     "production_end": 2004,
     "decades": [
       "1990s",
@@ -84690,9 +84718,10 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 143,
-    "power_output_hp_max": 170,
+    "power_output_hp_max": 210,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -84715,7 +84744,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2005,
+    "production_start": 2004,
     "production_end": 2021,
     "decades": [
       "2000s",
@@ -84760,7 +84789,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2022,
+    "production_start": 2021,
     "production_end": null,
     "decades": [
       "2020s"
@@ -84840,7 +84869,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1986,
+    "production_start": 1985,
     "production_end": 1997,
     "decades": [
       "1980s",
@@ -84884,8 +84913,8 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2011,
-    "production_end": 2017,
+    "production_start": 2010,
+    "production_end": 2019,
     "decades": [
       "2010s"
     ],
@@ -84898,9 +84927,10 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 188,
+    "power_output_hp_min": 93,
     "power_output_hp_max": 188,
     "power_output_ranges": [
+      "0-100",
       "101-200"
     ],
     "transmission": [
@@ -84908,7 +84938,8 @@
       "CVT"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -84973,23 +85004,28 @@
       "2020s"
     ],
     "engine_layouts": [
-      "Inline-4"
+      "Inline-4",
+      "Inline-3"
     ],
     "body_style": "SUV",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "SUV",
     "power_output_hp_min": 125,
-    "power_output_hp_max": 125,
+    "power_output_hp_max": 134,
     "power_output_ranges": [
       "101-200"
     ],
     "transmission": [
-      "CVT"
+      "CVT",
+      "Manual",
+      "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -85011,7 +85047,8 @@
       "2020s"
     ],
     "engine_layouts": [
-      "Inline-4"
+      "Inline-4",
+      "Inline-3"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -85019,16 +85056,19 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 141,
-    "power_output_hp_max": 141,
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 208,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
-      "CVT"
+      "CVT",
+      "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Hybrid"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -85044,7 +85084,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2011,
+    "production_start": 2010,
     "production_end": 2017,
     "decades": [
       "2010s"
@@ -85202,7 +85242,7 @@
       "Datsun"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1981,
+    "production_start": 1980,
     "production_end": 1984,
     "decades": [
       "1980s"
@@ -85242,7 +85282,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1985,
+    "production_start": 1984,
     "production_end": 1988,
     "decades": [
       "1980s"
@@ -85281,7 +85321,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1989,
+    "production_start": 1988,
     "production_end": 1994,
     "decades": [
       "1980s",
@@ -85322,7 +85362,7 @@
       "Infiniti"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1995,
+    "production_start": 1994,
     "production_end": 1999,
     "decades": [
       "1990s"
@@ -85335,7 +85375,7 @@
       "FWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 153,
+    "power_output_hp_min": 138,
     "power_output_hp_max": 190,
     "power_output_ranges": [
       "101-200"
@@ -85362,9 +85402,10 @@
       "Infiniti"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2000,
+    "production_start": 1999,
     "production_end": 2003,
     "decades": [
+      "1990s",
       "2000s"
     ],
     "engine_layouts": [
@@ -85402,7 +85443,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2004,
+    "production_start": 2003,
     "production_end": 2008,
     "decades": [
       "2000s"
@@ -85442,8 +85483,8 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2009,
-    "production_end": 2015,
+    "production_start": 2008,
+    "production_end": 2014,
     "decades": [
       "2000s",
       "2010s"
@@ -85481,14 +85522,15 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2016,
+    "production_start": 2015,
     "production_end": 2023,
     "decades": [
       "2010s",
       "2020s"
     ],
     "engine_layouts": [
-      "V6"
+      "V6",
+      "Inline-4"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -85520,7 +85562,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2017,
+    "production_start": 2016,
     "production_end": 2023,
     "decades": [
       "2010s",
@@ -85620,10 +85662,9 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 50,
-    "power_output_hp_max": 108,
+    "power_output_hp_max": 84,
     "power_output_ranges": [
-      "0-100",
-      "101-200"
+      "0-100"
     ],
     "transmission": [
       "Manual",
@@ -85706,11 +85747,12 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 64,
-    "power_output_hp_max": 108,
+    "power_output_hp_max": 111,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -85751,10 +85793,11 @@
     ],
     "body_style": "Hatchback",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 79,
+    "power_output_hp_min": 63,
     "power_output_hp_max": 114,
     "power_output_ranges": [
       "0-100",
@@ -85766,7 +85809,8 @@
       "CVT"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -85785,13 +85829,14 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2003,
+    "production_start": 2002,
     "production_end": 2007,
     "decades": [
       "2000s"
     ],
     "engine_layouts": [
-      "V6"
+      "V6",
+      "Inline-4"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -85805,7 +85850,8 @@
       "201-300"
     ],
     "transmission": [
-      "CVT"
+      "CVT",
+      "Automatic"
     ],
     "fuel_type": [
       "Gasoline"
@@ -85824,7 +85870,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2008,
+    "production_start": 2007,
     "production_end": 2014,
     "decades": [
       "2000s",
@@ -85840,7 +85886,7 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 188,
+    "power_output_hp_min": 168,
     "power_output_hp_max": 265,
     "power_output_ranges": [
       "101-200",
@@ -85867,7 +85913,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2015,
+    "production_start": 2014,
     "production_end": 2024,
     "decades": [
       "2010s",
@@ -85909,7 +85955,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2025,
+    "production_start": 2024,
     "production_end": null,
     "decades": [
       "2020s"
@@ -85919,7 +85965,8 @@
     ],
     "body_style": "SUV",
     "drivetrain": [
-      "AWD"
+      "AWD",
+      "FWD"
     ],
     "car_class": "SUV",
     "power_output_hp_min": 241,
@@ -85947,7 +85994,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2005,
+    "production_start": 2004,
     "production_end": 2015,
     "decades": [
       "2000s",
@@ -86034,7 +86081,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2005,
+    "production_start": 2004,
     "production_end": 2013,
     "decades": [
       "2000s",
@@ -86217,10 +86264,11 @@
     ],
     "body_style": "Van",
     "drivetrain": [
-      "FWD"
+      "FWD",
+      "AWD"
     ],
     "car_class": "Van",
-    "power_output_hp_min": 89,
+    "power_output_hp_min": 85,
     "power_output_hp_max": 131,
     "power_output_ranges": [
       "0-100",
@@ -86290,7 +86338,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1986,
+    "production_start": 1985,
     "production_end": 1995,
     "decades": [
       "1980s",
@@ -86306,8 +86354,8 @@
       "4WD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 106,
-    "power_output_hp_max": 145,
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 153,
     "power_output_ranges": [
       "101-200"
     ],
@@ -86316,7 +86364,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -86333,14 +86382,15 @@
       "Infiniti"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1996,
+    "production_start": 1995,
     "production_end": 2004,
     "decades": [
       "1990s",
       "2000s"
     ],
     "engine_layouts": [
-      "V6"
+      "V6",
+      "Inline-4"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -86359,7 +86409,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -86375,7 +86426,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2005,
+    "production_start": 2004,
     "production_end": 2012,
     "decades": [
       "2000s",
@@ -86421,7 +86472,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2013,
+    "production_start": 2012,
     "production_end": 2020,
     "decades": [
       "2010s",
@@ -86502,10 +86553,9 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1959,
+    "production_start": 1960,
     "production_end": 1980,
     "decades": [
-      "1950s",
       "1960s",
       "1970s",
       "1980s"
@@ -86544,12 +86594,13 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 1980,
-    "production_end": 1987,
+    "production_end": 1989,
     "decades": [
       "1980s"
     ],
     "engine_layouts": [
-      "Inline-6"
+      "Inline-6",
+      "Inline-4"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -86585,11 +86636,12 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 1997,
-    "production_end": 2016,
+    "production_end": 2024,
     "decades": [
       "1990s",
       "2000s",
-      "2010s"
+      "2010s",
+      "2020s"
     ],
     "engine_layouts": [
       "Inline-6",
@@ -86630,7 +86682,7 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 2010,
-    "production_end": 2024,
+    "production_end": 2026,
     "decades": [
       "2010s",
       "2020s"
@@ -86645,11 +86697,10 @@
     ],
     "car_class": "Off-Road",
     "power_output_hp_min": 271,
-    "power_output_hp_max": 422,
+    "power_output_hp_max": 400,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -86873,14 +86924,14 @@
   {
     "id": "nissan-pulsar-nx-nx-g1",
     "make": "Nissan",
-    "model": "Pulsar NX / NX",
+    "model": "Pulsar NX",
     "generation": 1,
     "brands": [
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1983,
-    "production_end": 1993,
+    "production_start": 1982,
+    "production_end": 1990,
     "decades": [
       "1980s",
       "1990s"
@@ -86893,8 +86944,8 @@
       "FWD"
     ],
     "car_class": "Coupe",
-    "power_output_hp_min": 67,
-    "power_output_hp_max": 140,
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 127,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -86909,7 +86960,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/nissan-pulsar-nx-nx-g1.webp"
+    "image_url": "/cars/nissan-pulsar-nx-nx-g1.webp",
+    "aliases": [
+      "EXA",
+      "Pulsar EXA"
+    ]
   },
   {
     "id": "nissan-qashqai-g3",
@@ -87059,7 +87114,7 @@
       "Mercury"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1993,
+    "production_start": 1992,
     "production_end": 1998,
     "decades": [
       "1990s"
@@ -87098,7 +87153,7 @@
       "Mercury"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1999,
+    "production_start": 1998,
     "production_end": 2002,
     "decades": [
       "1990s",
@@ -87137,7 +87192,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2004,
+    "production_start": 2003,
     "production_end": 2009,
     "decades": [
       "2000s"
@@ -87175,7 +87230,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2011,
+    "production_start": 2010,
     "production_end": 2017,
     "decades": [
       "2010s"
@@ -87213,7 +87268,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2008,
+    "production_start": 2007,
     "production_end": 2013,
     "decades": [
       "2000s",
@@ -87253,7 +87308,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2014,
+    "production_start": 2013,
     "production_end": 2020,
     "decades": [
       "2010s",
@@ -87294,8 +87349,8 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2021,
-    "production_end": null,
+    "production_start": 2020,
+    "production_end": 2026,
     "decades": [
       "2020s"
     ],
@@ -87338,7 +87393,7 @@
     ],
     "country_of_origin": "Japanese",
     "production_start": 1989,
-    "production_end": 1992,
+    "production_end": 1991,
     "decades": [
       "1980s",
       "1990s"
@@ -87429,7 +87484,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 67,
-    "power_output_hp_max": 67,
+    "power_output_hp_max": 69,
     "power_output_ranges": [
       "0-100"
     ],
@@ -87480,7 +87535,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -87574,9 +87630,10 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2000,
+    "production_start": 1999,
     "production_end": 2006,
     "decades": [
+      "1990s",
       "2000s"
     ],
     "engine_layouts": [
@@ -87613,7 +87670,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2007,
+    "production_start": 2006,
     "production_end": 2012,
     "decades": [
       "2000s",
@@ -87654,7 +87711,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2013,
+    "production_start": 2012,
     "production_end": 2019,
     "decades": [
       "2010s"
@@ -87693,9 +87750,10 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2020,
-    "production_end": null,
+    "production_start": 2019,
+    "production_end": 2025,
     "decades": [
+      "2010s",
       "2020s"
     ],
     "engine_layouts": [
@@ -88176,7 +88234,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 88,
-    "power_output_hp_max": 123,
+    "power_output_hp_max": 128,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -88258,7 +88316,7 @@
       "RWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 94,
+    "power_output_hp_min": 90,
     "power_output_hp_max": 143,
     "power_output_ranges": [
       "0-100",
@@ -88269,7 +88327,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -88711,7 +88770,8 @@
       "201-300"
     ],
     "transmission": [
-      "Automatic"
+      "Automatic",
+      "Manual"
     ],
     "fuel_type": [
       "Gasoline"
@@ -88789,9 +88849,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 161,
-    "power_output_hp_max": 188,
+    "power_output_hp_max": 225,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -88815,7 +88876,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2004,
+    "production_start": 2003,
     "production_end": 2015,
     "decades": [
       "2000s",
@@ -88855,7 +88916,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2016,
+    "production_start": 2015,
     "production_end": 2024,
     "decades": [
       "2010s",
@@ -88896,7 +88957,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2007,
+    "production_start": 2006,
     "production_end": 2012,
     "decades": [
       "2000s",
@@ -88910,7 +88971,7 @@
       "FWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 122,
+    "power_output_hp_min": 107,
     "power_output_hp_max": 122,
     "power_output_ranges": [
       "101-200"
@@ -88937,7 +88998,7 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2012,
+    "production_start": 2011,
     "production_end": 2019,
     "decades": [
       "2010s"
@@ -88976,9 +89037,10 @@
       "Nissan"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 2020,
+    "production_start": 2019,
     "production_end": null,
     "decades": [
+      "2010s",
       "2020s"
     ],
     "engine_layouts": [
