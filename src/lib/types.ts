@@ -8,6 +8,8 @@ export interface Car {
    * answer label stays canonical.
    */
   aliases?: string[];
+  /** The make + model this car is guessed under, when its own differs. See nameplateKey. */
+  nameplate?: string;
   generation: number;
   brands: string[];
   country_of_origin: string;

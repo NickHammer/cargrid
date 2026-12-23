@@ -14,7 +14,10 @@ export const allCars: Car[] = carsData as Car[];
  * character typed.
  */
 export const allNameplates: Nameplate[] = [...groupByNameplate(allCars)].map(
-  ([key, cars]) => ({ key, make: cars[0].make, model: cars[0].model, cars }),
+  ([key, cars]) => {
+    const { make, model } = cars.find((car) => !car.nameplate) ?? cars[0];
+    return { key, make, model, cars };
+  },
 );
 
 /**
@@ -28,9 +31,23 @@ function searchText(np: Nameplate): string {
   return [...names, ...names.map((n) => n.replace(/\s+/g, ""))].join(" ").toLowerCase();
 }
 
-const searchIndex: { np: Nameplate; text: string }[] = allNameplates.map((np) => ({
+/**
+ * The same car under its other badges: "acura integra" for the Honda Integra.
+ *
+ * One car sold under two badges with one model name is one record, listed under
+ * its home brand, so without this the name on half its bumpers found nothing.
+ */
+function badgeNames(np: Nameplate): string[] {
+  const models = new Set([np.model, ...np.cars.flatMap((car) => car.aliases ?? [])]);
+  const badges = new Set(np.cars.flatMap((car) => car.brands).filter((b) => b !== np.make));
+  return [...badges].flatMap((b) => [...models].map((m) => `${b} ${m}`.toLowerCase()));
+}
+
+const searchIndex = allNameplates.map((np) => ({
   np,
   text: searchText(np),
+  badges: badgeNames(np),
+  otherBrands: [...new Set(np.cars.flatMap((car) => car.brands))].map((b) => `${b.toLowerCase()} `),
 }));
 
 const MAX_RESULTS = 10;
@@ -62,13 +79,20 @@ export function searchNameplates(query: string, exclude?: ReadonlySet<string>): 
   if (q.length < 2) return [];
   const hits: { np: Nameplate; rank: number; order: number }[] = [];
   searchIndex.forEach((entry, order) => {
-    if (!entry.text.includes(q)) return;
     if (exclude?.has(entry.np.key)) return;
-    hits.push({
-      np: entry.np,
-      rank: matchRank(entry.np.key, entry.np.model, entry.text, q),
-      order,
-    });
+    if (entry.text.includes(q)) {
+      hits.push({
+        np: entry.np,
+        rank: matchRank(entry.np.key, entry.np.model, entry.text, q),
+        order,
+      });
+      return;
+    }
+    // Only once some of the model is typed. Brand is a live grid parameter, so
+    // "acura" alone must not list every Honda that counts as one.
+    if (!entry.otherBrands.some((b) => q.startsWith(b) && q.length > b.length)) return;
+    if (entry.badges.includes(q)) hits.push({ np: entry.np, rank: 4, order });
+    else if (entry.badges.some((b) => b.startsWith(q))) hits.push({ np: entry.np, rank: 3, order });
   });
   // Ties keep catalog order, so the list is stable between keystrokes.
   hits.sort((a, b) => b.rank - a.rank || a.order - b.order);

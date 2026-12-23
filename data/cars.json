@@ -1,18 +1,95 @@
 [
   {
-    "id": "acura-nsx-g1",
+    "id": "acura-adx-g1",
     "make": "Acura",
-    "model": "NSX",
+    "model": "ADX",
     "generation": 1,
     "brands": [
-      "Acura",
-      "Honda"
+      "Acura"
     ],
     "country_of_origin": "Japanese",
-    "production_start": 1990,
-    "production_end": 2005,
+    "production_start": 2025,
+    "production_end": null,
     "decades": [
-      "1990s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-adx-g1.webp"
+  },
+  {
+    "id": "acura-cl-g1",
+    "make": "Acura",
+    "model": "CL",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1996,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-cl-g1.webp"
+  },
+  {
+    "id": "acura-cl-g2",
+    "make": "Acura",
+    "model": "CL",
+    "generation": 2,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2003,
+    "decades": [
       "2000s"
     ],
     "engine_layouts": [
@@ -20,11 +97,11 @@
     ],
     "body_style": "Coupe",
     "drivetrain": [
-      "RWD"
+      "FWD"
     ],
-    "car_class": "Sports Car",
-    "power_output_hp_min": 252,
-    "power_output_hp_max": 270,
+    "car_class": "Coupe",
+    "power_output_hp_min": 225,
+    "power_output_hp_max": 260,
     "power_output_ranges": [
       "201-300"
     ],
@@ -38,16 +115,1136 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/acura-nsx-g1.webp",
-    "engine_position": "Mid-engine",
-    "powertrains": [
-      {
-        "name": "C30A launch V6",
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 2977
-      }
-    ]
+    "image_url": "/cars/acura-cl-g2.webp"
+  },
+  {
+    "id": "acura-csx-g1",
+    "make": "Acura",
+    "model": "CSX",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 197,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-csx-g1.webp"
+  },
+  {
+    "id": "acura-el-g1",
+    "make": "Acura",
+    "model": "EL",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1997,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 127,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-el-g1.webp"
+  },
+  {
+    "id": "acura-ilx-g1",
+    "make": "Acura",
+    "model": "ILX",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 111,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-ilx-g1.webp"
+  },
+  {
+    "id": "acura-integra-g5",
+    "make": "Acura",
+    "model": "Integra",
+    "generation": 5,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-integra-g5.webp",
+    "nameplate": "Honda Integra"
+  },
+  {
+    "id": "acura-integra-type-r-g1",
+    "make": "Acura",
+    "model": "Integra Type R",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-integra-type-r-g1.webp"
+  },
+  {
+    "id": "acura-integra-type-s-g1",
+    "make": "Acura",
+    "model": "Integra Type S",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 320,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-integra-type-s-g1.webp"
+  },
+  {
+    "id": "acura-mdx-g1",
+    "make": "Acura",
+    "model": "MDX",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 265,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-mdx-g1.webp"
+  },
+  {
+    "id": "acura-mdx-g2",
+    "make": "Acura",
+    "model": "MDX",
+    "generation": 2,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-mdx-g2.webp"
+  },
+  {
+    "id": "acura-mdx-g3",
+    "make": "Acura",
+    "model": "MDX",
+    "generation": 3,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 321,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-mdx-g3.webp"
+  },
+  {
+    "id": "acura-mdx-g4",
+    "make": "Acura",
+    "model": "MDX",
+    "generation": 4,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-mdx-g4.webp"
+  },
+  {
+    "id": "acura-rdx-g1",
+    "make": "Acura",
+    "model": "RDX",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rdx-g1.webp"
+  },
+  {
+    "id": "acura-rdx-g2",
+    "make": "Acura",
+    "model": "RDX",
+    "generation": 2,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 263,
+    "power_output_hp_max": 279,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rdx-g2.webp"
+  },
+  {
+    "id": "acura-rdx-g3",
+    "make": "Acura",
+    "model": "RDX",
+    "generation": 3,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2018,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 272,
+    "power_output_hp_max": 272,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rdx-g3.webp"
+  },
+  {
+    "id": "acura-rl-g2",
+    "make": "Acura",
+    "model": "RL",
+    "generation": 2,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 290,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rl-g2.webp"
+  },
+  {
+    "id": "acura-rlx-g1",
+    "make": "Acura",
+    "model": "RLX",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 310,
+    "power_output_hp_max": 377,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rlx-g1.webp"
+  },
+  {
+    "id": "acura-rsx-g1",
+    "make": "Acura",
+    "model": "RSX",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2001,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rsx-g1.webp"
+  },
+  {
+    "id": "acura-slx-g1",
+    "make": "Acura",
+    "model": "SLX",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Isuzu",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-slx-g1.webp"
+  },
+  {
+    "id": "acura-tl-g1",
+    "make": "Acura",
+    "model": "TL",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 176,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tl-g1.webp"
+  },
+  {
+    "id": "acura-tl-g2",
+    "make": "Acura",
+    "model": "TL",
+    "generation": 2,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 225,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tl-g2.webp"
+  },
+  {
+    "id": "acura-tl-g3",
+    "make": "Acura",
+    "model": "TL",
+    "generation": 3,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 258,
+    "power_output_hp_max": 286,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tl-g3.webp"
+  },
+  {
+    "id": "acura-tl-g4",
+    "make": "Acura",
+    "model": "TL",
+    "generation": 4,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 280,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tl-g4.webp"
+  },
+  {
+    "id": "acura-tlx-g1",
+    "make": "Acura",
+    "model": "TLX",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 206,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tlx-g1.webp"
+  },
+  {
+    "id": "acura-tlx-g2",
+    "make": "Acura",
+    "model": "TLX",
+    "generation": 2,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2020,
+    "production_end": 2025,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 272,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tlx-g2.webp"
+  },
+  {
+    "id": "acura-tsx-g1",
+    "make": "Acura",
+    "model": "TSX",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tsx-g1.webp"
+  },
+  {
+    "id": "acura-tsx-g2",
+    "make": "Acura",
+    "model": "TSX",
+    "generation": 2,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tsx-g2.webp"
+  },
+  {
+    "id": "acura-vigor-g1",
+    "make": "Acura",
+    "model": "Vigor",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1991,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-5"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 176,
+    "power_output_hp_max": 176,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-vigor-g1.webp"
+  },
+  {
+    "id": "acura-zdx-g1",
+    "make": "Acura",
+    "model": "ZDX",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2009,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-zdx-g1.webp"
+  },
+  {
+    "id": "acura-zdx-g2",
+    "make": "Acura",
+    "model": "ZDX",
+    "generation": 2,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": 2025,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 358,
+    "power_output_hp_max": 500,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-zdx-g2.webp"
   },
   {
     "id": "alfa-romeo-145-146-g1",
@@ -27587,6 +28784,1044 @@
     ]
   },
   {
+    "id": "datsun-1200-g1",
+    "make": "Datsun",
+    "model": "1200",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1970,
+    "production_end": 1973,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 69,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-1200-g1.webp"
+  },
+  {
+    "id": "datsun-200sx-g1",
+    "make": "Datsun",
+    "model": "200SX",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1976,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 97,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-200sx-g1.webp"
+  },
+  {
+    "id": "datsun-200sx-g2",
+    "make": "Datsun",
+    "model": "200SX",
+    "generation": 2,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1979,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 103,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-200sx-g2.webp"
+  },
+  {
+    "id": "datsun-210-g1",
+    "make": "Datsun",
+    "model": "210",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1978,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 65,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-210-g1.webp"
+  },
+  {
+    "id": "datsun-240z-g1",
+    "make": "Datsun",
+    "model": "240Z",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1969,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 151,
+    "power_output_hp_max": 151,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-240z-g1.webp"
+  },
+  {
+    "id": "datsun-260z-g1",
+    "make": "Datsun",
+    "model": "260Z",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1974,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 139,
+    "power_output_hp_max": 162,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-260z-g1.webp"
+  },
+  {
+    "id": "datsun-280z-g1",
+    "make": "Datsun",
+    "model": "280Z",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1975,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 149,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-280z-g1.webp"
+  },
+  {
+    "id": "datsun-280zx-g1",
+    "make": "Datsun",
+    "model": "280ZX",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1978,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-280zx-g1.webp"
+  },
+  {
+    "id": "datsun-310-g1",
+    "make": "Datsun",
+    "model": "310",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1978,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 65,
+    "power_output_hp_max": 75,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-310-g1.webp"
+  },
+  {
+    "id": "datsun-320-pickup-g1",
+    "make": "Datsun",
+    "model": "320",
+    "generation": 1,
+    "brands": [
+      "Datsun"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1961,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 55,
+    "power_output_hp_max": 60,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-320-pickup-g1.webp",
+    "aliases": [
+      "320 Pickup",
+      "Pickup"
+    ]
+  },
+  {
+    "id": "datsun-510-g1",
+    "make": "Datsun",
+    "model": "510",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1967,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 71,
+    "power_output_hp_max": 109,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-510-g1.webp"
+  },
+  {
+    "id": "datsun-520-pickup-g1",
+    "make": "Datsun",
+    "model": "520",
+    "generation": 1,
+    "brands": [
+      "Datsun"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1965,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 62,
+    "power_output_hp_max": 94,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-520-pickup-g1.webp",
+    "aliases": [
+      "521",
+      "520 Pickup",
+      "Pickup"
+    ]
+  },
+  {
+    "id": "datsun-610-g1",
+    "make": "Datsun",
+    "model": "610",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1972,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-610-g1.webp"
+  },
+  {
+    "id": "datsun-620-pickup-g1",
+    "make": "Datsun",
+    "model": "620",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1972,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 66,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-620-pickup-g1.webp",
+    "aliases": [
+      "620 Pickup",
+      "Pickup"
+    ]
+  },
+  {
+    "id": "datsun-710-g1",
+    "make": "Datsun",
+    "model": "710",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-710-g1.webp"
+  },
+  {
+    "id": "datsun-720-pickup-g1",
+    "make": "Datsun",
+    "model": "720",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1979,
+    "production_end": 1986,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 61,
+    "power_output_hp_max": 106,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-720-pickup-g1.webp",
+    "aliases": [
+      "720 Pickup",
+      "Pickup"
+    ]
+  },
+  {
+    "id": "datsun-b210-g1",
+    "make": "Datsun",
+    "model": "B210",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1973,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-b210-g1.webp"
+  },
+  {
+    "id": "datsun-bluebird-g1",
+    "make": "Datsun",
+    "model": "Bluebird",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1959,
+    "production_end": 1963,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 43,
+    "power_output_hp_max": 60,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-bluebird-g1.webp"
+  },
+  {
+    "id": "datsun-bluebird-g2",
+    "make": "Datsun",
+    "model": "Bluebird",
+    "generation": 2,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1963,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 55,
+    "power_output_hp_max": 90,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-bluebird-g2.webp"
+  },
+  {
+    "id": "datsun-cherry-g1",
+    "make": "Datsun",
+    "model": "Cherry",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1970,
+    "production_end": 1974,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 58,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-cherry-g1.webp"
+  },
+  {
+    "id": "datsun-f10-g1",
+    "make": "Datsun",
+    "model": "F10",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1976,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 70,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-f10-g1.webp"
+  },
+  {
+    "id": "datsun-fairlady-sports-15002000-g1",
+    "make": "Datsun",
+    "model": "Fairlady",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1959,
+    "production_end": 1970,
+    "decades": [
+      "1950s",
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 36,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-fairlady-sports-15002000-g1.webp",
+    "aliases": [
+      "Sports",
+      "Sports 1500",
+      "Sports 1600",
+      "Sports 2000",
+      "1600 Roadster",
+      "2000 Roadster"
+    ]
+  },
+  {
+    "id": "datsun-go-go-plus-g1",
+    "make": "Datsun",
+    "model": "GO",
+    "generation": 1,
+    "brands": [
+      "Datsun"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 76,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-go-go-plus-g1.webp",
+    "aliases": [
+      "GO+"
+    ]
+  },
+  {
+    "id": "datsun-redi-go-g1",
+    "make": "Datsun",
+    "model": "redi-GO",
+    "generation": 1,
+    "brands": [
+      "Datsun"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2016,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 53,
+    "power_output_hp_max": 67,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-redi-go-g1.webp"
+  },
+  {
+    "id": "datsun-sunny-g1",
+    "make": "Datsun",
+    "model": "Sunny",
+    "generation": 1,
+    "brands": [
+      "Datsun",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1966,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 56,
+    "power_output_hp_max": 62,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/datsun-sunny-g1.webp"
+  },
+  {
     "id": "dodge-aries-g1",
     "make": "Dodge",
     "model": "Aries",
@@ -44662,6 +46897,467 @@
     "image_url": "/cars/ford-windstar-g1.webp"
   },
   {
+    "id": "genesis-electrified-g80-g1",
+    "make": "Genesis",
+    "model": "Electrified G80",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 365,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-electrified-g80-g1.webp"
+  },
+  {
+    "id": "genesis-electrified-gv70-g1",
+    "make": "Genesis",
+    "model": "Electrified GV70",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 429,
+    "power_output_hp_max": 483,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-electrified-gv70-g1.webp"
+  },
+  {
+    "id": "genesis-g70-g1",
+    "make": "Genesis",
+    "model": "G70",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 194,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-g70-g1.webp"
+  },
+  {
+    "id": "genesis-g80-g1",
+    "make": "Genesis",
+    "model": "G80",
+    "generation": 1,
+    "brands": [
+      "Genesis",
+      "Hyundai"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2016,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-g80-g1.webp"
+  },
+  {
+    "id": "genesis-g80-g2",
+    "make": "Genesis",
+    "model": "G80",
+    "generation": 2,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-g80-g2.webp"
+  },
+  {
+    "id": "genesis-g90-g1",
+    "make": "Genesis",
+    "model": "G90",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2015,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 311,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-g90-g1.webp",
+    "aliases": [
+      "EQ900"
+    ]
+  },
+  {
+    "id": "genesis-g90-g2",
+    "make": "Genesis",
+    "model": "G90",
+    "generation": 2,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 409,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-g90-g2.webp"
+  },
+  {
+    "id": "genesis-gv60-g1",
+    "make": "Genesis",
+    "model": "GV60",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 225,
+    "power_output_hp_max": 483,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-gv60-g1.webp"
+  },
+  {
+    "id": "genesis-gv70-g1",
+    "make": "Genesis",
+    "model": "GV70",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-gv70-g1.webp"
+  },
+  {
+    "id": "genesis-gv80-coupe-g1",
+    "make": "Genesis",
+    "model": "GV80 Coupe",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 409,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-gv80-coupe-g1.webp"
+  },
+  {
+    "id": "genesis-gv80-g1",
+    "make": "Genesis",
+    "model": "GV80",
+    "generation": 1,
+    "brands": [
+      "Genesis"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 269,
+    "power_output_hp_max": 409,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/genesis-gv80-g1.webp"
+  },
+  {
     "id": "gmc-jimmy-g1",
     "make": "GMC",
     "model": "Jimmy",
@@ -50825,6 +53521,956 @@
     "image_url": "/cars/hyundai-tucson-g4.webp"
   },
   {
+    "id": "infiniti-ex35-qx50-g1",
+    "make": "Infiniti",
+    "model": "QX50",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2017,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 218,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-ex35-qx50-g1.webp",
+    "aliases": [
+      "EX",
+      "EX35",
+      "EX37"
+    ]
+  },
+  {
+    "id": "infiniti-fx-qx70-g2",
+    "make": "Infiniti",
+    "model": "FX",
+    "generation": 2,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2008,
+    "production_end": 2019,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 235,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-fx-qx70-g2.webp",
+    "aliases": [
+      "QX70",
+      "FX35",
+      "FX37",
+      "FX50"
+    ]
+  },
+  {
+    "id": "infiniti-fx35-fx45-g1",
+    "make": "Infiniti",
+    "model": "FX",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-fx35-fx45-g1.webp",
+    "aliases": [
+      "FX35",
+      "FX45",
+      "QX70"
+    ]
+  },
+  {
+    "id": "infiniti-g20-g1",
+    "make": "Infiniti",
+    "model": "G20",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1990,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-g20-g1.webp"
+  },
+  {
+    "id": "infiniti-g20-g2",
+    "make": "Infiniti",
+    "model": "G20",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1998,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 145,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-g20-g2.webp"
+  },
+  {
+    "id": "infiniti-g35-g37-g1",
+    "make": "Infiniti",
+    "model": "G35",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 260,
+    "power_output_hp_max": 298,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-g35-g37-g1.webp"
+  },
+  {
+    "id": "infiniti-g35-g37-g2",
+    "make": "Infiniti",
+    "model": "G35",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 218,
+    "power_output_hp_max": 348,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-g35-g37-g2.webp",
+    "aliases": [
+      "G37",
+      "G25"
+    ]
+  },
+  {
+    "id": "infiniti-i30-i35-g1",
+    "make": "Infiniti",
+    "model": "I30",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1995,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-i30-i35-g1.webp"
+  },
+  {
+    "id": "infiniti-i30-i35-g2",
+    "make": "Infiniti",
+    "model": "I30",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2000,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 227,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-i30-i35-g2.webp",
+    "aliases": [
+      "I35"
+    ]
+  },
+  {
+    "id": "infiniti-j30-g1",
+    "make": "Infiniti",
+    "model": "J30",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1992,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-j30-g1.webp"
+  },
+  {
+    "id": "infiniti-jx35-qx60-g1",
+    "make": "Infiniti",
+    "model": "QX60",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 295,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-jx35-qx60-g1.webp",
+    "aliases": [
+      "JX35",
+      "JX"
+    ]
+  },
+  {
+    "id": "infiniti-m30-g1",
+    "make": "Infiniti",
+    "model": "M30",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1989,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 162,
+    "power_output_hp_max": 162,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-m30-g1.webp"
+  },
+  {
+    "id": "infiniti-m35-m45-g1",
+    "make": "Infiniti",
+    "model": "M",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2002,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-m35-m45-g1.webp",
+    "aliases": [
+      "M45"
+    ]
+  },
+  {
+    "id": "infiniti-m35-m45-g2",
+    "make": "Infiniti",
+    "model": "M",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-m35-m45-g2.webp",
+    "aliases": [
+      "M35",
+      "M45"
+    ]
+  },
+  {
+    "id": "infiniti-m37-m56-g3",
+    "make": "Infiniti",
+    "model": "M",
+    "generation": 3,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2010,
+    "production_end": 2013,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 218,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-m37-m56-g3.webp",
+    "aliases": [
+      "M37",
+      "M56",
+      "M35h",
+      "M25"
+    ]
+  },
+  {
+    "id": "infiniti-q30-qx30-g1",
+    "make": "Infiniti",
+    "model": "Q30",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 107,
+    "power_output_hp_max": 208,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q30-qx30-g1.webp",
+    "aliases": [
+      "QX30"
+    ]
+  },
+  {
+    "id": "infiniti-q40-g1",
+    "make": "Infiniti",
+    "model": "Q40",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2014,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 328,
+    "power_output_hp_max": 328,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q40-g1.webp"
+  },
+  {
+    "id": "infiniti-q45-g1",
+    "make": "Infiniti",
+    "model": "Q45",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1989,
+    "production_end": 1996,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 278,
+    "power_output_hp_max": 278,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q45-g1.webp"
+  },
+  {
+    "id": "infiniti-q45-g2",
+    "make": "Infiniti",
+    "model": "Q45",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1996,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 266,
+    "power_output_hp_max": 266,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q45-g2.webp"
+  },
+  {
+    "id": "infiniti-q45-g3",
+    "make": "Infiniti",
+    "model": "Q45",
+    "generation": 3,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2001,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q45-g3.webp"
+  },
+  {
+    "id": "infiniti-q50-g1",
+    "make": "Infiniti",
+    "model": "Q50",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q50-g1.webp"
+  },
+  {
+    "id": "infiniti-q60-g1",
+    "make": "Infiniti",
+    "model": "Q60",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 330,
+    "power_output_hp_max": 348,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q60-g1.webp"
+  },
+  {
     "id": "infiniti-q60-g2",
     "make": "Infiniti",
     "model": "Q60",
@@ -50865,6 +54511,341 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/infiniti-q60-g2.webp"
+  },
+  {
+    "id": "infiniti-q70-g1",
+    "make": "Infiniti",
+    "model": "Q70",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-q70-g1.webp"
+  },
+  {
+    "id": "infiniti-qx4-g1",
+    "make": "Infiniti",
+    "model": "QX4",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1996,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx4-g1.webp"
+  },
+  {
+    "id": "infiniti-qx50-g2",
+    "make": "Infiniti",
+    "model": "QX50",
+    "generation": 2,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2017,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx50-g2.webp"
+  },
+  {
+    "id": "infiniti-qx55-g1",
+    "make": "Infiniti",
+    "model": "QX55",
+    "generation": 1,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": 2025,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx55-g1.webp"
+  },
+  {
+    "id": "infiniti-qx56-g1",
+    "make": "Infiniti",
+    "model": "QX80",
+    "generation": 1,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 305,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx56-g1.webp",
+    "aliases": [
+      "QX56"
+    ]
+  },
+  {
+    "id": "infiniti-qx56-qx80-g2",
+    "make": "Infiniti",
+    "model": "QX80",
+    "generation": 2,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2010,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx56-qx80-g2.webp",
+    "aliases": [
+      "QX56"
+    ]
+  },
+  {
+    "id": "infiniti-qx60-g2",
+    "make": "Infiniti",
+    "model": "QX60",
+    "generation": 2,
+    "brands": [
+      "Infiniti"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 295,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx60-g2.webp"
+  },
+  {
+    "id": "infiniti-qx80-g3",
+    "make": "Infiniti",
+    "model": "QX80",
+    "generation": 3,
+    "brands": [
+      "Infiniti",
+      "Nissan"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 450,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/infiniti-qx80-g3.webp"
   },
   {
     "id": "isuzu-117-coupe-g1",
@@ -70886,7 +74867,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/mercedes-benz-amg-gt-g1.webp"
+    "image_url": "/cars/mercedes-benz-amg-gt-g1.webp",
+    "nameplate": "Mercedes-AMG GT",
+    "aliases": [
+      "AMG GT"
+    ]
   },
   {
     "id": "mercedes-benz-c-class-g1",
@@ -89239,6 +93224,410 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/rolls-royce-wraith-g2.webp"
+  },
+  {
+    "id": "scion-fr-s-g1",
+    "make": "Scion",
+    "model": "FR-S",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota",
+      "Subaru"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Flat-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-fr-s-g1.webp"
+  },
+  {
+    "id": "scion-ia-g1",
+    "make": "Scion",
+    "model": "iA",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Mazda",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 106,
+    "power_output_hp_max": 106,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-ia-g1.webp"
+  },
+  {
+    "id": "scion-im-g1",
+    "make": "Scion",
+    "model": "iM",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2015,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 137,
+    "power_output_hp_max": 137,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-im-g1.webp"
+  },
+  {
+    "id": "scion-iq-g1",
+    "make": "Scion",
+    "model": "iQ",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2012,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 94,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-iq-g1.webp"
+  },
+  {
+    "id": "scion-tc-g1",
+    "make": "Scion",
+    "model": "tC",
+    "generation": 1,
+    "brands": [
+      "Scion"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2004,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 161,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-tc-g1.webp"
+  },
+  {
+    "id": "scion-tc-g2",
+    "make": "Scion",
+    "model": "tC",
+    "generation": 2,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2010,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 179,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-tc-g2.webp"
+  },
+  {
+    "id": "scion-xa-g1",
+    "make": "Scion",
+    "model": "xA",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-xa-g1.webp"
+  },
+  {
+    "id": "scion-xb-g1",
+    "make": "Scion",
+    "model": "xB",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 108,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-xb-g1.webp"
+  },
+  {
+    "id": "scion-xb-g2",
+    "make": "Scion",
+    "model": "xB",
+    "generation": 2,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 158,
+    "power_output_hp_max": 158,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-xb-g2.webp"
+  },
+  {
+    "id": "scion-xd-g1",
+    "make": "Scion",
+    "model": "xD",
+    "generation": 1,
+    "brands": [
+      "Scion",
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2007,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/scion-xd-g1.webp"
   },
   {
     "id": "skoda-100-110-g1",

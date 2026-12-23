@@ -1083,15 +1083,6 @@
     "source": "https://commons.wikimedia.org/wiki/File:1980_Mazda_RX-7_SE_Limited_(17888386539)_(cropped).jpg",
     "verified": true
   },
-  "acura-nsx-g1": {
-    "file": "/cars/acura-nsx-g1.webp",
-    "article": "Honda NSX (first generation)",
-    "matched": "generation-article",
-    "license": "CC BY-SA 3.0",
-    "artist": "ed g2s • talk",
-    "source": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg",
-    "verified": true
-  },
   "tesla-model-s-g1": {
     "file": "/cars/tesla-model-s-g1.webp",
     "article": "Tesla Model S",
@@ -12237,15 +12228,11 @@
   },
   "honda-nsx-g1": {
     "file": "/cars/honda-nsx-g1.webp",
-    "article": "Commons search: Honda NSX 1992",
-    "matched": "search",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "artist": "MrWalkr",
-    "source": "https://commons.wikimedia.org/wiki/File:1995_Honda_NSX-R.jpg",
-    "rejectedFiles": [
-      "https://commons.wikimedia.org/wiki/File:1995_Honda_NSX_Type_T.jpg"
-    ],
+    "article": "Honda NSX (first generation)",
+    "matched": "generation-article",
+    "license": "CC BY-SA 3.0",
+    "artist": "ed g2s • talk",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_NSX_red.jpg",
     "verified": true
   },
   "honda-nsx-g2": {
@@ -28240,6 +28227,1076 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "MrWalkr",
     "source": "https://commons.wikimedia.org/wiki/File:2025_McLaren_W1_FOS25.jpg",
+    "verified": true
+  },
+  "acura-adx-g1": {
+    "file": "/cars/acura-adx-g1.webp",
+    "article": "Commons file: 2025 Acura ADX A-Spec, front 7.19.25.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2025_Acura_ADX_A-Spec,_front_7.19.25.jpg",
+    "verified": true
+  },
+  "acura-cl-g1": {
+    "file": "/cars/acura-cl-g1.webp",
+    "article": "Commons file: 1998-1999 Acura CL -- 04-11-2012 1.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1998-1999_Acura_CL_--_04-11-2012_1.JPG",
+    "verified": true
+  },
+  "acura-cl-g2": {
+    "file": "/cars/acura-cl-g2.webp",
+    "article": "Commons file: 2nd Acura CL .jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2nd_Acura_CL_.jpg",
+    "verified": true
+  },
+  "acura-csx-g1": {
+    "file": "/cars/acura-csx-g1.webp",
+    "article": "Commons file: 2011 Acura CSX i-Tech in Alabaster Silver Metallic, front left, 2025-06-21.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Acura_CSX_i-Tech_in_Alabaster_Silver_Metallic,_front_left,_2025-06-21.jpg",
+    "verified": true
+  },
+  "acura-el-g1": {
+    "file": "/cars/acura-el-g1.webp",
+    "article": "Commons file: 2000 Acura 1.6EL Premium in Clover Green, Front Left, 08-14-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Acura_1.6EL_Premium_in_Clover_Green,_Front_Left,_08-14-2022.jpg",
+    "verified": true
+  },
+  "acura-ilx-g1": {
+    "file": "/cars/acura-ilx-g1.webp",
+    "article": "Commons file: 2017 Acura ILX front 4.1.17.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Acura_ILX_front_4.1.17.jpg",
+    "verified": true
+  },
+  "acura-integra-g5": {
+    "file": "/cars/acura-integra-g5.webp",
+    "article": "Commons file: 2023 Acura Integra (base) in Lunar Silver Metallic, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Acura_Integra_(base)_in_Lunar_Silver_Metallic,_front_left.jpg",
+    "verified": true
+  },
+  "acura-integra-type-r-g1": {
+    "file": "/cars/acura-integra-type-r-g1.webp",
+    "article": "Commons file: 2001 Acura Integra Type-R in Phoenix Yellow, Front Right (St. Ignace 2023).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2001_Acura_Integra_Type-R_in_Phoenix_Yellow,_Front_Right_(St._Ignace_2023).jpg",
+    "verified": true
+  },
+  "acura-integra-type-s-g1": {
+    "file": "/cars/acura-integra-type-s-g1.webp",
+    "article": "Commons file: 2024 Acura Integra Type-S (United States) front view.png",
+    "matched": "pinned",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "artist": "Gold Pony",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Acura_Integra_Type-S_(United_States)_front_view.png",
+    "verified": true
+  },
+  "acura-mdx-g1": {
+    "file": "/cars/acura-mdx-g1.webp",
+    "article": "Commons file: 01-2003 Acura MDX.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:01-2003_Acura_MDX.jpg",
+    "verified": true
+  },
+  "acura-mdx-g2": {
+    "file": "/cars/acura-mdx-g2.webp",
+    "article": "Commons file: 2008-2009 Acura MDX, front view.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "EurovisionNim",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-2009_Acura_MDX,_front_view.jpg",
+    "verified": true
+  },
+  "acura-mdx-g3": {
+    "file": "/cars/acura-mdx-g3.webp",
+    "article": "Commons file: Acura MDX facelift front 6.10.18.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:Acura_MDX_facelift_front_6.10.18.jpg",
+    "verified": true
+  },
+  "acura-mdx-g4": {
+    "file": "/cars/acura-mdx-g4.webp",
+    "article": "Commons file: 2022 Acura MDX SH-AWD base in Performance Red Pearl, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Acura_MDX_SH-AWD_base_in_Performance_Red_Pearl,_front_right.jpg",
+    "verified": true
+  },
+  "acura-rdx-g1": {
+    "file": "/cars/acura-rdx-g1.webp",
+    "article": "Commons file: 2009 Acura RDX in Polished Metal Metallic, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Acura_RDX_in_Polished_Metal_Metallic,_front_right.jpg",
+    "verified": true
+  },
+  "acura-rdx-g2": {
+    "file": "/cars/acura-rdx-g2.webp",
+    "article": "Commons file: 2013 Acura RDX -- 06-24-2012 1.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Acura_RDX_--_06-24-2012_1.JPG",
+    "verified": true
+  },
+  "acura-rdx-g3": {
+    "file": "/cars/acura-rdx-g3.webp",
+    "article": "Commons file: 2019 Acura RDX front in red 4.20.19.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Acura_RDX_front_in_red_4.20.19.jpg",
+    "verified": true
+  },
+  "acura-rl-g2": {
+    "file": "/cars/acura-rl-g2.webp",
+    "article": "Commons file: 2005 Acura RL -- NHTSA.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "U.S. National Highway Traffic Safety Administration",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Acura_RL_--_NHTSA.jpg",
+    "verified": true
+  },
+  "acura-rlx-g1": {
+    "file": "/cars/acura-rlx-g1.webp",
+    "article": "Commons file: 2017 Acura RLX in Bellanova White Pearl, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Acura_RLX_in_Bellanova_White_Pearl,_front_left.jpg",
+    "verified": true
+  },
+  "acura-rsx-g1": {
+    "file": "/cars/acura-rsx-g1.webp",
+    "article": "Commons file: 2004 Acura RSX, front right, 12-22-2023.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2004_Acura_RSX,_front_right,_12-22-2023.jpg",
+    "verified": true
+  },
+  "acura-slx-g1": {
+    "file": "/cars/acura-slx-g1.webp",
+    "article": "Commons file: 1997 Acura SLX in Satin Silver Metallic, front right, 08-06-2022.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:1997_Acura_SLX_in_Satin_Silver_Metallic,_front_right,_08-06-2022.jpg",
+    "verified": true
+  },
+  "acura-tl-g1": {
+    "file": "/cars/acura-tl-g1.webp",
+    "article": "Commons file: 1st Acura TL.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1st_Acura_TL.jpg",
+    "verified": true
+  },
+  "acura-tl-g2": {
+    "file": "/cars/acura-tl-g2.webp",
+    "article": "Commons file: 2000 Acura TL 3.2 in Naples Gold Metallic, front right, 07-17-2026.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2000_Acura_TL_3.2_in_Naples_Gold_Metallic,_front_right,_07-17-2026.jpg",
+    "verified": true
+  },
+  "acura-tl-g3": {
+    "file": "/cars/acura-tl-g3.webp",
+    "article": "Commons file: 2004-2006 Acura TL.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2004-2006_Acura_TL.jpg",
+    "verified": true
+  },
+  "acura-tl-g4": {
+    "file": "/cars/acura-tl-g4.webp",
+    "article": "Commons file: 2009 Acura TL V6, 12.28.19.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Ghostofakina",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Acura_TL_V6,_12.28.19.jpg",
+    "verified": true
+  },
+  "acura-tlx-g1": {
+    "file": "/cars/acura-tlx-g1.webp",
+    "article": "Commons file: 2015 Acura TLX (front right).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Acura_TLX_(front_right).jpg",
+    "verified": true
+  },
+  "acura-tlx-g2": {
+    "file": "/cars/acura-tlx-g2.webp",
+    "article": "Commons file: 2021 Acura TLX Technology, front 7.2.22.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Acura_TLX_Technology,_front_7.2.22.jpg",
+    "verified": true
+  },
+  "acura-tsx-g1": {
+    "file": "/cars/acura-tsx-g1.webp",
+    "article": "Commons file: 2004-05 Acura TSX.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2004-05_Acura_TSX.jpg",
+    "verified": true
+  },
+  "acura-tsx-g2": {
+    "file": "/cars/acura-tsx-g2.webp",
+    "article": "Commons file: 2010 Acura TSX -- 03-15-2010.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Acura_TSX_--_03-15-2010.jpg",
+    "verified": true
+  },
+  "acura-vigor-g1": {
+    "file": "/cars/acura-vigor-g1.webp",
+    "article": "Commons file: Acura Vigor -- 03-21-2012.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Acura_Vigor_--_03-21-2012.JPG",
+    "verified": true
+  },
+  "acura-zdx-g1": {
+    "file": "/cars/acura-zdx-g1.webp",
+    "article": "Commons file: 2011 Acura ZDX -- NHTSA.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "U.S. National Highway Traffic Safety Administration",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Acura_ZDX_--_NHTSA.jpg",
+    "verified": true
+  },
+  "acura-zdx-g2": {
+    "file": "/cars/acura-zdx-g2.webp",
+    "article": "Commons file: 2024 Acura ZDX A-Spec AWD in Mercury Silver, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Acura_ZDX_A-Spec_AWD_in_Mercury_Silver,_front_left.jpg",
+    "verified": true
+  },
+  "datsun-1200-g1": {
+    "file": "/cars/datsun-1200-g1.webp",
+    "article": "Commons file: 1971 Datsun 1200 Saloon (9048869754).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1971_Datsun_1200_Saloon_(9048869754).jpg",
+    "verified": true
+  },
+  "datsun-200sx-g1": {
+    "file": "/cars/datsun-200sx-g1.webp",
+    "article": "Commons file: 1979 Datsun 200SX 02.jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Rutger van der Maar",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Datsun_200SX_02.jpg",
+    "verified": true
+  },
+  "datsun-200sx-g2": {
+    "file": "/cars/datsun-200sx-g2.webp",
+    "article": "Commons file: 1981 Datsun 200SX Coupé, front left (CA).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Accord14",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Datsun_200SX_Coup%C3%A9,_front_left_(CA).jpg",
+    "verified": true
+  },
+  "datsun-210-g1": {
+    "file": "/cars/datsun-210-g1.webp",
+    "article": "Commons file: 1979 Datsun Sunny 120Y (8600106364).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1979_Datsun_Sunny_120Y_(8600106364).jpg",
+    "verified": true
+  },
+  "datsun-240z-g1": {
+    "file": "/cars/datsun-240z-g1.webp",
+    "article": "Commons file: 1972 Datsun 240Z in Pagoda Red, Front Left, 06-17-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Datsun_240Z_in_Pagoda_Red,_Front_Left,_06-17-2022.jpg",
+    "verified": true
+  },
+  "datsun-260z-g1": {
+    "file": "/cars/datsun-260z-g1.webp",
+    "article": "Commons file: 1975 Datsun 260Z.jpg",
+    "matched": "pinned",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:1975_Datsun_260Z.jpg",
+    "verified": true
+  },
+  "datsun-280z-g1": {
+    "file": "/cars/datsun-280z-g1.webp",
+    "article": "Commons file: 1976 Datsun 280Z in Light Blue Metallic, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1976_Datsun_280Z_in_Light_Blue_Metallic,_front_left.jpg",
+    "verified": true
+  },
+  "datsun-280zx-g1": {
+    "file": "/cars/datsun-280zx-g1.webp",
+    "article": "Commons file: 1981 Datsun 280ZX 2-seater T-top, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1981_Datsun_280ZX_2-seater_T-top,_front_right.jpg",
+    "verified": true
+  },
+  "datsun-310-g1": {
+    "file": "/cars/datsun-310-g1.webp",
+    "article": "Commons file: Datsun-310.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Datsun-310.jpg",
+    "verified": true
+  },
+  "datsun-320-pickup-g1": {
+    "file": "/cars/datsun-320-pickup-g1.webp",
+    "article": "Commons file: Datsun 1200 60 Hp 1962 (10682892224).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "order_242 from Chile",
+    "source": "https://commons.wikimedia.org/wiki/File:Datsun_1200_60_Hp_1962_(10682892224).jpg",
+    "verified": true
+  },
+  "datsun-510-g1": {
+    "file": "/cars/datsun-510-g1.webp",
+    "article": "Commons file: 1970-1972 Datsun 510 2-door sedan in Mexican Orange, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1970-1972_Datsun_510_2-door_sedan_in_Mexican_Orange,_front_left.jpg",
+    "verified": true
+  },
+  "datsun-520-pickup-g1": {
+    "file": "/cars/datsun-520-pickup-g1.webp",
+    "article": "Commons file: 1965-1966 Datsun 1300.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1965-1966_Datsun_1300.jpg",
+    "verified": true
+  },
+  "datsun-610-g1": {
+    "file": "/cars/datsun-610-g1.webp",
+    "article": "Commons file: 1972 Datsun 180B (P610) Deluxe sedan (20651657636).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:1972_Datsun_180B_(P610)_Deluxe_sedan_(20651657636).jpg",
+    "verified": true
+  },
+  "datsun-620-pickup-g1": {
+    "file": "/cars/datsun-620-pickup-g1.webp",
+    "article": "Commons file: 1976 Datsun 620 Utility (23369964729).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1976_Datsun_620_Utility_(23369964729).jpg",
+    "verified": true
+  },
+  "datsun-710-g1": {
+    "file": "/cars/datsun-710-g1.webp",
+    "article": "Commons file: 1974 Datsun 140J (6153566125).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Datsun_140J_(6153566125).jpg",
+    "verified": true
+  },
+  "datsun-720-pickup-g1": {
+    "file": "/cars/datsun-720-pickup-g1.webp",
+    "article": "Commons file: 1980 Datsun Pickup (cropped).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Lee Mills",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Datsun_Pickup_(cropped).jpg",
+    "verified": true
+  },
+  "datsun-b210-g1": {
+    "file": "/cars/datsun-b210-g1.webp",
+    "article": "Commons file: 1974 Datsun 120Y (B210) sedan (2015-06-03) 01.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Datsun_120Y_(B210)_sedan_(2015-06-03)_01.jpg",
+    "verified": true
+  },
+  "datsun-bluebird-g1": {
+    "file": "/cars/datsun-bluebird-g1.webp",
+    "article": "Commons file: 1962-1963 Datsun Bluebird 1200 Deluxe.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1962-1963_Datsun_Bluebird_1200_Deluxe.jpg",
+    "verified": true
+  },
+  "datsun-bluebird-g2": {
+    "file": "/cars/datsun-bluebird-g2.webp",
+    "article": "Commons file: 1966-1967 Datsun Bluebird.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1966-1967_Datsun_Bluebird.jpg",
+    "verified": true
+  },
+  "datsun-cherry-g1": {
+    "file": "/cars/datsun-cherry-g1.webp",
+    "article": "Commons file: 1974 Datsun Cherry A100.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "Tony Harrison from Farnborough, UK;cropped, adjusted, and plates blanked by uploader Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1974_Datsun_Cherry_A100.jpg",
+    "verified": true
+  },
+  "datsun-f10-g1": {
+    "file": "/cars/datsun-f10-g1.webp",
+    "article": "Commons file: Datsun (3441596446).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "allen watkin from London, UK",
+    "source": "https://commons.wikimedia.org/wiki/File:Datsun_(3441596446).jpg",
+    "verified": true
+  },
+  "datsun-fairlady-sports-15002000-g1": {
+    "file": "/cars/datsun-fairlady-sports-15002000-g1.webp",
+    "article": "Commons file: 1968 Datsun Fairlady 1600.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1968_Datsun_Fairlady_1600.jpg",
+    "verified": true
+  },
+  "datsun-go-go-plus-g1": {
+    "file": "/cars/datsun-go-go-plus-g1.webp",
+    "article": "Commons file: 2019 Datsun Go Panca A 1.2 AD0 (20200222).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "オーバードライブ83",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Datsun_Go_Panca_A_1.2_AD0_(20200222).jpg",
+    "verified": true
+  },
+  "datsun-redi-go-g1": {
+    "file": "/cars/datsun-redi-go-g1.webp",
+    "article": "Commons file: Datsun redi-Go (front).png",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Agratsa",
+    "source": "https://commons.wikimedia.org/wiki/File:Datsun_redi-Go_(front).png",
+    "verified": true
+  },
+  "datsun-sunny-g1": {
+    "file": "/cars/datsun-sunny-g1.webp",
+    "article": "Commons file: 1967-1969 Datsun 1000 DeLuxe 2-door sedan (2015-07-10) 01.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "OSX",
+    "source": "https://commons.wikimedia.org/wiki/File:1967-1969_Datsun_1000_DeLuxe_2-door_sedan_(2015-07-10)_01.jpg",
+    "verified": true
+  },
+  "genesis-electrified-g80-g1": {
+    "file": "/cars/genesis-electrified-g80-g1.webp",
+    "article": "Commons file: Genesis Electrified G80 Auto Zuerich 2023 1X7A1133.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_G80_Auto_Zuerich_2023_1X7A1133.jpg",
+    "verified": true
+  },
+  "genesis-electrified-gv70-g1": {
+    "file": "/cars/genesis-electrified-gv70-g1.webp",
+    "article": "Commons file: Genesis Electrified GV70 Auto Zuerich 2023 1X7A1143.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Genesis_Electrified_GV70_Auto_Zuerich_2023_1X7A1143.jpg",
+    "verified": true
+  },
+  "genesis-g70-g1": {
+    "file": "/cars/genesis-g70-g1.webp",
+    "article": "Commons file: 2019 Genesis G70 2.0T, front 8.11.19.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Genesis_G70_2.0T,_front_8.11.19.jpg",
+    "verified": true
+  },
+  "genesis-g80-g1": {
+    "file": "/cars/genesis-g80-g1.webp",
+    "article": "Commons file: 2018 Genesis G80 3.8, Front Left, 09-30-2021.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2018_Genesis_G80_3.8,_Front_Left,_09-30-2021.jpg",
+    "verified": true
+  },
+  "genesis-g80-g2": {
+    "file": "/cars/genesis-g80-g2.webp",
+    "article": "Commons file: 2021 Genesis G80 2.5T AWD in Uyuni White, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Genesis_G80_2.5T_AWD_in_Uyuni_White,_front_right.jpg",
+    "verified": true
+  },
+  "genesis-g90-g1": {
+    "file": "/cars/genesis-g90-g1.webp",
+    "article": "Commons file: 2017 Genesis G90 3.3T Premium in Black, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Genesis_G90_3.3T_Premium_in_Black,_front_left.jpg",
+    "verified": true
+  },
+  "genesis-g90-g2": {
+    "file": "/cars/genesis-g90-g2.webp",
+    "article": "Commons file: 2024 Genesis G90 (RS4) DSC 7460.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:2024_Genesis_G90_(RS4)_DSC_7460.jpg",
+    "verified": true
+  },
+  "genesis-gv60-g1": {
+    "file": "/cars/genesis-gv60-g1.webp",
+    "article": "Commons file: 2023 Genesis GV60 Performance in Vik Black, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Genesis_GV60_Performance_in_Vik_Black,_front_left.jpg",
+    "verified": true
+  },
+  "genesis-gv70-g1": {
+    "file": "/cars/genesis-gv70-g1.webp",
+    "article": "Commons file: 2023 Genesis GV70 Advance 2.5T in Vik Black, Front Right, 09-04-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2023_Genesis_GV70_Advance_2.5T_in_Vik_Black,_Front_Right,_09-04-2022.jpg",
+    "verified": true
+  },
+  "genesis-gv80-coupe-g1": {
+    "file": "/cars/genesis-gv80-coupe-g1.webp",
+    "article": "Commons file: 25 Genesis GV80 Coupe 3.5T.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "HJUdall",
+    "source": "https://commons.wikimedia.org/wiki/File:25_Genesis_GV80_Coupe_3.5T.jpg",
+    "verified": true
+  },
+  "genesis-gv80-g1": {
+    "file": "/cars/genesis-gv80-g1.webp",
+    "article": "Commons file: 2021 Genesis GV80 3.5T Advanced, front left, 09-09-2023.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2021_Genesis_GV80_3.5T_Advanced,_front_left,_09-09-2023.jpg",
+    "verified": true
+  },
+  "infiniti-ex35-qx50-g1": {
+    "file": "/cars/infiniti-ex35-qx50-g1.webp",
+    "article": "Commons file: Infiniti EX30d GT Premium (J50) – Frontansicht, 3. März 2014, Düsseldorf.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "artist": "M 93",
+    "source": "https://commons.wikimedia.org/wiki/File:Infiniti_EX30d_GT_Premium_(J50)_%E2%80%93_Frontansicht,_3._M%C3%A4rz_2014,_D%C3%BCsseldorf.jpg",
+    "verified": true
+  },
+  "infiniti-fx-qx70-g2": {
+    "file": "/cars/infiniti-fx-qx70-g2.webp",
+    "article": "Commons file: 2009 Infiniti FX -- 07-30-2009.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Infiniti_FX_--_07-30-2009.jpg",
+    "verified": true
+  },
+  "infiniti-fx35-fx45-g1": {
+    "file": "/cars/infiniti-fx35-fx45-g1.webp",
+    "article": "Commons file: 2003-2005 Infiniti FX35.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2003-2005_Infiniti_FX35.jpg",
+    "verified": true
+  },
+  "infiniti-g20-g1": {
+    "file": "/cars/infiniti-g20-g1.webp",
+    "article": "Commons file: Infiniti G20 -- 12-5-2011.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Infiniti_G20_--_12-5-2011.jpg",
+    "verified": true
+  },
+  "infiniti-g20-g2": {
+    "file": "/cars/infiniti-g20-g2.webp",
+    "article": "Commons file: 1999 Infiniti G20 (base) in Silver, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1999_Infiniti_G20_(base)_in_Silver,_front_left.jpg",
+    "verified": true
+  },
+  "infiniti-g35-g37-g1": {
+    "file": "/cars/infiniti-g35-g37-g1.webp",
+    "article": "Commons file: 2006 Infiniti G35x AWD Sedan, front right, 05-09-2023.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Infiniti_G35x_AWD_Sedan,_front_right,_05-09-2023.jpg",
+    "verified": true
+  },
+  "infiniti-g35-g37-g2": {
+    "file": "/cars/infiniti-g35-g37-g2.webp",
+    "article": "Commons file: 2007-Infiniti-G35.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2007-Infiniti-G35.jpg",
+    "verified": true
+  },
+  "infiniti-i30-i35-g1": {
+    "file": "/cars/infiniti-i30-i35-g1.webp",
+    "article": "Commons file: 1st-Infiniti-I30.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1st-Infiniti-I30.jpg",
+    "verified": true
+  },
+  "infiniti-i30-i35-g2": {
+    "file": "/cars/infiniti-i30-i35-g2.webp",
+    "article": "Commons file: 2nd-Infiniti-I30.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2nd-Infiniti-I30.jpg",
+    "verified": true
+  },
+  "infiniti-j30-g1": {
+    "file": "/cars/infiniti-j30-g1.webp",
+    "article": "Commons file: 1995 Infiniti J30 in Black Emerald, Front Right, 07-30-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:1995_Infiniti_J30_in_Black_Emerald,_Front_Right,_07-30-2022.jpg",
+    "verified": true
+  },
+  "infiniti-jx35-qx60-g1": {
+    "file": "/cars/infiniti-jx35-qx60-g1.webp",
+    "article": "Commons file: 2017 Infiniti QX60 in Deep Bordeaux, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX60_in_Deep_Bordeaux,_front_right.jpg",
+    "verified": true
+  },
+  "infiniti-m30-g1": {
+    "file": "/cars/infiniti-m30-g1.webp",
+    "article": "Commons file: 1991 Infiniti M30 2.2.18.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:1991_Infiniti_M30_2.2.18.jpg",
+    "verified": true
+  },
+  "infiniti-m35-m45-g1": {
+    "file": "/cars/infiniti-m35-m45-g1.webp",
+    "article": "Commons file: 2003-2004 Infiniti M45 -- 07-07-2011.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2003-2004_Infiniti_M45_--_07-07-2011.jpg",
+    "verified": true
+  },
+  "infiniti-m35-m45-g2": {
+    "file": "/cars/infiniti-m35-m45-g2.webp",
+    "article": "Commons file: 2008-2010 Infiniti M35 -- 03-21-2012.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2008-2010_Infiniti_M35_--_03-21-2012.JPG",
+    "verified": true
+  },
+  "infiniti-m37-m56-g3": {
+    "file": "/cars/infiniti-m37-m56-g3.webp",
+    "article": "Commons file: 2011 Infiniti M37 -- NHTSA 1.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "U.S. National Highway Traffic Safety Administration",
+    "source": "https://commons.wikimedia.org/wiki/File:2011_Infiniti_M37_--_NHTSA_1.jpg",
+    "verified": true
+  },
+  "infiniti-q30-qx30-g1": {
+    "file": "/cars/infiniti-q30-qx30-g1.webp",
+    "article": "Commons file: 2017 Infiniti Q30 2.1 Front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_Q30_2.1_Front.jpg",
+    "verified": true
+  },
+  "infiniti-q40-g1": {
+    "file": "/cars/infiniti-q40-g1.webp",
+    "article": "Commons file: Infiniti Q40.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "AirportExpert",
+    "source": "https://commons.wikimedia.org/wiki/File:Infiniti_Q40.jpg",
+    "verified": true
+  },
+  "infiniti-q45-g1": {
+    "file": "/cars/infiniti-q45-g1.webp",
+    "article": "Commons file: 1993 Infiniti Q45 in Beige, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1993_Infiniti_Q45_in_Beige,_front_left.jpg",
+    "verified": true
+  },
+  "infiniti-q45-g2": {
+    "file": "/cars/infiniti-q45-g2.webp",
+    "article": "Commons file: 97-98 Infiniti Q45.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:97-98_Infiniti_Q45.jpg",
+    "verified": true
+  },
+  "infiniti-q45-g3": {
+    "file": "/cars/infiniti-q45-g3.webp",
+    "article": "Commons file: 05-06 Infiniti Q45.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:05-06_Infiniti_Q45.jpg",
+    "verified": true
+  },
+  "infiniti-q50-g1": {
+    "file": "/cars/infiniti-q50-g1.webp",
+    "article": "Commons file: 2015 Infiniti Q50 3.7 AWD in Graphite Shadow, Front Left, 05-29-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Infiniti_Q50_3.7_AWD_in_Graphite_Shadow,_Front_Left,_05-29-2022.jpg",
+    "verified": true
+  },
+  "infiniti-q60-g1": {
+    "file": "/cars/infiniti-q60-g1.webp",
+    "article": "Commons file: '14 Infiniti Q60 -- Front (MIAS '14).jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:%2714_Infiniti_Q60_--_Front_(MIAS_%2714).jpg",
+    "verified": true
+  },
+  "infiniti-q70-g1": {
+    "file": "/cars/infiniti-q70-g1.webp",
+    "article": "Commons file: 2015 Infiniti Q70 Sport Diesel Automatic 2.1 Front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Vauxford",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Infiniti_Q70_Sport_Diesel_Automatic_2.1_Front.jpg",
+    "verified": true
+  },
+  "infiniti-qx4-g1": {
+    "file": "/cars/infiniti-qx4-g1.webp",
+    "article": "Commons file: 97-00 Infiniti QX4.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:97-00_Infiniti_QX4.jpg",
+    "verified": true
+  },
+  "infiniti-qx50-g2": {
+    "file": "/cars/infiniti-qx50-g2.webp",
+    "article": "Commons file: 2019 Infiniti QX50 Pure AWD in Lunar White, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2019_Infiniti_QX50_Pure_AWD_in_Lunar_White,_front_right.jpg",
+    "verified": true
+  },
+  "infiniti-qx55-g1": {
+    "file": "/cars/infiniti-qx55-g1.webp",
+    "article": "Commons file: 2022 Infiniti QX55 Sensory AWD in Dynamic Sunstone Red, Front Left, 09-05-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Infiniti_QX55_Sensory_AWD_in_Dynamic_Sunstone_Red,_Front_Left,_09-05-2022.jpg",
+    "verified": true
+  },
+  "infiniti-qx56-g1": {
+    "file": "/cars/infiniti-qx56-g1.webp",
+    "article": "Commons file: 2010 Infiniti QX56 -- 06-16-2010.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Infiniti_QX56_--_06-16-2010.jpg",
+    "verified": true
+  },
+  "infiniti-qx56-qx80-g2": {
+    "file": "/cars/infiniti-qx56-qx80-g2.webp",
+    "article": "Commons file: 2017 Infiniti QX80 5.6L front 6.24.18.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Infiniti_QX80_5.6L_front_6.24.18.jpg",
+    "verified": true
+  },
+  "infiniti-qx60-g2": {
+    "file": "/cars/infiniti-qx60-g2.webp",
+    "article": "Commons file: 2022 Infiniti QX60 Luxe, front 6.11.22.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Infiniti_QX60_Luxe,_front_6.11.22.jpg",
+    "verified": true
+  },
+  "infiniti-qx80-g3": {
+    "file": "/cars/infiniti-qx80-g3.webp",
+    "article": "Commons file: Infiniti QX80 Autograph.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:Infiniti_QX80_Autograph.jpg",
+    "verified": true
+  },
+  "scion-fr-s-g1": {
+    "file": "/cars/scion-fr-s-g1.webp",
+    "article": "Commons file: 2013 Scion FR-S, front right, 07-09-2023.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Scion_FR-S,_front_right,_07-09-2023.jpg",
+    "verified": true
+  },
+  "scion-ia-g1": {
+    "file": "/cars/scion-ia-g1.webp",
+    "article": "Commons file: 2016 Scion iA, front right, 09-02-2024.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Scion_iA,_front_right,_09-02-2024.jpg",
+    "verified": true
+  },
+  "scion-im-g1": {
+    "file": "/cars/scion-im-g1.webp",
+    "article": "Commons file: 2016 Scion iM in Blizzard Pearl, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2016_Scion_iM_in_Blizzard_Pearl,_front_left.jpg",
+    "verified": true
+  },
+  "scion-iq-g1": {
+    "file": "/cars/scion-iq-g1.webp",
+    "article": "Commons file: 2014 Scion iQ in Classic Silver Metallic, front left, 07-17-2026.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Scion_iQ_in_Classic_Silver_Metallic,_front_left,_07-17-2026.jpg",
+    "verified": true
+  },
+  "scion-tc-g1": {
+    "file": "/cars/scion-tc-g1.webp",
+    "article": "Commons file: 2005 Scion tC - Flickr - (UB) Sean R.jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Shagun from Cheektowaga, NY, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Scion_tC_-_Flickr_-_(UB)_Sean_R.jpg",
+    "verified": true
+  },
+  "scion-tc-g2": {
+    "file": "/cars/scion-tc-g2.webp",
+    "article": "Commons file: 2013 Scion tC in Magnetic Gray Metallic, front left, 06-13-2026.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2013_Scion_tC_in_Magnetic_Gray_Metallic,_front_left,_06-13-2026.jpg",
+    "verified": true
+  },
+  "scion-xa-g1": {
+    "file": "/cars/scion-xa-g1.webp",
+    "article": "Commons file: 2006 Scion xA in Silver Streak Mica, front left, 10-12-2025.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Cutlass",
+    "source": "https://commons.wikimedia.org/wiki/File:2006_Scion_xA_in_Silver_Streak_Mica,_front_left,_10-12-2025.jpg",
+    "verified": true
+  },
+  "scion-xb-g1": {
+    "file": "/cars/scion-xb-g1.webp",
+    "article": "Commons file: 2005 Scion xB in Polar White, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2005_Scion_xB_in_Polar_White,_front_left.jpg",
+    "verified": true
+  },
+  "scion-xb-g2": {
+    "file": "/cars/scion-xb-g2.webp",
+    "article": "Commons file: 2008 Scion xB -- NHTSA.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "U.S. National Highway Traffic Safety Administration",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Scion_xB_--_NHTSA.jpg",
+    "verified": true
+  },
+  "scion-xd-g1": {
+    "file": "/cars/scion-xd-g1.webp",
+    "article": "Commons file: 2008 Scion xD in Silver, front right.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Scion_xD_in_Silver,_front_right.jpg",
     "verified": true
   }
 }

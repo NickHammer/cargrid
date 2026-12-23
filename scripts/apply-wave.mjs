@@ -51,7 +51,7 @@ for (const file of files) {
     if (!car) continue;
     for (const [field, value] of Object.entries(fix[id] ?? {})) {
       if (["id", "decades", "power_output_ranges", "image_url"].includes(field)) errors.push(`${id}: may not set ${field}`);
-      else if (!(field in car) && field !== "aliases") errors.push(`${id}: unknown field ${field}`);
+      else if (!(field in car) && !["aliases", "nameplate"].includes(field)) errors.push(`${id}: unknown field ${field}`);
       else car[field] = value;
     }
     car.decades = deriveDecades(car.production_start, car.production_end);

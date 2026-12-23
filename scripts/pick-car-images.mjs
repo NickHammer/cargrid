@@ -111,7 +111,8 @@ for (const [id, query] of Object.entries(queries)) {
   const rejected = new Set(credits[id]?.rejectedFiles ?? []);
   const perSeries = new Map(); // no more than two of one photographer's burst
   const shortlist = [...names]
-    .filter((t) => /\.(jpe?g|png)$/i.test(t) && !UNUSABLE.test(t.slice(5)))
+    // Without the car's own name, or "Acura RL" is refused as "rear left".
+    .filter((t) => /\.(jpe?g|png)$/i.test(t) && !UNUSABLE.test(t.slice(5).replace(records.get(id)?.model ?? "", "")))
     .map((title) => ({ title, s: score(title.slice(5), records.get(id)) }))
     .sort((a, b) => b.s - a.s)
     .filter(({ title }) => {

@@ -925,3 +925,122 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `lancia-lambda-g1`: No car_class fits an open 1920s tourer; Sedan kept.
 - `lotus-eleven-g1`: 141 hp maximum looks like a race engine; Wikipedia gives no outputs. Mostly a racing car, though road-trim cars were sold.
 - `lotus-2-eleven-g1`: Wikipedia gives only 252 hp; 266 hp maximum unconfirmed.
+
+### Acura, Infiniti, Datsun, Scion, Genesis (2026-12-22): 107 added, 1 without a photo, 6 dropped
+
+**No usable photo, parked**
+
+- `datsun-810-g1`: Tried cat:Datsun 810 (first generation), Datsun 810 (second generation), Datsun Bluebird (810), Datsun 160B/180B/200B (810) and searches for a sedan. The only real six-cylinder 810 is "1977 Datsun 810 Wagon.jpg" (record is a Sedan); the sedans are four-cylinder 180B/200B Bluebirds with a shorter nose and different front.
+
+**Dropped**
+
+- `acura-integra-g1`: Same car, same model name as live honda-integra-g1 (brands already include Acura)
+- `acura-integra-g2`: Same car, same model name as live honda-integra-g2 (brands already include Acura)
+- `acura-integra-g3`: Same car, same model name as live honda-integra-g3 (brands already include Acura)
+- `acura-legend-g1`: Same car, same model name as live honda-legend-g1 (brands already include Acura)
+- `acura-legend-g2`: Same car, same model name as live honda-legend-g2 (brands already include Acura)
+- `acura-nsx-g2`: Same car, same model name as live honda-nsx-g2 (brands already include Acura)
+
+**Corrected before adding**
+
+- `acura-cl-g1`: Record used model years; production years are 1996-1999 (Wikipedia: Acura CL).
+- `acura-cl-g2`: Record used model years; production years are 2000-2003 (Wikipedia: Acura CL).
+- `acura-csx-g1`: Record used model years; production years are 2005-2011 (Wikipedia: Acura CSX).
+- `acura-ilx-g1`: Record used model years; production years are 2012-2022 (Wikipedia: Acura ILX).
+- `acura-integra-g5`: Record used model years; production years are 2022-now (Wikipedia: Honda Integra).
+- `acura-integra-type-r-g1`: Record used model years; production years are 1995-2001 (Wikipedia: Honda Integra; the Type R was released in Japan in 1995 and in North America in 1997).
+- `acura-mdx-g1`: Record used model years; production years are 2000-2006 (Wikipedia: Acura MDX).
+- `acura-mdx-g2`: Record used model years; production years are 2006-2013 (Wikipedia: Acura MDX).
+- `acura-mdx-g3`: Record used model years; production years are 2013-2020 (Wikipedia: Acura MDX).
+- `acura-mdx-g4`: Record used model years; production years are 2021-now (Wikipedia: Acura MDX).
+- `acura-rdx-g1`: Record used model years; production years are 2006-2012 (Wikipedia: Acura RDX).
+- `acura-rdx-g2`: Record used model years; production years are 2012-2018 (Wikipedia: Acura RDX). China-only 3.0 V6 makes 263 hp (Wikipedia: Acura RDX).
+- `acura-rdx-g3`: Record used model years; production years are 2018-2026 (Wikipedia: Acura RDX; production ended May 2026).
+- `acura-rl-g2`: Record used model years; production years are 2004-2012 (Wikipedia: Acura RL).
+- `acura-rlx-g1`: Record used model years; production years are 2012-2020 (Wikipedia: Acura RLX; production from December 2012).
+- `acura-rsx-g1`: Record used model years; production years are 2001-2006 (Wikipedia: Acura RSX).
+- `acura-slx-g1`: Record used model years; production years are 1995-1999 (Wikipedia: Isuzu Trooper, section Acura SLX).
+- `acura-tl-g2`: Record used model years; production years are 1998-2003 (Wikipedia: Acura TL).
+- `acura-tl-g3`: Record used model years; production years are 2003-2008 (Wikipedia: Acura TL).
+- `acura-tl-g4`: Record used model years; production years are 2008-2014 (Wikipedia: Acura TL).
+- `acura-tlx-g1`: Record used model years; production years are 2014-2020 (Wikipedia: Acura TLX).
+- `acura-tlx-g2`: Record used model years; production years are 2020-2025 (Wikipedia: Acura TLX).
+- `acura-tsx-g1`: Record used model years; production years are 2003-2008 (Wikipedia: Acura TSX).
+- `acura-tsx-g2`: Record used model years; production years are 2008-2014 (Wikipedia: Acura TSX).
+- `acura-vigor-g1`: Record used model years; production years are 1991-1994 (Wikipedia: Honda Vigor).
+- `acura-zdx-g1`: Record used model years; production years are 2009-2013 (Wikipedia: Acura ZDX).
+- `acura-zdx-g2`: Weakest version (A-Spec RWD) is 358 hp, not 340 (Wikipedia: Acura ZDX).
+- `datsun-200sx-g1`: Record used model years; production years are 1976-1979 (Wikipedia: Nissan Silvia; exported as the 200SX from 1976).
+- `datsun-260z-g1`: Record used model years; production years are 1974-1978 (Wikipedia: Nissan Fairlady Z (S30); US sales were 1974 only but global production ran to 1978).
+- `datsun-320-pickup-g1`: Body style removed from the name. The 320 only had the 1.2 E-1 engine (60 hp, 55 PS in Japan); 48 belongs to the earlier 220 series (Wikipedia: Datsun truck).
+- `datsun-510-g1`: Japanese 1.3 made 72 PS (Wikipedia: Datsun 510).
+- `datsun-520-pickup-g1`: Body style removed from the name. The record mixed 520 and 521: the 77 hp J15 was only in the 521, the facelift built to 1972, which also got the 95 PS L16. Now covers both, as the Wikipedia article (Datsun truck) does.
+- `datsun-620-pickup-g1`: Body style removed from the name. J15 (77 hp) and SD22 diesel (66 hp) were missing (Wikipedia: Datsun truck).
+- `datsun-720-pickup-g1`: Body style removed from the name. Production began 1979 in Japan (Wikipedia: Datsun truck).
+- `datsun-810-g1`: 1981-84 is the next generation, already live as nissan-maxima-g1 (Wikipedia: Datsun 810, Nissan Maxima).
+- `datsun-fairlady-sports-15002000-g1`: Engine sizes removed from the name. First S211 made 37 PS; the 2000 made 135 hp, or 150 hp with the factory Solex package (Wikipedia: Datsun Sports).
+- `datsun-go-go-plus-g1`: One name per car. Power is 50-57 kW and a CVT was offered 2018-20 (Wikipedia: Datsun Go).
+- `datsun-sunny-g1`: B10 production ceased December 1969 (Wikipedia: Nissan Sunny).
+- `genesis-electrified-g80-g1`: Record used model years; production years are 2021-now (Wikipedia: Genesis G80).
+- `genesis-g70-g1`: Record used model years; production years are 2017-now (Wikipedia: Genesis G70). 2.2 diesel and 197 PS 2.0T were missing (Wikipedia: Genesis G70).
+- `genesis-g80-g1`: Record used model years; production years are 2016-2020 (Wikipedia: Genesis G80). 2.0T four (245 PS) and 2.2 diesel (203 PS) were missing (Wikipedia: Genesis G80).
+- `genesis-g80-g2`: Record used model years; production years are 2020-now (Wikipedia: Genesis G80). 2.2 diesel (210 PS) was missing (Wikipedia: Genesis G80).
+- `genesis-g90-g1`: Record used model years; production years are 2015-2021 (Wikipedia: Genesis G90). Sold as the EQ900 in Korea before the facelift.
+- `genesis-g90-g2`: Record used model years; production years are 2021-now (Wikipedia: Genesis G90). Article lists rear- and all-wheel drive (Wikipedia: Genesis G90).
+- `genesis-gv60-g1`: Record used model years; production years are 2021-now (Wikipedia: Genesis GV60).
+- `genesis-gv70-g1`: Record used model years; production years are 2020-now (Wikipedia: Genesis GV70). Weakest engine is the 210 PS (207 hp) diesel; 199 put it in the wrong 100 hp bucket (Wikipedia: Genesis GV70).
+- `genesis-gv80-g1`: Record used model years; production years are 2020-now (Wikipedia: Genesis GV80). Diesel is 273-278 PS, i.e. 269 hp at the low end (Wikipedia: Genesis GV80).
+- `genesis-gv80-coupe-g1`: Record used model years; production years are 2023-now (Wikipedia: Genesis GV80; on sale in Korea October 2023).
+- `infiniti-ex35-qx50-g1`: One name across generations: renamed QX50 in 2013, and g2 is already "QX50" (Wikipedia: Infiniti QX50). Record used model years; production years are 2007-2017 (Wikipedia: Infiniti QX50). EX25 made 218 hp.
+- `infiniti-qx50-g2`: Record used model years; production years are 2017-2025 (Wikipedia: Infiniti QX50).
+- `infiniti-qx55-g1`: Record used model years; production years are 2021-2025 (Wikipedia: Infiniti QX50).
+- `infiniti-fx35-fx45-g1`: One name across generations (Wikipedia: Infiniti QX70). Record used model years; production years are 2002-2008 (Wikipedia: Infiniti QX70).
+- `infiniti-fx-qx70-g2`: One name across generations (Wikipedia: Infiniti QX70). Record used model years; production years are 2008-2019 (Wikipedia: Infiniti QX70; 2017 was the last US model year).
+- `infiniti-g20-g1`: Record used model years; production years are 1990-1996 (Wikipedia: Infiniti G Line).
+- `infiniti-g20-g2`: Record used model years; production years are 1998-2002 (Wikipedia: Infiniti G Line). 1998-99 cars made 140 hp.
+- `infiniti-g35-g37-g1`: One name; the V35 was only sold as G35. 306 hp is the next generation; this one tops out at 222 kW = 298 hp (Wikipedia: Infiniti G Line). Record used model years; production years are 2002-2007 (Wikipedia: Infiniti G Line).
+- `infiniti-g35-g37-g2`: One name across generations. G25 (218 hp) was missing (Wikipedia: Infiniti G Line). Record used model years; production years are 2006-2013 (Wikipedia: Infiniti G Line).
+- `infiniti-i30-i35-g1`: One name; this generation was only sold as I30 (Wikipedia: Nissan Cefiro). Record used model years; production years are 1995-1999 (Wikipedia: Nissan Cefiro).
+- `infiniti-i30-i35-g2`: One name across generations (Wikipedia: Nissan Cefiro).
+- `infiniti-j30-g1`: Record used model years; production years are 1992-1997 (Wikipedia: Infiniti J30).
+- `infiniti-m30-g1`: Record used model years; production years are 1989-1992 (Wikipedia: Infiniti M).
+- `infiniti-jx35-qx60-g1`: One name across generations (Wikipedia: Infiniti QX60). Record used model years; production years are 2012-2020 (Wikipedia: Infiniti QX60).
+- `infiniti-qx60-g2`: Record used model years; production years are 2021-now (Wikipedia: Infiniti QX60).
+- `infiniti-m35-m45-g1`: One name across the three M generations (Wikipedia: Infiniti M). Record used model years; production years are 2002-2004 (Wikipedia: Infiniti M).
+- `infiniti-m35-m45-g2`: One name across the three M generations (Wikipedia: Infiniti M). Record used model years; production years are 2005-2010 (Wikipedia: Infiniti M).
+- `infiniti-m37-m56-g3`: One name across the three M generations; M25 (218 hp) was missing (Wikipedia: Infiniti M). Record used model years; production years are 2010-2013 (Wikipedia: Infiniti M).
+- `infiniti-q30-qx30-g1`: One name. 1.5 diesel (109 PS) and 6-speed manual were missing (Wikipedia: Infiniti Q30). Record used model years; production years are 2015-2019 (Wikipedia: Infiniti Q30).
+- `infiniti-q45-g1`: Record used model years; production years are 1989-1996 (Wikipedia: Infiniti Q45).
+- `infiniti-q45-g2`: Record used model years; production years are 1996-2000 (Wikipedia: Infiniti Q45).
+- `infiniti-q45-g3`: Record used model years; production years are 2001-2006 (Wikipedia: Infiniti Q45).
+- `infiniti-q50-g1`: Record used model years; production years are 2013-2024 (Wikipedia: Infiniti Q50). The 2.2 diesel was offered with a 6-speed manual (Wikipedia: Infiniti Q50).
+- `infiniti-q60-g1`: Record used model years; production years are 2013-2015 (Wikipedia: Infiniti Q60).
+- `infiniti-q70-g1`: Record used model years; production years are 2013-2019 (Wikipedia: Infiniti Q70). 2.0t and 170 PS 2.2d fours were missing (Wikipedia: Infiniti Q70).
+- `infiniti-qx4-g1`: Record used model years; production years are 1996-2002 (Wikipedia: Nissan Pathfinder, section Infiniti QX4).
+- `infiniti-qx56-g1`: One name across generations: the QX56 was renamed QX80 in 2013 (Wikipedia: Infiniti QX80).
+- `infiniti-qx56-qx80-g2`: One name across generations: the QX56 was renamed QX80 in 2013 (Wikipedia: Infiniti QX80). Record used model years; production years are 2010-2024 (Wikipedia: Infiniti QX80).
+- `infiniti-qx80-g3`: Record used model years; production years are 2024-now (Wikipedia: Infiniti QX80).
+- `scion-fr-s-g1`: Record used model years; production years are 2012-2016 (Wikipedia: Toyota 86).
+- `scion-ia-g1`: Record used model years; production years are 2015-2016 (Wikipedia: Mazda2).
+- `scion-im-g1`: Record used model years; production years are 2015-2016 (Wikipedia: Toyota Auris).
+- `scion-tc-g1`: Record used model years; production years are 2004-2010 (Wikipedia: Scion tC). 200 hp needed the TRD supercharger accessory; the factory engine made 160-161 (Wikipedia: Scion tC).
+- `scion-tc-g2`: Record used model years; production years are 2010-2016 (Wikipedia: Scion tC).
+- `scion-xa-g1`: Record used model years; production years are 2003-2006 (Wikipedia: Scion xA).
+- `scion-xb-g1`: Record used model years; production years are 2003-2006 (Wikipedia: Scion xB).
+- `scion-xb-g2`: Record used model years; production years are 2007-2015 (Wikipedia: Scion xB).
+- `scion-xd-g1`: Record used model years; production years are 2007-2014 (Wikipedia: Scion xD).
+
+**Still unsure**
+
+- `acura-integra-type-s-g1`: Production start 2024 is the model year; sales probably began in 2023 but the article did not state it.
+- `infiniti-i30-i35-g2`: Start 2000 is the model year; the A33 platform launched December 1998 and the I30 version probably in 1999. Exact date not found.
+- `datsun-cherry-g1`: Wikipedia infobox says 1970-1977 while the successor starts in 1974; end year 1974 left alone.
+- `scion-iq-g1`: Same car as the Toyota iQ (2008-2015, 1.0/1.3/1.4 diesel). The record covers only the North American Scion version; there is no Toyota iQ record, live or staged.
+- `genesis-g80-g2`: The infobox also lists a 352 PS hybrid and 415 PS engine, but the powertrain table does not; not added.
+- `infiniti-q60-g1`: Photo is the right car (2014 Q60 coupe) but dark and nearly head-on; no better Q60-badged coupe exists on Commons.
+- `datsun-f10-g1`: Photo is the UK-market F-II coupe (R-plate, 1976-77), the same car as the US F10 with a different grille and bumpers.
+
+**`acura-nsx-g1` removed** as a second copy of `honda-nsx-g1`, which took its photo
+(the old one showed an NSX-R). **Search now finds a car under its other badge**, so
+"Acura Integra" reaches the Honda Integra. **`nameplate`** is a new optional field
+joining generations whose badge changed: Integra g5, and AMG GT g1.

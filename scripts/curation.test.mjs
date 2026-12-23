@@ -14,6 +14,7 @@ import {
 } from "./grid-params.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
+import { searchNameplates } from "../src/lib/cars.ts";
 
 const cars = JSON.parse(fs.readFileSync(new URL("../data/cars.json", import.meta.url), "utf8"));
 const base = { ...cars[0] };
@@ -473,4 +474,25 @@ test("an exact nameplate name outranks a name that merely contains it", () => {
   const rogue = matchRank("Nissan Rogue", "Rogue", text("Nissan Rogue"), "rogue");
   assert.ok(rogue > qashqai, "the car called Rogue outranks the one aliased Rogue Sport");
   assert.ok(qashqai > 1, "an alias match still beats a bare substring");
+});
+
+/**
+ * A rebadge with the same model name is one record under its home brand, so
+ * the other badge has to find it: "Acura Integra" returned nothing until
+ * 2026-12-22. The bare brand must not, because Brand is a grid parameter and
+ * the list would be its answer key.
+ */
+test("a car is found under its other badge, but not by that brand alone", () => {
+  const keys = (q) => searchNameplates(q).map((np) => np.key);
+  assert.equal(keys("Acura Integra")[0], "Honda Integra");
+  assert.ok(keys("acura integ").includes("Honda Integra"));
+  assert.ok(!keys("acura").includes("Honda Integra"));
+  assert.ok(!keys("acura ").includes("Honda Integra"));
+  assert.ok(!keys("acura integra").includes("Acura Integra"), "one car, one row");
+});
+
+/** A typo in `nameplate` would quietly create a car nobody can pair up. */
+test("a nameplate override names a car that exists without it", () => {
+  const own = new Set(cars.filter((c) => !c.nameplate).map(nameplateKey));
+  for (const c of cars) if (c.nameplate) assert.ok(own.has(c.nameplate), `${c.id}: ${c.nameplate}`);
 });
