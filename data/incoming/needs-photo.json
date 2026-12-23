@@ -1,5 +1,48 @@
 [
   {
+    "id": "abarth-fiat-abarth-1000-tc-g1",
+    "make": "Abarth",
+    "model": "1000 TC",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1961,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 85,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "aliases": [
+      "Fiat-Abarth 1000 TC"
+    ]
+  },
+  {
     "id": "ariel-atom-1-g1",
     "make": "Ariel",
     "model": "Atom",
@@ -237,6 +280,409 @@
     "image_url": ""
   },
   {
+    "id": "hennessey-exorcist-g1",
+    "make": "Hennessey",
+    "model": "Exorcist",
+    "generation": 1,
+    "brands": [
+      "Hennessey",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 1000,
+    "power_output_hp_max": 1000,
+    "power_output_ranges": [
+      "901-1000"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hennessey-goliath-6x6-g1",
+    "make": "Hennessey",
+    "model": "Goliath 6x6",
+    "generation": 1,
+    "brands": [
+      "Hennessey",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 705,
+    "power_output_hp_max": 705,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hennessey-velociraptor-6x6-g1",
+    "make": "Hennessey",
+    "model": "VelociRaptor 6x6",
+    "generation": 1,
+    "brands": [
+      "Hennessey",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 600,
+    "power_output_hp_max": 600,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hennessey-velociraptor-g1",
+    "make": "Hennessey",
+    "model": "VelociRaptor",
+    "generation": 1,
+    "brands": [
+      "Hennessey",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2012,
+    "production_end": 2014,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 600,
+    "power_output_hp_max": 600,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hennessey-velociraptor-g2",
+    "make": "Hennessey",
+    "model": "VelociRaptor",
+    "generation": 2,
+    "brands": [
+      "Hennessey",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 600,
+    "power_output_hp_max": 600,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hennessey-velociraptor-g3",
+    "make": "Hennessey",
+    "model": "VelociRaptor",
+    "generation": 3,
+    "brands": [
+      "Hennessey",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 600,
+    "power_output_hp_max": 1012,
+    "power_output_ranges": [
+      "501-600",
+      "601-700",
+      "701-800",
+      "801-900",
+      "901-1000",
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "hsv-camaro-g1",
+    "make": "HSV",
+    "model": "Camaro",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2018,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 453,
+    "power_output_hp_max": 453,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "hsv-gtsr-w1-g1",
+    "make": "HSV",
+    "model": "GTSR W1",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2017,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 636,
+    "power_output_hp_max": 636,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "hsv-maloo-g1",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1990,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 241,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "hsv-silverado-g1",
+    "make": "HSV",
+    "model": "Silverado",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Chevrolet"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2018,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 420,
+    "power_output_hp_max": 470,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
     "id": "lincoln-continental-g6",
     "make": "Lincoln",
     "model": "Continental",
@@ -351,6 +797,46 @@
     "image_url": ""
   },
   {
+    "id": "morgan-plus-4-g2",
+    "make": "Morgan",
+    "model": "Plus 4",
+    "generation": 2,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1985,
+    "production_end": 2000,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 136,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "mosler-intruder-g1",
     "make": "Mosler",
     "model": "Intruder",
@@ -386,6 +872,246 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "ram-promaster-ev-g1",
+    "make": "Ram",
+    "model": "ProMaster EV",
+    "generation": 1,
+    "brands": [
+      "Ram",
+      "Fiat"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "saleen-s1-g1",
+    "make": "Saleen",
+    "model": "S1",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2019,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 450,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "saleen-s302-g1",
+    "make": "Saleen",
+    "model": "S302",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2014,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 450,
+    "power_output_hp_max": 730,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "saleen-s331-sportruck-g1",
+    "make": "Saleen",
+    "model": "S331 Sportruck",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 450,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "saleen-s351-g1",
+    "make": "Saleen",
+    "model": "S351",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1994,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 371,
+    "power_output_hp_max": 371,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "saleen-saleen-mustang-g1",
+    "make": "Saleen",
+    "model": "Mustang",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 292,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
     "image_url": ""
   },
   {

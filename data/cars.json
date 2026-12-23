@@ -1,5 +1,463 @@
 [
   {
+    "id": "abarth-124-spider-g1",
+    "make": "Abarth",
+    "model": "124 Spider",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2016,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-124-spider-g1.webp"
+  },
+  {
+    "id": "abarth-500-abarth-g1",
+    "make": "Abarth",
+    "model": "500",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2008,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 133,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-500-abarth-g1.webp",
+    "aliases": [
+      "500 Abarth"
+    ]
+  },
+  {
+    "id": "abarth-500e-g1",
+    "make": "Abarth",
+    "model": "500e",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 152,
+    "power_output_hp_max": 152,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-500e-g1.webp"
+  },
+  {
+    "id": "abarth-595-g1",
+    "make": "Abarth",
+    "model": "595",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1963,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-2"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 27,
+    "power_output_hp_max": 38,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-595-g1.webp",
+    "aliases": [
+      "695",
+      "Fiat-Abarth 595",
+      "Fiat-Abarth 695"
+    ]
+  },
+  {
+    "id": "abarth-595-g2",
+    "make": "Abarth",
+    "model": "595",
+    "generation": 2,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2016,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 143,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-595-g2.webp",
+    "aliases": [
+      "695"
+    ]
+  },
+  {
+    "id": "abarth-600e-g1",
+    "make": "Abarth",
+    "model": "600e",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 237,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-600e-g1.webp"
+  },
+  {
+    "id": "abarth-fiat-131-abarth-rally-g1",
+    "make": "Abarth",
+    "model": "131 Rally",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1976,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 138,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-fiat-131-abarth-rally-g1.webp",
+    "aliases": [
+      "Fiat 131 Abarth Rally",
+      "131 Abarth"
+    ]
+  },
+  {
+    "id": "abarth-fiat-abarth-850-tc-g1",
+    "make": "Abarth",
+    "model": "850 TC",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1961,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 52,
+    "power_output_hp_max": 58,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-fiat-abarth-850-tc-g1.webp",
+    "aliases": [
+      "Fiat-Abarth 850 TC"
+    ]
+  },
+  {
+    "id": "abarth-grande-punto-abarth-g1",
+    "make": "Abarth",
+    "model": "Grande Punto",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2007,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 153,
+    "power_output_hp_max": 177,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-grande-punto-abarth-g1.webp",
+    "aliases": [
+      "Grande Punto Abarth"
+    ]
+  },
+  {
+    "id": "abarth-punto-evo-abarth-g1",
+    "make": "Abarth",
+    "model": "Punto Evo",
+    "generation": 1,
+    "brands": [
+      "Abarth"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2010,
+    "production_end": 2013,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 163,
+    "power_output_hp_max": 163,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-punto-evo-abarth-g1.webp",
+    "aliases": [
+      "Punto Evo Abarth"
+    ]
+  },
+  {
+    "id": "abarth-ritmo-abarth-g1",
+    "make": "Abarth",
+    "model": "Ritmo",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1981,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 103,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-ritmo-abarth-g1.webp",
+    "aliases": [
+      "Strada",
+      "Ritmo Abarth 130 TC"
+    ]
+  },
+  {
     "id": "acura-adx-g1",
     "make": "Acura",
     "model": "ADX",
@@ -4609,6 +5067,363 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/alpina-xd4-g1.webp"
+  },
+  {
+    "id": "alpine-a106-g1",
+    "make": "Alpine",
+    "model": "A106",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1955,
+    "production_end": 1961,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 21,
+    "power_output_hp_max": 58,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a106-g1.webp"
+  },
+  {
+    "id": "alpine-a108-g1",
+    "make": "Alpine",
+    "model": "A108",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1958,
+    "production_end": 1965,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 40,
+    "power_output_hp_max": 70,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a108-g1.webp"
+  },
+  {
+    "id": "alpine-a110-g1",
+    "make": "Alpine",
+    "model": "A110",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1963,
+    "production_end": 1977,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a110-g1.webp"
+  },
+  {
+    "id": "alpine-a110-g2",
+    "make": "Alpine",
+    "model": "A110",
+    "generation": 2,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 248,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a110-g2.webp"
+  },
+  {
+    "id": "alpine-a290-g1",
+    "make": "Alpine",
+    "model": "A290",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 177,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a290-g1.webp"
+  },
+  {
+    "id": "alpine-a310-g1",
+    "make": "Alpine",
+    "model": "A310",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1971,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 94,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a310-g1.webp"
+  },
+  {
+    "id": "alpine-a390-g1",
+    "make": "Alpine",
+    "model": "A390",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 395,
+    "power_output_hp_max": 463,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a390-g1.webp"
+  },
+  {
+    "id": "alpine-a610-g1",
+    "make": "Alpine",
+    "model": "A610",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 247,
+    "power_output_hp_max": 247,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-a610-g1.webp"
+  },
+  {
+    "id": "alpine-gta-v6-gt-v6-turbo-g1",
+    "make": "Alpine",
+    "model": "GTA",
+    "generation": 1,
+    "brands": [
+      "Alpine"
+    ],
+    "country_of_origin": "French",
+    "production_start": 1984,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 158,
+    "power_output_hp_max": 197,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/alpine-gta-v6-gt-v6-turbo-g1.webp",
+    "aliases": [
+      "V6 GT",
+      "V6 Turbo"
+    ]
   },
   {
     "id": "apollo-gumpert-apollo-g1",
@@ -56494,6 +57309,159 @@
     "image_url": "/cars/gmc-yukon-xl-g4.webp"
   },
   {
+    "id": "hennessey-mammoth-1000-trx-g1",
+    "make": "Hennessey",
+    "model": "Mammoth 1000 TRX",
+    "generation": 1,
+    "brands": [
+      "Hennessey",
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2021,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 1012,
+    "power_output_hp_max": 1012,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/hennessey-mammoth-1000-trx-g1.webp"
+  },
+  {
+    "id": "hennessey-venom-f5-g1",
+    "make": "Hennessey",
+    "model": "Venom F5",
+    "generation": 1,
+    "brands": [
+      "Hennessey"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1817,
+    "power_output_hp_max": 1817,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/hennessey-venom-f5-g1.webp"
+  },
+  {
+    "id": "hennessey-venom-f5-roadster-g1",
+    "make": "Hennessey",
+    "model": "Venom F5 Roadster",
+    "generation": 1,
+    "brands": [
+      "Hennessey"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1817,
+    "power_output_hp_max": 1817,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/hennessey-venom-f5-roadster-g1.webp"
+  },
+  {
+    "id": "hennessey-venom-gt-g1",
+    "make": "Hennessey",
+    "model": "Venom GT",
+    "generation": 1,
+    "brands": [
+      "Hennessey"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 1244,
+    "power_output_hp_max": 1451,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/hennessey-venom-gt-g1.webp"
+  },
+  {
     "id": "holden-48-215-fj-g1",
     "make": "Holden",
     "model": "48-215 / FJ",
@@ -62095,6 +63063,900 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/honda-zr-v-g1.webp"
+  },
+  {
+    "id": "hsv-avalanche-xuv-g1",
+    "make": "HSV",
+    "model": "Avalanche XUV",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2003,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-avalanche-xuv-g1.webp"
+  },
+  {
+    "id": "hsv-clubsport-g1",
+    "make": "HSV",
+    "model": "ClubSport",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1990,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 268,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-clubsport-g1.webp"
+  },
+  {
+    "id": "hsv-clubsport-g2",
+    "make": "HSV",
+    "model": "ClubSport",
+    "generation": 2,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1997,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 261,
+    "power_output_hp_max": 398,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-clubsport-g2.webp"
+  },
+  {
+    "id": "hsv-clubsport-g3",
+    "make": "HSV",
+    "model": "ClubSport",
+    "generation": 3,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 412,
+    "power_output_hp_max": 436,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-clubsport-g3.webp"
+  },
+  {
+    "id": "hsv-clubsport-g4",
+    "make": "HSV",
+    "model": "ClubSport",
+    "generation": 4,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 456,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-clubsport-g4.webp"
+  },
+  {
+    "id": "hsv-coupe-gto-gts-g1",
+    "make": "HSV",
+    "model": "Coupe GTO",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2001,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 342,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-coupe-gto-gts-g1.webp",
+    "aliases": [
+      "Coupe GTS"
+    ]
+  },
+  {
+    "id": "hsv-grange-g5",
+    "make": "HSV",
+    "model": "Grange",
+    "generation": 5,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2013,
+    "production_end": 2016,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 456,
+    "power_output_hp_max": 456,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-grange-g5.webp"
+  },
+  {
+    "id": "hsv-group-a-ss-g1",
+    "make": "HSV",
+    "model": "Group A SS",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1988,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 241,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-group-a-ss-g1.webp"
+  },
+  {
+    "id": "hsv-group-a-ss-g2",
+    "make": "HSV",
+    "model": "Group A SS",
+    "generation": 2,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1990,
+    "production_end": 1990,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 288,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-group-a-ss-g2.webp"
+  },
+  {
+    "id": "hsv-gts-g1",
+    "make": "HSV",
+    "model": "GTS",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1992,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 268,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-gts-g1.webp"
+  },
+  {
+    "id": "hsv-gts-g2",
+    "make": "HSV",
+    "model": "GTS",
+    "generation": 2,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1997,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 295,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-gts-g2.webp"
+  },
+  {
+    "id": "hsv-gts-g3",
+    "make": "HSV",
+    "model": "GTS",
+    "generation": 3,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 412,
+    "power_output_hp_max": 436,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-gts-g3.webp"
+  },
+  {
+    "id": "hsv-gts-g4",
+    "make": "HSV",
+    "model": "GTS",
+    "generation": 4,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 577,
+    "power_output_hp_max": 577,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-gts-g4.webp"
+  },
+  {
+    "id": "hsv-maloo-g2",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 2,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1993,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 248,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-maloo-g2.webp"
+  },
+  {
+    "id": "hsv-maloo-g3",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 3,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2001,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 342,
+    "power_output_hp_max": 398,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-maloo-g3.webp"
+  },
+  {
+    "id": "hsv-maloo-g4",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 4,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2007,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 412,
+    "power_output_hp_max": 436,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-maloo-g4.webp"
+  },
+  {
+    "id": "hsv-maloo-g5",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 5,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 456,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-maloo-g5.webp"
+  },
+  {
+    "id": "hsv-senator-g1",
+    "make": "HSV",
+    "model": "Senator",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1992,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-senator-g1.webp"
+  },
+  {
+    "id": "hsv-senator-g2",
+    "make": "HSV",
+    "model": "Senator",
+    "generation": 2,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1997,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 261,
+    "power_output_hp_max": 402,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-senator-g2.webp"
+  },
+  {
+    "id": "hsv-senator-g3",
+    "make": "HSV",
+    "model": "Senator",
+    "generation": 3,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 412,
+    "power_output_hp_max": 436,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-senator-g3.webp"
+  },
+  {
+    "id": "hsv-senator-g4",
+    "make": "HSV",
+    "model": "Senator",
+    "generation": 4,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2013,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 436,
+    "power_output_hp_max": 536,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-senator-g4.webp"
+  },
+  {
+    "id": "hsv-w427-g1",
+    "make": "HSV",
+    "model": "W427",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 2008,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 503,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-w427-g1.webp"
   },
   {
     "id": "hyundai-accent-g1",
@@ -72138,6 +74000,517 @@
     "image_url": "/cars/jeep-wrangler-g4.webp"
   },
   {
+    "id": "kia-amanti-opirus-g1",
+    "make": "Kia",
+    "model": "Opirus",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2003,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-amanti-opirus-g1.webp",
+    "aliases": [
+      "Amanti"
+    ]
+  },
+  {
+    "id": "kia-borrego-mohave-g1",
+    "make": "Kia",
+    "model": "Mohave",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2008,
+    "production_end": 2024,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 337,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-borrego-mohave-g1.webp",
+    "aliases": [
+      "Borrego"
+    ]
+  },
+  {
+    "id": "kia-cadenza-k7-g1",
+    "make": "Kia",
+    "model": "Cadenza",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-cadenza-k7-g1.webp",
+    "aliases": [
+      "K7"
+    ]
+  },
+  {
+    "id": "kia-cadenza-k7-g2",
+    "make": "Kia",
+    "model": "Cadenza",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2016,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 187,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-cadenza-k7-g2.webp",
+    "aliases": [
+      "K7"
+    ]
+  },
+  {
+    "id": "kia-carens-g2",
+    "make": "Kia",
+    "model": "Carens",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 192,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-carens-g2.webp",
+    "aliases": [
+      "Rondo"
+    ]
+  },
+  {
+    "id": "kia-carnival-g4",
+    "make": "Kia",
+    "model": "Carnival",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 199,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-carnival-g4.webp"
+  },
+  {
+    "id": "kia-ceed-g1",
+    "make": "Kia",
+    "model": "Ceed",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2006,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 141,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ceed-g1.webp"
+  },
+  {
+    "id": "kia-ceed-g2",
+    "make": "Kia",
+    "model": "Ceed",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ceed-g2.webp"
+  },
+  {
+    "id": "kia-ceed-g3",
+    "make": "Kia",
+    "model": "Ceed",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2018,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 158,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ceed-g3.webp"
+  },
+  {
+    "id": "kia-ev3-g1",
+    "make": "Kia",
+    "model": "EV3",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ev3-g1.webp"
+  },
+  {
+    "id": "kia-ev4-g1",
+    "make": "Kia",
+    "model": "EV4",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ev4-g1.webp"
+  },
+  {
+    "id": "kia-ev5-g1",
+    "make": "Kia",
+    "model": "EV5",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 308,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ev5-g1.webp"
+  },
+  {
     "id": "kia-ev6-g1",
     "make": "Kia",
     "model": "EV6",
@@ -72181,6 +74554,394 @@
     "image_url": "/cars/kia-ev6-g1.webp"
   },
   {
+    "id": "kia-ev9-g1",
+    "make": "Kia",
+    "model": "EV9",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 201,
+    "power_output_hp_max": 380,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-ev9-g1.webp"
+  },
+  {
+    "id": "kia-forte-cerato-g2",
+    "make": "Kia",
+    "model": "Forte",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2008,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 122,
+    "power_output_hp_max": 173,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-forte-cerato-g2.webp",
+    "aliases": [
+      "Cerato",
+      "K3"
+    ]
+  },
+  {
+    "id": "kia-forte-cerato-g3",
+    "make": "Kia",
+    "model": "Forte",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 173,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-forte-cerato-g3.webp",
+    "aliases": [
+      "Cerato",
+      "K3"
+    ]
+  },
+  {
+    "id": "kia-forte-cerato-g4",
+    "make": "Kia",
+    "model": "Forte",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2018,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 121,
+    "power_output_hp_max": 147,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-forte-cerato-g4.webp",
+    "aliases": [
+      "Cerato",
+      "K3"
+    ]
+  },
+  {
+    "id": "kia-k4-g1",
+    "make": "Kia",
+    "model": "K4",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 147,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-k4-g1.webp"
+  },
+  {
+    "id": "kia-k5-g5",
+    "make": "Kia",
+    "model": "Optima",
+    "generation": 5,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 191,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-k5-g5.webp",
+    "aliases": [
+      "K5"
+    ]
+  },
+  {
+    "id": "kia-k8-g1",
+    "make": "Kia",
+    "model": "K8",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 296,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-k8-g1.webp"
+  },
+  {
+    "id": "kia-k900-k9-g1",
+    "make": "Kia",
+    "model": "K900",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 286,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-k900-k9-g1.webp",
+    "aliases": [
+      "K9",
+      "Quoris"
+    ]
+  },
+  {
+    "id": "kia-k900-k9-g2",
+    "make": "Kia",
+    "model": "K900",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2018,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 246,
+    "power_output_hp_max": 419,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-k900-k9-g2.webp",
+    "aliases": [
+      "K9"
+    ]
+  },
+  {
     "id": "kia-niro-g1",
     "make": "Kia",
     "model": "Niro",
@@ -72218,6 +74979,48 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/kia-niro-g1.webp"
+  },
+  {
+    "id": "kia-niro-g2",
+    "make": "Kia",
+    "model": "Niro",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Electric"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 139,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Hybrid",
+      "Plug-in Hybrid",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-niro-g2.webp"
   },
   {
     "id": "kia-optima-g3",
@@ -72258,6 +75061,646 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/kia-optima-g3.webp"
+  },
+  {
+    "id": "kia-optima-k5-g4",
+    "make": "Kia",
+    "model": "Optima",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2015,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 139,
+    "power_output_hp_max": 245,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-optima-k5-g4.webp",
+    "aliases": [
+      "K5"
+    ]
+  },
+  {
+    "id": "kia-optima-magentis-g1",
+    "make": "Kia",
+    "model": "Optima",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 129,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-optima-magentis-g1.webp",
+    "aliases": [
+      "Magentis"
+    ]
+  },
+  {
+    "id": "kia-optima-magentis-g2",
+    "make": "Kia",
+    "model": "Optima",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 138,
+    "power_output_hp_max": 194,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-optima-magentis-g2.webp",
+    "aliases": [
+      "Magentis"
+    ]
+  },
+  {
+    "id": "kia-picanto-g1",
+    "make": "Kia",
+    "model": "Picanto",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2003,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 74,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-picanto-g1.webp"
+  },
+  {
+    "id": "kia-picanto-g2",
+    "make": "Kia",
+    "model": "Picanto",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2011,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-picanto-g2.webp"
+  },
+  {
+    "id": "kia-picanto-g3",
+    "make": "Kia",
+    "model": "Picanto",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 66,
+    "power_output_hp_max": 99,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-picanto-g3.webp"
+  },
+  {
+    "id": "kia-pride-g1",
+    "make": "Kia",
+    "model": "Pride",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1987,
+    "production_end": 2000,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 57,
+    "power_output_hp_max": 73,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-pride-g1.webp"
+  },
+  {
+    "id": "kia-pv5-g1",
+    "make": "Kia",
+    "model": "PV5",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Electric"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 161,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-pv5-g1.webp"
+  },
+  {
+    "id": "kia-rio-g1",
+    "make": "Kia",
+    "model": "Rio",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 105,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-rio-g1.webp"
+  },
+  {
+    "id": "kia-rio-g2",
+    "make": "Kia",
+    "model": "Rio",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2005,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-rio-g2.webp"
+  },
+  {
+    "id": "kia-rio-g3",
+    "make": "Kia",
+    "model": "Rio",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2011,
+    "production_end": 2017,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-rio-g3.webp"
+  },
+  {
+    "id": "kia-rio-g4",
+    "make": "Kia",
+    "model": "Rio",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 83,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-rio-g4.webp"
+  },
+  {
+    "id": "kia-sedona-carnival-g1",
+    "make": "Kia",
+    "model": "Carnival",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1998,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 124,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sedona-carnival-g1.webp",
+    "aliases": [
+      "Sedona"
+    ]
+  },
+  {
+    "id": "kia-sedona-carnival-g2",
+    "make": "Kia",
+    "model": "Carnival",
+    "generation": 2,
+    "brands": [
+      "Kia",
+      "Hyundai"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2005,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 182,
+    "power_output_hp_max": 271,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sedona-carnival-g2.webp",
+    "aliases": [
+      "Sedona"
+    ]
+  },
+  {
+    "id": "kia-sedona-carnival-g3",
+    "make": "Kia",
+    "model": "Carnival",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2014,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sedona-carnival-g3.webp",
+    "aliases": [
+      "Sedona"
+    ]
   },
   {
     "id": "kia-seltos-g1",
@@ -72303,6 +75746,89 @@
     "image_url": "/cars/kia-seltos-g1.webp"
   },
   {
+    "id": "kia-sephia-g1",
+    "make": "Kia",
+    "model": "Sephia",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1992,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 79,
+    "power_output_hp_max": 122,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sephia-g1.webp"
+  },
+  {
+    "id": "kia-sonet-g1",
+    "make": "Kia",
+    "model": "Sonet",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 82,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sonet-g1.webp"
+  },
+  {
     "id": "kia-sorento-g1",
     "make": "Kia",
     "model": "Sorento",
@@ -72341,6 +75867,138 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/kia-sorento-g1.webp"
+  },
+  {
+    "id": "kia-sorento-g2",
+    "make": "Kia",
+    "model": "Sorento",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2009,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 172,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sorento-g2.webp"
+  },
+  {
+    "id": "kia-sorento-g3",
+    "make": "Kia",
+    "model": "Sorento",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2014,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sorento-g3.webp"
+  },
+  {
+    "id": "kia-sorento-g4",
+    "make": "Kia",
+    "model": "Sorento",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 281,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sorento-g4.webp"
   },
   {
     "id": "kia-soul-g1",
@@ -72384,6 +76042,137 @@
     "image_url": "/cars/kia-soul-g1.webp"
   },
   {
+    "id": "kia-soul-g2",
+    "make": "Kia",
+    "model": "Soul",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2013,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 109,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-soul-g2.webp"
+  },
+  {
+    "id": "kia-soul-g3",
+    "make": "Kia",
+    "model": "Soul",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Electric"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Electric"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-soul-g3.webp"
+  },
+  {
+    "id": "kia-spectra-cerato-g1",
+    "make": "Kia",
+    "model": "Forte",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2003,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-spectra-cerato-g1.webp",
+    "aliases": [
+      "Cerato",
+      "Spectra",
+      "K3"
+    ]
+  },
+  {
     "id": "kia-sportage-g1",
     "make": "Kia",
     "model": "Sportage",
@@ -72425,6 +76214,178 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/kia-sportage-g1.webp"
+  },
+  {
+    "id": "kia-sportage-g2",
+    "make": "Kia",
+    "model": "Sportage",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2004,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 173,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sportage-g2.webp"
+  },
+  {
+    "id": "kia-sportage-g3",
+    "make": "Kia",
+    "model": "Sportage",
+    "generation": 3,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2010,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sportage-g3.webp"
+  },
+  {
+    "id": "kia-sportage-g4",
+    "make": "Kia",
+    "model": "Sportage",
+    "generation": 4,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2015,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 114,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sportage-g4.webp"
+  },
+  {
+    "id": "kia-sportage-g5",
+    "make": "Kia",
+    "model": "Sportage",
+    "generation": 5,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 261,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sportage-g5.webp"
   },
   {
     "id": "kia-stinger-g1",
@@ -72471,6 +76432,90 @@
     "image_url": "/cars/kia-stinger-g1.webp"
   },
   {
+    "id": "kia-stonic-g1",
+    "make": "Kia",
+    "model": "Stonic",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 83,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-stonic-g1.webp"
+  },
+  {
+    "id": "kia-tasman-g1",
+    "make": "Kia",
+    "model": "Tasman",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 277,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-tasman-g1.webp"
+  },
+  {
     "id": "kia-telluride-g1",
     "make": "Kia",
     "model": "Telluride",
@@ -72509,6 +76554,134 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/kia-telluride-g1.webp"
+  },
+  {
+    "id": "kia-telluride-g2",
+    "make": "Kia",
+    "model": "Telluride",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2026,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 274,
+    "power_output_hp_max": 329,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-telluride-g2.webp"
+  },
+  {
+    "id": "kia-venga-g1",
+    "make": "Kia",
+    "model": "Venga",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2009,
+    "production_end": 2019,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 123,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-venga-g1.webp"
+  },
+  {
+    "id": "kia-xceed-g1",
+    "make": "Kia",
+    "model": "XCeed",
+    "generation": 1,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 99,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-xceed-g1.webp"
   },
   {
     "id": "koenigsegg-agera-g1",
@@ -76240,6 +80413,55 @@
     "image_url": "/cars/lancia-ypsilon-g4.webp"
   },
   {
+    "id": "land-rover-90-110-defender-g1",
+    "make": "Land Rover",
+    "model": "Defender",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1983,
+    "production_end": 2016,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 67,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-90-110-defender-g1.webp",
+    "aliases": [
+      "90",
+      "110"
+    ]
+  },
+  {
     "id": "land-rover-defender-g2",
     "make": "Land Rover",
     "model": "Defender",
@@ -76280,6 +80502,1021 @@
     "price_at_launch_usd": 47700,
     "manufacturer_still_active": true,
     "image_url": "/cars/land-rover-defender-g2.webp"
+  },
+  {
+    "id": "land-rover-discovery-3-lr3-g3",
+    "make": "Land Rover",
+    "model": "Discovery",
+    "generation": 3,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2004,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 188,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-3-lr3-g3.webp",
+    "aliases": [
+      "LR3",
+      "Discovery 3"
+    ]
+  },
+  {
+    "id": "land-rover-discovery-4-lr4-g4",
+    "make": "Land Rover",
+    "model": "Discovery",
+    "generation": 4,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2009,
+    "production_end": 2016,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 187,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-4-lr4-g4.webp",
+    "aliases": [
+      "LR4",
+      "Discovery 4"
+    ]
+  },
+  {
+    "id": "land-rover-discovery-g1",
+    "make": "Land Rover",
+    "model": "Discovery",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1989,
+    "production_end": 1998,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 111,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-g1.webp"
+  },
+  {
+    "id": "land-rover-discovery-g2",
+    "make": "Land Rover",
+    "model": "Discovery",
+    "generation": 2,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1998,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-5"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 136,
+    "power_output_hp_max": 217,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-g2.webp"
+  },
+  {
+    "id": "land-rover-discovery-g5",
+    "make": "Land Rover",
+    "model": "Discovery",
+    "generation": 5,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 177,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-g5.webp"
+  },
+  {
+    "id": "land-rover-discovery-sport-g1",
+    "make": "Land Rover",
+    "model": "Discovery Sport",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2014,
+    "production_end": 2026,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-discovery-sport-g1.webp"
+  },
+  {
+    "id": "land-rover-freelander-2-lr2-g2",
+    "make": "Land Rover",
+    "model": "Freelander",
+    "generation": 2,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2006,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-freelander-2-lr2-g2.webp",
+    "aliases": [
+      "LR2",
+      "Freelander 2"
+    ]
+  },
+  {
+    "id": "land-rover-freelander-g1",
+    "make": "Land Rover",
+    "model": "Freelander",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1997,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 97,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-freelander-g1.webp"
+  },
+  {
+    "id": "land-rover-range-rover-evoque-g1",
+    "make": "Land Rover",
+    "model": "Range Rover Evoque",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2011,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 286,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-evoque-g1.webp"
+  },
+  {
+    "id": "land-rover-range-rover-evoque-g2",
+    "make": "Land Rover",
+    "model": "Range Rover Evoque",
+    "generation": 2,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-3"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-evoque-g2.webp"
+  },
+  {
+    "id": "land-rover-range-rover-g1",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1970,
+    "production_end": 1996,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 111,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-g1.webp"
+  },
+  {
+    "id": "land-rover-range-rover-g2",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "generation": 2,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1994,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 221,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-g2.webp"
+  },
+  {
+    "id": "land-rover-range-rover-g3",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "generation": 3,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2002,
+    "production_end": 2012,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-g3.webp"
+  },
+  {
+    "id": "land-rover-range-rover-g4",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "generation": 4,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2012,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 557,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Hybrid",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-g4.webp"
+  },
+  {
+    "id": "land-rover-range-rover-g5",
+    "make": "Land Rover",
+    "model": "Range Rover",
+    "generation": 5,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 246,
+    "power_output_hp_max": 606,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-g5.webp"
+  },
+  {
+    "id": "land-rover-range-rover-sport-g1",
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2005,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 188,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-sport-g1.webp"
+  },
+  {
+    "id": "land-rover-range-rover-sport-g2",
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "generation": 2,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2013,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 237,
+    "power_output_hp_max": 567,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-sport-g2.webp"
+  },
+  {
+    "id": "land-rover-range-rover-sport-g3",
+    "make": "Land Rover",
+    "model": "Range Rover Sport",
+    "generation": 3,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 296,
+    "power_output_hp_max": 626,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-sport-g3.webp"
+  },
+  {
+    "id": "land-rover-range-rover-velar-g1",
+    "make": "Land Rover",
+    "model": "Range Rover Velar",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2017,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 542,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel",
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-velar-g1.webp"
+  },
+  {
+    "id": "land-rover-series-i-g1",
+    "make": "Land Rover",
+    "model": "Series I",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1948,
+    "production_end": 1958,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 52,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-series-i-g1.webp"
+  },
+  {
+    "id": "land-rover-series-ii-g1",
+    "make": "Land Rover",
+    "model": "Series II",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1958,
+    "production_end": 1961,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 77,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-series-ii-g1.webp"
+  },
+  {
+    "id": "land-rover-series-iia-g1",
+    "make": "Land Rover",
+    "model": "Series IIA",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1961,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 62,
+    "power_output_hp_max": 83,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-series-iia-g1.webp"
+  },
+  {
+    "id": "land-rover-series-iii-g1",
+    "make": "Land Rover",
+    "model": "Series III",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1971,
+    "production_end": 1985,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 62,
+    "power_output_hp_max": 91,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-series-iii-g1.webp"
   },
   {
     "id": "lexus-ct-g1",
@@ -99229,6 +104466,617 @@
     "image_url": "/cars/mitsubishi-xpander-g1.webp"
   },
   {
+    "id": "morgan-3-wheeler-g1",
+    "make": "Morgan",
+    "model": "3 Wheeler",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1910,
+    "production_end": 1939,
+    "decades": [
+      "1910s",
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "V2"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 8,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-3-wheeler-g1.webp",
+    "aliases": [
+      "Three-Wheeler"
+    ]
+  },
+  {
+    "id": "morgan-3-wheeler-g2",
+    "make": "Morgan",
+    "model": "3 Wheeler",
+    "generation": 2,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2011,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V2"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 82,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-3-wheeler-g2.webp"
+  },
+  {
+    "id": "morgan-4-4-g1",
+    "make": "Morgan",
+    "model": "4/4",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1936,
+    "production_end": 2018,
+    "decades": [
+      "1930s",
+      "1940s",
+      "1950s",
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 34,
+    "power_output_hp_max": 125,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-4-4-g1.webp"
+  },
+  {
+    "id": "morgan-aero-8-g1",
+    "make": "Morgan",
+    "model": "Aero 8",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2000,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 282,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-aero-8-g1.webp"
+  },
+  {
+    "id": "morgan-aero-8-g2",
+    "make": "Morgan",
+    "model": "Aero 8",
+    "generation": 2,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-aero-8-g2.webp"
+  },
+  {
+    "id": "morgan-aero-coupe-supersports-g1",
+    "make": "Morgan",
+    "model": "Aero SuperSports",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2011,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-aero-coupe-supersports-g1.webp",
+    "aliases": [
+      "Aero Coupé",
+      "Aero Coupe"
+    ]
+  },
+  {
+    "id": "morgan-plus-4-g1",
+    "make": "Morgan",
+    "model": "Plus 4",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1950,
+    "production_end": 1969,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 125,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-4-g1.webp"
+  },
+  {
+    "id": "morgan-plus-4-g3",
+    "make": "Morgan",
+    "model": "Plus 4",
+    "generation": 3,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2005,
+    "production_end": 2020,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 143,
+    "power_output_hp_max": 154,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-4-g3.webp"
+  },
+  {
+    "id": "morgan-plus-8-g1",
+    "make": "Morgan",
+    "model": "Plus 8",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1968,
+    "production_end": 2004,
+    "decades": [
+      "1960s",
+      "1970s",
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-8-g1.webp"
+  },
+  {
+    "id": "morgan-plus-8-g2",
+    "make": "Morgan",
+    "model": "Plus 8",
+    "generation": 2,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2012,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 362,
+    "power_output_hp_max": 362,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-8-g2.webp"
+  },
+  {
+    "id": "morgan-plus-four-g4",
+    "make": "Morgan",
+    "model": "Plus 4",
+    "generation": 4,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 255,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-four-g4.webp",
+    "aliases": [
+      "Plus Four"
+    ]
+  },
+  {
+    "id": "morgan-plus-six-g1",
+    "make": "Morgan",
+    "model": "Plus Six",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2019,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-six-g1.webp"
+  },
+  {
+    "id": "morgan-roadster-g1",
+    "make": "Morgan",
+    "model": "Roadster",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2004,
+    "production_end": 2019,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 223,
+    "power_output_hp_max": 276,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-roadster-g1.webp"
+  },
+  {
+    "id": "morgan-super-3-g1",
+    "make": "Morgan",
+    "model": "Super 3",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 118,
+    "power_output_hp_max": 118,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-super-3-g1.webp"
+  },
+  {
+    "id": "morgan-supersport-g1",
+    "make": "Morgan",
+    "model": "Supersport",
+    "generation": 1,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 416,
+    "power_output_hp_max": 416,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-supersport-g1.webp"
+  },
+  {
     "id": "mosler-consulier-gtp-g1",
     "make": "Mosler",
     "model": "Consulier GTP",
@@ -108177,6 +114025,205 @@
     ]
   },
   {
+    "id": "pagani-huayra-roadster-g1",
+    "make": "Pagani",
+    "model": "Huayra Roadster",
+    "generation": 1,
+    "brands": [
+      "Pagani"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2017,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 754,
+    "power_output_hp_max": 754,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/pagani-huayra-roadster-g1.webp"
+  },
+  {
+    "id": "pagani-imola-g1",
+    "make": "Pagani",
+    "model": "Imola",
+    "generation": 1,
+    "brands": [
+      "Pagani"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2020,
+    "production_end": 2020,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 827,
+    "power_output_hp_max": 827,
+    "power_output_ranges": [
+      "801-900"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/pagani-imola-g1.webp"
+  },
+  {
+    "id": "pagani-utopia-g1",
+    "make": "Pagani",
+    "model": "Utopia",
+    "generation": 1,
+    "brands": [
+      "Pagani"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 852,
+    "power_output_hp_max": 852,
+    "power_output_ranges": [
+      "801-900"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/pagani-utopia-g1.webp"
+  },
+  {
+    "id": "pagani-zonda-c12-s-g1",
+    "make": "Pagani",
+    "model": "Zonda",
+    "generation": 1,
+    "brands": [
+      "Pagani"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 402,
+    "power_output_hp_max": 547,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/pagani-zonda-c12-s-g1.webp",
+    "aliases": [
+      "Zonda C12",
+      "Zonda S"
+    ]
+  },
+  {
+    "id": "pagani-zonda-f-g1",
+    "make": "Pagani",
+    "model": "Zonda F",
+    "generation": 1,
+    "brands": [
+      "Pagani"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hypercar",
+    "power_output_hp_min": 594,
+    "power_output_hp_max": 641,
+    "power_output_ranges": [
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/pagani-zonda-f-g1.webp"
+  },
+  {
     "id": "peugeot-1007-g1",
     "make": "Peugeot",
     "model": "1007",
@@ -114929,6 +120976,320 @@
     "image_url": "/cars/porsche-taycan-turbo-gt-g1.webp"
   },
   {
+    "id": "ram-1500-g4",
+    "make": "Ram",
+    "model": "1500",
+    "generation": 4,
+    "brands": [
+      "Ram",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2024,
+    "decades": [
+      "2000s",
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 395,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-1500-g4.webp",
+    "aliases": [
+      "1500 Classic"
+    ]
+  },
+  {
+    "id": "ram-1500-g5",
+    "make": "Ram",
+    "model": "1500",
+    "generation": 5,
+    "brands": [
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 260,
+    "power_output_hp_max": 540,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-1500-g5.webp"
+  },
+  {
+    "id": "ram-1500-trx-g5",
+    "make": "Ram",
+    "model": "1500 TRX",
+    "generation": 5,
+    "brands": [
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2020,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 702,
+    "power_output_hp_max": 702,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-1500-trx-g5.webp"
+  },
+  {
+    "id": "ram-2500-3500-heavy-duty-g4",
+    "make": "Ram",
+    "model": "2500",
+    "generation": 4,
+    "brands": [
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 410,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-2500-3500-heavy-duty-g4.webp",
+    "aliases": [
+      "3500",
+      "2500 Heavy Duty",
+      "3500 Heavy Duty"
+    ]
+  },
+  {
+    "id": "ram-2500-3500-heavy-duty-g5",
+    "make": "Ram",
+    "model": "2500",
+    "generation": 5,
+    "brands": [
+      "Ram"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 370,
+    "power_output_hp_max": 430,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-2500-3500-heavy-duty-g5.webp",
+    "aliases": [
+      "3500",
+      "2500 Heavy Duty",
+      "3500 Heavy Duty"
+    ]
+  },
+  {
+    "id": "ram-promaster-city-g1",
+    "make": "Ram",
+    "model": "ProMaster City",
+    "generation": 1,
+    "brands": [
+      "Ram",
+      "Fiat"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 178,
+    "power_output_hp_max": 178,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-promaster-city-g1.webp"
+  },
+  {
+    "id": "ram-promaster-g1",
+    "make": "Ram",
+    "model": "ProMaster",
+    "generation": 1,
+    "brands": [
+      "Ram",
+      "Fiat",
+      "Citroën",
+      "Peugeot"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 174,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ram-promaster-g1.webp"
+  },
+  {
     "id": "renault-10-g1",
     "make": "Renault",
     "model": "10",
@@ -120888,6 +127249,213 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/saab-sonett-g3.webp"
+  },
+  {
+    "id": "saleen-s281-g1",
+    "make": "Saleen",
+    "model": "S281",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s281-g1.webp"
+  },
+  {
+    "id": "saleen-s281-g2",
+    "make": "Saleen",
+    "model": "S281",
+    "generation": 2,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 335,
+    "power_output_hp_max": 550,
+    "power_output_ranges": [
+      "301-400",
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s281-g2.webp"
+  },
+  {
+    "id": "saleen-s302-g2",
+    "make": "Saleen",
+    "model": "S302",
+    "generation": 2,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 480,
+    "power_output_hp_max": 800,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s302-g2.webp"
+  },
+  {
+    "id": "saleen-s7-g1",
+    "make": "Saleen",
+    "model": "S7",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 550,
+    "power_output_hp_max": 550,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s7-g1.webp"
+  },
+  {
+    "id": "saleen-s7-g2",
+    "make": "Saleen",
+    "model": "S7",
+    "generation": 2,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 750,
+    "power_output_hp_max": 1000,
+    "power_output_ranges": [
+      "701-800",
+      "801-900",
+      "901-1000"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s7-g2.webp",
+    "aliases": [
+      "S7 Twin Turbo"
+    ]
   },
   {
     "id": "scion-fr-s-g1",
@@ -135278,6 +141846,338 @@
     "image_url": "/cars/toyota-yaris-g4.webp"
   },
   {
+    "id": "tvr-350i-390se-450se-g1",
+    "make": "TVR",
+    "model": "350i",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1983,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-350i-390se-450se-g1.webp",
+    "aliases": [
+      "390SE",
+      "450SE"
+    ]
+  },
+  {
+    "id": "tvr-cerbera-g1",
+    "make": "TVR",
+    "model": "Cerbera",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1996,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 440,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-cerbera-g1.webp"
+  },
+  {
+    "id": "tvr-chimaera-g1",
+    "make": "TVR",
+    "model": "Chimaera",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1992,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-chimaera-g1.webp"
+  },
+  {
+    "id": "tvr-grantura-g1",
+    "make": "TVR",
+    "model": "Grantura",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1958,
+    "production_end": 1967,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 72,
+    "power_output_hp_max": 95,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-grantura-g1.webp"
+  },
+  {
+    "id": "tvr-griffith-g1",
+    "make": "TVR",
+    "model": "Griffith",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1963,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 271,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-griffith-g1.webp"
+  },
+  {
+    "id": "tvr-griffith-g2",
+    "make": "TVR",
+    "model": "Griffith",
+    "generation": 2,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1991,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-griffith-g2.webp"
+  },
+  {
+    "id": "tvr-m-series-g1",
+    "make": "TVR",
+    "model": "M Series",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1972,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-m-series-g1.webp",
+    "aliases": [
+      "1600M",
+      "2500M",
+      "3000M"
+    ]
+  },
+  {
+    "id": "tvr-s-series-g1",
+    "make": "TVR",
+    "model": "S Series",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1986,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-s-series-g1.webp"
+  },
+  {
     "id": "tvr-sagaris-g1",
     "make": "TVR",
     "model": "Sagaris",
@@ -135314,6 +142214,288 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/tvr-sagaris-g1.webp"
+  },
+  {
+    "id": "tvr-t350-g1",
+    "make": "TVR",
+    "model": "T350",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2002,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-t350-g1.webp"
+  },
+  {
+    "id": "tvr-taimar-g1",
+    "make": "TVR",
+    "model": "Taimar",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1976,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 142,
+    "power_output_hp_max": 230,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-taimar-g1.webp"
+  },
+  {
+    "id": "tvr-tamora-g1",
+    "make": "TVR",
+    "model": "Tamora",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2002,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-tamora-g1.webp"
+  },
+  {
+    "id": "tvr-tasmin-280i-g1",
+    "make": "TVR",
+    "model": "Tasmin",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1980,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 160,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-tasmin-280i-g1.webp",
+    "aliases": [
+      "280i"
+    ]
+  },
+  {
+    "id": "tvr-tuscan-g1",
+    "make": "TVR",
+    "model": "Tuscan",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1967,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 128,
+    "power_output_hp_max": 271,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-tuscan-g1.webp"
+  },
+  {
+    "id": "tvr-tuscan-g2",
+    "make": "TVR",
+    "model": "Tuscan",
+    "generation": 2,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1999,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 350,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-tuscan-g2.webp",
+    "aliases": [
+      "Tuscan Speed Six"
+    ]
+  },
+  {
+    "id": "tvr-vixen-g1",
+    "make": "TVR",
+    "model": "Vixen",
+    "generation": 1,
+    "brands": [
+      "TVR"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1967,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 88,
+    "power_output_hp_max": 106,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tvr-vixen-g1.webp"
   },
   {
     "id": "ultima-can-am-g1",

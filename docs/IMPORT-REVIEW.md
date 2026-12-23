@@ -1686,3 +1686,208 @@ first and Y60 generations are missing.
 - `subaru-wrx-sti-g2`: same nameplate as live 'Subaru WRX STI' (subaru-wrx-sti-g1)
 - `subaru-wrx-sti-g3`: same nameplate as live 'Subaru WRX STI' (subaru-wrx-sti-g1)
 - `subaru-impreza-g2`: The Saab 9-2X is its own record.
+
+### Kia: 54 added, 0 without a photo, 1 dropped
+
+**Dropped**
+
+- `kia-elan-g1`: twin of live lotus-elan-g2 (same name Elan, already carries brands Lotus/Kia); its 105 hp also looks wrong
+
+**Corrected before adding**
+
+- `kia-amanti-opirus-g1`: Opirus article: built 2003-2011; 2.7 176PS up to 3.8 284PS
+- `kia-borrego-mohave-g1`: Mohave article: production ended 2024
+- `kia-cadenza-k7-g1`: Cadenza article PS figures converted to hp
+- `kia-cadenza-k7-g2`: 190PS is 187 hp (Cadenza article)
+- `kia-ceed-g2`: 201 hp was the GT, a performance version; the 1.6 is 132 PS = 130 hp (Hyundai Gamma engine). The 1.0 three-cylinder was missing (Kia Ceed).
+- `kia-ceed-g3`: 201 was Ceed GT 204PS; base top 1.5 T-GDi 160PS; Ceed article: ended 2026
+- `kia-ev5-g1`: 230 kW is 308 hp (EV5 article)
+- `kia-ev9-g1`: 501 was EV9 GT; ordinary top 283 kW (EV9 article)
+- `kia-forte-cerato-g3`: Built from 2012; the 201 hp turbo was the Koup, not the sedan (Kia Forte).
+- `kia-forte-cerato-g4`: 201 was Forte GT; base top 2.0 149PS (Forte article)
+- `kia-k5-g5`: 290 hp was the GT; base 2.5 is 191 hp (Kia K5). One name with Optima.
+- `kia-k8-g1`: V6 300PS is 296 hp (K8 article)
+- `kia-k900-k9-g1`: 3.8 290PS is 286 hp (K9 article)
+- `kia-k900-k9-g2`: K9 article: 3.3 249PS to 5.0 V8 425PS, ended 2026
+- `kia-optima-magentis-g1`: not sold as a Hyundai under this name; K5 article: 1.8 131PS to 2.7 170hp
+- `kia-picanto-g1`: Picanto article: launched 2003; 61PS is 60 hp
+- `kia-pv5-g1`: 89.4kW motor (=120hp) listed; 120kW version is the 161 max. Kia_PV5
+- `kia-rio-g1`: European 1.3 was 75hp before facelift. Kia_Rio
+- `kia-rio-g4`: Fourth generation production from 2016. Kia_Rio
+- `kia-sedona-carnival-g1`: Slash name; weakest engine is 2.9 diesel 126PS=124hp. Kia_Carnival
+- `kia-sedona-carnival-g2`: Slash name; VQ generation launched 2005 as 2006 model. Kia_Carnival
+- `kia-sedona-carnival-g3`: Slash name. Kia_Carnival
+- `kia-sorento-g4`: 3.5 V6 offered; base 2.5 MPi 180PS=178hp. Kia_Sorento
+- `kia-soul-g2`: Second generation production 2013-2019. Kia_Soul
+- `kia-spectra-cerato-g1`: First generation of the Cerato/Forte/K3 nameplate; matches first-half naming. Kia_Cerato
+- `kia-tasman-g1`: 2.2 diesel offers 6-speed manual. Kia_Tasman
+- `kia-carens-g2`: Second generation only, 2006-2013; Rondo is its North American name (Kia Carens).
+- `kia-sephia-g1`: Mixed two generations; narrowed to the first, which the photo shows: 1992-1997, 79-122 hp (Kia Sephia).
+- `kia-pride-g1`: Sold by Ford and Mazda only under other names (Festiva, 121).
+
+**Still unsure**
+
+- `kia-k5-g5`: Renamed to Optima per one-name-across-generations; it is only ever sold as K5 (keep K5 if preferred)
+- `kia-optima-k5-g4`: 245 hp 2.0T kept as an ordinary engine option
+- `kia-pride-g1`: No power or year data in facts; 57-73hp unchecked
+- `kia-sorento-g2`: Facts top out at 276hp (3.5 V6); record max 290 left unchanged
+- `kia-spectra-cerato-g1`: Model name Forte chosen though LD was never sold as Forte; hp 101-138 unchecked
+- `kia-venga-g1`: No engine/power data in facts
+- `kia-stonic-g1`: hp 83-118 not fully checkable
+
+### HSV and Land Rover: 46 added, 4 without a photo, 0 dropped
+
+**No usable photo, parked**
+
+- `hsv-camaro-g1`: not looked up
+- `hsv-silverado-g1`: not looked up
+- `hsv-gtsr-w1-g1`: Every photo found is titled GTS-R, a different, less powerful model.
+- `hsv-maloo-g1`: Only a rear view of a standard car; the front views have aftermarket wheels.
+
+**Corrected before adding**
+
+- `hsv-avalanche-xuv-g1`: LS1 was 270 kW = 362 hp, not 295. Holden_Special_Vehicles
+- `hsv-camaro-g1`: Muscle Car is American only and record country is Australian. Brief class rule
+- `hsv-clubsport-g1`: Launched June 1990 (VN); 180-200 kW = 241-268 hp. HSV_ClubSport
+- `hsv-clubsport-g2`: VT to Z Series 195-297 kW = 261-398 hp. HSV_ClubSport
+- `hsv-clubsport-g3`: E Series began at 307 kW = 412 hp. HSV_ClubSport
+- `hsv-clubsport-g4`: Gen-F base and R8 317-340 kW = 425-456 hp; supercharged R8 LSA left out. HSV_ClubSport
+- `hsv-coupe-gto-gts-g1`: Slash name; production ran to June 2006; 255-300 kW = 342-402 hp; Coupe 4 was AWD; Australian coupe cannot be Muscle Car. HSV_Coupe
+- `hsv-gts-g1`: VP launched at 200 kW = 268 hp. HSV_GTS
+- `hsv-gts-g2`: 300 kW = 402 hp. HSV_GTS
+- `hsv-gts-g3`: E Series began at 307 kW = 412 hp. HSV_GTS
+- `hsv-gtsr-w1-g1`: 474 kW = 636 hp. HSV_GTS
+- `hsv-maloo-g1`: VG/VP 180 kW = 241 hp, sold until the 1993 VR. HSV_Maloo
+- `hsv-maloo-g2`: VR/VS 185-195 kW = 248-261 hp; VR released 1993. HSV_Maloo
+- `hsv-maloo-g3`: VU released March 2001; 255-297 kW = 342-398 hp. HSV_Maloo
+- `hsv-maloo-g4`: E Series began at 307 kW = 412 hp. HSV_Maloo
+- `hsv-maloo-g5`: Gen-F base/R8 317-340 kW = 425-456 hp; LSA specials left out. HSV_Maloo
+- `hsv-senator-g1`: VP launched 1992; 180-215 kW = 241-288 hp. HSV_Senator
+- `hsv-senator-g2`: VT to VZ 195-300 kW = 261-402 hp. HSV_Senator
+- `hsv-senator-g3`: VE 307-325 kW = 412-436 hp. HSV_Senator
+- `hsv-senator-g4`: VFII Senator 400 kW = 536 hp. HSV_Senator
+- `hsv-w427-g1`: LS7 rated 375 kW = 503 hp, not 563. Holden_Special_Vehicles
+- `land-rover-90-110-defender-g1`: Slash name (live.txt uses Defender); Td5 inline-five was offered. Land_Rover_Defender
+- `land-rover-discovery-3-lr3-g3`: Slash name; one model name across generations. Land_Rover_Discovery
+- `land-rover-discovery-4-lr4-g4`: Slash name; 190 PS to 375 PS = 187-370 hp. Land_Rover_Discovery
+- `land-rover-discovery-sport-g1`: Infobox gives production 2014-2026. Land_Rover_Discovery_Sport
+- `land-rover-freelander-2-lr2-g2`: Slash name; production ended October 2014. Land_Rover_Freelander
+- `land-rover-range-rover-g2`: P38A production ended 2001. Range_Rover__P38A_
+- `land-rover-range-rover-g5`: D250 diesel is 246 bhp. Range_Rover__L460_
+- `hsv-group-a-ss-g1`: The SV88 is a different, Calais-based car; this is the 1988 VL Group A, 180 kW = 241 hp (Holden Special Vehicles).
+- `hsv-grange-g5`: Mixed five series; narrowed to the WN shown in the photo: 2013-2016, 340 kW = 456 hp (HSV Grange).
+
+**Still unsure**
+
+- `hsv-avalanche-xuv-g1`: Years 2003-2004 left; article says released 2004 and LS1 retained under Z Series
+- `hsv-camaro-g1`: Power and years not looked up
+- `hsv-silverado-g1`: Data not looked up
+- `hsv-clubsport-g3`: Max 436 (325 kW) kept; article lists only up to 317 kW for ClubSport
+- `hsv-maloo-g4`: Max 436 (325 kW) kept; article lists up to 317 kW for Maloo
+- `hsv-senator-g4`: Min 436 kept; article table gives 400 kW LS3 for 2013 with 570 Nm, looks wrong
+
+### Abarth, Alpine, Ram, Morgan: 42 added, 3 without a photo, 2 dropped
+
+**No usable photo, parked**
+
+- `abarth-fiat-abarth-1000-tc-g1`: only race cars, liveries or numbered cars
+- `morgan-plus-4-g2`: not looked up
+- `ram-promaster-ev-g1`: both options are distant street scenes
+
+**Dropped**
+
+- `abarth-695-g1`: higher trim of the Abarth 595: same class, body, drive and 101-200 hp band
+- `ram-1500-classic-g4`: the same DS truck as ram-1500-g4 sold on to 2024 (Ram Trucks article)
+
+**Corrected before adding**
+
+- `abarth-500-abarth-g1`: make repeated in model name
+- `abarth-fiat-131-abarth-rally-g1`: make repeated in model name
+- `abarth-fiat-abarth-1000-tc-g1`: make repeated in model name
+- `abarth-fiat-abarth-850-tc-g1`: make repeated in model name
+- `abarth-grande-punto-abarth-g1`: make repeated in model name
+- `abarth-punto-evo-abarth-g1`: make repeated in model name
+- `abarth-ritmo-abarth-g1`: make repeated in model name; sold as Strada in UK
+- `alpine-a106-g1`: Alpine A106: top engine 59 PS = 58 hp, record said 43
+- `alpine-a110-g1`: Alpine A110: production launched June 1963 with 956 cc 51 bhp
+- `alpine-a110-g2`: Alpine A110 (2017): 340 hp was the limited A110R Ultime; A110R is 300 hp
+- `alpine-a310-g1`: Alpine A310: 95 PS (1976 VG) to 193 PS (V6 Pack GT)
+- `alpine-gta-v6-gt-v6-turbo-g1`: name carried variants; Renault Alpine GTA/A610: production from Nov 1984
+- `morgan-4-4-g1`: Morgan 4/4: 2006-09 Duratec made 125 bhp
+- `morgan-aero-8-g1`: Morgan Aero 8: production from 2000; Series 1 is 282 bhp (286 is PS)
+- `morgan-aero-8-g2`: Morgan Aero 8: N62 4.8 is 362 hp (367 is PS)
+- `morgan-aero-coupe-supersports-g1`: slash name; 367 is PS (Morgan Aero 8 powertrain list)
+- `morgan-plus-8-g2`: N62 4.8 is 362 hp (367 is PS), Morgan Aero 8 powertrain list
+- `morgan-plus-four-g4`: same name spelled two ways; one nameplate
+- `morgan-plus-six-g1`: Morgan Plus Six: production 2019-2025
+- `morgan-roadster-g1`: Morgan Motor Company: 3.0 V6 made 223 bhp (226 PS)
+- `ram-1500-g4`: Ram Trucks: DS 1500 2009-2024, sold as 1500 Classic from 2019
+- `ram-1500-g5`: Ram 1500 (DT): production 2018-present
+- `ram-1500-trx-g5`: Ram 1500 TRX: production from December 2020
+- `ram-2500-3500-heavy-duty-g4`: slash name
+- `ram-2500-3500-heavy-duty-g5`: slash name
+- `abarth-595-g1`: slash name; one model name
+- `morgan-3-wheeler-g1`: same name as the 2011 3 Wheeler Narrowed to the V-twin cars, 1910-1939; the four-cylinder F-series is a different model.
+- `abarth-595-g2`: Second car called 595; the 695 is its higher trim.
+- `alpine-a390-g1`: Production from 2026 (Alpine A390).
+
+**Still unsure**
+
+- `abarth-695-g1`: dropped as a 595 trim; restore if 695 should be its own name
+- `ram-1500-g4`: same truck as live dodge-ram-g4 under a different name; kept separate. Start 2009 was badged Dodge Ram
+- `morgan-aero-coupe-supersports-g1`: SuperSports may date from 2009-2010; years left
+- `ram-1500-trx-g5`: class Off-Road left as is; Pickup Truck may be intended
+- `ram-2500-3500-heavy-duty-g4`: facts give no power figures; 350-410 left
+- `morgan-3-wheeler-g2`: article production 2012-2021 (record 2011); power 80-82 not confirmed
+
+### TVR, Hennessey, Pagani, Saleen: 29 added, 11 without a photo, 6 dropped
+
+**No usable photo, parked**
+
+- `hennessey-goliath-6x6-g1`: not looked up
+- `hennessey-velociraptor-6x6-g1`: not looked up
+- `hennessey-velociraptor-g2`: not looked up
+- `hennessey-velociraptor-g3`: not looked up
+- `saleen-s331-sportruck-g1`: not looked up
+- `hennessey-velociraptor-g1`: no option shows a 2012-2014 VelociRaptor
+- `saleen-s1-g1`: both options show a race livery
+- `saleen-s351-g1`: only convertibles or a flame-painted car
+- `hennessey-exorcist-g1`: Only photo has the bonnet open and a tent pole across the car.
+- `saleen-saleen-mustang-g1`: A person stands in front of the car.
+- `saleen-s302-g1`: Photo only says Saleen Mustang, not S302, and the power figure has no source.
+
+**Dropped**
+
+- `hennessey-venom-f5-revolution-g1`: track-pack version of the Venom F5: same class, body, drive and power band
+- `pagani-huayra-r-g1`: track-only
+- `pagani-huayra-bc-g1`: minor version of the Huayra in live.txt: same class, body, drive and 701-800 band
+- `pagani-huayra-roadster-bc-g1`: minor version of the Huayra Roadster: 802PS stays in 701-800
+- `pagani-codalunga-g1`: Huayra version with same class, body, drive and 801-900 band as the Imola
+- `pagani-zonda-cinque-r-g1`: minor version of the Zonda F (601-700); the R half is track-only
+
+**Corrected before adding**
+
+- `hennessey-venom-f5-g1`: Hennessey_Venom_F5: production 2020-present
+- `pagani-imola-g1`: Pagani_Huayra: Imola is 838PS = 827 hp
+- `pagani-utopia-g1`: Pagani_Utopia: production 2022-present
+- `pagani-zonda-c12-s-g1`: one model name; Pagani_Zonda: lowest C12 output is 408PS = 402 hp
+- `saleen-s281-g1`: Saleen_S281: the 1996 car was naturally aspirated at 220 hp
+- `saleen-saleen-mustang-g1`: make was doubled in the model name
+- `tvr-350i-390se-450se-g1`: slash name: one name plus aliases; TVR_350i: 197 hp
+- `tvr-cerbera-g1`: TVR_Cerbera: production 1996-2006
+- `tvr-chimaera-g1`: TVR_Chimaera: production 1992-2003
+- `tvr-m-series-g1`: the cars were sold as 1600M, 2500M and 3000M (TVR_M_series engines)
+- `tvr-s-series-g1`: TVR_S_series: 3.9 V8S is 250 bhp
+- `tvr-tasmin-280i-g1`: slash name; TVR_Tasmin: the Tasmin 200 had a 101 bhp inline-four
+- `saleen-s7-g2`: engine does not belong in the model name
+- `tvr-tuscan-g2`: engine does not belong in the model name; same name as the 1967 Tuscan
+
+**Still unsure**
+
+- `pagani-imola-g1`: only about 5 built; keep or drop as a very limited Huayra version
+- `hennessey-venom-gt-g1`: 1451 hp top figure belongs to the 2016 Spyder, but body is Coupe
+- `saleen-s1-g1`: facts give 2018 and record 2019-2020; unclear whether customer cars were delivered
+- `saleen-s302-g2`: no power line for the S302 in facts
+- `saleen-s281-g2`: facts infobox gives 320 hp minimum across both generations; 335 kept
+- `tvr-350i-390se-450se-g1`: 450SE maximum power not found
+- `tvr-t350-g1`: 400 hp maximum not confirmed in facts

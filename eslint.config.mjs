@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // Local working files for unfinished car imports; gitignored.
+    "_UNFINISHED-IMPORT-WORK/**",
   ]),
 ]);
 
