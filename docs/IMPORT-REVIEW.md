@@ -754,3 +754,37 @@ no free image. Commons search was overloaded and said so in an HTTP 200 body.
 With retries: 0 genuine misses. Earlier waves ran on the same code, so the 329
 parked cars are worth another pass, starting with the 14 that never recorded a
 single candidate.
+
+### The set-aside cars (2026-12-22): 329 parked, 325 restored, 3 dropped, 1 still parked
+
+Photos were chosen from Commons category listings with `pick-car-images.mjs`
+rather than taken from search. 328 of 329 had a usable one.
+
+**Still parked:** `lincoln-continental-g6` (1980-81). Every candidate was a Mark
+VI, which is a separate model, a Town Car of another year, or a postcard.
+
+**Dropped as duplicates of live records:** `mercedes-amg-gt-g1` (live as
+`mercedes-benz-amg-gt-g1`), `nissan-patrol-g2` (the same 160 series as
+`nissan-patrol-g3`), `holden-gemini-g2` (same name and car as `isuzu-gemini-g2`,
+which already lists Holden). Rebadges with a *different* name were kept, as the
+catalog already does for Jackaroo/Trooper: C-Zero, iOn, Jackaroo g2, Tracker, Rodeo.
+
+**Corrected from general knowledge, not from a cited source, so worth a check:**
+
+- `chevrolet-bel-air-g1`: Sedan -> Coupe (1950-52 was a two-door hardtop only)
+- `ford-mustang-g7`: top figure 815 -> 500 hp; 815 is the GTD, a separate machine
+- `isuzu-i-series-g1`: V8 removed, top figure 300 -> 242 hp
+- `chrysler-town-and-country-wagon-g1`: 1980s front-drive four-cylinder added,
+  floor 115 -> 84 hp
+- `renault-megane-rs-g3` (already live) was a copy of g4, with g4's photo. Now the
+  2009-2016 car, 247-271 hp per the staged import record, with its own photo
+
+**Known and left alone:** the AMG GT is split across two makes (g1 Mercedes-Benz,
+g2 Mercedes-AMG), so it is two guesses. `ford-focus-g4` still includes the ST,
+matching g2 and g3.
+
+**Photos:** 110 were wider than 1.7:1. 107 use the `whole` treatment, because a
+crop cut off the nose or tail.
+
+**Names unified:** "S40 / V50" is now S40 g2 (alias V50), and "Type 2 / Vanagon" is
+Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
