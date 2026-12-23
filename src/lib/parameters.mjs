@@ -293,6 +293,7 @@ export function displacementValues(car) {
  * @param {import('./types').Car} car */
 export function cylinderValues(car) {
   const counts = car.engine_layouts.flatMap((layout) => {
+    if (layout === "Single-cylinder") return [1];
     const match = /^(?:V|W|Inline-|Flat-)(\d+)$/.exec(layout);
     return match ? [Number(match[1])] : [];
   });
@@ -326,7 +327,7 @@ export function labelFor(type, value) {
     case "displacement":
       return DISPLACEMENT_BUCKETS.find((b) => b.value === value)?.label ?? value;
     case "cylinder_count":
-      return `${value} cylinders`;
+      return value === "1" ? "1 cylinder" : `${value} cylinders`;
     case "power_output":
       return value.endsWith("+") ? `${value.slice(0, -1)}+ hp` : `${value.replace("-", "–")} hp`;
     case "manufacturer_still_active":

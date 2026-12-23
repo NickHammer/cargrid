@@ -1,5 +1,160 @@
 [
   {
+    "id": "brabus-e-v12-g1",
+    "make": "Brabus",
+    "model": "E V12",
+    "generation": 1,
+    "brands": [
+      "Brabus"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1993,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 493,
+    "power_output_hp_max": 574,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "brabus-e-v12-g2",
+    "make": "Brabus",
+    "model": "E V12",
+    "generation": 2,
+    "brands": [
+      "Brabus"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1996,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 574,
+    "power_output_hp_max": 574,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "brabus-rocket-1000-g1",
+    "make": "Brabus",
+    "model": "Rocket 1000",
+    "generation": 1,
+    "brands": [
+      "Brabus"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2024,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 986,
+    "power_output_hp_max": 986,
+    "power_output_ranges": [
+      "901-1000"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "brabus-sv12-s-g1",
+    "make": "Brabus",
+    "model": "SV12 S",
+    "generation": 1,
+    "brands": [
+      "Brabus"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2003,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V12"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 631,
+    "power_output_hp_max": 730,
+    "power_output_ranges": [
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "datsun-810-g1",
     "make": "Datsun",
     "model": "810",
@@ -79,6 +234,44 @@
     "image_url": ""
   },
   {
+    "id": "maybach-w3-g1",
+    "make": "Maybach",
+    "model": "W3",
+    "generation": 1,
+    "brands": [
+      "Maybach"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1921,
+    "production_end": 1928,
+    "decades": [
+      "1920s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 69,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
     "id": "mclaren-625c-g1",
     "make": "McLaren",
     "model": "625C",
@@ -107,6 +300,85 @@
     ],
     "transmission": [
       "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": ""
+  },
+  {
+    "id": "mosler-intruder-g1",
+    "make": "Mosler",
+    "model": "Intruder",
+    "generation": 1,
+    "brands": [
+      "Mosler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1993,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 300,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "ultima-mk1mk3-g1",
+    "make": "Ultima",
+    "model": "Mk1–Mk3",
+    "generation": 1,
+    "brands": [
+      "Ultima"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1983,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
     ],
     "fuel_type": [
       "Gasoline"

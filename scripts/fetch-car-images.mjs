@@ -90,7 +90,6 @@ const PINNED_FILES = {
   "bentley-continental-gt-g1": "2005 Bentley Continental GT DutchAngle 8825.jpg",
   "audi-rs6-avant-g1": "Audi RS6 C5 Avant.jpg",
   "volvo-v70-g1": "1st Volvo V70.jpg",
-  "nissan-patrol-g1": "1983 Nissan Patrol (4560886250).jpg",
   "ferrari-enzo-g1": "Scarsdale Concours Enzo 2.jpg",
   "lamborghini-countach-g1": "Lamborghini Countach LP 400 Periscopio (1975) (52866218691).jpg",
   "lamborghini-miura-g1": "Lamborghini Miura P400 S (1970) (52866384629).jpg",

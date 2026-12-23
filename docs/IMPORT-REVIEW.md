@@ -1117,3 +1117,474 @@ and is now the Pulsar NX only. New photos: Integra g3 and g4 (were Type Rs), Max
 Open: `nissan-stanza-g1` covers three generations; `nissan-patrol-g1` shows the 1958
 Patrol before it; Patrol generation numbers are one or more too low, because the
 first and Y60 generations are missing.
+
+### Nissan extras: 5 added, 0 without a photo, 0 dropped
+
+**Corrected in cars already live**
+
+- `nissan-stanza-g1`: Limited to the T11 (introduced 1981, ended 1986), FWD only. 73 PS turbodiesel (Belgium); 94 hp US fuel-injected 2.0, same engine as the next car. Sold as sedan and hatchback; Hatchback matches the live photo, a 5-door 1.8 SGL. Nissan Violet
+
+**Still unsure**
+
+- `nissan-stanza-g2`: Japan had a turbo "Stanza Supremo", but no power figure is given for it, so the 94 hp maximum excludes it
+- `nissan-patrol-g4`: A turbocharged 4.2 diesel is listed without a power figure; infobox also lists RWD without saying which version. Neither recorded
+- `nissan-patrol-g1`: Photo is the file live on nissan-patrol-g1 now; swap that one first (live-photos.json)
+
+### BMW: 100 added, 0 without a photo, 0 dropped
+
+**Corrected before adding**
+
+- `bmw-1-series-coupe-convertible-g1`: Two body styles in one name; named like the live-style "1 Series M Coupé". Not folded into "1 Series" because that name already has a generation 1 from the same years (Wikipedia: BMW 1 Series (E87))
+- `bmw-1-series-g3`: 116i makes 80 kW (107 hp) (Wikipedia: BMW 1 Series (F40))
+- `bmw-1-series-g4`: 116 makes 91 kW (122 hp) (Wikipedia: BMW 1 Series (F70))
+- `bmw-2-series-active-tourer-g1`: 214d makes 70 kW (94 hp) (Wikipedia: BMW 2 Series Active Tourer)
+- `bmw-2-series-active-tourer-g2`: 216i makes 90 kW (121 hp) (Wikipedia: BMW 2 Series Active Tourer)
+- `bmw-2-series-coupe-convertible-g1`: Body styles in the name, and a different name from the next generation; 218i used the B38 three-cylinder until it changed to the B48 (Wikipedia: BMW 2 Series (F22))
+- `bmw-2-series-coupe-g2`: Same car line as F22, so same name; 218i makes 115 kW (154 hp) (Wikipedia: BMW 2 Series (G42))
+- `bmw-2-series-gran-coupe-g1`: Production and worldwide launch March 2020 (only revealed Oct 2019); 216i makes 109 hp (Wikipedia: BMW 2 Series Gran Coupé)
+- `bmw-2002-g1`: Record spans the whole 02 Series (1966-1977, 74/84-168 hp), so the sister names are aliases (Wikipedia: BMW 02 Series)
+- `bmw-3-0-cs-csl-g1`: Two versions in one name; Wikipedia classes the E9 as a grand tourer, which the class rules put under Coupe (Wikipedia: BMW E9)
+- `bmw-3-series-g7`: Built October 2018 - 2026; 316d makes 90 kW (121 hp) (Wikipedia: BMW 3 Series (G20))
+- `bmw-4-series-g1`: 418i (2016-2019) used the B38 three-cylinder (Wikipedia: BMW 4 Series (F32))
+- `bmw-5-series-g4`: 520d used the four-cylinder M47; 525td makes 85 kW (114 hp) (Wikipedia: BMW 5 Series (E39))
+- `bmw-7-series-g1`: 725i makes 150 PS (148 hp) (Wikipedia: BMW 7 Series (E23))
+- `bmw-7-series-g6`: 730i, 740e and 725d are four-cylinder; 725d makes 170 kW (228 hp) (Wikipedia: BMW 7 Series (G11))
+- `bmw-7-series-g7`: 760i xDrive uses the S68 V8 (400 kW) (Wikipedia: BMW 7 Series (G70))
+- `bmw-8-series-g1`: Production February 1990 - May 1999, so not a 1980s car; Wikipedia calls it a grand tourer, which the class rules put under Coupe (Wikipedia: BMW 8 Series (E31))
+- `bmw-8-series-g2`: Built 2018-2026; grand tourer, so Coupe like the first generation (Wikipedia: BMW 8 Series (G15))
+- `bmw-ix3-g2`: iX3 40 and iX3 30L are rear-drive; 30L makes 195 kW (261 hp) (Wikipedia: BMW iX3)
+- `bmw-m-roadster-m-coupe-g1`: Two body styles in one name, record body is Convertible; M versions introduced 1997 (Wikipedia: BMW Z3)
+- `bmw-m5-g6`: Every F90 is all-wheel drive (rear-drive is only a selectable mode) (Wikipedia: BMW M5)
+- `bmw-m8-g1`: Production July 2019 - October 2025 (Wikipedia: BMW M8)
+- `bmw-new-class-15002000-g1`: Engine sizes in the name moved to aliases (Wikipedia: BMW New Class)
+- `bmw-x1-g3`: sDrive16i makes 91 kW (122 hp), xDrive30e 240 kW (322 hp) (Wikipedia: BMW X1 (U11))
+- `bmw-x4-g2`: Production March 2018 - November 2025 (Wikipedia: BMW X4)
+- `bmw-x4-m-g1`: Ended with the X4, November 2025 (Wikipedia: BMW X4)
+- `bmw-x5-g4`: xDrive25d and xDrive30Li are four-cylinder, 25d makes 170 kW (228 hp); rear-drive sDrive40i sold in the US (Wikipedia: BMW X5 (G05))
+- `bmw-xm-g1`: XM 50e uses the six-cylinder B58, 350 kW (469 hp) combined (Wikipedia: BMW XM)
+
+**Corrected in cars already live**
+
+- `bmw-i3-g1`: i3s makes 181 hp (Wikipedia: BMW i3 (hatchback))
+- `bmw-i8-g1`: 374 PS (369 hp) from 2018 (Wikipedia: BMW i8)
+- `bmw-m2-g1`: M2 Competition makes 302 kW (405 hp); built to 2021. The 444 hp M2 CS is its own record. Wikipedia: BMW M2
+- `bmw-m4-g1`: M4 GTS makes 368 kW (493 hp) (Wikipedia: BMW M4)
+- `bmw-m5-g1`: All sedans are Sedan regardless of sport intent, and all other M5s are; 210 kW is 282 hp, 286 was the metric figure (Wikipedia: BMW M5)
+- `bmw-m6-g1`: 210 kW is 282 hp, 286 was the metric figure (Wikipedia: BMW M6)
+- `bmw-x1-g1`: sDrive16d makes 85 kW (114 hp); article lists the xDrive35i up to 302 hp (Wikipedia: BMW X1 (E84))
+- `bmw-x2-g1`: Only the 28i was recorded: 16d and 18i are three-cylinder, M35i makes 225 kW, xDrive25e is a plug-in hybrid (Wikipedia: BMW X2)
+- `bmw-x3-g1`: Production August 2003; 2.0i/2.0d four-cylinders 110 kW, 3.0sd 210 kW (Wikipedia: BMW X3)
+- `bmw-x4-g1`: xDrive20i 181 hp to M40i 265 kW; diesels and a manual were offered (Wikipedia: BMW X4)
+- `bmw-x5-g1`: Only the 4.4i was recorded; production September 1999, 3.0d 181 hp to 4.8is 355 hp (Wikipedia: BMW X5 (E53))
+- `bmw-x6-g1`: xDrive30d 173 kW to ActiveHybrid X6 357 kW; X6 M is its own record (Wikipedia: BMW X6)
+- `bmw-x7-g1`: xDrive30d 195 kW to M50i/M60i 390 kW (Wikipedia: BMW X7)
+- `bmw-z3-g1`: Production September 1995; 1.8 at 85 kW to six-cylinder 3.0i at 170 kW; M Roadster is its own record (Wikipedia: BMW Z3)
+- `bmw-z4-g1`: Production July 2002; 2.0i four-cylinder 110 kW to 3.0si 195 kW; Z4 M is its own record (Wikipedia: BMW Z4 (E85))
+
+**Still unsure**
+
+- `bmw-isetta-g1`: "Single-cylinder" would be a new engine_layouts value, and cylinderValues() cannot read a count from it, so the car would never answer a cylinder square unless a powertrain with cylinders: 1 is added
+- `bmw-m2-g2`: Infobox lists all-wheel drive (M xDrive) from 2026, but the article text never describes it, so drivetrain stays RWD
+- `bmw-ix3-g2`: Infobox gives up to 603 hp and names an M60; the article has no details, so the maximum stays 463
+- `bmw-z8-g1`: Wikipedia gives 1999-2003 in the infobox and 1998-2003 in the text; the record says 2000. Left alone: changing it would add the 1990s
+- `bmw-x6-g3`: Infobox lists four-cylinder engines (B48, B47) but no such version is in the tables
+- `bmw-x2-g2`: Minimum of 134 hp has no matching version in the article (lowest listed is 148); same 100 hp band either way
+
+### Hyundai, Mosler, Ultima: 94 added, 2 without a photo, 2 dropped
+
+**No usable photo, parked**
+
+- `mosler-intruder-g1`: No Commons category; two searches ("Mosler Intruder") returned only Consulier GTP, US Electricar and Raptor photos. Wikipedia: only four built, one sold.
+- `ultima-mk1mk3-g1`: Only early-Ultima photo on Commons is "Gullwing (8716598955).jpg", which is the one-off Mk1 prototype that was never sold; nothing of the Mk2 or Mk3 that customers could buy.
+
+**Dropped**
+
+- `mosler-mt900-g1`: Same car as mosler-mt900s-g1. Wikipedia (Mosler MT900): only one prototype of the original MT900 was made; the road cars sold were the MT900S. Kept under mosler-mt900s-g1 with alias "MT900".
+- `mosler-raptor-g1`: Only two existed, both rebuilt Intruders, and no sale to the public is confirmed.
+
+**Corrected before adding**
+
+- `hyundai-accent-g4`: Korean production ran 2010-2019; the 1.4 Kappa made 100 PS (99 hp). Wikipedia: Hyundai Accent
+- `hyundai-accent-g5`: Launched in China 2016; India had 1.4/1.6 diesels (90/128 PS) and a 1.0 three-cylinder turbo; US cars had a 6-speed automatic. Wikipedia: Hyundai Accent
+- `hyundai-bayon-g1`: The 1.0 turbo also came with 120 PS (118 hp). Wikipedia: Hyundai Bayon
+- `hyundai-creta-g1`: Built in China as the ix25 from 2014; 2.0 made up to 166 PS; AWD offered in Russia. Wikipedia: Hyundai Creta
+- `hyundai-creta-g2`: Built in China from 2019; Brazil has a 1.0 three-cylinder and a 196 PS 1.6 turbo; AWD in Russia; Creta Electric. Wikipedia: Hyundai Creta
+- `hyundai-dynasty-g1`: 225 is PS, i.e. 222 hp. Wikipedia: Hyundai Dynasty
+- `hyundai-elantra-g2`: European 1.9 diesel with 68 PS (67 hp). Wikipedia: Hyundai Elantra
+- `hyundai-elantra-g4`: Avante LPi Hybrid with CVT was sold in this generation. Wikipedia: Hyundai Elantra
+- `hyundai-elantra-g5`: 1.6 CRDi diesel was offered. Wikipedia: Hyundai Elantra
+- `hyundai-elantra-g6`: 120 PS LPG 1.6; diesel; hybrid and Lingdong plug-in in China; CVT on 1.6 and 2.0. Wikipedia: Hyundai Elantra
+- `hyundai-entourage-g1`: Went on sale April 2006 as a 2007 model. Wikipedia: Kia Carnival
+- `hyundai-equus-g1`: First generation was front-wheel drive; only the second was RWD. Wikipedia: Hyundai Equus
+- `hyundai-equus-g2`: 2009-11 3.8 MPi made 290 PS (286 hp). Wikipedia: Hyundai Equus
+- `hyundai-excel-presto-g1`: One name (Presto was the Korean sedan). First generation X1 ended 1989; 1989-94 and 81 hp belong to the second generation X2. 1.3/1.5 made 66/71 hp. Wikipedia: Hyundai Excel
+- `hyundai-galloper-g1`: Built to 2004; launch diesel made 73 hp. Wikipedia: Hyundai Galloper
+- `hyundai-genesis-coupe-g1`: Production began 2008; base 2.0T 210 PS (207 hp). Wikipedia: Hyundai Genesis Coupe
+- `hyundai-genesis-sedan-g1`: Body style removed from name; built 2008-2013; 3.3 V6 made 262 PS (258 hp). Wikipedia: Hyundai Genesis
+- `hyundai-genesis-sedan-g2`: Body style removed from name; production began November 2013; 3.0 V6 made 257 PS (253 hp). Wikipedia: Hyundai Genesis
+- `hyundai-getz-g1`: 1.1 made 62 PS; 1.5 CRDi made 110 PS (108 hp). Wikipedia: Hyundai Getz
+- `hyundai-grandeur-azera-g1`: Azera is the export name of the Grandeur; one car, one name. Manual was offered. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-azera-g2`: Azera is the export name of the Grandeur; one car, one name. Manual was offered. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-azera-g3`: Azera is the export name of the Grandeur; one car, one name. Exported as the XG. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-azera-g4`: Azera is the export name of the Grandeur; one car, one name. 2.2 CRDi diesel was offered. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-azera-g5`: Azera is the export name of the Grandeur; one car, one name. 2.4 MPi made 180 PS; 2.2 diesel offered. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-g6`: Azera is the export name of the Grandeur; one car, one name. 190/290 are PS; 2.2 diesel offered. Wikipedia: Hyundai Grandeur
+- `hyundai-grandeur-g7`: Azera is the export name of the Grandeur; one car, one name. 300 is PS. Wikipedia: Hyundai Grandeur
+- `hyundai-i10-g1`: 1.1 three-cylinder diesel listed among the engines. Wikipedia: Hyundai i10
+- `hyundai-i10-g2`: 1.1 CRDi (71 PS) offered. Wikipedia: Hyundai i10
+- `hyundai-i10-g3`: 1.2 CRDi (75 PS) offered 2019-22. Wikipedia: Hyundai i10
+- `hyundai-i20-g3`: 83 PS 1.2, 120 PS 1.0 turbo, 1.5 diesel and a CVT were all offered. Wikipedia: Hyundai i20
+- `hyundai-i30-g1`: Built 2007-2012. Wikipedia: Hyundai i30
+- `hyundai-i30-g2`: 1.4 CRDi made 90 PS (89 hp). Wikipedia: Hyundai i30
+- `hyundai-i30-g3`: Production began December 2016; 1.6 CRDi 95 PS up to 1.6 T-GDi 204 PS (201 hp). The 250-275 PS N is left out. Wikipedia: Hyundai i30
+- `hyundai-ioniq-5-n-g1`: Powertrain table gives 2023-present. Wikipedia: Hyundai Ioniq 5
+- `hyundai-ioniq-6-g1`: 641 hp belongs to the separate Ioniq 6 N; the ordinary car tops out at 239 kW (320 hp). Wikipedia: Hyundai Ioniq 6
+- `hyundai-kona-g1`: 1.0 three-cylinder and 115/136 PS diesels were missing. Wikipedia: Hyundai Kona
+- `hyundai-matrix-g1`: Lavita was the Korean name. Wikipedia: Hyundai Lavita
+- `hyundai-palisade-g2`: Production began 2024; 2.5T makes 281 PS (277 hp). Wikipedia: Hyundai Palisade
+- `hyundai-pony-g1`: 3-speed automatic offered. Wikipedia: Hyundai Pony
+- `hyundai-pony-g2`: Car production ended April 1988; only pickups and taxis ran to January 1990. Wikipedia: Hyundai Pony
+- `hyundai-santa-fe-g2`: Production began 2005. Wikipedia: Hyundai Santa Fe
+- `hyundai-santa-fe-g3`: 2.0 CRDi made 150 PS (148 hp). Wikipedia: Hyundai Santa Fe
+- `hyundai-santa-fe-g4`: 3.5 V6 was missing; 281 is PS; 2.4 MPi made 172 PS. Wikipedia: Hyundai Santa Fe
+- `hyundai-scoupe-g1`: Launch 1.5 made 81 hp. Wikipedia: Hyundai Scoupe
+- `hyundai-sonata-g6`: 2.0 MPi made 165 PS (163 hp). Wikipedia: Hyundai Sonata
+- `hyundai-sonata-g7`: 1.7 CRDi diesel made 141 PS (139 hp). Wikipedia: Hyundai Sonata
+- `hyundai-starex-h-1-g1`: One name; H-1 is the export badge. Built from 1996; 55 kW diesel to 145 kW V6. Wikipedia: Hyundai Starex
+- `hyundai-starex-h-1-g2`: One name; H-1 is the export badge. 100 to 175 PS. Wikipedia: Hyundai Starex
+- `hyundai-staria-g1`: 2.2 diesel had a 6-speed manual; 272 is PS. Wikipedia: Hyundai Staria
+- `hyundai-stellar-g1`: Ended April 1992; only LPG taxis ran to 1997. Wikipedia: Hyundai Stellar
+- `hyundai-tiburon-coupe-g1`: One name; Coupe was the European badge. 1.6 made 111 hp. Wikipedia: Hyundai Tiburon
+- `hyundai-tiburon-coupe-g2`: One name; Coupe was the European badge. 1.6 made 105 PS. Wikipedia: Hyundai Tiburon
+- `hyundai-tucson-g2`: Sold as the ix35 in Europe. Wikipedia: Hyundai Tucson
+- `hyundai-venue-g1`: The first generation is still built for Korea and North America; only India moved to the second. US 1.6 makes 121 hp. Wikipedia: Hyundai Venue
+- `hyundai-venue-g2`: Engines are 83, 116 and 120 PS; manual, DCT and automatic, no CVT. Wikipedia: Hyundai Venue
+- `hyundai-veracruz-g1`: Sold as the ix55 in Europe. Wikipedia: Hyundai Veracruz
+- `mosler-consulier-gtp-g1`: Conceived 1985 but produced 1988-1993; Turbo III made 190 hp. Wikipedia: Consulier GTP
+- `mosler-intruder-g1`: Introduced 1993. Wikipedia: Consulier GTP
+- `mosler-mt900s-g1`: MT900S section gives 2003-2010, about 20 built. Wikipedia: Mosler MT900
+- `ultima-evolution-g1`: Engines are 480, 700 and 1020 hp. Wikipedia: Ultima Evolution
+- `ultima-gtr-g1`: Sold until early 2015, when the Evolution replaced it. Wikipedia: Ultima GTR
+- `ultima-sports-g1`: The car was called the Sport. Wikipedia: Ultima Sports Ltd
+- `hyundai-i20-g1`: 1.1 three-cylinder diesel was missing; weakest diesel 75 PS (74 hp). Wikipedia: Hyundai i20
+- `ultima-can-am-g1`: 2006 was too late: Commons has a 2002 car. Start year may be earlier still.
+
+**Corrected in cars already live**
+
+- `hyundai-elantra-g7`: 276 hp is the separate Elantra N; 1.5 MPi makes 115 PS (113 hp), the N Line turbo is the Smartstream 1.6T, listed at up to 204 PS (201 hp). Wikipedia does not state the Elantra-specific figure, so 201 is taken from the engine page. Wikipedia: Hyundai Elantra, Hyundai Smartstream engine
+- `hyundai-ioniq-5-g1`: AWD long range makes 239 kW (320 hp); N excluded. Wikipedia: Hyundai Ioniq 5
+- `hyundai-kona-g2`: Kona Electric (135-218 PS) belongs to this generation, as it does in kona-g1. Wikipedia: Hyundai Kona
+- `hyundai-sonata-g8`: 2.0 MPi makes 152 PS (150 hp). Wikipedia: Hyundai Sonata
+- `hyundai-tucson-g4`: Diesel 115 PS (113 hp); plug-in hybrid 268 hp in the US. Wikipedia: Hyundai Tucson
+
+**Still unsure**
+
+- `hyundai-accent-g1`: 1999-on US sources give 88-92 hp; minimum 82 not confirmed.
+- `hyundai-elantra-g1`: Minimum 113 hp may miss a weaker 1.5; Wikipedia gives no figure.
+- `hyundai-equus-g1`: 233 hp minimum looks high: Wikipedia (Hyundai Sigma engine) lists the 3.0 V6 at 185-205 PS and 3.5 at 203-225 PS, but gives no Equus-specific figure.
+- `hyundai-grandeur-azera-g2`: 200 hp maximum may be low: the 3.5 V6 is listed at 203-225 PS across all its cars, with no Grandeur-specific figure.
+- `hyundai-excel-presto-g1`: The second generation Excel (X2, 1989-94) has no record; it could be added as Excel g2.
+- `hyundai-nexo-g2`: Record says 201 hp (motor); Wikipedia says 190 kW (255 hp). Same power band either way.
+- `hyundai-terracan-g1`: Early 2.5 diesel power not given on Wikipedia, so minimum 148 may be high.
+- `hyundai-staria-g1`: A Staria Electric arrived in 2026; not added.
+- `hyundai-inster-g1`: Same car as the Casper Electric but a different model name, so kept. The Casper record is SUV and this one Hatchback.
+- `hyundai-genesis-sedan-g2`: Brands include Genesis; the car only became a Genesis when renamed G80 in 2016.
+- `mosler-raptor-g1`: Only two existed (rebuilt Intruders) and no sale is confirmed; coordinator may prefer to drop it.
+- `ultima-can-am-g1`: Start year 2006 looks too late: Commons has a photo named "2002 Ultima Can-Am 6.3" and it replaced the Spyder of 1992-99. Wikipedia gives no start year. 345 hp minimum also unconfirmed.
+- `ultima-gtr-g1`: 345 hp minimum unconfirmed.
+- `ultima-evolution-g1`: Photo: door and engine cover open, number 27 on the car, file name says "2014 or so"; it is Wikipedia's own lead photo of the Evolution and no cleaner one exists. Wikipedia lists production as 2015-present, but the RS replaced it; 2020 end not confirmed.
+- `ultima-rs-g1`: Launched June 2019, production from 2020 per Wikipedia; Ultima was bought by a US firm in August 2026.
+
+### Alpina, RUF, Porsche, Brabus, Maybach, Smart: 109 added, 5 without a photo, 1 dropped
+
+**No usable photo, parked**
+
+- `brabus-e-v12-g1`: Categories Brabus E V12, E-class, Classic and searches for W124: only W211/W212 cars, or a W124 Brabus 6.5, which is a V8, not the V12.
+- `brabus-e-v12-g2`: Categories Brabus E V12, E-class, automobiles and searches for W210: no W210 at all, only W211/W212 E V12s.
+- `brabus-rocket-1000-g1`: Three tries: no Rocket 1000 (GT 63 S E Performance 4-door). 'Brabus 1000 SP26' is a two-door GT and the 2019 GT 63 4-door is the older non-hybrid car.
+- `brabus-sv12-s-g1`: Category Brabus S V12 holds SL roadsters. The only W220 saloon shots ('S-Classe W220 Brabus') do not say which engine and look like a plain S-Class with wheels.
+- `maybach-w3-g1`: Three searches (W3, 22/70 PS, Typ W3) and the Maybach categories: no photo of the car, only a restaurant called W3 and modern cars. No W3 category exists.
+
+**Dropped**
+
+- `brabus-crawler-g1`: Not a road car: the 900 Crawler is a doorless off-road buggy that cannot be driven on public roads (motor1.com and carbuzz.com reports), so it fails the road-cars-only rule. No duplicate.
+
+**Corrected before adding**
+
+- `alpina-b10-3-5-g1`: 192 kW = 257 hp; 261 was the PS figure. Wikipedia 'Alpina' model tables
+- `alpina-b10-3-5-g2`: 187 kW = 251 hp; 254 was PS. Wikipedia 'Alpina' model tables
+- `alpina-b12-5-0-g1`: 300 is the standard BMW 750i; Alpina's engine made 350 PS (345 hp). Wikipedia 'Alpina B12'
+- `alpina-b12-5-7-coupe-g1`: Body style removed from the name; 306 kW = 410 hp (416 was PS). Wikipedia 'Alpina B12'
+- `alpina-b12-g1`: 350 belongs to the older 5.0. The E38 made 285 kW (5.7) and 316 kW (6.0). Wikipedia 'Alpina B12'
+- `alpina-b3-g1`: E46 B3 launched 1999; strongest version, the B3 S, made 224 kW (305 PS / 301 hp), not 370. Wikipedia 'Alpina B3' and Wikipedia 'Alpina' model tables
+- `alpina-b3-g4`: Wikipedia 'Alpina B3': 2020-2025 (shown 2019)
+- `alpina-b4-gran-coupe-g1`: Wikipedia 'Alpina B4': 2022-2025
+- `alpina-b5-g2`: 507 and 600 are PS; 373 kW = 500 hp, 441 kW = 592 hp. Wikipedia 'Alpina', F10 B5
+- `alpina-b6-2-8-g1`: 147 kW (1978-81) then 160 kW (1981-83). Wikipedia 'Alpina' model tables
+- `alpina-b6-3-5-g1`: E30 B6 3.5 ran 1985-1990 at 187-192 kW. Wikipedia 'Alpina' model tables
+- `alpina-b6-gran-coupe-g1`: Gran Coupé launched 2014 with 540 PS; 2011 and 507 belong to the two-door B6. Wikipedia 'Alpina', B6 Gran Coupé
+- `alpina-b7-turbo-coupe-g1`: E24 car built 1978-82 and 1984-88 at 221-243 kW. Wikipedia 'Alpina' model tables
+- `alpina-b7-turbo-g1`: E12 B7 Turbo 1978-1982. Wikipedia 'Alpina' model tables
+- `alpina-b8-gran-coupe-g1`: Body style removed from the name (no two-door B8 exists); 2021-2025. Wikipedia 'Alpina' model tables
+- `alpina-c1-2-3-g2`: C1 2.3/1 (E30) 1983-1985. Wikipedia 'Alpina' model tables
+- `alpina-c2-2-5-2-7-g1`: C2 2.5/2.7 1985-1987, replaced by B3 2.7; 154 kW = 207 hp. Wikipedia 'Alpina' model tables
+- `alpina-d3-g1`: D3 Bi-Turbo 2008-2013. Wikipedia 'Alpina' model tables
+- `alpina-roadster-v8-g1`: 2002-2003. Wikipedia 'Alpina' model tables
+- `alpina-xd3-g2`: 2018-2025; twin-turbo version 333 PS = 328 hp. Wikipedia 'Alpina' model tables
+- `alpina-xd4-g1`: 2018-2025. Wikipedia 'Alpina' model tables
+- `brabus-brabus-ultimate-g1`: Make was repeated inside the model name. Wikipedia 'Brabus' lists the Ultimate 112 (Smart Fortwo 451)
+- `brabus-rocket-1000-g1`: Built on the Mercedes-AMG GT 63 S E Performance 4-Door, not a convertible; matches the live mercedes-amg-gt-4-door-coupe-g1. Wikipedia 'Brabus'
+- `brabus-rocket-900-g1`: The 'Rocket 900' name on its own is an S-Class (2015) and a GT 4-door (2020). The V8 SUVs this record describes (GLE and G-Class) are the 900 Rocket Edition. Wikipedia 'Brabus' and 'Brabus Rocket'
+- `brabus-rocket-g1`: 730 PS = 720 hp; 789 belongs to the Rocket 800, its own record. Wikipedia 'Brabus Rocket'
+- `maybach-mercedes-maybach-eqs-suv-g1`: Name repeated the brand; Maybach has been a Mercedes-Benz sub-brand since 2015. Wikipedia 'Maybach'. SUV removed from the name as it gives away the body style
+- `maybach-mercedes-maybach-gls-g1`: Name repeated the brand; Maybach has been a Mercedes-Benz sub-brand since 2015. Wikipedia 'Maybach'
+- `maybach-mercedes-maybach-s-class-g1`: Name repeated the brand; Maybach has been a Mercedes-Benz sub-brand since 2015. Wikipedia 'Maybach'
+- `maybach-mercedes-maybach-s-class-g2`: Name repeated the brand; Maybach has been a Mercedes-Benz sub-brand since 2015. Wikipedia 'Maybach'
+- `maybach-mercedes-maybach-sl-680-g1`: Name repeated the brand; Maybach has been a Mercedes-Benz sub-brand since 2015. Wikipedia 'Maybach'
+- `maybach-zeppelin-g1`: Wikipedia 'Maybach Zeppelin': 1928-1938
+- `porsche-911-g2`: Max was 296 (930 Turbo), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Strongest Carrera 3.2: 231 PS. Wikipedia 'Porsche 911 (classic)'
+- `porsche-911-g3`: Max was 375 (Turbo), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera RS: 260 PS. Wikipedia 'Porsche 911 (964)'
+- `porsche-911-g4`: Max was 444 (Turbo S / GT2), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera RS: 300 PS. Wikipedia 'Porsche 911 (993)'
+- `porsche-911-g5`: Max was 476 (GT2), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera with power kit: 345 PS. Production began July 1997. Wikipedia 'Porsche 911 (996)'
+- `porsche-911-g6`: Max was 611 (GT2 RS), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera GTS: 408 PS
+- `porsche-911-g7`: Max was 690 (GT2 RS), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera GTS: 450 PS. Wikipedia 'Porsche 911 (991)'
+- `porsche-911-g8`: Max was 701 (Turbo S), which is a Turbo/GT car, a different machine that needs its own record under the performance-version rule. Carrera GTS T-Hybrid: 541 PS. Wikipedia 'Porsche 911 (992)'
+- `porsche-924-g1`: 242 is the Carrera GTS homologation special. Strongest regular car: 924 Turbo, 177 PS. Wikipedia 'Porsche 924'
+- `ruf-ctr-anniversary-g1`: Wikipedia 'Ruf CTR Anniversary': 2019-present
+- `ruf-ctr-yellowbird-g1`: CTR is the model, Yellowbird the nickname; 469 PS = 463 hp. Wikipedia 'Ruf CTR'
+- `ruf-ctr2-g1`: Wikipedia 'Ruf CTR2': all-wheel or rear-wheel drive
+- `ruf-r-turbo-g1`: Wikipedia 'Ruf RTurbo': 2001-2005, Tiptronic offered
+- `ruf-rct-g1`: 285 hp is about the non-turbo RUF 964s; the RCT is turbocharged, 370 PS, 1992-1997. Wikipedia 'Ruf RCT' and 'Ruf Automobile'
+- `ruf-rt-12-g1`: Launched autumn 2004 with 530/560 PS engines, up to 730 PS. Wikipedia 'Ruf Rt 12'
+- `ruf-rgt-g2`: These figures are the 997-based second generation (2005-2011); the first was 996-based, 2000-2004. Wikipedia 'Ruf RGT'
+
+**Corrected in cars already live**
+
+- `porsche-911-g1`: The 110 PS (108 hp) 911T was missing. 210 PS was the Carrera RS 2.7, a separate performance version; the strongest regular car was the 190 PS (187 hp) 2.4 911S. This REMOVES the 201-300 hp bucket, matching the 911 g2-g8 trims in decisions.json: re-validate grids. Wikipedia 'Porsche 911 (classic)'.
+- `porsche-boxster-g1`: Production began 1996. Only the first 2.5 (204 PS) was recorded; the 2.7 and the 3.2 S (up to 258 PS = 254 hp) were missing. Wikipedia 'Porsche Boxster (986)'.
+- `porsche-boxster-g4`: The GTS 4.0 (2020-25) has a 4.0 flat-6, 400 PS = 394 hp; Chinese base car 250 PS = 247 hp. The 718 Spyder (414 hp) is left out as a separate performance version. Wikipedia 'Porsche 718 Boxster and Cayman (982)'.
+- `porsche-cayman-g3`: The GTS 4.0 (2020-25) has a 4.0 flat-6, 400 PS = 394 hp; Chinese base car 250 PS = 247 hp. GT4 and GT4 RS are left out as separate performance versions. Wikipedia 'Porsche 718 Boxster and Cayman (982)'.
+- `porsche-cayenne-g1`: Production began August 2002. The 240 PS (237 hp) Diesel was missing; the 2008 Turbo made 500 PS = 493 hp. Turbo S (550 PS = 542 hp) left out because it would add a new power bucket. Wikipedia 'Porsche Cayenne'.
+- `porsche-cayenne-coupe-g1`: The Turbo S E-Hybrid was sold as a Coupe: plug-in hybrid, 680 PS = 671 hp. The 2021 Turbo GT is left out. Wikipedia 'Porsche Cayenne'.
+- `porsche-macan-g1`: The four-cylinder base car was missing; Diesel from 211 PS = 208 hp, Turbo and GTS up to 440 PS = 434 hp; petrol Macan ended summer 2026. Wikipedia 'Porsche Macan'.
+- `porsche-panamera-g1`: Production began April 2009. Diesel (from 250 PS = 247 hp), S Hybrid and S E-Hybrid were missing. The 2013 Turbo made 520 PS and the Turbo S 570 PS = 562 hp (same bucket). Wikipedia 'Porsche Panamera'.
+- `porsche-taycan-g1`: Production began 2019; the base car is rear-wheel drive; the 2024 Turbo makes 650 kW = 872 hp. The 2024 Turbo S (939 hp) and Turbo GT (1019 hp) are left out because each would add a new power bucket. Wikipedia 'Porsche Taycan'.
+
+**Still unsure**
+
+- `brabus-rocket-900-g1`: Start year 2020 not confirmed for the SUVs. The photo is the G-Class version; the GLE was the other one.
+- `brabus-850-g1`: Dates (2015-2020) unconfirmed; photo is from the 2014 Geneva show, so the start may be 2014 or earlier.
+- `brabus-sv12-s-g1`: Dates and the 631-730 hp span not checked.
+- `brabus-e-v12-g1`: Dates and power not checked.
+- `brabus-e-v12-g2`: Dates and power not checked.
+- `porsche-911-g8`: All 911 power trims (g2-g8) are a rule-based call: a player guessing 'Porsche 911' for 601-700 hp will be marked wrong until a 911 Turbo record exists. Drop the power fixes to keep the old spans.
+- `porsche-cayenne-electric-g1`: Shown late 2025, but Wikipedia gives production from February 2026.
+- `smart-crossblade-g1`: Filed as car_class Hatchback although body_style is Convertible; no class fits well.
+- `smart-forfour-g1`: Wikipedia gives production from 2003; record says 2004.
+- `smart-roadster-g1`: Not checked against Wikipedia; nothing looked off.
+- `maybach-57-62-g1`: Wikipedia runs production to February 2013; record says 2012.
+
+### Mercedes-Benz, MINI: 99 added, 0 without a photo, 1 dropped
+
+**Dropped**
+
+- `mercedes-benz-s-class-g9`: Same car (W116, 1972-1980) as live mercedes-benz-s-class-g1; its wider engine range is passed on in live-fixes.json.
+
+**Corrected before adding**
+
+- `mercedes-benz-190-g1`: 232 hp was the 190 E 2.5-16 Evolution II, a homologation special; ordinary range tops out at the 190 E 2.6 (166 PS). Mercedes-Benz W201.
+- `mercedes-benz-123-series-g1`: Named after the code everybody uses. Mercedes-Benz W123.
+- `mercedes-benz-8-stroke-eight-g1`: Name was a nickname with a leading slash; the 240 D 3.0 had a five-cylinder. Mercedes-Benz W114/W115.
+- `mercedes-benz-fintail-heckflosse-g1`: Two names in one label; second moved to aliases. Mercedes-Benz W111.
+- `mercedes-benz-sl-pagoda-g2`: Same nameplate as the other SL generations. Mercedes-Benz W113.
+- `mercedes-benz-a-class-g1`: A 210 Evolution made 103 kW. Mercedes-Benz A-Class.
+- `mercedes-benz-a-class-g3`: A 160 CDI made 90 PS. Mercedes-Benz A-Class (W176).
+- `mercedes-benz-a-class-g4`: 302 hp was the AMG A 35; A 250 is the top non-AMG. Mercedes-Benz A-Class (W177).
+- `mercedes-benz-c-class-g2`: 362 hp and the V8 were the C 55 AMG; top base car C 350 (272 PS). C 270 CDI was a five-cylinder. Mercedes-Benz C-Class (W203).
+- `mercedes-benz-c-class-g3`: C 180 CDI made 120 PS. Mercedes-Benz C-Class (W204).
+- `mercedes-benz-c-class-g4`: 385 hp was the AMG C 43; C 400 made 333 PS, C 180 d 116 PS. Mercedes-Benz C-Class (W205).
+- `mercedes-benz-c-class-g5`: 402 hp was the AMG C 43; top non-AMG is the C 400 e (280 kW combined), C 200 d is 120 kW. Mercedes-Benz C-Class (W206).
+- `mercedes-benz-cl-g1`: CL 420 made 205 kW. Mercedes-Benz CL-Class.
+- `mercedes-benz-cl-g2`: 604 hp was the CL 65 AMG; CL 600 biturbo made 500 PS. Mercedes-Benz CL-Class (C215).
+- `mercedes-benz-cl-g3`: 621 hp was the CL 65 AMG; CL 600 made 380 kW. Mercedes-Benz CL-Class.
+- `mercedes-benz-cla-g1`: CLA 180 CDI 80 kW, CLA 250 Sport 4MATIC 165 kW. Mercedes-Benz CLA.
+- `mercedes-benz-cla-g2`: 302 hp was the AMG CLA 35. Mercedes-Benz CLA.
+- `mercedes-benz-cle-g1`: 443 hp was the AMG CLE 53; a CLE 300 e plug-in is also sold. Mercedes-Benz CLE.
+- `mercedes-benz-clk-g1`: 342 hp was the CLK 55 AMG; CLK 430 made 279 PS. Mercedes-Benz CLK-Class (C208).
+- `mercedes-benz-clk-g2`: 475 hp was the CLK 63 AMG; CLK 500 (5.5) made 388 PS. Mercedes-Benz CLK-Class (C209).
+- `mercedes-benz-cls-g1`: 507 hp was the CLS 63 AMG; CLS 500 (5.5) made 388 PS. Mercedes-Benz CLS-Class (C219).
+- `mercedes-benz-cls-g2`: 603 hp was the CLS 63 AMG S; CLS 500 made 300 kW, CLS 220 BlueTEC 125 kW. Mercedes-Benz CLS-Class (C218).
+- `mercedes-benz-cls-g3`: 429 hp was the AMG CLS 53; CLS 450 made 367 PS. Mercedes-Benz CLS (C257).
+- `mercedes-benz-e-class-g2`: Five-cylinder diesels were missing; E 200 Diesel made 65 kW. Mercedes-Benz E-Class (W210).
+- `mercedes-benz-e-class-g3`: E 270 CDI had a five-cylinder. Mercedes-Benz E-Class (W211). A 6-speed manual was offered.
+- `mercedes-benz-e-class-g5`: 429 hp was the AMG E 53; E 450 made 367 PS. Mercedes-Benz E-Class (W213).
+- `mercedes-benz-e-class-g6`: 603 hp was the AMG E 53 Hybrid; E 450 is the top non-AMG (381 PS). Mercedes-Benz E-Class (W214).
+- `mercedes-benz-eqa-g1`: Production ended 2026. Mercedes-Benz EQA.
+- `mercedes-benz-eqb-g1`: Production ended 2026. Mercedes-Benz EQB.
+- `mercedes-benz-eqc-g1`: Built 2019-2023; EQC 350 made 210 kW. Mercedes-Benz EQC.
+- `mercedes-benz-eqe-suv-g1`: 677 hp was the AMG EQE 53 SUV; EQE 500 made 300 kW. Mercedes-Benz EQE SUV.
+- `mercedes-benz-g-class-g2`: 621 hp and the V12 were the AMG G 65; G 500 with the 4.0 biturbo made 416 hp. Four- and five-cylinder cars (230 GE, 250 GD, G 270 CDI) were missing. Mercedes-Benz G-Class.
+- `mercedes-benz-gl-class-g1`: GL-Class was renamed GLS; one nameplate. GL 350 CDI (2009) 135 kW. Mercedes-Benz GLS / GL-Class (X164).
+- `mercedes-benz-gla-g1`: 375 hp was the GLA 45 AMG. Mercedes-Benz GLA.
+- `mercedes-benz-gla-g2`: 416 hp was the AMG GLA 45 S. Mercedes-Benz GLA.
+- `mercedes-benz-glb-g1`: 302 hp was the AMG GLB 35. Mercedes-Benz GLB.
+- `mercedes-benz-glc-g1`: 385 hp was the AMG GLC 43; GLC 300 e 245 kW, GLC 200 d 120 kW, GLC 400 d has an inline-six. Mercedes-Benz GLC.
+- `mercedes-benz-glc-g2`: 416 hp was the AMG GLC 43; GLC 400 e is the top non-AMG (381 PS); GLC 450 d has an inline-six; GLC 200 d 163 PS. Mercedes-Benz GLC.
+- `mercedes-benz-gle-coupe-g2`: 603 hp and the V8 were the AMG GLE 63 S; top non-AMG GLE 450 / 400 e (381 PS). Mercedes-Benz GLE.
+- `mercedes-benz-gle-g4`: GLE 580 rose to 380 kW in 2023. Mercedes-Benz GLE.
+- `mercedes-benz-m-class-g1`: 342 hp was the ML 55 AMG; ML 500 made 215 kW. The M-Class was renamed GLE, so one nameplate. Mercedes-Benz GLE.
+- `mercedes-benz-m-class-g2`: ML 550 made 290 kW. Same nameplate as GLE. Mercedes-Benz GLE.
+- `mercedes-benz-m-class-gle-g3`: GLE 500 made 429 PS. Two names for one car; M-Class moved to aliases. Mercedes-Benz GLE.
+- `mercedes-benz-r-class-g1`: 503 hp was the R 63 AMG; R 280 CDI made 140 kW. Mercedes-Benz R-Class.
+- `mercedes-benz-sl-g5`: SL 280 made 170 kW. Mercedes-Benz SL-Class (R230).
+- `mercedes-benz-sl-g6`: 621 hp and the V12 were the SL 65 AMG; SL 500 made 455 PS. Mercedes-Benz SL-Class (R231).
+- `mercedes-benz-slk-g1`: 349 hp was the SLK 32 AMG; SLK 320 made 160 kW. Mercedes-Benz SLK-Class (R170).
+- `mercedes-benz-slk-g2`: 355 hp and the V8 were the SLK 55 AMG; SLK 350 made 306 PS. Mercedes-Benz SLK-Class (R171).
+- `mercedes-benz-slk-slc-g3`: 415 hp and the V8 were the SLK 55 AMG; SLK 350 made 306 PS. SLC moved to aliases. Mercedes-Benz SLK-Class (R172).
+- `mercedes-benz-viano-v-class-g2`: Viano was the V-Class name for this generation. Mercedes-Benz Vito.
+- `mini-aceman-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. SE makes 160 kW. Mini Aceman.
+- `mini-clubman-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 184 PS. Mini Clubman (2007) / Mini Hatch.
+- `mini-clubman-g2`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 141 kW. Mini Clubman (2007).
+- `mini-convertible-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made up to 125 kW. Tritec engine.
+- `mini-convertible-g2`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 184 PS. Mini Hatch.
+- `mini-convertible-g3`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 141 kW. Mini Hatch.
+- `mini-convertible-g4`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S makes 204 PS. Mini Hatch.
+- `mini-cooper-g4`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper SE makes 160 kW. Mini Hatch.
+- `mini-cooper-hatch-g1`: 215 hp was the John Cooper Works GP; Cooper S made up to 125 kW. Two names joined with a slash. Mini Hatch, Tritec engine.
+- `mini-cooper-hatch-g2`: 215 hp was the John Cooper Works GP; Cooper S made 184 PS. Mini Hatch.
+- `mini-cooper-hatch-g3`: 302 hp is the John Cooper Works GP, already its own car; Cooper S made 141 kW. Mini Hatch.
+- `mini-countryman-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 190 PS. Mini Countryman.
+- `mini-countryman-g2`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Plug-in Cooper S E: 134 hp engine plus 87 hp motor. Mini Countryman.
+- `mini-countryman-g3`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Electric SE ALL4 makes 230 kW. Mini Countryman.
+- `mini-coupe-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S 184 PS; a Cooper SD diesel was sold. Mini Coupé and Roadster.
+- `mini-roadster-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S 184 PS; a Cooper SD diesel was sold. Mini Coupé and Roadster.
+- `mini-paceman-g1`: John Cooper Works power removed, since it lands in a higher band than any ordinary version. Cooper S made 184 PS. Mini Paceman.
+- `mini-mini-classic-g1`: "(Classic)" is not part of the name. Mini.
+- `mini-mini-moke-g1`: Read as "MINI Mini Moke" with the make in front. Mini Moke.
+- `mercedes-benz-gl-gls-g2`: 577 hp was the GL 63 AMG; GL 500 made 320 kW. GL-Class was renamed GLS; one nameplate. Mercedes-Benz GLS, Mercedes-Benz M278 engine.
+- `mercedes-benz-gle-coupe-g1`: 577 hp was the GLE 63 S; GLE 500 is listed at 429 PS. Mercedes-Benz GLE.
+- `mercedes-benz-gls-g3`: Same nameplate as the renamed GL-Class. Mercedes-Benz GLS.
+- `mercedes-benz-sl-g7`: Production began March 2022; every version is sold as a Mercedes-AMG. Mercedes-Benz SL (R232).
+- `mercedes-benz-s-class-g2`: 300 SD five-cylinder diesel was missing. Mercedes-Benz W126.
+- `mercedes-benz-s-class-g3`: 600 SE made 300 kW in 1991-93. Mercedes-Benz W140.
+- `mercedes-benz-s-class-g4`: 604 hp was the S 65 AMG; S 600 biturbo made 493 hp; S 320 CDI 194 hp. Mercedes-Benz S-Class (W220).
+- `mercedes-benz-s-class-g5`: 621 hp was the S 65 AMG; S 600 made 517 PS. S 250 CDI had four cylinders. Mercedes-Benz S-Class (W221).
+- `mercedes-benz-s-class-g6`: 621 hp was the S 65 AMG; S 600 made 530 PS. Mercedes-Benz S-Class (W222).
+
+**Corrected in cars already live**
+
+- `mercedes-benz-c-class-g1`: C 200 Diesel made 55 kW; C 250 Diesel was a five-cylinder; C 240/C 280 had V6 engines from 1997. AMG cars left out. Mercedes-Benz C-Class (W202).
+- `mercedes-benz-e-class-g1`: 200 D made 72 PS; 250 D was a five-cylinder; 400 E/E 420 had a 279 PS V8; 4Matic was sold. The 500 E (322 hp) and AMG cars left out as performance versions. Mercedes-Benz W124.
+- `mercedes-benz-e-class-estate-g1`: 342 hp was an AMG car; E 430 made 205 kW. Five- and six-cylinder inline engines were missing. Mercedes-Benz E-Class (W210).
+- `mercedes-benz-g-class-g1`: 300 GD and 250 GD were five-cylinder diesels. Mercedes-Benz G-Class.
+- `mercedes-benz-s-class-g1`: 300 SD was a 110 hp five-cylinder diesel; 450 SEL 6.9 made 286 PS. Mercedes-Benz W116.
+- `mercedes-benz-eqs-g1`: EQS 350 makes 215 kW. Mercedes-Benz EQS.
+- `mercedes-benz-amg-gt-g1`: Built from October 2014. Mercedes-AMG GT.
+
+**Still unsure**
+
+- `mercedes-benz-sl-g7`: Kept under Mercedes-Benz SL to stay with the other SL generations (Wikipedia titles it that way), but it is only sold as Mercedes-AMG SL 43 / SL 55.
+- `mercedes-benz-gle-coupe-g1`: The V8 figure comes from the shared GLE table; no coupé-only figure was confirmed.
+- `mini-convertible-g1`: All four MINI Convertibles have car_class Hatchback; most live non-sports convertibles use Coupe. Left alone (Nissan Figaro has the same pairing).
+- `mercedes-benz-fintail-heckflosse-g1`: End year 1971 covers the coupé; fintail saloons ended in 1968. The coupé 3.5 V8 is left out.
+
+### Opel, Vauxhall, Saab: 105 added, 0 without a photo, 5 dropped
+
+**Dropped**
+
+- `vauxhall-ampera-g1`: Same car and name as opel-ampera-g1 in this batch, which lists Vauxhall
+- `vauxhall-frontera-g1`: Same cars and name as opel-frontera-g1 and -g2 in this batch, which list Vauxhall
+- `vauxhall-senator-g1`: Same cars and name as opel-senator-g1 and -g2 in this batch, which list Vauxhall
+- `vauxhall-monaro-g1`: Same car and name as live holden-monaro-g3, which lists Vauxhall
+- `saab-sonett-g1`: Never sold: six prototype racers built 1955-1957, production cancelled (Wikipedia: Saab Sonett)
+
+**Corrected before adding**
+
+- `opel-adam-g1`: Built from 2012. Wikipedia: Opel Adam
+- `opel-agila-g2`: Second generation built 2007-2014. Wikipedia: Opel Agila
+- `opel-astra-g1`: Weakest diesel made 57 PS. Wikipedia: Opel Astra
+- `opel-astra-g3`: Weakest engine 75 PS (1.4, Austria); 237 hp was the OPC/VXR, a separate hot version, base tops out at 200 PS. Wikipedia: Opel Astra
+- `opel-astra-g4`: 276 hp was the OPC/VXR; the rest of the range tops out at 200 PS. Wikipedia: Opel Astra
+- `opel-astra-g5`: 1.6 CDTI came with 95 PS. Wikipedia: Opel Astra
+- `opel-ascona-g2`: 142 hp was the Ascona 400 homologation car; ordinary range tops out at 110 PS. Wikipedia: Opel Ascona
+- `opel-commodore-g1`: Weakest engine is the 2.2 six with 95 PS. Wikipedia: Opel Commodore
+- `opel-corsa-g4`: 1.0 made 60 PS; 207 hp was the OPC/VXR, base range tops out at 150 PS. Wikipedia: Opel Corsa
+- `opel-corsa-g5`: 204 hp was the OPC/VXR; the rest of the range tops out at 115 PS in the engine table. Wikipedia: Opel Corsa
+- `opel-crossland-g1`: Late 1.2 made 75 PS. Sold as Crossland X until the facelift. Wikipedia: Opel Crossland
+- `opel-diplomat-g1`: Mixed two generations. This is the Diplomat A (1964-1968), sold only with the 190 and 230 PS V8s; the six-cylinder car is the 1969-1977 Diplomat B. Wikipedia: Opel Diplomat
+- `opel-grandland-g1`: Diesels made 118 hp. Sold as Grandland X until the facelift. Wikipedia: Opel Grandland
+- `opel-insignia-g1`: 2.0 CDTI came with 110 PS; 321 hp was the OPC/VXR, base V6 made 260 PS. Wikipedia: Opel Insignia
+- `opel-insignia-g2`: The 2020 1.5 diesel is a three-cylinder. Wikipedia: Opel Insignia
+- `opel-kadett-g1`: Strongest Kadett A engine made 48 PS. Wikipedia: Opel Kadett A
+- `opel-kadett-g3`: 113 hp was the GT/E coupe; saloons top out at the 75 PS 1.6S. Wikipedia: Opel Kadett C
+- `opel-kapitan-g1`: One record covered eight generations and 32 years. Narrowed to the first (1938-1940, 2.5 six, 3-speed manual). 54 hp is the record's own floor and matches the 55 PS Wikipedia gives for the same engine in 1948. Wikipedia: Opel Kapitän
+- `opel-manta-g2`: 142 hp was the Manta 400 / i240; ordinary range tops out at 110 PS. Wikipedia: Opel Manta
+- `opel-meriva-g1`: 178 hp was the OPC/VXR; base range tops out at 125 PS. Wikipedia: Opel Meriva
+- `opel-mokka-g2`: 276 hp is the 2025 GSE; base electric car makes 156 PS. Wikipedia: Opel Mokka
+- `opel-mokka-mokka-x-g1`: One name across generations. 1.6 CDTI made 110 PS. Wikipedia: Opel Mokka
+- `opel-monza-g1`: Weakest engine is the 2.0E with 110 PS. Wikipedia: Opel Senator
+- `opel-olympia-g1`: One record covered three generations. Narrowed to the first (1935-1937, 1.3 with 24 PS); 37 PS belongs to the 1937 OL38. Wikipedia: Opel Olympia
+- `opel-omega-g1`: 372 hp is the Lotus Omega, which has its own record as the Lotus Carlton; Omega 3000 made 204 PS. Wikipedia: Opel Omega
+- `opel-rekord-g1`: One record covered eight generations and 33 years. Narrowed to the first, the Olympia Rekord (1953-1957, 1.5 with 40-45 PS). Wikipedia: Opel Rekord
+- `opel-rocks-e-g1`: Sold as an Opel in Germany and the Netherlands only, never as a Vauxhall; renamed Rocks Electric in 2023. Wikipedia: Citroën Ami (electric vehicle)
+- `opel-senator-g1`: Four-cylinder petrols and diesels were missing. Weakest documented output is the 95 PS Comprex diesel (the plain turbodiesel was slightly weaker, no figure given). Wikipedia: Opel Senator
+- `opel-speedster-g1`: Production began July 2000. Wikipedia: Opel Speedster
+- `opel-tigra-g1`: Production ended July 2000. Wikipedia: Opel Tigra
+- `opel-tigra-twintop-g2`: Second Tigra; body style in the name split one car in two. Wikipedia: Opel Tigra
+- `opel-vectra-g1`: Diesel made 57 PS; 201 hp was the limited-edition 4x4 Turbo, ordinary range tops out at the 170 PS V6. Wikipedia: Opel Vectra
+- `opel-vectra-g3`: 276 hp was the OPC/VXR; ordinary V6 made 185 kW (250 PS). Wikipedia: Opel Vectra
+- `opel-zafira-g2`: 237 hp was the OPC/VXR; 2.0 Turbo made 200 PS. Wikipedia: Opel Zafira
+- `opel-zafira-tourer-g3`: Third Zafira, so one name. 2.0 CDTI came with 110 PS. Wikipedia: Opel Zafira
+- `saab-9-3-g1`: Built 1998-2003. Wikipedia: Saab 9-3
+- `saab-9-3-g2`: Production began January 2002. Wikipedia: Saab 9-3
+- `saab-9-5-g2`: Production ran November 2009 to March 2011. Wikipedia: Saab 9-5
+- `saab-9-7x-g1`: Built 2004-2008; all-wheel drive was standard on every one. Wikipedia: Saab 9-7X
+- `saab-900-g2`: Record used model years; built 1993-1997. Wikipedia: Saab 900
+- `saab-9000-g1`: Catalyst 2.0 made 125 PS. Wikipedia: Saab 9000
+- `saab-96-g1`: 1977-1980 V4 made 68 PS. Wikipedia: Saab 96
+- `saab-sonett-g2`: The V4 version ran to 1969. Wikipedia: Saab Sonett
+- `vauxhall-astra-g1`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona Guessed as one car with the later Astras.
+- `opel-kadett-g4`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona
+- `vauxhall-belmont-g1`: Saloon-only car classed as a hatchback. Wikipedia: Vauxhall Belmont
+- `vauxhall-carlton-g2`: 372 hp is the Lotus Carlton, which has its own record; GSi 3000 24v made 204 PS. Wikipedia: Opel Omega
+- `vauxhall-chevette-g1`: 135 bhp was the 2300 HS homologation car. Low-output export version made 49.5 bhp; 56 is the record's own figure for the standard 1256 engine. Wikipedia: Vauxhall Chevette
+- `vauxhall-cresta-velox-g1`: One record covered four Crestas plus the older Velox. Narrowed to the first Cresta (E, 1954-1957), whose 2262 cc six made 64 or 68 bhp. Wikipedia: Vauxhall Cresta, Vauxhall Velox
+- `vauxhall-firenza-g1`: Launched May 1971. Wikipedia: Vauxhall Firenza
+- `vauxhall-lotus-carlton-g1`: 377 bhp, not 372. Officially Lotus Type 104, Lotus-built, with Lotus badges and VIN. Wikipedia: Lotus Carlton, Vauxhall Carlton
+- `vauxhall-royale-g1`: 2.8 version made 140 PS. Wikipedia: Opel Senator
+- `vauxhall-sintra-g1`: Built 1996-1999. Wikipedia: Opel Sintra
+- `vauxhall-victor-g1`: One record covered five generations. Narrowed to the first (F, 1957-1961, 1.5 with 55 bhp). Wikipedia: Vauxhall Victor
+- `vauxhall-viva-g3`: 1.8 made 88 hp from 1975. Wikipedia: Vauxhall Viva
+- `vauxhall-vxr8-g1`: 2007 car made 411 bhp. Wikipedia: Vauxhall VXR8
+
+**Corrected in cars already live**
+
+- `holden-astra-g1`: The later Holden Astras are the Opel Astra, so all Astras are guessed as one car.
+- `holden-astra-g2`: As holden-astra-g1.
+
+**Still unsure**
+
+- `opel-olympia-g1`: Photo is the two-door with the cloth roof closed (record says Sedan). The only sedan photo, "1936 Opel Olympia 4 cylinder.jpg", has a different grille and may be another Opel.
+- `opel-kadett-g1`: Wikipedia counts a 1936-1940 Kadett first, so the 1962 car is strictly the second. Numbering left alone.
+- `opel-kadett-g5`: 148 hp is the GSi 16V; kept because the bucket is the same either way.
+- `opel-gt-g1`: 59-89 hp are DIN figures; Wikipedia gives 67 and 102 hp SAE gross, which would add the 101-200 bucket.
+- `vauxhall-viva-g2`: 104 hp is the Viva GT 2.0. No sourced figure for the next engine down, so left.
+- `vauxhall-belmont-g1`: 148 hp looks like the Kadett GSi 16V, which may never have been a Belmont. Not confirmed.
+- `opel-karl-g1`: Sold in Britain as the Vauxhall Viva. "Vauxhall Viva" for the 2010s will be judged wrong because that merge kept only the Opel name.
+- `opel-ascona-g3`: Merged earlier with the Vauxhall Cavalier Mk2, so no Cavalier 1981-1988 exists.
+- `opel-vectra-g1`: Merged earlier with the Vauxhall Cavalier Mk3, so no Cavalier 1988-1995 exists.
+- `opel-rekord-g1`: Later Rekords (P1, P2, A, B, C, D, E; 1957-1986) now have no record. Same for Kapitän after 1940, Olympia after 1937, Diplomat B, Victor FB-FE and Cresta PA/PB/PC. All have Commons categories.
+
+### Hyundai N and BMW M2 CS extras: 5 added, 0 without a photo, 0 dropped
+
+**Still unsure**
+
+- `hyundai-excel-g2`: No output is documented for the 1.3, so the minimum may be lower; still inside 0-100 hp. A Philippine run in 1995-98 is left out.
+- `bmw-m2-cs-g1`: Different band from the live M2 (365 hp), so separate under the fold rule. That would change if the 405 hp M2 Competition were added to bmw-m2-g1.
+- `bmw-m2-cs-g2`: Wikipedia gives the model year (2026) only; 2025 start rests on Commons photos dated 2025.
+
+### Notes on this set of groups
+
+- Nissan Patrol was renumbered to the true generations: old g1 is g2, g4 is g5, g5 is g6, g6 is g7. `nissan-patrol-g2` got a new photo.
+- Removed as duplicates of Opel records that list the badge: `buick-cascada-g1`, `holden-astra-g3`, `-g4`, `-g5`, `-g6`.
+- "Single-cylinder" now counts as 1 cylinder.
