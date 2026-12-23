@@ -1891,3 +1891,88 @@ first and Y60 generations are missing.
 - `saleen-s281-g2`: facts infobox gives 320 hp minimum across both generations; 335 kept
 - `tvr-350i-390se-450se-g1`: 450SE maximum power not found
 - `tvr-t350-g1`: 400 hp maximum not confirmed in facts
+
+### Pontiac, Oldsmobile, Studebaker, Saturn, Hummer (split by generation): 169 added, 5 without a photo, 2 dropped
+
+**No usable photo, parked**
+
+- `pontiac-tempest-g2`: Only two-door cars, convertibles or wagons found in two searches; the record is a sedan.
+- `pontiac-tempest-g3`: Only two-door cars, convertibles or wagons found in two searches; the record is a sedan.
+- `pontiac-bonneville-g5`: Only two-door cars, convertibles or wagons found in two searches; the record is a sedan.
+- `pontiac-bonneville-g7`: Only two-door cars, convertibles or wagons found in two searches; the record is a sedan.
+- `studebaker-land-cruiser-g3`: No 1953-54 Land Cruiser on Commons in two searches; the hits are Champions.
+
+**Dropped**
+
+- `saturn-astra-g1`: Same car and name as opel-astra-g3 (batch j), which lists Saturn in its brands. Dropped on the team lead's decision.
+- `studebaker-land-cruiser-g1`: Prewar Land Cruiser (1934-42): Wikipedia gives no power figure, so it cannot be sourced. The 1947-52 and 1953-54 cars are the new records studebaker-land-cruiser-g2 and -g3.
+
+**Corrected before adding**
+
+- `oldsmobile-88-delta-88-g1`: Narrowed to one generation (1949-1953); later ones are separate records. Wikipedia: Oldsmobile 88; Oldsmobile V8 engine; de: Oldsmobile 88
+- `oldsmobile-98-ninety-eight-g1`: Narrowed to one generation (1941-1941); later ones are separate records. Wikipedia: Oldsmobile 98; Oldsmobile V8 engine; de: Oldsmobile 98
+- `oldsmobile-442-g1`: Narrowed to one generation (1964-1967); later ones are separate records. Wikipedia: Oldsmobile 442; Oldsmobile V8 engine; Oldsmobile Cutlass
+- `oldsmobile-bravada-g3`: Article states the Bravada was not offered with the 5.3 V8; only the 270 hp 4.2 inline-6. Wikipedia: Oldsmobile Bravada
+- `oldsmobile-custom-cruiser-g1`: Narrowed to one generation (1971-1976); later ones are separate records. Wikipedia: Oldsmobile Custom Cruiser
+- `oldsmobile-cutlass-calais-calais-g1`: Two names in one field. Wikipedia: Oldsmobile Cutlass Calais
+- `oldsmobile-starfire-g1`: The 1954-57 Starfire was a trim of the 98 (convertible); Wikipedia's first-generation Starfire model is 1961-66, 330 hp in 1961 to 375 hp. Wikipedia: Oldsmobile Starfire
+- `pontiac-astre-g1`: Launched in Canada for 1973, US 1975; global launch counts. Wikipedia: Pontiac Astre
+- `pontiac-bonneville-g1`: Narrowed to one generation (1958-1958); later ones are separate records. Wikipedia: Pontiac Bonneville; Pontiac V8 engine; Pontiac Star Chief
+- `pontiac-catalina-g1`: Narrowed to one generation (1959-1960); later ones are separate records. Wikipedia: Pontiac Catalina; Pontiac V8 engine
+- `pontiac-grand-prix-g3`: 1969 428 HO was 390 hp. Wikipedia: Pontiac Grand Prix
+- `pontiac-grand-am-g3`: 2.5 I4 was 90 hp in 1985-86. Wikipedia: Pontiac Grand Am
+- `pontiac-grand-am-g4`: Quad 4 HO was 180 hp in 1992. Wikipedia: Pontiac Grand Am
+- `pontiac-montana-sv6-g2`: Same model line as Montana g1; all-wheel drive was optional. Wikipedia: Pontiac Montana
+- `saturn-s-series-sl-sc-sw-g1`: Several names in one field. Wikipedia: Saturn S-Series
+- `saturn-s-series-sl-sc-sw-g2`: Narrowed to one generation (1996-1999); later ones are separate records. Wikipedia: Saturn S-Series
+- `saturn-sky-g1`: Base 2.4 is 177 hp, not 173. The 260 hp turbo Red Line is a performance version, kept out the same way the live Solstice leaves out the GXP. Wikipedia: Pontiac Solstice
+- `studebaker-champ-pickup-g1`: Body style was in the name. Wikipedia: Studebaker Champ
+- `studebaker-president-g1`: Narrowed to one generation (1926-1933); later ones are separate records. Wikipedia: Studebaker President
+- `studebaker-starlight-starliner-coupe-g1`: Two names plus a body style in the name; Starliner is the hardtop, Starlight the pillared coupe of the same car. Wikipedia: Studebaker Starlight
+- `oldsmobile-omega-g1`: Narrowed to one generation (1973-1974); later ones are separate records. Wikipedia: Oldsmobile Omega; Chevrolet Citation (same X-body engines); de: Oldsmobile Omega
+- `pontiac-phoenix-g1`: Narrowed to one generation (1977-1979); later ones are separate records. Wikipedia: Pontiac Phoenix; Iron Duke engine; Chevrolet Citation (same X-body engines)
+- `oldsmobile-f-85-g1`: Narrowed to one generation (1961-1963); later ones are separate records. Wikipedia: Oldsmobile Cutlass; de: Oldsmobile F-85
+- `oldsmobile-vista-cruiser-g1`: Narrowed to one generation (1964-1967); later ones are separate records. Wikipedia: Oldsmobile Vista Cruiser; de: Oldsmobile Vista Cruiser
+- `pontiac-chieftain-g1`: Narrowed to one generation (1949-1954); later ones are separate records. Wikipedia: Pontiac Chieftain
+- `pontiac-star-chief-g1`: Narrowed to one generation (1954-1954); later ones are separate records. Wikipedia: Pontiac Star Chief; de: Pontiac Star Chief
+- `pontiac-tempest-g1`: Narrowed to one generation (1961-1963); later ones are separate records. Wikipedia: Pontiac Tempest; Chevrolet Turbo-Thrift engine
+- `pontiac-trans-sport-g1`: Narrowed to one generation (1990-1996); later ones are separate records. Wikipedia: Pontiac Trans Sport
+- `studebaker-champion-g1`: Narrowed to one generation (1939-1941); later ones are separate records. Wikipedia: Studebaker Champion
+- `studebaker-commander-g1`: Narrowed to one generation (1927-1935); later ones are separate records. Wikipedia: Studebaker Commander; Studebaker Power Hawk; Studebaker E-series truck; Studebaker Lark
+- `studebaker-lark-g1`: Narrowed to one generation (1959-1961); later ones are separate records. Wikipedia: Studebaker Lark; Studebaker Silver Hawk
+- `pontiac-lemans-g1`: Narrowed to one generation (1961-1963); later ones are separate records. Wikipedia: Pontiac LeMans; Pontiac Tempest; Pontiac V8 engine
+- `saturn-vue-g2`: Brands limited to Saturn on the team lead's decision; the Opel Antara and Chevrolet Captiva Sport are separate cars.
+- `pontiac-ventura-g1`: Iron Duke four was offered at the end of the run. Wikipedia: Pontiac Ventura
+
+**Corrected in cars already live**
+
+- `pontiac-firebird-g2`: Buick V6 was the base engine 1977-81; the inline-6 fell to 100 hp net in 1973-76. Wikipedia: Pontiac Firebird
+- `pontiac-firebird-g3`: The 2.5 I4 was 88 hp in 1985. Wikipedia: Pontiac Firebird
+- `pontiac-g6-g1`: Listed only the 200 hp V6. Also sold with a 2.4 four (164-169 hp), V6s up to 252 hp, and a six-speed manual. Wikipedia: Pontiac G6
+- `pontiac-grand-prix-g1`: 421 HO Tri-Power was 370 hp in 1963-64. Wikipedia: Pontiac Grand Prix
+- `pontiac-gto-g1`: Tri-Power was 360 hp from 1965; the 1967 economy two-barrel engine was 265 hp. Wikipedia: Pontiac GTO
+- `pontiac-vibe-g1`: The GT was rated 180 hp until 2005. Wikipedia: Pontiac Vibe
+
+**Still unsure**
+
+- `pontiac-ventura-g1`: One generation in Wikipedia (1971-77), so not split. Its lowest power stays 100 hp: Wikipedia gives no figure for the 1977 four. The 1960-70 Ventura was a Catalina trim.
+- `oldsmobile-cutlass-g1`: 215 hp max is the turbo Jetfire, not the ordinary Cutlass (185 hp).
+- `oldsmobile-starfire-g2`: Weakest photo: titled "Oldsmobile Starfire?" by its photographer, and part of the grille is missing. The nose matches the 1975 car; the clearer Starfire photos on Commons are too small.
+- `pontiac-grand-prix-g8`: 303 hp V8 belongs only to the GXP performance trim; left in as an engine option.
+- `saturn-ion-g1`: 205 hp belongs only to the supercharged Red Line; left in.
+- `pontiac-t1000-g1`: No usable T1000/1000 photo on Commons; the pick is a 1986 Pontiac Acadian, the Canadian-market name for the same car.
+- `studebaker-champ-pickup-g1`: 180 hp max is probably low: the 289 V8 was offered but the article gives no output.
+- `pontiac-grand-am-g2`: 180 hp max not confirmed; the article's highest is 170.
+- `studebaker-commander-g1`: Only one power figure is given (75 hp, 1928); the eight added in 1929 has none, so the range may be too narrow. 1937-42 skipped: no power figure.
+- `studebaker-commander-g3`: 120 hp for the V8 comes from the old Land Cruiser record (same engine), not Wikipedia; 102 hp is Wikipedia's figure for the same six in 1955 trucks, and earlier ones may have been under 100.
+- `studebaker-land-cruiser-g2`: Same power sources as studebaker-commander-g3.
+- `studebaker-land-cruiser-g3`: 127 hp (1954) is from Wikipedia; 120 is carried over from the old record.
+- `studebaker-champion-g1`: 1942-46 generation skipped: no power figure in Wikipedia.
+- `studebaker-president-g1`: The 1926-27 six has no power figure in Wikipedia. 1934-40 and 1941-42 skipped for the same reason.
+- `oldsmobile-omega-g2`: The optional 350 V8 has no power figure in Wikipedia; it would still fall in the 101-200 band.
+- `pontiac-star-chief-g5`: A 405 hp Super Duty was listed in 1962 but 'probably never ordered', so left out.
+- `pontiac-bonneville-g6`: A 425 hp Super Duty was listed for 1963; left out as a racing option.
+- `studebaker-lark-g2`: 289 hp is the supercharged R2 option; the figure is from the old record, the engine from Wikipedia.
+- `pontiac-gto-g5`: This is really the fourth GTO, but the live 2004-06 car already has pontiac-gto-g4 and saved boards store that id, so this one takes the next free number.
+- `studebaker-champion-g5`: Wikipedia also lists a 210 hp V8 for this car. Left out: the V8 sedans of these years were sold as Commander and President.
+- `oldsmobile-f-85-g3`: Set to Coupe: these years sold mainly as a two-door; a four-door was also offered early on.

@@ -875,6 +875,171 @@
     "image_url": ""
   },
   {
+    "id": "pontiac-bonneville-g5",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 283,
+    "power_output_hp_max": 318,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "pontiac-bonneville-g7",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 7,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 333,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "pontiac-tempest-g2",
+    "make": "Pontiac",
+    "model": "Tempest",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "pontiac-tempest-g3",
+    "make": "Pontiac",
+    "model": "Tempest",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 330,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
     "id": "ram-promaster-ev-g1",
     "make": "Ram",
     "model": "ProMaster EV",
@@ -1143,6 +1308,45 @@
     ],
     "transmission": [
       "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": ""
+  },
+  {
+    "id": "studebaker-land-cruiser-g3",
+    "make": "Studebaker",
+    "model": "Land Cruiser",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1953,
+    "production_end": 1954,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
     ],
     "fuel_type": [
       "Gasoline"

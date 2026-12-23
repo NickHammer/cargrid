@@ -63959,6 +63959,167 @@
     "image_url": "/cars/hsv-w427-g1.webp"
   },
   {
+    "id": "hummer-h1-g1",
+    "make": "Hummer",
+    "model": "H1",
+    "generation": 1,
+    "brands": [
+      "Hummer"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hummer-h1-g1.webp"
+  },
+  {
+    "id": "hummer-h2-g1",
+    "make": "Hummer",
+    "model": "H2",
+    "generation": 1,
+    "brands": [
+      "Hummer"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 316,
+    "power_output_hp_max": 398,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hummer-h2-g1.webp"
+  },
+  {
+    "id": "hummer-h3-g1",
+    "make": "Hummer",
+    "model": "H3",
+    "generation": 1,
+    "brands": [
+      "Hummer"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hummer-h3-g1.webp"
+  },
+  {
+    "id": "hummer-h3t-g1",
+    "make": "Hummer",
+    "model": "H3T",
+    "generation": 1,
+    "brands": [
+      "Hummer"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 239,
+    "power_output_hp_max": 300,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hummer-h3t-g1.webp"
+  },
+  {
     "id": "hyundai-accent-g1",
     "make": "Hyundai",
     "model": "Accent",
@@ -111056,6 +111217,2778 @@
     "image_url": "/cars/nissan-z-g7.webp"
   },
   {
+    "id": "oldsmobile-442-g1",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 310,
+    "power_output_hp_max": 360,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g1.webp"
+  },
+  {
+    "id": "oldsmobile-442-g2",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g2.webp"
+  },
+  {
+    "id": "oldsmobile-442-g3",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "Inline-6",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 270,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g3.webp"
+  },
+  {
+    "id": "oldsmobile-442-g4",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 4,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g4.webp"
+  },
+  {
+    "id": "oldsmobile-442-g5",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 5,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g5.webp"
+  },
+  {
+    "id": "oldsmobile-442-g6",
+    "make": "Oldsmobile",
+    "model": "442",
+    "generation": 6,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1991,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-442-g6.webp"
+  },
+  {
+    "id": "oldsmobile-88-delta-88-g1",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1953,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-delta-88-g1.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g10",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 10,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g10.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g2",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1954,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g2.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g3",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 312,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g3.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g4",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 4,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 315,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g4.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g5",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 5,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 245,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g5.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g6",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 6,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g6.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g7",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 7,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g7.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g8",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 8,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1985,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g8.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-88-g9",
+    "make": "Oldsmobile",
+    "model": "88",
+    "generation": 9,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1986,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-88-g9.webp",
+    "aliases": [
+      "Delta 88",
+      "Eighty-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g10",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 10,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1984,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g10.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g11",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 11,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g11.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g12",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 12,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g12.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g2",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1942,
+    "production_end": 1947,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g2.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g3",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1948,
+    "production_end": 1953,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-8",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g3.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g4",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 4,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1954,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g4.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g5",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 5,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 277,
+    "power_output_hp_max": 305,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g5.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g6",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 6,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 315,
+    "power_output_hp_max": 315,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g6.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g7",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 7,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 325,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g7.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g8",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 8,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 360,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g8.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-g9",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 9,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-g9.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-98-ninety-eight-g1",
+    "make": "Oldsmobile",
+    "model": "98",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1941,
+    "production_end": 1941,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-98-ninety-eight-g1.webp",
+    "aliases": [
+      "Ninety-Eight"
+    ]
+  },
+  {
+    "id": "oldsmobile-achieva-g1",
+    "make": "Oldsmobile",
+    "model": "Achieva",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-achieva-g1.webp"
+  },
+  {
+    "id": "oldsmobile-alero-g1",
+    "make": "Oldsmobile",
+    "model": "Alero",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-alero-g1.webp"
+  },
+  {
+    "id": "oldsmobile-aurora-g1",
+    "make": "Oldsmobile",
+    "model": "Aurora",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-aurora-g1.webp"
+  },
+  {
+    "id": "oldsmobile-aurora-g2",
+    "make": "Oldsmobile",
+    "model": "Aurora",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2001,
+    "production_end": 2003,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-aurora-g2.webp"
+  },
+  {
+    "id": "oldsmobile-bravada-g1",
+    "make": "Oldsmobile",
+    "model": "Bravada",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1994,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-bravada-g1.webp"
+  },
+  {
+    "id": "oldsmobile-bravada-g2",
+    "make": "Oldsmobile",
+    "model": "Bravada",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 2001,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-bravada-g2.webp"
+  },
+  {
+    "id": "oldsmobile-bravada-g3",
+    "make": "Oldsmobile",
+    "model": "Bravada",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 270,
+    "power_output_hp_max": 270,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-bravada-g3.webp"
+  },
+  {
+    "id": "oldsmobile-curved-dash-g1",
+    "make": "Oldsmobile",
+    "model": "Curved Dash",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1901,
+    "production_end": 1907,
+    "decades": [
+      "1900s"
+    ],
+    "engine_layouts": [
+      "Single-cylinder"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 5,
+    "power_output_hp_max": 7,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-curved-dash-g1.webp"
+  },
+  {
+    "id": "oldsmobile-custom-cruiser-g1",
+    "make": "Oldsmobile",
+    "model": "Custom Cruiser",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-custom-cruiser-g1.webp"
+  },
+  {
+    "id": "oldsmobile-custom-cruiser-g2",
+    "make": "Oldsmobile",
+    "model": "Custom Cruiser",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1990,
+    "decades": [
+      "1970s",
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-custom-cruiser-g2.webp"
+  },
+  {
+    "id": "oldsmobile-custom-cruiser-g3",
+    "make": "Oldsmobile",
+    "model": "Custom Cruiser",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1992,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-custom-cruiser-g3.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-calais-calais-g1",
+    "make": "Oldsmobile",
+    "model": "Cutlass Calais",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 92,
+    "power_output_hp_max": 190,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-calais-calais-g1.webp",
+    "aliases": [
+      "Calais"
+    ]
+  },
+  {
+    "id": "oldsmobile-cutlass-ciera-g1",
+    "make": "Oldsmobile",
+    "model": "Cutlass Ciera",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1996,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 160,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-ciera-g1.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-g1",
+    "make": "Oldsmobile",
+    "model": "Cutlass",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-g1.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-g2",
+    "make": "Oldsmobile",
+    "model": "Cutlass",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-g2.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-g3",
+    "make": "Oldsmobile",
+    "model": "Cutlass",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-g3.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-g4",
+    "make": "Oldsmobile",
+    "model": "Cutlass",
+    "generation": 4,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 270,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-g4.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-g5",
+    "make": "Oldsmobile",
+    "model": "Cutlass",
+    "generation": 5,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 155,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-g5.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-supreme-g1",
+    "make": "Oldsmobile",
+    "model": "Cutlass Supreme",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1988,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-supreme-g1.webp"
+  },
+  {
+    "id": "oldsmobile-cutlass-supreme-g2",
+    "make": "Oldsmobile",
+    "model": "Cutlass Supreme",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1997,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-cutlass-supreme-g2.webp"
+  },
+  {
+    "id": "oldsmobile-f-85-g1",
+    "make": "Oldsmobile",
+    "model": "F-85",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-f-85-g1.webp"
+  },
+  {
+    "id": "oldsmobile-f-85-g2",
+    "make": "Oldsmobile",
+    "model": "F-85",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-f-85-g2.webp"
+  },
+  {
+    "id": "oldsmobile-f-85-g3",
+    "make": "Oldsmobile",
+    "model": "F-85",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-f-85-g3.webp"
+  },
+  {
+    "id": "oldsmobile-firenza-g1",
+    "make": "Oldsmobile",
+    "model": "Firenza",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 86,
+    "power_output_hp_max": 130,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-firenza-g1.webp"
+  },
+  {
+    "id": "oldsmobile-intrigue-g1",
+    "make": "Oldsmobile",
+    "model": "Intrigue",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 215,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-intrigue-g1.webp"
+  },
+  {
+    "id": "oldsmobile-omega-g1",
+    "make": "Oldsmobile",
+    "model": "Omega",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1974,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-omega-g1.webp"
+  },
+  {
+    "id": "oldsmobile-omega-g2",
+    "make": "Oldsmobile",
+    "model": "Omega",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 115,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-omega-g2.webp"
+  },
+  {
+    "id": "oldsmobile-omega-g3",
+    "make": "Oldsmobile",
+    "model": "Omega",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1984,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-omega-g3.webp"
+  },
+  {
+    "id": "oldsmobile-silhouette-g1",
+    "make": "Oldsmobile",
+    "model": "Silhouette",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-silhouette-g1.webp"
+  },
+  {
+    "id": "oldsmobile-silhouette-g2",
+    "make": "Oldsmobile",
+    "model": "Silhouette",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-silhouette-g2.webp"
+  },
+  {
+    "id": "oldsmobile-starfire-g1",
+    "make": "Oldsmobile",
+    "model": "Starfire",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 330,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-starfire-g1.webp"
+  },
+  {
+    "id": "oldsmobile-starfire-g2",
+    "make": "Oldsmobile",
+    "model": "Starfire",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1975,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-starfire-g2.webp"
+  },
+  {
+    "id": "oldsmobile-toronado-g1",
+    "make": "Oldsmobile",
+    "model": "Toronado",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1966,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-toronado-g1.webp"
+  },
+  {
+    "id": "oldsmobile-toronado-g2",
+    "make": "Oldsmobile",
+    "model": "Toronado",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-toronado-g2.webp"
+  },
+  {
+    "id": "oldsmobile-toronado-g3",
+    "make": "Oldsmobile",
+    "model": "Toronado",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1979,
+    "production_end": 1985,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-toronado-g3.webp"
+  },
+  {
+    "id": "oldsmobile-toronado-g4",
+    "make": "Oldsmobile",
+    "model": "Toronado",
+    "generation": 4,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1986,
+    "production_end": 1992,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-toronado-g4.webp"
+  },
+  {
+    "id": "oldsmobile-vista-cruiser-g1",
+    "make": "Oldsmobile",
+    "model": "Vista Cruiser",
+    "generation": 1,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 320,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-vista-cruiser-g1.webp"
+  },
+  {
+    "id": "oldsmobile-vista-cruiser-g2",
+    "make": "Oldsmobile",
+    "model": "Vista Cruiser",
+    "generation": 2,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-vista-cruiser-g2.webp"
+  },
+  {
+    "id": "oldsmobile-vista-cruiser-g3",
+    "make": "Oldsmobile",
+    "model": "Vista Cruiser",
+    "generation": 3,
+    "brands": [
+      "Oldsmobile"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/oldsmobile-vista-cruiser-g3.webp"
+  },
+  {
     "id": "opel-adam-g1",
     "make": "Opel",
     "model": "Adam",
@@ -117723,6 +120656,855 @@
     "image_url": "/cars/polestar-5-g1.webp"
   },
   {
+    "id": "pontiac-6000-g1",
+    "make": "Pontiac",
+    "model": "6000",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-6000-g1.webp"
+  },
+  {
+    "id": "pontiac-astre-g1",
+    "make": "Pontiac",
+    "model": "Astre",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 87,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-astre-g1.webp"
+  },
+  {
+    "id": "pontiac-aztek-g1",
+    "make": "Pontiac",
+    "model": "Aztek",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2001,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 185,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-aztek-g1.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g1",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1958,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 310,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g1.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g10",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 10,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1986,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g10.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g2",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1987,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g2.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g3",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g3.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g4",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 205,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g4.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g6",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 6,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 283,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g6.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g8",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 8,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g8.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g9",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 9,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g9.webp"
+  },
+  {
+    "id": "pontiac-catalina-g1",
+    "make": "Pontiac",
+    "model": "Catalina",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 318,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-catalina-g1.webp"
+  },
+  {
+    "id": "pontiac-catalina-g2",
+    "make": "Pontiac",
+    "model": "Catalina",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 405,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-catalina-g2.webp"
+  },
+  {
+    "id": "pontiac-catalina-g3",
+    "make": "Pontiac",
+    "model": "Catalina",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-catalina-g3.webp"
+  },
+  {
+    "id": "pontiac-catalina-g4",
+    "make": "Pontiac",
+    "model": "Catalina",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1976,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 170,
+    "power_output_hp_max": 325,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-catalina-g4.webp"
+  },
+  {
+    "id": "pontiac-catalina-g5",
+    "make": "Pontiac",
+    "model": "Catalina",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-catalina-g5.webp"
+  },
+  {
+    "id": "pontiac-chieftain-g1",
+    "make": "Pontiac",
+    "model": "Chieftain",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1954,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-chieftain-g1.webp"
+  },
+  {
+    "id": "pontiac-chieftain-g2",
+    "make": "Pontiac",
+    "model": "Chieftain",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 173,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-chieftain-g2.webp"
+  },
+  {
+    "id": "pontiac-chieftain-g3",
+    "make": "Pontiac",
+    "model": "Chieftain",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1958,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 270,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-chieftain-g3.webp"
+  },
+  {
+    "id": "pontiac-fiero-g1",
+    "make": "Pontiac",
+    "model": "Fiero",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 92,
+    "power_output_hp_max": 140,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-fiero-g1.webp"
+  },
+  {
+    "id": "pontiac-firebird-g1",
+    "make": "Pontiac",
+    "model": "Firebird",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1967,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 165,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-firebird-g1.webp"
+  },
+  {
     "id": "pontiac-firebird-g2",
     "make": "Pontiac",
     "model": "Firebird",
@@ -117739,6 +121521,7 @@
     ],
     "engine_layouts": [
       "Inline-6",
+      "V6",
       "V8"
     ],
     "body_style": "Coupe",
@@ -117746,9 +121529,10 @@
       "RWD"
     ],
     "car_class": "Muscle Car",
-    "power_output_hp_min": 155,
+    "power_output_hp_min": 100,
     "power_output_hp_max": 345,
     "power_output_ranges": [
+      "0-100",
       "101-200",
       "201-300",
       "301-400"
@@ -117803,7 +121587,7 @@
       "RWD"
     ],
     "car_class": "Muscle Car",
-    "power_output_hp_min": 90,
+    "power_output_hp_min": 88,
     "power_output_hp_max": 250,
     "transmission": [
       "Manual",
@@ -117855,6 +121639,89 @@
     "manufacturer_still_active": false
   },
   {
+    "id": "pontiac-g3-g1",
+    "make": "Pontiac",
+    "model": "G3",
+    "generation": 1,
+    "brands": [
+      "Pontiac",
+      "Chevrolet",
+      "Daewoo",
+      "Holden"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 106,
+    "power_output_hp_max": 106,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-g3-g1.webp"
+  },
+  {
+    "id": "pontiac-g5-g1",
+    "make": "Pontiac",
+    "model": "G5",
+    "generation": 1,
+    "brands": [
+      "Pontiac",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 148,
+    "power_output_hp_max": 173,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-g5-g1.webp"
+  },
+  {
     "id": "pontiac-g6-g1",
     "make": "Pontiac",
     "model": "G6",
@@ -117870,6 +121737,7 @@
       "2010s"
     ],
     "engine_layouts": [
+      "Inline-4",
       "V6"
     ],
     "body_style": "Sedan",
@@ -117877,12 +121745,14 @@
       "FWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 200,
-    "power_output_hp_max": 200,
+    "power_output_hp_min": 164,
+    "power_output_hp_max": 252,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
+      "Manual",
       "Automatic"
     ],
     "fuel_type": [
@@ -117974,6 +121844,170 @@
     "image_url": "/cars/pontiac-grand-am-g1.webp"
   },
   {
+    "id": "pontiac-grand-am-g2",
+    "make": "Pontiac",
+    "model": "Grand Am",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-am-g2.webp"
+  },
+  {
+    "id": "pontiac-grand-am-g3",
+    "make": "Pontiac",
+    "model": "Grand Am",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1985,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-am-g3.webp"
+  },
+  {
+    "id": "pontiac-grand-am-g4",
+    "make": "Pontiac",
+    "model": "Grand Am",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-am-g4.webp"
+  },
+  {
+    "id": "pontiac-grand-am-g5",
+    "make": "Pontiac",
+    "model": "Grand Am",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-am-g5.webp"
+  },
+  {
     "id": "pontiac-grand-prix-g1",
     "make": "Pontiac",
     "model": "Grand Prix",
@@ -117996,7 +122030,7 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 303,
-    "power_output_hp_max": 348,
+    "power_output_hp_max": 370,
     "power_output_ranges": [
       "301-400"
     ],
@@ -118011,6 +122045,289 @@
     "price_at_launch_usd": 3490,
     "manufacturer_still_active": false,
     "image_url": "/cars/pontiac-grand-prix-g1.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g2",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1968,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 333,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g2.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g3",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g3.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g4",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g4.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g5",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1987,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g5.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g6",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 6,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1996,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g6.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g7",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 7,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 160,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g7.webp"
+  },
+  {
+    "id": "pontiac-grand-prix-g8",
+    "make": "Pontiac",
+    "model": "Grand Prix",
+    "generation": 8,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 303,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-g8.webp"
   },
   {
     "id": "pontiac-gto-g1",
@@ -118034,9 +122351,10 @@
       "RWD"
     ],
     "car_class": "Muscle Car",
-    "power_output_hp_min": 325,
-    "power_output_hp_max": 348,
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 360,
     "power_output_ranges": [
+      "201-300",
       "301-400"
     ],
     "transmission": [
@@ -118058,6 +122376,86 @@
         "aspiration": "Naturally aspirated"
       }
     ]
+  },
+  {
+    "id": "pontiac-gto-g2",
+    "make": "Pontiac",
+    "model": "GTO",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-gto-g2.webp"
+  },
+  {
+    "id": "pontiac-gto-g3",
+    "make": "Pontiac",
+    "model": "GTO",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1973,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 230,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-gto-g3.webp"
   },
   {
     "country_of_origin": "American",
@@ -118097,6 +122495,463 @@
       "Automatic"
     ],
     "manufacturer_still_active": false
+  },
+  {
+    "id": "pontiac-gto-g5",
+    "make": "Pontiac",
+    "model": "GTO",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1974,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 200,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-gto-g5.webp"
+  },
+  {
+    "id": "pontiac-lemans-g1",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g1.webp"
+  },
+  {
+    "id": "pontiac-lemans-g2",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 2,
+    "brands": [
+      "Pontiac",
+      "Daewoo",
+      "Opel",
+      "Vauxhall"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 96,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g2.webp"
+  },
+  {
+    "id": "pontiac-lemans-g3",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g3.webp"
+  },
+  {
+    "id": "pontiac-lemans-g4",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1972,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g4.webp"
+  },
+  {
+    "id": "pontiac-lemans-g5",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1973,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g5.webp"
+  },
+  {
+    "id": "pontiac-lemans-g6",
+    "make": "Pontiac",
+    "model": "LeMans",
+    "generation": 6,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-lemans-g6.webp"
+  },
+  {
+    "id": "pontiac-montana-g1",
+    "make": "Pontiac",
+    "model": "Montana",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-montana-g1.webp"
+  },
+  {
+    "id": "pontiac-montana-sv6-g2",
+    "make": "Pontiac",
+    "model": "Montana",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-montana-sv6-g2.webp",
+    "aliases": [
+      "Montana SV6"
+    ]
+  },
+  {
+    "id": "pontiac-phoenix-g1",
+    "make": "Pontiac",
+    "model": "Phoenix",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1977,
+    "production_end": 1979,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 170,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-phoenix-g1.webp"
+  },
+  {
+    "id": "pontiac-phoenix-g2",
+    "make": "Pontiac",
+    "model": "Phoenix",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1980,
+    "production_end": 1984,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-phoenix-g2.webp"
   },
   {
     "id": "pontiac-solstice-g1",
@@ -118146,6 +123001,452 @@
     ]
   },
   {
+    "id": "pontiac-star-chief-g1",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1954,
+    "production_end": 1954,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 122,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g1.webp"
+  },
+  {
+    "id": "pontiac-star-chief-g2",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1957,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 173,
+    "power_output_hp_max": 290,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g2.webp"
+  },
+  {
+    "id": "pontiac-star-chief-g3",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1958,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 255,
+    "power_output_hp_max": 330,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g3.webp"
+  },
+  {
+    "id": "pontiac-star-chief-g4",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 4,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 318,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g4.webp"
+  },
+  {
+    "id": "pontiac-star-chief-g5",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 215,
+    "power_output_hp_max": 370,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g5.webp"
+  },
+  {
+    "id": "pontiac-star-chief-g6",
+    "make": "Pontiac",
+    "model": "Star Chief",
+    "generation": 6,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 256,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-star-chief-g6.webp"
+  },
+  {
+    "id": "pontiac-sunbird-g1",
+    "make": "Pontiac",
+    "model": "Sunbird",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1976,
+    "production_end": 1980,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 145,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-sunbird-g1.webp"
+  },
+  {
+    "id": "pontiac-sunbird-g2",
+    "make": "Pontiac",
+    "model": "Sunbird",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1994,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 165,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-sunbird-g2.webp"
+  },
+  {
+    "id": "pontiac-sunfire-g1",
+    "make": "Pontiac",
+    "model": "Sunfire",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1995,
+    "production_end": 2005,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-sunfire-g1.webp"
+  },
+  {
+    "id": "pontiac-t1000-g1",
+    "make": "Pontiac",
+    "model": "T1000",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1981,
+    "production_end": 1987,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 51,
+    "power_output_hp_max": 70,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-t1000-g1.webp"
+  },
+  {
+    "id": "pontiac-tempest-g1",
+    "make": "Pontiac",
+    "model": "Tempest",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-tempest-g1.webp"
+  },
+  {
     "id": "pontiac-torrent-g1",
     "make": "Pontiac",
     "model": "Torrent",
@@ -118185,6 +123486,127 @@
     "image_url": "/cars/pontiac-torrent-g1.webp"
   },
   {
+    "id": "pontiac-trans-sport-g1",
+    "make": "Pontiac",
+    "model": "Trans Sport",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1996,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-trans-sport-g1.webp"
+  },
+  {
+    "id": "pontiac-trans-sport-g2",
+    "make": "Pontiac",
+    "model": "Trans Sport",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1997,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-trans-sport-g2.webp"
+  },
+  {
+    "id": "pontiac-ventura-g1",
+    "make": "Pontiac",
+    "model": "Ventura",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8",
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 175,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-ventura-g1.webp"
+  },
+  {
     "id": "pontiac-vibe-g1",
     "make": "Pontiac",
     "model": "Vibe",
@@ -118209,7 +123631,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 118,
-    "power_output_hp_max": 164,
+    "power_output_hp_max": 180,
     "power_output_ranges": [
       "101-200"
     ],
@@ -118224,6 +123646,47 @@
     "price_at_launch_usd": 17045,
     "manufacturer_still_active": false,
     "image_url": "/cars/pontiac-vibe-g1.webp"
+  },
+  {
+    "id": "pontiac-vibe-g2",
+    "make": "Pontiac",
+    "model": "Vibe",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 132,
+    "power_output_hp_max": 158,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-vibe-g2.webp"
   },
   {
     "id": "porsche-356-g1",
@@ -127458,6 +132921,469 @@
     ]
   },
   {
+    "id": "saturn-aura-g1",
+    "make": "Saturn",
+    "model": "Aura",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 164,
+    "power_output_hp_max": 252,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-aura-g1.webp"
+  },
+  {
+    "id": "saturn-ion-g1",
+    "make": "Saturn",
+    "model": "Ion",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 205,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-ion-g1.webp"
+  },
+  {
+    "id": "saturn-l-series-g1",
+    "make": "Saturn",
+    "model": "L-Series",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-l-series-g1.webp"
+  },
+  {
+    "id": "saturn-outlook-g1",
+    "make": "Saturn",
+    "model": "Outlook",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 270,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-outlook-g1.webp"
+  },
+  {
+    "id": "saturn-relay-g1",
+    "make": "Saturn",
+    "model": "Relay",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-relay-g1.webp"
+  },
+  {
+    "id": "saturn-s-series-g3",
+    "make": "Saturn",
+    "model": "S-Series",
+    "generation": 3,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2002,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 124,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-s-series-g3.webp",
+    "aliases": [
+      "SL",
+      "SC",
+      "SW"
+    ]
+  },
+  {
+    "id": "saturn-s-series-sl-sc-sw-g1",
+    "make": "Saturn",
+    "model": "S-Series",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 124,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-s-series-sl-sc-sw-g1.webp",
+    "aliases": [
+      "SL",
+      "SC",
+      "SW"
+    ]
+  },
+  {
+    "id": "saturn-s-series-sl-sc-sw-g2",
+    "make": "Saturn",
+    "model": "S-Series",
+    "generation": 2,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 124,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-s-series-sl-sc-sw-g2.webp",
+    "aliases": [
+      "SL",
+      "SC",
+      "SW"
+    ]
+  },
+  {
+    "id": "saturn-sky-g1",
+    "make": "Saturn",
+    "model": "Sky",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 177,
+    "power_output_hp_max": 177,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-sky-g1.webp"
+  },
+  {
+    "id": "saturn-vue-g1",
+    "make": "Saturn",
+    "model": "Vue",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 143,
+    "power_output_hp_max": 250,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-vue-g1.webp"
+  },
+  {
+    "id": "saturn-vue-g2",
+    "make": "Saturn",
+    "model": "Vue",
+    "generation": 2,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 169,
+    "power_output_hp_max": 257,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-vue-g2.webp"
+  },
+  {
     "id": "scion-fr-s-g1",
     "make": "Scion",
     "model": "FR-S",
@@ -129845,6 +135771,1015 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/spyker-c8-spyder-g1.webp"
+  },
+  {
+    "id": "studebaker-avanti-g1",
+    "make": "Studebaker",
+    "model": "Avanti",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1962,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-avanti-g1.webp"
+  },
+  {
+    "id": "studebaker-champ-pickup-g1",
+    "make": "Studebaker",
+    "model": "Champ",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champ-pickup-g1.webp"
+  },
+  {
+    "id": "studebaker-champion-g1",
+    "make": "Studebaker",
+    "model": "Champion",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1939,
+    "production_end": 1941,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 78,
+    "power_output_hp_max": 78,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champion-g1.webp"
+  },
+  {
+    "id": "studebaker-champion-g3",
+    "make": "Studebaker",
+    "model": "Champion",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1947,
+    "production_end": 1952,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 85,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champion-g3.webp"
+  },
+  {
+    "id": "studebaker-champion-g4",
+    "make": "Studebaker",
+    "model": "Champion",
+    "generation": 4,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1953,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 101,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champion-g4.webp"
+  },
+  {
+    "id": "studebaker-champion-g5",
+    "make": "Studebaker",
+    "model": "Champion",
+    "generation": 5,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 101,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champion-g5.webp"
+  },
+  {
+    "id": "studebaker-commander-g1",
+    "make": "Studebaker",
+    "model": "Commander",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1927,
+    "production_end": 1935,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 75,
+    "power_output_hp_max": 75,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-commander-g1.webp"
+  },
+  {
+    "id": "studebaker-commander-g3",
+    "make": "Studebaker",
+    "model": "Commander",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1947,
+    "production_end": 1952,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-commander-g3.webp"
+  },
+  {
+    "id": "studebaker-commander-g4",
+    "make": "Studebaker",
+    "model": "Commander",
+    "generation": 4,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1953,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 127,
+    "power_output_hp_max": 185,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-commander-g4.webp"
+  },
+  {
+    "id": "studebaker-commander-g5",
+    "make": "Studebaker",
+    "model": "Commander",
+    "generation": 5,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-commander-g5.webp"
+  },
+  {
+    "id": "studebaker-cruiser-g1",
+    "make": "Studebaker",
+    "model": "Cruiser",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-cruiser-g1.webp"
+  },
+  {
+    "id": "studebaker-daytona-g1",
+    "make": "Studebaker",
+    "model": "Daytona",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1963,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 289,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-daytona-g1.webp"
+  },
+  {
+    "id": "studebaker-dictator-g1",
+    "make": "Studebaker",
+    "model": "Dictator",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1927,
+    "production_end": 1937,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 68,
+    "power_output_hp_max": 88,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-dictator-g1.webp"
+  },
+  {
+    "id": "studebaker-golden-hawk-g1",
+    "make": "Studebaker",
+    "model": "Golden Hawk",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1956,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 275,
+    "power_output_hp_max": 275,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-golden-hawk-g1.webp"
+  },
+  {
+    "id": "studebaker-gran-turismo-hawk-g1",
+    "make": "Studebaker",
+    "model": "Gran Turismo Hawk",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1962,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 289,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-gran-turismo-hawk-g1.webp"
+  },
+  {
+    "id": "studebaker-hawk-g1",
+    "make": "Studebaker",
+    "model": "Hawk",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1961,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-hawk-g1.webp"
+  },
+  {
+    "id": "studebaker-land-cruiser-g2",
+    "make": "Studebaker",
+    "model": "Land Cruiser",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1947,
+    "production_end": 1952,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 102,
+    "power_output_hp_max": 120,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-land-cruiser-g2.webp"
+  },
+  {
+    "id": "studebaker-lark-g1",
+    "make": "Studebaker",
+    "model": "Lark",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1961,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-lark-g1.webp"
+  },
+  {
+    "id": "studebaker-lark-g2",
+    "make": "Studebaker",
+    "model": "Lark",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1962,
+    "production_end": 1963,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 289,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-lark-g2.webp"
+  },
+  {
+    "id": "studebaker-lark-g3",
+    "make": "Studebaker",
+    "model": "Lark",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-lark-g3.webp"
+  },
+  {
+    "id": "studebaker-president-g1",
+    "make": "Studebaker",
+    "model": "President",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1926,
+    "production_end": 1933,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 122,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-president-g1.webp"
+  },
+  {
+    "id": "studebaker-president-g2",
+    "make": "Studebaker",
+    "model": "President",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-president-g2.webp"
+  },
+  {
+    "id": "studebaker-silver-hawk-g1",
+    "make": "Studebaker",
+    "model": "Silver Hawk",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-silver-hawk-g1.webp"
+  },
+  {
+    "id": "studebaker-starlight-starliner-coupe-g1",
+    "make": "Studebaker",
+    "model": "Starliner",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1953,
+    "production_end": 1954,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 85,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-starlight-starliner-coupe-g1.webp",
+    "aliases": [
+      "Starlight"
+    ]
+  },
+  {
+    "id": "studebaker-wagonaire-g1",
+    "make": "Studebaker",
+    "model": "Wagonaire",
+    "generation": 1,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1963,
+    "production_end": 1966,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 112,
+    "power_output_hp_max": 289,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-wagonaire-g1.webp"
   },
   {
     "id": "subaru-1000-g1",
