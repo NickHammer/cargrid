@@ -14,6 +14,7 @@ import {
 } from "./grid-params.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
+import { searchNameplates } from "../src/lib/cars.ts";
 
 const cars = JSON.parse(fs.readFileSync(new URL("../data/cars.json", import.meta.url), "utf8"));
 const base = { ...cars[0] };
@@ -393,7 +394,12 @@ test("category support counts nameplates, not records", () => {
  */
 test("one car is one nameplate: no make has two names for the same model", () => {
   const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const parts = (n) => n.split("/").map((x) => norm(x.trim()));
+  // The slash is part of the name here: a DB2/4 is a different car from a DB2.
+  const ONE_NAME = new Set(["DB2/4"]);
+  // Here the dash is the name: the 1955 Saab 93 and the 1998 9-3 are different
+  // cars, and so are the 1959 95 and the 1997 9-5.
+  const DIFFERENT_CARS = new Set(["Saab|9-3|93", "Saab|9-5|95"]);
+  const parts = (n) => (ONE_NAME.has(n) ? [norm(n)] : n.split("/").map((x) => norm(x.trim())));
   const byMake = new Map();
   for (const car of cars) {
     if (!byMake.has(car.make)) byMake.set(car.make, new Set());
@@ -405,6 +411,7 @@ test("one car is one nameplate: no make has two names for the same model", () =>
     for (let i = 0; i < names.length; i++) {
       for (let j = i + 1; j < names.length; j++) {
         const [a, b] = [names[i], names[j]];
+        if (DIFFERENT_CARS.has([make, ...[a, b].sort()].join("|"))) continue;
         if (norm(a) === norm(b)) {
           splits.push(`${make}: "${a}" and "${b}" differ only in punctuation`);
         } else if (parts(a).includes(norm(b)) || parts(b).includes(norm(a))) {
@@ -425,13 +432,19 @@ test("one car is one nameplate: no make has two names for the same model", () =>
  * the 1963 and 2020 Jeep Gladiators are both `g1`, so merging those names —
  * the obvious fix for a split — would have produced exactly this fault.
  * They were renamed apart instead.
+ *
+ * Counted per make, because a `nameplate` override joins badges that number
+ * their own generations: the Holden Astra g1 (a Nissan Pulsar) and the Opel
+ * Astra g1 are both truthfully the first, and both are guessed as "Opel Astra".
  */
 test("generations are unique within a nameplate", () => {
   const dupes = [];
   for (const [key, list] of groupByNameplate(cars)) {
-    const gens = list.map((c) => c.generation);
-    if (new Set(gens).size !== gens.length) {
-      dupes.push(`${key}: ${[...gens].sort((a, b) => a - b).join(", ")}`);
+    for (const make of new Set(list.map((c) => c.make))) {
+      const gens = list.filter((c) => c.make === make).map((c) => c.generation);
+      if (new Set(gens).size !== gens.length) {
+        dupes.push(`${key} (${make}): ${gens.sort((a, b) => a - b).join(", ")}`);
+      }
     }
   }
   assert.deepEqual(dupes, []);
@@ -471,4 +484,25 @@ test("an exact nameplate name outranks a name that merely contains it", () => {
   const rogue = matchRank("Nissan Rogue", "Rogue", text("Nissan Rogue"), "rogue");
   assert.ok(rogue > qashqai, "the car called Rogue outranks the one aliased Rogue Sport");
   assert.ok(qashqai > 1, "an alias match still beats a bare substring");
+});
+
+/**
+ * A rebadge with the same model name is one record under its home brand, so
+ * the other badge has to find it: "Acura Integra" returned nothing until
+ * 2026-12-22. The bare brand must not, because Brand is a grid parameter and
+ * the list would be its answer key.
+ */
+test("a car is found under its other badge, but not by that brand alone", () => {
+  const keys = (q) => searchNameplates(q).map((np) => np.key);
+  assert.equal(keys("Acura Integra")[0], "Honda Integra");
+  assert.ok(keys("acura integ").includes("Honda Integra"));
+  assert.ok(!keys("acura").includes("Honda Integra"));
+  assert.ok(!keys("acura ").includes("Honda Integra"));
+  assert.ok(!keys("acura integra").includes("Acura Integra"), "one car, one row");
+});
+
+/** A typo in `nameplate` would quietly create a car nobody can pair up. */
+test("a nameplate override names a car that exists without it", () => {
+  const own = new Set(cars.filter((c) => !c.nameplate).map(nameplateKey));
+  for (const c of cars) if (c.nameplate) assert.ok(own.has(c.nameplate), `${c.id}: ${c.nameplate}`);
 });

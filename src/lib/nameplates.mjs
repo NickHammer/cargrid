@@ -26,11 +26,16 @@ import { MATCH } from "./parameters.mjs";
  * is deliberately excluded, and trims never reach this because a performance
  * variant is curated as its own model.
  *
+ * `nameplate` overrides it for the rare car whose badge changed hands between
+ * generations: the Integra was a Honda sold as an Acura, then came back in 2022
+ * as an Acura only. As two nameplates, "Acura Integra" was a wrong answer for
+ * the 1990s car it names.
+ *
  * @param {import('./types').Car} car
  * @returns {string}
  */
 export function nameplateKey(car) {
-  return `${car.make} ${car.model}`;
+  return car.nameplate ?? `${car.make} ${car.model}`;
 }
 
 /**

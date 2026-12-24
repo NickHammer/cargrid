@@ -362,7 +362,8 @@ node scripts/fetch-car-images.mjs --unverified    # round 2, then review again
 #   -> two rounds is the budget. What is still wrong gets parked, not shipped.
 
 node scripts/optimize-car-images.mjs              # also lists anything over 2:1
-node scripts/recrop-wide-images.mjs --fetch --candidates   # if it listed any
+node scripts/recrop-wide-images.mjs --fetch       # if it listed any
+node scripts/recrop-wide-images.mjs --candidates  # a separate run: --fetch ignores it
 node scripts/apply-image-urls.mjs
 node scripts/park-imageless-cars.mjs              # AFTER the image rounds
 #   -> then delete any file in public/cars that no car points at
@@ -370,6 +371,25 @@ node scripts/park-imageless-cars.mjs              # AFTER the image rounds
 npm run docs:refresh                              # CATALOG + PHOTO-CHECK + IMAGES-WANTED
 npm run lint && npm run data:test && npm run data:validate:grids && npm run build
 ```
+
+**Pick photos from candidates rather than taking the first search hit.**
+`scripts/pick-car-images.mjs` lays 8 options per car side by side and pins the
+chosen one. Bentley and Rolls-Royce shipped 60 of 60 this way, against 70-90%
+for blind rounds.
+
+**Parked cars can be retried without moving them back first.** Set
+`CARS_PATH=data/incoming/needs-photo.json` for `fetch-car-images.mjs <ids>` and
+`make-contact-sheets.mjs`, verify and optimize as usual, then run
+`park-imageless-cars.mjs --restore`. On 2026-12-22 this brought back 325 of 329.
+**Check for duplicates before restoring**: a parked record may have been re-added
+since under another id (`mercedes-amg-gt-g1` was live as `mercedes-benz-amg-gt-g1`).
+
+**"LOOKUP FAILED" is not a miss; never park on it.** Overloaded Commons search
+answers HTTP 200 with an error body, which the fetcher used to log as "no free
+image found". Cars parked before 2026-12-22 may only be waiting on a retry.
+
+**Rebuild the schedule with `scripts/rebuild-schedule.mjs <date>`**, using a date
+after the next deploy rather than tomorrow, or live boards change on merge.
 
 **`npm run docs:refresh` is not optional.** Every car that passes verification
 and has a photo must appear in `docs/PHOTO-CHECK.md` — that file is the visual
@@ -479,7 +499,7 @@ npm run build      # writes out/ (~736 pages, ~27 MB incl. images)
   growing its archive.
 - **A redeploy is only needed** to change the dataset, the code, or to extend
   the schedule.
-- **The schedule runs out on 2028-11-02.** `validate-grids.mjs --min-days 90`
+- **The schedule runs out on 2028-11-17.** `validate-grids.mjs --min-days 90`
   exits non-zero once fewer than 90 days remain. This is now wired into
   `.github/workflows/checks.yml` rather than left to memory.
 

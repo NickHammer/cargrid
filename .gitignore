@@ -41,6 +41,9 @@ next-env.d.ts
 # and every byte of it is reproducible with --fetch --candidates.
 /recrop-work/
 
+# working files for cars not in the game yet; see its README.md
+/_UNFINISHED-IMPORT-WORK/
+
 # generated tracking reports — regenerate locally with `npm run docs:refresh`.
 # Not in git because they are derived from data/cars.json (so they would churn
 # on every wave and conflict on every merge) and they are read in a local

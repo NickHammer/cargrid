@@ -24,6 +24,7 @@ export const DISPLAY_MAKE = {
   "amc": "AMC",
   "am general": "AM General",
   "ds": "DS",
+  "delorean": "DeLorean",
   "byd": "BYD",
   // Added for the 2026-11 bulk import. Title-casing mangles all four:
   // "Ruf", "Seat", "Ss", "Ssangyong".

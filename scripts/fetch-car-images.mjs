@@ -90,7 +90,6 @@ const PINNED_FILES = {
   "bentley-continental-gt-g1": "2005 Bentley Continental GT DutchAngle 8825.jpg",
   "audi-rs6-avant-g1": "Audi RS6 C5 Avant.jpg",
   "volvo-v70-g1": "1st Volvo V70.jpg",
-  "nissan-patrol-g1": "1983 Nissan Patrol (4560886250).jpg",
   "ferrari-enzo-g1": "Scarsdale Concours Enzo 2.jpg",
   "lamborghini-countach-g1": "Lamborghini Countach LP 400 Periscopio (1975) (52866218691).jpg",
   "lamborghini-miura-g1": "Lamborghini Miura P400 S (1970) (52866384629).jpg",
@@ -447,10 +446,36 @@ const SEARCH_HINTS = {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+const RETRY_WAITS = [3, 6, 12];
+
+/** Waits out a 429/503, honouring Retry-After. Other statuses are returned. */
+async function politeFetch(url, headers) {
+  for (let attempt = 0; ; attempt++) {
+    const res = await fetch(url, { headers });
+    if ((res.status !== 429 && res.status !== 503) || attempt >= RETRY_WAITS.length) return res;
+    await sleep(1000 * Math.max(Number(res.headers.get("retry-after")) || 0, RETRY_WAITS[attempt]));
+  }
+}
+
+/**
+ * MediaWiki reports overload as HTTP **200** with an `error` body
+ * ("cirrussearch-too-busy-error"). Reading only `query` turned that into an
+ * empty result, so an overloaded search was logged as "no free image found"
+ * and the car was parked: 26 of 34 Bentleys on 2026-12-22, all of them famous.
+ * An error body must therefore never be returned as if it were an answer.
+ */
 async function getJson(url) {
-  const res = await fetch(url, { headers: UA });
-  if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
-  return res.json();
+  for (let attempt = 0; ; attempt++) {
+    const res = await politeFetch(url, UA);
+    if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
+    const data = await res.json();
+    if (!data.error) return data;
+    const transient = /busy|ratelimited|maxlag|readonly|timeout|internal_api_error/i.test(data.error.code);
+    if (!transient || attempt >= RETRY_WAITS.length) {
+      throw new Error(`API ${data.error.code} for ${url}`);
+    }
+    await sleep(1000 * RETRY_WAITS[attempt]);
+  }
 }
 
 // --- strategy 1/4: lead image of an article -------------------------------
@@ -550,7 +575,7 @@ async function commonsInfo(fileName) {
 }
 
 async function download(url, destBase) {
-  const res = await fetch(url, { headers: { "User-Agent": UA["User-Agent"] } });
+  const res = await politeFetch(url, { "User-Agent": UA["User-Agent"] });
   if (!res.ok) throw new Error(`HTTP ${res.status} downloading ${url}`);
   const ext = (path.extname(new URL(url).pathname) || ".jpg").toLowerCase();
   const dest = destBase + (ext === ".jpeg" ? ".jpg" : ext);
@@ -727,8 +752,9 @@ if (ids.length) {
 console.log(`Fetching images for ${targets.length} car(s)…\n`);
 
 let ok = 0, missed = 0;
+const errored = []; // a lookup failed, so "no image" is unproven — retry these
 for (const car of targets) {
-  let done = false;
+  let done = false, failed = false;
   const rejectedFiles = new Set(credits[car.id]?.rejectedFiles ?? []);
   for (const step of planFor(car)) {
     if (done) break;
@@ -761,16 +787,19 @@ for (const car of targets) {
       ok++;
       done = true;
     } catch (err) {
+      failed = true;
       console.log(`  ! ${car.id} via "${step.label}": ${err.message}`);
     }
     await sleep(250);
   }
   if (!done) {
-    console.log(`- ${car.id} — no free image found`);
-    missed++;
+    console.log(`- ${car.id} — ${failed ? "LOOKUP FAILED, not a miss" : "no free image found"}`);
+    if (failed) errored.push(car.id);
+    else missed++;
   }
   fs.writeFileSync(CREDITS_PATH, JSON.stringify(credits, null, 2) + "\n");
 }
 
-console.log(`\nDone: ${ok} downloaded, ${missed} missed.`);
+console.log(`\nDone: ${ok} downloaded, ${missed} missed, ${errored.length} failed lookups.`);
+if (errored.length) console.log(`Do NOT park these; re-run them:\n  ${errored.join(" ")}`);
 console.log("Review with scripts/make-contact-sheets.mjs, then mark entries verified.");
