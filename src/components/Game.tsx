@@ -25,6 +25,9 @@ import { loadStats } from "@/lib/stats";
 import { localDateString, formatDisplayDate } from "@/lib/date";
 import { track } from "@/lib/analytics";
 import { useDailyRollover } from "@/lib/useDailyRollover";
+import { DesignPicker, initialDesign, Masthead, ScoreRail } from "./DesignLab";
+import { explainMiss, recordPlay } from "@/lib/activity";
+import "./designs.css";
 
 interface Props {
   /** Omitted for today's puzzle; set by the archive routes. */
@@ -37,6 +40,11 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // This component is loaded with ssr:false, so localStorage and the local
   // clock are both available on first render — no mount effect needed.
   const [date, setDate] = useState(() => dateProp ?? localDateString());
+  const [design, setDesign] = useState(initialDesign);
+  const original = design === "original";
+  const [played, setPlayed] = useState("");
+  const [statsDate, setStatsDate] = useState("");
+  const [miss, setMiss] = useState("");
   const [pendingDate, setPendingDate] = useState<string | null>(null);
   const isFuture = date > localDateString();
   const grid = useMemo(() => (isFuture ? null : getGridForDate(date)), [date, isFuture]);
@@ -78,7 +86,11 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
   const gameOver = !!state && isGameOver(state);
 
-  const showResults = gameOver && dismissedResults !== date;
+  const showResults = gameOver && (original ? dismissedResults !== date : statsDate === date);
+  function closeResults() {
+    setDismissedResults(date);
+    setStatsDate("");
+  }
 
   // One example answer per cell, shown for unsolved cells after the game ends
   // so a 6/9 tells you what you missed.
@@ -87,8 +99,9 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     // Tracked by nameplate so the reveal cannot name one car twice — the board
     // it is describing could not have been filled that way either.
     const taken = new Set(usedNameplates);
-    return grid.rows.flatMap((row) =>
-      grid.columns.map((colParam) => {
+    return grid.rows.flatMap((row, r) =>
+      grid.columns.map((colParam, c) => {
+        if (state?.cells[3*r+c].solved) return null;
         const hit = allCars.find(
           (car) => !taken.has(nameplateKey(car)) && isValidAnswer(car, row, colParam)
         );
@@ -97,7 +110,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         return nameplateKey(hit);
       })
     );
-  }, [grid, gameOver, usedNameplates]);
+  }, [grid, gameOver, usedNameplates, state]);
 
   /** Move the board to another date, loading whatever is saved for it. */
   const switchToDate = useCallback((next: string) => {
@@ -169,6 +182,20 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       // generation that filled it, which is what keeps saved boards readable.
       const answer = resolveAnswer(nameplate, grid.rows[row], grid.columns[col]);
       const correct = answer !== null;
+      const today = localDateString();
+      if (!isArchive && date === today) setPlayed(date);
+      try {
+        const activity = recordPlay(localStorage, date, today, isArchive, design);
+        if (activity) {
+          track("daily_play", { date, design });
+          if (activity.previousDesign) {
+            track("next_day_play", { date: activity.yesterday, design: activity.previousDesign });
+          }
+        }
+      } catch { /* Storage access itself can be blocked. */ }
+      if (!correct) {
+        setMiss(explainMiss(nameplate, [grid.rows[row], grid.columns[col]]));
+      }
 
       const newState: GameState = {
         ...state,
@@ -181,7 +208,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       setState(newState);
       saveGameState(newState);
       setLastResult(correct ? "correct" : "incorrect");
-      if (correct) setSelectedCell(null);
+      if (correct || isGameOver(newState)) setSelectedCell(null);
 
       // Which cells people get right, and what they guess when wrong, is what
       // tells us whether a grid was fair. Cell is reported as a position, not
@@ -198,6 +225,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       if (isGameOver(newState)) {
         const solved = solvedCount(newState);
         track("grid_completed", {
+          design,
           date,
           solved,
           guesses_used: newState.guessesUsed,
@@ -206,7 +234,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         });
       }
     },
-    [grid, state, selectedCell, usedNameplates, date, isArchive]
+    [grid, state, selectedCell, usedNameplates, date, isArchive, design]
   );
 
   const handleCloseModal = useCallback(() => {
@@ -241,10 +269,10 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     // h-[100dvh] not min-h-: the board is meant to be one screen in every
     // state. dvh rather than vh because mobile browser chrome makes vh
     // overflow, the same reason Grid.tsx uses it.
-    <div className="flex h-[100dvh] flex-col overflow-hidden px-3 py-3 sm:px-4">
+    <div data-design={design} className={original ? "flex h-[100dvh] flex-col overflow-hidden px-3 py-3 sm:px-4" : "lab"}>
       {/* Compact top bar — wordmark + date left, stats right, so the grid gets
           the vertical space instead of a stacked header. */}
-      <header className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 pb-3">
+      {original ? <header className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 pb-3">
         <div className="flex items-center gap-3">
           <div>
             <h1 className="font-display text-2xl uppercase leading-none tracking-tight text-ink sm:text-3xl">
@@ -286,12 +314,14 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           />
           <Stat label="Guesses" value={String(state.guessesUsed)} />
         </div>
-      </header>
+      </header> : <Masthead state={state} design={design} change={setDesign} />}
 
       {/* Grid */}
-      <main className="flex flex-1 flex-col items-center justify-center">
+      <main className={original ? "flex flex-1 flex-col items-center justify-center" : "spread"}>
+        {!original && <ScoreRail state={state} archive={isArchive} finished={gameOver}
+          stats={() => setStatsDate(date)} played={played === localDateString()} />}
         {pendingDate && (
-          <div className="mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-xl border border-hazard-500/40 bg-hazard-500/10 px-4 py-2 text-center text-sm">
+          <div className="col-span-full row-start-1 mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-xl border border-hazard-500/40 bg-hazard-500/10 px-4 py-2 text-center text-sm">
             <span className="text-hazard-400">
               A new grid is ready for {formatDisplayDate(pendingDate)}.
             </span>
@@ -305,6 +335,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         )}
 
         <Grid
+          experimental={!original}
           layout={grid}
           cells={state.cells}
           selectedCell={selectedCell}
@@ -315,6 +346,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
       </main>
 
+      {original && <div className="mx-auto"><DesignPicker design={design} change={setDesign} /></div>}
       <SiteFooter current={isArchive ? "archive" : "today"} compact />
 
       {/* Results overlay.
@@ -326,11 +358,11 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       {showResults && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
-          onClick={(e) => e.target === e.currentTarget && setDismissedResults(date)}
+          onClick={(e) => e.target === e.currentTarget && closeResults()}
         >
           <div className="panel relative flex max-h-[90dvh] w-full max-w-sm flex-col items-center gap-3 overflow-y-auto px-5 py-4 text-center shadow-2xl">
             <button
-              onClick={() => setDismissedResults(date)}
+              onClick={closeResults}
               className="absolute right-3 top-3 rounded-lg p-1 text-ink-faint transition-colors hover:text-ink"
               aria-label="Close results"
             >
@@ -392,7 +424,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       {/* Guess modal */}
       {selectedCell && !gameOver && (
         <div
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="search-overlay fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          onKeyDown={e => { if (e.key === "Escape") handleCloseModal(); }}
           onClick={(e) => e.target === e.currentTarget && handleCloseModal()}
         >
           <div className="panel flex max-h-[90dvh] w-full max-w-md flex-col p-6 shadow-2xl">
@@ -418,7 +451,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
             {lastResult === "incorrect" && (
               <div className="mb-3 shrink-0 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2 text-sm text-stop-400">
-                Not quite — try another car.
+                <span role="status">{original ? "Not quite — try another car." : miss}</span>
               </div>
             )}
 

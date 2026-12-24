@@ -6,6 +6,7 @@ import type { GridLayout, CellState } from "@/lib/types";
 import { getCarById } from "@/lib/cars";
 
 interface Props {
+  experimental?: boolean;
   layout: GridLayout;
   cells: CellState[];
   selectedCell: { row: number; col: number } | null;
@@ -76,6 +77,7 @@ const gridSizing: React.CSSProperties = {
 };
 
 export default function Grid({
+  experimental,
   layout,
   cells,
   selectedCell,
@@ -84,9 +86,9 @@ export default function Grid({
   reveals,
 }: Props) {
   return (
-    <div className="mx-auto grid" style={gridSizing}>
+    <div className="board mx-auto grid" style={gridSizing}>
       {/* Top-left empty corner */}
-      <div />
+      <div aria-hidden="true" className="corner">{experimental && <svg viewBox="0 0 32 32" width="29" fill="none" stroke="currentColor" strokeWidth="2"><path d="M5 5l22 22M13 27h14V13"/></svg>}</div>
 
       {/* Column headers */}
       {layout.columns.map((col) => (
@@ -120,7 +122,7 @@ export default function Grid({
             const ariaLabel = cell.solved && car
               ? `${axes}, solved: ${car.make} ${car.model}`
               : gameOver
-              ? `${axes}, unsolved`
+              ? `${axes}, unsolved${reveal ? ", example: " + reveal : ""}`
               : `${axes}, empty — tap to guess`;
 
             return (
@@ -139,6 +141,7 @@ export default function Grid({
                     : "tile-open"
                   }`}
               >
+                {experimental && !gameOver && !cell.solved && <span aria-hidden="true" className="frame-id">0{cellIndex+1}</span>}
                 {cell.solved && car ? (
                   car.image_url ? (
                     <>
@@ -174,7 +177,7 @@ export default function Grid({
                     {gameOver && reveal ? (
                       <>
                         <span className="text-[10px] uppercase tracking-wider text-gray-600">
-                          Answer
+                          {experimental ? "Example" : "Answer"}
                         </span>
                         <span className="text-xs font-medium leading-tight text-gray-400 sm:text-sm">
                           {reveal}

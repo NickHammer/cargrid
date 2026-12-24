@@ -30,9 +30,11 @@ export default function ShareResult({ state }: { state: GameState }) {
 
     try {
       await navigator.clipboard.writeText(text);
+      track("result_copied", { date: state.date });
       setStatus("copied");
       window.setTimeout(() => setStatus("idle"), 2200);
     } catch {
+      track("copy_fallback", { date: state.date });
       setStatus("manual");
     }
   }, [text, state.date]);

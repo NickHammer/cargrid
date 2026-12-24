@@ -39,6 +39,10 @@ export const analyticsEnabled = provider !== "none" && Boolean(siteId);
 
 /** Event names kept in one union so a typo cannot silently create a new metric. */
 export type GameEvent =
+  | "daily_play"
+  | "next_day_play"
+  | "result_copied"
+  | "copy_fallback"
   | "grid_opened"
   | "guess_correct"
   | "guess_incorrect"

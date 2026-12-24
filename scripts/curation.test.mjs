@@ -15,6 +15,34 @@ import {
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
+import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
+
+test("daily play counts once, across year boundaries, excluding stale and archive guesses", () => {
+  const seen = new Map();
+  const storage = { getItem: k => seen.get(k) ?? null, setItem: (k,v) => seen.set(k,v) };
+  const first = "2026-12-31", next = "2027-01-01";
+  assert.equal(recordPlay(storage, first, first, true, "pit"), null);
+  assert.equal(recordPlay(storage, first, next, false, "pit"), null);
+  assert.equal(recordPlay(storage, first, first, false, "sheet").previousDesign, null);
+  assert.equal(recordPlay(storage, first, first, false, "tower"), null);
+  assert.deepEqual(recordPlay(storage, next, next, false, "pit"), { yesterday: first, previousDesign: "sheet" });
+  assert.equal(recordPlay(storage, "2027-01-03", "2027-01-03", false, "pit").previousDesign, null);
+  assert.equal(recordPlay({ getItem() { throw Error(); } }, first, first, false, "pit"), null);
+});
+
+test("garage counts solved models across boards once and skips stale IDs", () => {
+  const models = { a: {make:"Test", model:"One"}, b: {make:"Test", model:"One"}, c: {make:"Test", model:"Two"} };
+  const board = (carId, solved = true) => ({cells:[{carId, solved}]});
+  assert.deepEqual(collectModels([null, board("a"), board("b"), board("c",false), board("gone")], id => models[id]),
+    [["Test One", models.b]]);
+});
+
+test("incorrect guesses distinguish absent clues from different generations", () => {
+  const np = { key:"Test One", cars:[{decades:["1980s"],drivetrain:["FWD"]},{decades:["2010s"],drivetrain:["RWD"]}] };
+  const decade = {type:"decade", value:"1980s", label:"1980s"};
+  assert.match(explainMiss(np, [decade, {type:"drivetrain",value:"RWD"}]), /different generations/);
+  assert.equal(explainMiss(np, [decade, {type:"drivetrain",value:"AWD",label:"AWD"}]), "Test One doesn’t match AWD.");
+});
 
 const cars = JSON.parse(fs.readFileSync(new URL("../data/cars.json", import.meta.url), "utf8"));
 const base = { ...cars[0] };
