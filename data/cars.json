@@ -289,6 +289,49 @@
     ]
   },
   {
+    "id": "abarth-fiat-abarth-1000-tc-g1",
+    "make": "Abarth",
+    "model": "1000 TC",
+    "generation": 1,
+    "brands": [
+      "Abarth",
+      "Fiat"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 1962,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 60,
+    "power_output_hp_max": 66,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/abarth-fiat-abarth-1000-tc-g1.webp",
+    "aliases": [
+      "Fiat-Abarth 1000 TC"
+    ]
+  },
+  {
     "id": "abarth-fiat-abarth-850-tc-g1",
     "make": "Abarth",
     "model": "850 TC",
@@ -63593,6 +63636,45 @@
     "image_url": "/cars/hsv-gts-g4.webp"
   },
   {
+    "id": "hsv-maloo-g1",
+    "make": "HSV",
+    "model": "Maloo",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1990,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 241,
+    "power_output_hp_max": 241,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/hsv-maloo-g1.webp"
+  },
+  {
     "id": "hsv-maloo-g2",
     "make": "HSV",
     "model": "Maloo",
@@ -104918,6 +105000,46 @@
     "image_url": "/cars/morgan-plus-4-g1.webp"
   },
   {
+    "id": "morgan-plus-4-g2",
+    "make": "Morgan",
+    "model": "Plus 4",
+    "generation": 2,
+    "brands": [
+      "Morgan"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1985,
+    "production_end": 2000,
+    "decades": [
+      "1980s",
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/morgan-plus-4-g2.webp"
+  },
+  {
     "id": "morgan-plus-4-g3",
     "make": "Morgan",
     "model": "Plus 4",
@@ -120975,6 +121097,47 @@
     "image_url": "/cars/pontiac-bonneville-g4.webp"
   },
   {
+    "id": "pontiac-bonneville-g5",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 5,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 283,
+    "power_output_hp_max": 318,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g5.webp"
+  },
+  {
     "id": "pontiac-bonneville-g6",
     "make": "Pontiac",
     "model": "Bonneville",
@@ -121013,6 +121176,46 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/pontiac-bonneville-g6.webp"
+  },
+  {
+    "id": "pontiac-bonneville-g7",
+    "make": "Pontiac",
+    "model": "Bonneville",
+    "generation": 7,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 333,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-bonneville-g7.webp"
   },
   {
     "id": "pontiac-bonneville-g8",
@@ -123445,6 +123648,47 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/pontiac-tempest-g1.webp"
+  },
+  {
+    "id": "pontiac-tempest-g2",
+    "make": "Pontiac",
+    "model": "Tempest",
+    "generation": 2,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1964,
+    "production_end": 1967,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-tempest-g2.webp"
   },
   {
     "id": "pontiac-torrent-g1",
@@ -132797,6 +133041,47 @@
     "image_url": "/cars/saleen-s281-g2.webp"
   },
   {
+    "id": "saleen-s302-g1",
+    "make": "Saleen",
+    "model": "S302",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": 2014,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 440,
+    "power_output_hp_max": 625,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-s302-g1.webp"
+  },
+  {
     "id": "saleen-s302-g2",
     "make": "Saleen",
     "model": "S302",
@@ -132919,6 +133204,47 @@
     "aliases": [
       "S7 Twin Turbo"
     ]
+  },
+  {
+    "id": "saleen-saleen-mustang-g1",
+    "make": "Saleen",
+    "model": "Mustang",
+    "generation": 1,
+    "brands": [
+      "Saleen"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 292,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/saleen-saleen-mustang-g1.webp"
   },
   {
     "id": "saturn-aura-g1",
@@ -135657,6 +135983,44 @@
     "image_url": "/cars/smart-roadster-g1.webp"
   },
   {
+    "id": "spyker-c4-g1",
+    "make": "Spyker",
+    "model": "C4",
+    "generation": 1,
+    "brands": [
+      "Spyker"
+    ],
+    "country_of_origin": "Dutch",
+    "production_start": 1920,
+    "production_end": 1926,
+    "decades": [
+      "1920s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 70,
+    "power_output_hp_max": 72,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/spyker-c4-g1.webp"
+  },
+  {
     "id": "spyker-c8-aileron-g1",
     "make": "Spyker",
     "model": "C8 Aileron",
@@ -136450,6 +136814,45 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/studebaker-land-cruiser-g2.webp"
+  },
+  {
+    "id": "studebaker-land-cruiser-g3",
+    "make": "Studebaker",
+    "model": "Land Cruiser",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1953,
+    "production_end": 1954,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 120,
+    "power_output_hp_max": 127,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-land-cruiser-g3.webp"
   },
   {
     "id": "studebaker-lark-g1",

@@ -1976,3 +1976,31 @@ first and Y60 generations are missing.
 - `pontiac-gto-g5`: This is really the fourth GTO, but the live 2004-06 car already has pontiac-gto-g4 and saved boards store that id, so this one takes the next free number.
 - `studebaker-champion-g5`: Wikipedia also lists a 210 hp V8 for this car. Left out: the V8 sedans of these years were sold as Commander and President.
 - `oldsmobile-f-85-g3`: Set to Coupe: these years sold mainly as a two-door; a four-door was also offered early on.
+
+## Parked cars: photo search, 2026-12-23
+
+Ten of the 35 parked cars found a correct photo (3,782 cars live, 25 still parked). Found through Commons categories; text search was refusing most requests.
+
+**Facts changed on the way in**
+
+- `spyker-c4-g1`: 70-72 hp, was an unsourced 80. Louwman Museum (70), Motor Sport June 1995 (72).
+- `abarth-fiat-abarth-1000-tc-g1`: starts 1962, not 1961 (that was the 850 TC); 60-66 hp, was 60-85. Stellantis Heritage gives 60.
+- `morgan-plus-4-g2`: top figure 138 hp (Rover M16), was 136.
+- `saleen-s302-g1`: 2011-2014 and 440-625 hp, was 2010-2014 and 450-730. 440 is from GTspirit, April 2011; 625 is inferred from Top Speed calling the 2015 car's 650 hp a 25 hp gain.
+
+**Photo notes**
+
+- `abarth-fiat-abarth-1000-tc-g1`: cropped to the left of two cars; it is the 1970 one.
+- `pontiac-bonneville-g5`, `pontiac-bonneville-g7`: four-door hardtops.
+
+**Still parked (25)**
+
+- Nothing on Commons: `hennessey-goliath-6x6-g1`, `hennessey-velociraptor-6x6-g1`, `hennessey-velociraptor-g1`, `-g2`, `-g3`, `hsv-camaro-g1`, `hsv-gtsr-w1-g1`, `hsv-silverado-g1`, `saleen-s331-sportruck-g1` (the one Saleen F-150 is a 2021+ truck), `mosler-intruder-g1`, `maybach-w3-g1`, `brabus-rocket-1000-g1`, `brabus-e-v12-g2` (only the later W211/W212 cars), `ultima-mk1mk3-g1` (only the later Sport).
+- `brabus-e-v12-g1`: the W124 photos are the 6.5 V8, not the V12.
+- `brabus-sv12-s-g1`: a Brabus W220 exists, but nothing says it is the SV12 S.
+- `mclaren-625c-g1`: only 650S photos.
+- `ariel-atom-1-g1`: no photo identifiable as the first series.
+- `ram-promaster-ev-g1`: only the petrol van.
+- `saleen-s1-g1`: only a race-liveried car. `saleen-s351-g1`: only convertibles, or coupes not named as S351.
+- `hennessey-exorcist-g1`: bonnet open and a tent pole across the car in both photos. Its years are also wrong: launched 2017, final edition announced October 2023.
+- `pontiac-tempest-g3`, `lincoln-continental-g6`: only two-doors. `datsun-810-g1`: only a wagon.

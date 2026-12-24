@@ -37315,17 +37315,17 @@
     "verified": true
   },
   "hsv-maloo-g1": {
-    "file": "/cars/hsv-maloo-g1.jpg",
-    "article": "Commons file: 1993 HSV Maloo (VP II) utility (26280929314).jpg",
+    "file": "/cars/hsv-maloo-g1.webp",
+    "article": "Commons file: 1993 HSV Maloo (VP II) utility (26886664965).jpg",
     "matched": "pinned",
     "license": "CC BY 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "artist": "Jeremy from Sydney, Australia",
-    "source": "https://commons.wikimedia.org/wiki/File:1993_HSV_Maloo_(VP_II)_utility_(26280929314).jpg",
-    "rejected": true,
+    "source": "https://commons.wikimedia.org/wiki/File:1993_HSV_Maloo_(VP_II)_utility_(26886664965).jpg",
     "rejectedFiles": [
       "https://commons.wikimedia.org/wiki/File:1993_HSV_Maloo_(VP_II)_utility_(26280929314).jpg"
-    ]
+    ],
+    "verified": true
   },
   "hsv-maloo-g2": {
     "file": "/cars/hsv-maloo-g2.webp",
@@ -38201,17 +38201,17 @@
     "verified": true
   },
   "saleen-s302-g1": {
-    "file": "/cars/saleen-s302-g1.jpg",
-    "article": "Commons file: Saleen Mustang, Black and Red (12487813965).jpg",
+    "file": "/cars/saleen-s302-g1.webp",
+    "article": "Commons file: Saleen Mustang (12487926793).jpg",
     "matched": "pinned",
     "license": "CC BY-SA 2.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "artist": "artistmac",
-    "source": "https://commons.wikimedia.org/wiki/File:Saleen_Mustang,_Black_and_Red_(12487813965).jpg",
-    "rejected": true,
+    "source": "https://commons.wikimedia.org/wiki/File:Saleen_Mustang_(12487926793).jpg",
     "rejectedFiles": [
       "https://commons.wikimedia.org/wiki/File:Saleen_Mustang,_Black_and_Red_(12487813965).jpg"
-    ]
+    ],
+    "verified": true
   },
   "saleen-s302-g2": {
     "file": "/cars/saleen-s302-g2.webp",
@@ -38244,17 +38244,17 @@
     "verified": true
   },
   "saleen-saleen-mustang-g1": {
-    "file": "/cars/saleen-saleen-mustang-g1.jpg",
-    "article": "Commons file: 1986 Saleen Mustang T-Top.jpg",
+    "file": "/cars/saleen-saleen-mustang-g1.webp",
+    "article": "Commons file: 1986 Ford Mustang Saleen Hatchback (14402806284).jpg",
     "matched": "pinned",
-    "license": "Public domain",
-    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
-    "artist": "Ewell tim at English Wikipedia",
-    "source": "https://commons.wikimedia.org/wiki/File:1986_Saleen_Mustang_T-Top.jpg",
-    "rejected": true,
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Ford_Mustang_Saleen_Hatchback_(14402806284).jpg",
     "rejectedFiles": [
       "https://commons.wikimedia.org/wiki/File:1986_Saleen_Mustang_T-Top.jpg"
-    ]
+    ],
+    "verified": true
   },
   "tvr-350i-390se-450se-g1": {
     "file": "/cars/tvr-350i-390se-450se-g1.webp",
@@ -40094,6 +40094,76 @@
     "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
     "artist": "Josue007",
     "source": "https://commons.wikimedia.org/wiki/File:Studebaker_Wagonaire_front.jpg",
+    "verified": true
+  },
+  "abarth-fiat-abarth-1000-tc-g1": {
+    "file": "/cars/abarth-fiat-abarth-1000-tc-g1.webp",
+    "article": "Commons file: Fiat Abarth 1000 TC BW 2016-07-17 14-05-23.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Berthold Werner",
+    "source": "https://commons.wikimedia.org/wiki/File:Fiat_Abarth_1000_TC_BW_2016-07-17_14-05-23.jpg",
+    "verified": true
+  },
+  "morgan-plus-4-g2": {
+    "file": "/cars/morgan-plus-4-g2.webp",
+    "article": "Commons file: 1986 Morgan Plus 4 (19890207293).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:1986_Morgan_Plus_4_(19890207293).jpg",
+    "verified": true
+  },
+  "pontiac-bonneville-g5": {
+    "file": "/cars/pontiac-bonneville-g5.webp",
+    "article": "Commons file: 60 Pontiac Bonneville (9122139386).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:60_Pontiac_Bonneville_(9122139386).jpg",
+    "verified": true
+  },
+  "pontiac-bonneville-g7": {
+    "file": "/cars/pontiac-bonneville-g7.webp",
+    "article": "Commons file: 1966 Pontiac Bonneville 4-Door Hardtop (2).JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "GTHO",
+    "source": "https://commons.wikimedia.org/wiki/File:1966_Pontiac_Bonneville_4-Door_Hardtop_(2).JPG",
+    "verified": true
+  },
+  "pontiac-tempest-g2": {
+    "file": "/cars/pontiac-tempest-g2.webp",
+    "article": "Commons file: 65 Pontiac Tempest Custom (7130031417).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:65_Pontiac_Tempest_Custom_(7130031417).jpg",
+    "verified": true
+  },
+  "spyker-c4-g1": {
+    "file": "/cars/spyker-c4-g1.webp",
+    "article": "Commons file: 1924 Spijker C4 Standard Torpedo Cabriolet p3.JPG",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "AlfvanBeem",
+    "source": "https://commons.wikimedia.org/wiki/File:1924_Spijker_C4_Standard_Torpedo_Cabriolet_p3.JPG",
+    "verified": true
+  },
+  "studebaker-land-cruiser-g3": {
+    "file": "/cars/studebaker-land-cruiser-g3.webp",
+    "article": "Commons file: 1953 Studebaker Land Cruiser (25495560736).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:1953_Studebaker_Land_Cruiser_(25495560736).jpg",
     "verified": true
   }
 }
