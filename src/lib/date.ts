@@ -11,6 +11,17 @@ export function localDateString(date: Date = new Date()): string {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
+/** Monday through Sunday in local calendar time, including month/year boundaries. */
+export function weekDates(today: string) {
+  const day = new Date(today + "T12:00:00");
+  day.setDate(day.getDate() - (day.getDay() + 6) % 7);
+  return Array.from({ length: 7 }, () => {
+    const date = localDateString(day);
+    day.setDate(day.getDate() + 1);
+    return date;
+  });
+}
+
 /** Milliseconds until the next local midnight. */
 export function msUntilNextLocalDay(now: Date = new Date()): number {
   const next = new Date(now.getFullYear(), now.getMonth(), now.getDate() + 1);

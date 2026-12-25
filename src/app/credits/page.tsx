@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Directory } from "@/components/Design";
 import BackLink from "@/components/BackLink";
 import SiteFooter from "@/components/SiteFooter";
 import { allCars } from "@/lib/cars";
@@ -37,6 +38,7 @@ export default function CreditsPage() {
     });
 
   return (
+    <Directory>
     <main className="flex min-h-screen flex-col items-center px-4 py-6">
       <div className="mb-6 w-full max-w-2xl">
         <BackLink fallback="/" label="Back" />
@@ -91,5 +93,6 @@ export default function CreditsPage() {
 
       <SiteFooter current="credits" />
     </main>
+    </Directory>
   );
 }

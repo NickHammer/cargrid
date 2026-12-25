@@ -40,7 +40,7 @@ export default function ArchiveList({ grids }: Props) {
   }
 
   return (
-    <ul className="flex w-full flex-col gap-2">
+    <ul className="archive-entries flex w-full flex-col gap-2">
       {entries.map(({ grid, solved }) => (
         <li key={grid.date}>
           <Link
@@ -55,6 +55,7 @@ export default function ArchiveList({ grids }: Props) {
               </p>
             </div>
             <span
+              data-progress={solved === null ? "new" : solved === 9 ? "perfect" : "started"}
               className={`shrink-0 rounded-full px-2.5 py-1 text-xs font-bold ${
                 solved === null
                   ? "bg-gray-800 text-gray-500"

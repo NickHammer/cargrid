@@ -25,9 +25,9 @@ import { loadStats } from "@/lib/stats";
 import { localDateString, formatDisplayDate } from "@/lib/date";
 import { track } from "@/lib/analytics";
 import { useDailyRollover } from "@/lib/useDailyRollover";
-import { DesignPicker, initialDesign, Masthead, ScoreRail } from "./DesignLab";
+import { Masthead, ScoreRail } from "./DesignLab";
+import { DesignPicker, useDesign } from "./Design";
 import { explainMiss, recordPlay } from "@/lib/activity";
-import "./designs.css";
 
 interface Props {
   /** Omitted for today's puzzle; set by the archive routes. */
@@ -40,7 +40,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // This component is loaded with ssr:false, so localStorage and the local
   // clock are both available on first render — no mount effect needed.
   const [date, setDate] = useState(() => dateProp ?? localDateString());
-  const [design, setDesign] = useState(initialDesign);
+  const design = useDesign();
   const original = design === "original";
   const [played, setPlayed] = useState("");
   const [statsDate, setStatsDate] = useState("");
@@ -314,7 +314,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           />
           <Stat label="Guesses" value={String(state.guessesUsed)} />
         </div>
-      </header> : <Masthead state={state} design={design} change={setDesign} />}
+      </header> : <Masthead state={state} design={design} />}
 
       {/* Grid */}
       <main className={original ? "flex flex-1 flex-col items-center justify-center" : "spread"}>
@@ -346,7 +346,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
       </main>
 
-      {original && <div className="mx-auto"><DesignPicker design={design} change={setDesign} /></div>}
+      {original && <div className="mx-auto"><DesignPicker design={design} /></div>}
       <SiteFooter current={isArchive ? "archive" : "today"} compact />
 
       {/* Results overlay.

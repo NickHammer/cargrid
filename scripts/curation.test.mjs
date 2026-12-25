@@ -16,6 +16,15 @@ import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/cur
 import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
+import { weekDates } from "../src/lib/date.ts";
+
+test("weekly navigation starts Monday and keeps Sunday in the same week", () => {
+  const days = weekDates("2026-12-24");
+  assert.deepEqual(days.filter(d => d < "2026-12-24"), ["2026-12-21", "2026-12-22", "2026-12-23"]);
+  assert.deepEqual(weekDates("2026-12-27"), days);
+  assert.equal(weekDates("2026-12-28")[6], "2027-01-03");
+  assert.equal(weekDates("2026-11-01")[0], "2026-10-26");
+});
 
 test("daily play counts once, across year boundaries, excluding stale and archive guesses", () => {
   const seen = new Map();

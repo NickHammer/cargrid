@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { Directory } from "@/components/Design";
 import ArchiveListClient from "@/components/ArchiveListClient";
 import BackLink from "@/components/BackLink";
 import SiteFooter from "@/components/SiteFooter";
@@ -14,6 +15,7 @@ export default function ArchivePage() {
   const grids = allGrids.map(({ id, date, rows, columns }) => ({ id, date, rows, columns }));
 
   return (
+    <Directory>
     <main className="flex min-h-screen flex-col items-center px-4 py-6">
       <div className="mb-6 w-full max-w-lg">
         <BackLink fallback="/" label="Back" />
@@ -31,5 +33,6 @@ export default function ArchivePage() {
 
       <SiteFooter current="archive" />
     </main>
+    </Directory>
   );
 }
