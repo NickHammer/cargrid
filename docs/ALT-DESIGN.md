@@ -1,6 +1,8 @@
 # CarGrid design experiments
 
-Playable branch preview · December 24, 2026
+Contact Sheet selected for production · December 24, 2026
+
+The following comparison instructions apply only to the archived `alt-design` branch. Production uses Contact Sheet for every player. There is no randomized experiment running.
 
 Use the design selector on a daily or archive board, or open `/?design=sheet`, `/?design=pit`, `/?design=tower` or `/?design=original`. All designs share the same saved guesses. The garage reads solved models from saved games in this browser. The week starts Monday and records live daily guesses from the preview onward.
 

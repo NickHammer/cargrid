@@ -1,23 +1,5 @@
 @import "tailwindcss";
 
-/* ---------------------------------------------------------------------------
-   CarGrid design language — "pit lane"
-   ---------------------------------------------------------------------------
-   The game had Tailwind defaults: gray-950 background, amber-400 accents. It
-   worked but read as a form, not a game. This gives it a motorsport identity
-   without touching any game logic — everything here is colour, type, texture
-   and motion.
-
-   Three ideas carry it:
-     1. Asphalt, not grey. The base is a warm-black with a faint noise//grain
-        so large dark areas do not look like flat dead space.
-     2. One hot accent, used sparingly. Amber-to-orange, the colour of a
-        hazard light, reserved for the things you can act on.
-     3. Racing furniture. Checkered flag edges, speed lines, a start-light
-        column. These are decoration, and they stay out of the way of the
-        photographs, which are the actual content.
---------------------------------------------------------------------------- */
-
 :root {
   /* Asphalt base */
   --asphalt-900: #0b0c0f;
@@ -52,8 +34,8 @@
   --ink-dim: #9aa3b5;
   --ink-faint: #646d80;
 
-  --background: var(--asphalt-900);
-  --foreground: var(--ink);
+  --background: #fff9e8;
+  --foreground: #21211f;
 
   /* Width of the grid's axis-label column.
      Two regimes rather than one clamp, because the two breakpoints want
@@ -118,16 +100,9 @@
 }
 
 body {
-  background: var(--asphalt-900);
-  color: var(--ink);
+  background: var(--background);
+  color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
-  /* Asphalt grain: two offset radial gradients at very low alpha. Cheap, and
-     it stops the large dark areas reading as flat black. */
-  background-image:
-    radial-gradient(circle at 12% 8%, rgba(255, 157, 0, 0.07), transparent 42%),
-    radial-gradient(circle at 88% 20%, rgba(6, 182, 212, 0.06), transparent 40%),
-    radial-gradient(circle at 70% 92%, rgba(236, 72, 153, 0.05), transparent 42%);
-  background-attachment: fixed;
 }
 
 /* --- Type ---------------------------------------------------------------- */
@@ -276,40 +251,6 @@ body {
   background: var(--asphalt-700);
 }
 
-/* --- Stoplight ----------------------------------------------------------- */
-/* Three lamps under the wordmark, run as a real signal: red, then amber, then
-   green, which stays lit. Each lamp dims to a dark version of its own colour
-   rather than to grey, so the unlit gantry still reads as a traffic light. */
-
-@keyframes lamp-stop {
-  0%, 18%   { background: var(--stop-500); box-shadow: 0 0 12px 2px rgba(239, 68, 68, 0.85); }
-  34%, 100% { background: #3a1416; box-shadow: none; }
-}
-
-@keyframes lamp-wait {
-  0%, 20%   { background: #3a2f10; box-shadow: none; }
-  30%, 52%  { background: var(--wait-500); box-shadow: 0 0 12px 2px rgba(240, 165, 0, 0.85); }
-  64%, 100% { background: #3a2f10; box-shadow: none; }
-}
-
-@keyframes lamp-go {
-  0%, 56%  { background: #0f2e24; box-shadow: none; }
-  70%, 100% { background: var(--go-500); box-shadow: 0 0 14px 3px rgba(16, 185, 129, 0.8); }
-}
-
-.lamp {
-  width: 9px;
-  height: 9px;
-  border-radius: 9999px;
-  animation-duration: 2.2s;
-  animation-timing-function: ease-in-out;
-  animation-fill-mode: forwards;
-}
-
-.lamp-stop { background: #3a1416; animation-name: lamp-stop; }
-.lamp-wait { background: #3a2f10; animation-name: lamp-wait; }
-.lamp-go   { background: #0f2e24; animation-name: lamp-go; }
-
 /* --- Motion preferences -------------------------------------------------- */
 
 @media (prefers-reduced-motion: reduce) {
@@ -318,9 +259,5 @@ body {
   .btn-ghost { transition: none; }
   .tile-open:hover,
   .btn-hazard:hover { transform: none; }
-  .tile-sweep::after,
-  .lamp { animation: none; }
-  .lamp-stop { background: var(--stop-500); }
-  .lamp-wait { background: var(--wait-500); }
-  .lamp-go { background: var(--go-500); }
+  .tile-sweep::after { animation:none; }
 }

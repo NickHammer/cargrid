@@ -13,7 +13,6 @@ import { solvedCount } from "@/lib/game";
 import HowToPlay from "./HowToPlay";
 import ShareResult from "./ShareResult";
 
-import { DesignPicker, type Design } from "./Design";
 import { useDailyRollover } from "@/lib/useDailyRollover";
 
 function* savedBoards(current: GameState) {
@@ -56,12 +55,11 @@ function Garage({ state }: { state: GameState }) {
   </>;
 }
 
-export function Masthead({ state, design }: { state: GameState; design: Design }) {
+export function Masthead({ state }: { state: GameState }) {
   return <header className="mast">
     <h1>Car<span>Grid</span></h1>
     <Garage state={state} />
     <HowToPlay />
-    <DesignPicker design={design} />
   </header>;
 }
 
@@ -150,9 +148,6 @@ export function ScoreRail({ state, archive, finished, stats, played }: {
       <div><strong>{solved}<small>/9</small></strong> Solved</div>
       <div><strong>{9-state.guessesUsed}</strong> Guesses left</div>
     </div>
-    </div>
-    <div className="attempts" aria-label={state.guessesUsed + " guesses used"}>
-      {Array.from({length:9}, (_,i) => <span key={i} className={i < state.guessesUsed ? "spent" : ""}>{i+1}</span>)}
     </div>
     {finished ? <div className="finish">
       <ShareResult state={state} />

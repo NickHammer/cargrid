@@ -11,8 +11,8 @@ import dynamic from "next/dynamic";
 const Game = dynamic(() => import("./Game"), {
   ssr: false,
   loading: () => (
-    <div className="flex min-h-screen items-center justify-center bg-gray-950">
-      <div className="text-gray-400">Loading…</div>
+    <div className="flex min-h-screen items-center justify-center bg-background">
+      <div className="text-ink-dim">Loading…</div>
     </div>
   ),
 });

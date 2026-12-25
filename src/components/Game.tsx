@@ -4,7 +4,6 @@ import { useState, useMemo, useCallback, useEffect, useRef } from "react";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import ShareResult from "@/components/ShareResult";
-import HowToPlay from "@/components/HowToPlay";
 import Grid from "./Grid";
 import GuessInput from "./GuessInput";
 import type { GameState, Nameplate } from "@/lib/types";
@@ -25,9 +24,10 @@ import { loadStats } from "@/lib/stats";
 import { localDateString, formatDisplayDate } from "@/lib/date";
 import { track } from "@/lib/analytics";
 import { useDailyRollover } from "@/lib/useDailyRollover";
-import { Masthead, ScoreRail } from "./DesignLab";
-import { DesignPicker, useDesign } from "./Design";
+import { Masthead, ScoreRail } from "./ContactSheet";
 import { explainMiss, recordPlay } from "@/lib/activity";
+
+const design = "sheet";
 
 interface Props {
   /** Omitted for today's puzzle; set by the archive routes. */
@@ -40,8 +40,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // This component is loaded with ssr:false, so localStorage and the local
   // clock are both available on first render — no mount effect needed.
   const [date, setDate] = useState(() => dateProp ?? localDateString());
-  const design = useDesign();
-  const original = design === "original";
+
   const [played, setPlayed] = useState("");
   const [statsDate, setStatsDate] = useState("");
   const [miss, setMiss] = useState("");
@@ -54,12 +53,6 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   );
   const [selectedCell, setSelectedCell] = useState<{ row: number; col: number } | null>(null);
   const [lastResult, setLastResult] = useState<"correct" | "incorrect" | null>(null);
-  // Which board's results card the player has dismissed. Stored as a date
-  // rather than a boolean so `showResults` can be derived: the card shows
-  // whenever a finished board has not been dismissed, which means it opens by
-  // itself on the ninth guess and again on a different finished board, with no
-  // effect writing state on render.
-  const [dismissedResults, setDismissedResults] = useState<string | null>(null);
 
   // "Not quite — try another car" used to sit there until the player picked a
   // different square, and while it was up it pushed the guess input down and
@@ -86,9 +79,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
   const gameOver = !!state && isGameOver(state);
 
-  const showResults = gameOver && (original ? dismissedResults !== date : statsDate === date);
+  const showResults = gameOver && statsDate === date;
   function closeResults() {
-    setDismissedResults(date);
     setStatsDate("");
   }
 
@@ -119,7 +111,6 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     setState(nextGrid ? loadGameState(next, nextGrid.id) : null);
     setSelectedCell(null);
     setLastResult(null);
-    setDismissedResults(null);
     setPendingDate(null);
   }, []);
 
@@ -234,7 +225,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         });
       }
     },
-    [grid, state, selectedCell, usedNameplates, date, isArchive, design]
+    [grid, state, selectedCell, usedNameplates, date, isArchive]
   );
 
   const handleCloseModal = useCallback(() => {
@@ -244,16 +235,16 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
   if (!grid || !state) {
     return (
-      <div className="flex min-h-screen flex-col items-center justify-center gap-3 bg-gray-950 px-4 text-center">
-        <p className="text-lg font-semibold text-white">
+      <div className="flex min-h-screen flex-col items-center justify-center gap-3 bg-background px-4 text-center">
+        <p className="text-lg font-semibold text-ink">
           {isFuture ? "That grid has not opened yet" : `No grid scheduled for ${date}`}
         </p>
-        <p className="max-w-sm text-sm text-gray-400">
+        <p className="max-w-sm text-sm text-ink-dim">
           {isFuture
             ? "Come back when the day arrives."
             : "The puzzle schedule does not cover this date."}
         </p>
-        <Link href="/" className="text-sm font-medium text-amber-400 hover:text-amber-300">
+        <Link href="/" className="text-sm font-medium text-hazard-400 hover:underline">
           Play today&apos;s grid
         </Link>
       </div>
@@ -266,60 +257,11 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   const activeCol = selectedCell ? grid.columns[selectedCell.col] : null;
 
   return (
-    // h-[100dvh] not min-h-: the board is meant to be one screen in every
-    // state. dvh rather than vh because mobile browser chrome makes vh
-    // overflow, the same reason Grid.tsx uses it.
-    <div data-design={design} className={original ? "flex h-[100dvh] flex-col overflow-hidden px-3 py-3 sm:px-4" : "lab"}>
-      {/* Compact top bar — wordmark + date left, stats right, so the grid gets
-          the vertical space instead of a stacked header. */}
-      {original ? <header className="mx-auto flex w-full max-w-5xl flex-wrap items-center justify-between gap-x-6 gap-y-2 pb-3">
-        <div className="flex items-center gap-3">
-          <div>
-            <h1 className="font-display text-2xl uppercase leading-none tracking-tight text-ink sm:text-3xl">
-              Car
-              <span className="bg-gradient-to-br from-hazard-400 to-hazard-600 bg-clip-text text-transparent">
-                Grid
-              </span>
-            </h1>
-            {/* Stoplight: red, amber, then green — which holds. */}
-            <div className="mt-1.5 flex items-center gap-1.5" aria-hidden="true">
-              <span className="lamp lamp-stop" />
-              <span className="lamp lamp-wait" />
-              <span className="lamp lamp-go" />
-            </div>
-          </div>
-          <span className="self-end pb-0.5 text-xs font-medium text-ink-dim sm:text-sm">
-            {formatDisplayDate(date)}
-            {isArchive && " · Archive"}
-          </span>
-        </div>
-
-        <div className="flex items-center gap-4 text-sm">
-          <HowToPlay />
-          {gameOver ? (
-            <button
-              onClick={() => setDismissedResults(null)}
-              className="rounded-lg px-1 transition-colors hover:text-hazard-400"
-              aria-label="Show results"
-            >
-              <Stat label="Solved" value={`${solved}/9`} />
-            </button>
-          ) : (
-            <Stat label="Solved" value={`${solved}/9`} />
-          )}
-          <Stat
-            label="Left"
-            value={String(guessesLeft)}
-            tone={guessesLeft <= 2 ? "text-stop-400" : "text-ink"}
-          />
-          <Stat label="Guesses" value={String(state.guessesUsed)} />
-        </div>
-      </header> : <Masthead state={state} design={design} />}
-
-      {/* Grid */}
-      <main className={original ? "flex flex-1 flex-col items-center justify-center" : "spread"}>
-        {!original && <ScoreRail state={state} archive={isArchive} finished={gameOver}
-          stats={() => setStatsDate(date)} played={played === localDateString()} />}
+    <div className="contact-sheet">
+      <Masthead state={state} />
+      <main className="spread">
+        <ScoreRail state={state} archive={isArchive} finished={gameOver}
+          stats={() => setStatsDate(date)} played={played === localDateString()} />
         {pendingDate && (
           <div className="col-span-full row-start-1 mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-xl border border-hazard-500/40 bg-hazard-500/10 px-4 py-2 text-center text-sm">
             <span className="text-hazard-400">
@@ -335,7 +277,6 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         )}
 
         <Grid
-          experimental={!original}
           layout={grid}
           cells={state.cells}
           selectedCell={selectedCell}
@@ -346,15 +287,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
       </main>
 
-      {original && <div className="mx-auto"><DesignPicker design={design} /></div>}
       <SiteFooter current={isArchive ? "archive" : "today"} compact />
 
-      {/* Results overlay.
-          This used to be another block stacked under the grid, which is what
-          pushed the page past one screen the moment a board finished. As an
-          overlay the page height never changes, the finished grid stays
-          visible behind it, and it can be dismissed and reopened from the
-          Solved stat in the header. */}
       {showResults && (
         <div
           className="fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
@@ -371,8 +305,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
             <div>
               <p className="font-display text-xl uppercase">
                 {solved === 9 ? (
-                  // Flare is used nowhere else — it should mean one thing only.
-                  <span className="bg-gradient-to-r from-flare-400 via-hazard-400 to-volt-400 bg-clip-text text-transparent">
+                  <span className="text-hazard-400">
                     Perfect!
                   </span>
                 ) : (
@@ -402,7 +335,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
                   <Stat
                     label="Perfect"
                     value={String(stats.perfect)}
-                    tone={stats.perfect > 0 ? "text-flare-400" : "text-ink"}
+                    tone={stats.perfect > 0 ? "text-hazard-400" : "text-ink"}
                   />
                 </div>
               </>
@@ -451,7 +384,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
             {lastResult === "incorrect" && (
               <div className="mb-3 shrink-0 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2 text-sm text-stop-400">
-                <span role="status">{original ? "Not quite — try another car." : miss}</span>
+                <span role="status">{miss}</span>
               </div>
             )}
 
