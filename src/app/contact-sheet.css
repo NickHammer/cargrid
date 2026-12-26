@@ -4,7 +4,21 @@ body {
   --ink-dim:var(--muted); --hazard-400:var(--accent); --hazard-500:var(--accent);
   --stop-400:#a51d17; --go-400:#116240; --asphalt-900:var(--paper);
   --ink-faint: var(--muted);
+  --tile:#f4ecd7; --tile-edge:#dfd4ba; --tile-hover:#fffdf8;
+  --field:white; --on-accent:white; --frame:white;
 }
+html[data-theme=dark] {color-scheme:dark;}
+html[data-theme=dark] body {
+  --paper:#181917; --ink:#fff6e5; --muted:#c3bbae; --line:#514e46;
+  --accent:#ff8069; --stop-400:#ff988d; --go-400:#83dbab;
+  --tile:#252623; --tile-edge:#484942; --tile-hover:#33342e;
+  --field:#252623; --on-accent:#211410; --frame:#5e5c54;
+  --background:var(--paper); --foreground:var(--ink);
+}
+.theme-toggle {display:grid;place-items:center;width:40px;height:40px;border:1px solid var(--line);flex:none;}
+.theme-toggle:hover {border-color:var(--accent);}
+.theme-toggle .to-light, [data-theme=dark] .theme-toggle .to-dark {display:none;}
+[data-theme=dark] .theme-toggle .to-light {display:block;}
 .contact-sheet {
   --mono: var(--font-geist-mono), monospace;
   --display: var(--font-display), sans-serif;
@@ -94,15 +108,16 @@ body {
 .contact-sheet .axis-chip {background:none;border:none;color:inherit;text-shadow:none;border-radius:0;}
 .contact-sheet .axis-chip-row {border-right:2px solid;}
 .contact-sheet .axis-chip-col {border-bottom:2px solid;}
-.contact-sheet .tile {border-radius:1px;background:#f4ecd7;border:1px solid #dfd4ba;box-shadow:none;}
-.contact-sheet .tile-open:hover {background:#fffdf8;border-color:var(--accent);}
-.contact-sheet .tile-solved {border:4px solid white;box-shadow:0 2px 4px #211e1820;}
+.contact-sheet .tile {border-radius:1px;background:var(--tile);border:1px solid var(--tile-edge);box-shadow:none;}
+.contact-sheet .tile-open:hover {background:var(--tile-hover);border-color:var(--accent);}
+.contact-sheet .tile-solved {border:4px solid var(--frame);box-shadow:0 2px 4px #211e1820;}
 .contact-sheet .frame-id {color:var(--accent);}
 .contact-sheet .panel {background:var(--paper);border-radius:3px;border:1px solid;}
-.contact-sheet .btn-hazard {background:var(--accent);color:white;border-radius:2px;}
-.contact-sheet .panel :is(input,ul) {background:white;color:var(--ink);border-radius:0;}
+.contact-sheet .btn-hazard {background:var(--accent);color:var(--on-accent);border-radius:2px;}
+.contact-sheet .panel :is(input,ul) {background:var(--field);color:var(--ink);border-radius:0;}
+.contact-sheet input::placeholder {color:var(--muted);}
 .contact-sheet .panel ul li {color:var(--ink);}
-.contact-sheet .panel ul li:is(:hover,.bg-amber-500) {background:var(--accent);color:white;}
+.contact-sheet .panel ul li:is(:hover,.bg-amber-500) {background:var(--accent);color:var(--on-accent);}
 .contact-sheet .panel .text-gray-500 {color:var(--muted);}
 
 /* Archive and image credits share the game masthead and palette. */
@@ -131,7 +146,7 @@ body {
 .contact-sheet.directory main h1 {font:bold italic clamp(42px,6vw,68px)/1 Georgia,serif;text-transform:none;}
 .contact-sheet .archive-entries {gap:0;border-top:2px solid;}
 .contact-sheet .archive-entries a {background:none;border-width:0 0 1px;border-radius:0;}
-.contact-sheet .archive-entries a:hover {background:#f4ecd7;}
+.contact-sheet .archive-entries a:hover {background:var(--tile);}
 .contact-sheet .archive-entries p:first-child {font-size:16px;}
 .contact-sheet :is(.archive-entries span,main .btn-ghost) {border-radius:0;}
 @media(max-width:580px) {
@@ -176,6 +191,10 @@ body {
   .contact-sheet .week {font-size:10px;}
   .contact-sheet .search-overlay {align-items:flex-start;padding:8px;}
   .contact-sheet .search-overlay .panel {padding:14px;}
+}
+@media(max-width:370px) {
+  .contact-sheet .mast {column-gap:7px;}
+  .mast .garage-link svg {display:none;}
 }
 @media(max-height:500px) {
   .contact-sheet .search-overlay .panel {padding:10px;overflow-y:auto;}

@@ -11,6 +11,7 @@ import { peekGameState } from "@/lib/storage";
 import type { Car, GameState } from "@/lib/types";
 import { solvedCount } from "@/lib/game";
 import HowToPlay from "./HowToPlay";
+import ThemeToggle from "./ThemeToggle";
 import ShareResult from "./ShareResult";
 
 import { useDailyRollover } from "@/lib/useDailyRollover";
@@ -60,6 +61,7 @@ export function Masthead({ state }: { state: GameState }) {
     <h1>Car<span>Grid</span></h1>
     <Garage state={state} />
     <HowToPlay />
+    <ThemeToggle />
   </header>;
 }
 

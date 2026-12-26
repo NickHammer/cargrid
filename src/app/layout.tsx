@@ -36,9 +36,14 @@ export default function RootLayout({
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${geistSans.variable} ${geistMono.variable} ${display.variable} h-full antialiased`}
     >
       <head>
+        {/* Apply the saved palette before the first paint, including on static pages. */}
+        <script dangerouslySetInnerHTML={{ __html:
+          'try{if(localStorage.getItem("cargrid-theme")==="dark")document.documentElement.dataset.theme="dark"}catch{}'
+        }} />
         <Analytics />
       </head>
       <body className="min-h-full flex flex-col">{children}</body>
