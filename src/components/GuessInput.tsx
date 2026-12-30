@@ -30,6 +30,14 @@ export default function GuessInput({ onSelect, usedNameplates }: Props) {
     listRef.current?.children[activeIndex]?.scrollIntoView({ block: "nearest" });
   }, [activeIndex, results]);
 
+  // Clearing the box closes the list, which would otherwise cover the message
+  // saying why the guess was wrong.
+  function choose(np: Nameplate) {
+    setQuery("");
+    setHighlighted(0);
+    onSelect(np);
+  }
+
   function handleKey(e: React.KeyboardEvent) {
     if (e.key === "ArrowDown") {
       e.preventDefault();
@@ -38,19 +46,16 @@ export default function GuessInput({ onSelect, usedNameplates }: Props) {
       e.preventDefault();
       setHighlighted(Math.max(activeIndex - 1, 0));
     } else if (e.key === "Enter" && results[activeIndex]) {
-      onSelect(results[activeIndex]);
+      choose(results[activeIndex]);
     }
   }
 
   return (
-    // A column rather than a positioned dropdown. The list used to be
-    // `absolute`, which took it out of the modal's flow and let it run off the
-    // bottom of the window — worse while the "try another car" notice was up,
-    // because that pushed the input down and took the list with it. In flow,
-    // the list gets whatever height the panel has left and scrolls inside
-    // itself, so nothing can leave the screen and the notice appearing just
-    // shortens the list instead of moving it.
-    <div className="flex min-h-0 w-full flex-1 flex-col">
+    // The list floats over whatever is below the input instead of taking up room
+    // in the modal, so the modal keeps one size and place while the results
+    // change on every keystroke. `.guess-list` caps its height to what is left
+    // of the window, so it scrolls inside itself rather than leaving the screen.
+    <div className="relative w-full shrink-0">
       <input
         autoFocus
         type="text"
@@ -66,12 +71,14 @@ export default function GuessInput({ onSelect, usedNameplates }: Props) {
       {results.length > 0 && (
         <ul
           ref={listRef}
-          className="mt-1 min-h-0 flex-1 overflow-y-auto overscroll-contain rounded-lg border border-gray-600 bg-gray-900 shadow-xl"
+          // Keeps the cursor in the search box when a row is clicked.
+          onMouseDown={(e) => e.preventDefault()}
+          className="guess-list absolute inset-x-0 top-full z-10 mt-1 overflow-y-auto overscroll-contain rounded-lg border border-gray-600 bg-gray-900 shadow-xl"
         >
           {results.map((np, i) => (
             <li
               key={np.key}
-              onClick={() => onSelect(np)}
+              onClick={() => choose(np)}
               className={`cursor-pointer px-4 py-2.5 text-sm transition-colors ${
                 i === activeIndex
                   ? "bg-amber-500 text-gray-950"
@@ -84,7 +91,7 @@ export default function GuessInput({ onSelect, usedNameplates }: Props) {
         </ul>
       )}
       {query.length >= 2 && results.length === 0 && (
-        <p className="mt-2 shrink-0 text-sm text-gray-500">No matching cars found.</p>
+        <p className="absolute inset-x-0 top-full mt-2 bg-[var(--paper)] text-sm text-gray-500">No matching cars found.</p>
       )}
     </div>
   );

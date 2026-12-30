@@ -43,6 +43,10 @@ const RULES: { title: string; body: string }[] = [
     body: "No year, trim or generation. Any version of the car that fits both categories counts.",
   },
   {
+    title: "Rarer cars score more",
+    body: "Each correct car earns niche points, from 1 for a car everyone knows to 5 for a deep cut. A perfect board of deep cuts scores 45.",
+  },
+  {
     title: "A new grid every day",
     body: "Changes at your local midnight. Past grids stay playable in the Archive.",
   },

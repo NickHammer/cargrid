@@ -17,6 +17,29 @@ import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
 import { weekDates } from "../src/lib/date.ts";
+import { nichePoints, nicheTotal, rarestFind } from "../src/lib/niche.ts";
+
+test("every nameplate has exactly one niche tier", () => {
+  const read = f => JSON.parse(fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8"));
+  const tiers = read("niche.json");
+  assert.deepEqual(Object.keys(tiers), ["1", "2", "3", "4", "5"]);
+  const listed = Object.values(tiers).flat();
+  const names = new Set(groupByNameplate(read("cars.json")).keys());
+  assert.deepEqual(listed.filter((n, i) => listed.indexOf(n) !== i), [], "listed twice in data/niche.json");
+  assert.deepEqual([...names].filter(n => !listed.includes(n)), [], "add these to a tier in data/niche.json");
+  assert.deepEqual(listed.filter(n => !names.has(n)), [], "in data/niche.json but not in the game");
+});
+
+test("niche score counts solved squares only and ignores cars that left the game", () => {
+  const cars = { a: { make: "Ford", model: "Mustang" }, b: { make: "Spyker", model: "C4" } };
+  const cell = (carId, solved = true) => ({ carId, solved });
+  const state = { cells: [cell("a"), cell("b"), cell("gone"), cell(null, false)] };
+  assert.equal(nichePoints(cars.a), 1);
+  assert.equal(nichePoints(cars.b), 5);
+  assert.equal(nicheTotal(state, id => cars[id]), 6);
+  assert.equal(rarestFind(state, id => cars[id]), cars.b);
+  assert.equal(rarestFind({ cells: [cell(null, false)] }, id => cars[id]), null);
+});
 
 test("weekly navigation starts Monday and keeps Sunday in the same week", () => {
   const days = weekDates("2026-12-24");
@@ -165,6 +188,22 @@ test("new image downloads reject incomplete, restrictive or mismatched license m
   assert.equal(reviewImageLicense({ ...meta, LicenseUrl: { value: "https://example.com/license" } }), null);
   assert.equal(reviewImageLicense({ ...meta, LicenseUrl: { value: "https://creativecommons.org/licenses/by/4.0/" } }), null);
   assert.equal(reviewImageLicense({ ...meta, Artist: { value: "" } }), null);
+});
+
+test("a car answers for every body style it was sold in, and only those", () => {
+  const byId = new Map(cars.map((c) => [c.id, c]));
+  const is = (id, style) => MATCH.body_style(byId.get(id), style);
+  for (const id of ["lexus-lc-g1", "ford-mustang-g1"]) {
+    assert.ok(is(id, "Coupe"), `${id} is still a Coupe`);
+    assert.ok(is(id, "Convertible"), `${id} also came as a Convertible`);
+  }
+  // No convertible was sold, or the open version is its own entry (Boxster).
+  for (const id of ["porsche-cayman-g1", "ford-mustang-g2", "chevrolet-camaro-g2", "toyota-2000gt-g1"]) {
+    assert.ok(!is(id, "Convertible"), `${id} was not sold as a Convertible`);
+  }
+  const lc = byId.get("lexus-lc-g1");
+  assert.ok(validateCar({ ...lc, also_body_styles: ["Coupe"] }).length, "repeats or unchecked styles are rejected");
+  assert.ok(validateCar({ ...lc, also_body_styles: [] }).length, "an empty list is rejected");
 });
 
 test("current published cars satisfy schema invariants", () => {

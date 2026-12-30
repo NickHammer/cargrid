@@ -4,6 +4,7 @@ import { Fragment } from "react";
 import Image from "next/image";
 import type { GridLayout, CellState } from "@/lib/types";
 import { getCarById } from "@/lib/cars";
+import { nichePoints, nicheTier } from "@/lib/niche";
 
 interface Props {
   layout: GridLayout;
@@ -118,7 +119,7 @@ export default function Grid({
 
             const axes = `${row.label} by ${col(layout, colIdx)}`;
             const ariaLabel = cell.solved && car
-              ? `${axes}, solved: ${car.make} ${car.model}`
+              ? `${axes}, solved: ${car.make} ${car.model}, ${nicheTier(car)}, niche points: ${nichePoints(car)}`
               : gameOver
               ? `${axes}, unsolved${reveal ? ", example: " + reveal : ""}`
               : `${axes}, empty — tap to guess`;
@@ -140,6 +141,9 @@ export default function Grid({
                   }`}
               >
                 {!gameOver && !cell.solved && <span aria-hidden="true" className="frame-id">0{cellIndex+1}</span>}
+                {cell.solved && car && (
+                  <span aria-hidden="true" className={`niche-points niche-${nichePoints(car)}`} title={nicheTier(car)}>+{nichePoints(car)}</span>
+                )}
                 {cell.solved && car ? (
                   car.image_url ? (
                     <>

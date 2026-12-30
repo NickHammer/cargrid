@@ -18,6 +18,7 @@ import {
 } from "@/lib/game";
 import { allCars, getCarById } from "@/lib/cars";
 import { nameplateKey } from "@/lib/nameplates.mjs";
+import { MAX_NICHE, nicheTier, nicheTotal, rarestFind } from "@/lib/niche";
 import { getGridForDate } from "@/lib/grids";
 import { loadGameState, saveGameState } from "@/lib/storage";
 import { loadStats } from "@/lib/stats";
@@ -221,6 +222,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           solved,
           guesses_used: newState.guessesUsed,
           perfect: solved === 9,
+          niche: nicheTotal(newState, getCarById),
           is_archive: isArchive,
         });
       }
@@ -252,6 +254,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   }
 
   const solved = solvedCount(state);
+  const rarest = rarestFind(state, getCarById);
   const guessesLeft = MAX_GUESSES - state.guessesUsed;
   const activeRow = selectedCell ? grid.rows[selectedCell.row] : null;
   const activeCol = selectedCell ? grid.columns[selectedCell.col] : null;
@@ -316,6 +319,14 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
                 {state.guessesUsed} guess{state.guessesUsed !== 1 ? "es" : ""}
                 {state.guessesUsed > 0 && <> · {accuracyPercent(state)}% accuracy</>}
               </p>
+              <p className="mt-2 text-sm font-semibold text-ink">
+                Niche score {nicheTotal(state, getCarById)}/{MAX_NICHE}
+              </p>
+              {rarest && (
+                <p className="text-sm text-ink-dim">
+                  Rarest find: {nameplateKey(rarest)} ({nicheTier(rarest)})
+                </p>
+              )}
             </div>
 
             <ShareResult state={state} />
@@ -357,11 +368,11 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       {/* Guess modal */}
       {selectedCell && !gameOver && (
         <div
-          className="search-overlay fixed inset-0 z-50 flex items-center justify-center bg-black/60 p-4 backdrop-blur-sm"
+          className="search-overlay fixed inset-0 z-50 flex items-start justify-center bg-black/60 p-4 backdrop-blur-sm"
           onKeyDown={e => { if (e.key === "Escape") handleCloseModal(); }}
           onClick={(e) => e.target === e.currentTarget && handleCloseModal()}
         >
-          <div className="panel flex max-h-[90dvh] w-full max-w-md flex-col p-6 shadow-2xl">
+          <div className="panel flex w-full max-w-md flex-col p-6 shadow-2xl">
             <div className="mb-4 flex shrink-0 items-start justify-between">
               <div>
                 <p className="text-xs font-medium uppercase tracking-widest text-ink-faint">
@@ -382,15 +393,16 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
               </button>
             </div>
 
-            {lastResult === "incorrect" && (
-              <div className="mb-3 shrink-0 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2 text-sm text-stop-400">
-                <span role="status">{miss}</span>
-              </div>
-            )}
-
             <GuessInput onSelect={handleGuess} usedNameplates={usedNameplates} />
 
-            <p className="mt-4 shrink-0 text-center text-xs text-ink-faint">
+            {/* Always there, so a wrong guess does not resize the modal. */}
+            <div role="status" className="mt-3 flex min-h-14 items-center text-sm text-stop-400">
+              {lastResult === "incorrect" && (
+                <p className="w-full rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2">{miss}</p>
+              )}
+            </div>
+
+            <p className="mt-3 shrink-0 text-center text-xs text-ink-faint">
               {guessesLeft} guess{guessesLeft !== 1 ? "es" : ""} remaining
             </p>
           </div>
