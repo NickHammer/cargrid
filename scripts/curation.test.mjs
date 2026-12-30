@@ -257,8 +257,19 @@ test("a car answers for every body style it was sold in, and only those", () => 
     assert.ok(MATCH.car_class(byId.get(id), "Wagon") && MATCH.car_class(byId.get(id), byId.get(id).car_class), id);
   }
   assert.ok(!is("mitsubishi-lancer-evolution-v-g1", "Wagon"), "only the Evolution IX came as a wagon");
+  for (const [id, style] of [["honda-civic-g6", "Sedan"], ["honda-civic-g6", "Coupe"], ["honda-civic-g10", "Hatchback"],
+    ["bmw-3-series-g3", "Coupe"], ["ford-mustang-g3", "Hatchback"], ["dodge-dart-g4", "Sedan"]]) {
+    assert.ok(is(id, style) && MATCH.car_class(byId.get(id), style), `${id} was sold as a ${style}`);
+  }
+  for (const [id, style] of [["honda-civic-g11", "Coupe"], ["ford-mustang-g7", "Hatchback"], ["bmw-3-series-g7", "Coupe"], ["holden-commodore-g1", "Coupe"]]) {
+    assert.ok(!is(id, style), `${id} was not sold as a ${style}`);
+  }
+  // Every car that shows under one of the shared words answers it either way.
+  for (const c of cars) for (const v of ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Truck", "Minivan", "Van"]) {
+    if (MATCH.body_style(c, v)) assert.ok(MATCH.car_class(c, v), `${c.id} ${v}`);
+  }
   const lc = byId.get("lexus-lc-g1");
-  assert.ok(validateCar({ ...lc, also_body_styles: ["Coupe"] }).length, "repeats or unchecked styles are rejected");
+  assert.ok(validateCar({ ...lc, also_body_styles: ["Coupe"] }).length && validateCar({ ...lc, also_body_styles: ["SUV"] }).length, "repeats or unchecked styles are rejected");
   assert.ok(validateCar({ ...lc, also_body_styles: [] }).length, "an empty list is rejected");
 });
 

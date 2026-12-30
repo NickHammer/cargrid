@@ -45,17 +45,19 @@ function bodyStyleValues(car) {
   return [car.body_style, ...(car.also_body_styles ?? [])];
 }
 
+/** Words that are both a body style and a class, shown under the same label. */
+const BODY_CLASSES = ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Truck"];
+
 /**
- * The curated class, plus Wagon for a car also sold as one. Boards use "Wagon"
- * both as a body style and as a class, under the same label, so a car that
- * answers one has to answer the other.
+ * The curated class, plus any body style that is also a class. A player sees
+ * only the word "Coupe" and cannot tell which kind a board means, so a car that
+ * answers the body style has to answer the class too.
  *
  * @param {import('./types').Car} car
  * @returns {string[]}
  */
 function carClassValues(car) {
-  return car.also_body_styles?.includes("Wagon") && car.car_class !== "Wagon"
-    ? [car.car_class, "Wagon"] : [car.car_class];
+  return [...new Set([car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))])];
 }
 
 /** @type {Record<import('./types').ParameterType, (car: import('./types').Car) => string[]>} */

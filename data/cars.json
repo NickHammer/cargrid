@@ -145,6 +145,9 @@
       "Inline-2"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -810,6 +813,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -1248,6 +1254,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -2090,7 +2099,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -2132,7 +2142,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -2473,7 +2484,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -2515,6 +2527,9 @@
       "Flat-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -2598,6 +2613,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -2682,6 +2700,9 @@
       "Inline-5"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -2891,7 +2912,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -3015,6 +3037,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -3802,7 +3827,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -3846,7 +3872,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -3890,7 +3917,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -4057,6 +4085,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -4858,7 +4889,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -5907,7 +5939,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -6052,7 +6085,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -6667,6 +6701,9 @@
       "V12"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -7316,6 +7353,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -7358,6 +7398,9 @@
       "Inline-5"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -8103,7 +8146,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -8149,6 +8193,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -8434,7 +8481,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -8481,7 +8529,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -8526,7 +8575,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -8739,7 +8789,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -9026,6 +9077,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -9069,6 +9123,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -9341,7 +9398,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -10191,6 +10249,9 @@
       "Inline-5"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10229,6 +10290,9 @@
       "Inline-5"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10429,6 +10493,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10467,6 +10534,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10506,6 +10576,9 @@
       "V10"
     ],
     "body_style": "Wagon",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10622,6 +10695,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10661,6 +10737,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -10981,7 +11060,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "AWD"
@@ -11023,6 +11103,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -11364,7 +11447,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "AWD"
@@ -11618,6 +11702,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -11657,6 +11744,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -12091,7 +12181,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -12137,7 +12228,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -12183,7 +12275,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -12229,7 +12322,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "AWD"
@@ -12272,7 +12366,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "AWD"
@@ -12314,7 +12409,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "AWD"
@@ -12357,7 +12453,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "AWD"
@@ -13256,6 +13353,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -13664,7 +13764,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -13707,7 +13808,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -13749,7 +13851,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -14046,6 +14149,9 @@
       "Inline-6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -14493,7 +14599,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -14682,7 +14790,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -14729,7 +14839,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -14777,7 +14889,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -14825,7 +14938,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -14925,7 +15039,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -14972,7 +15087,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -15569,7 +15685,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD",
@@ -16014,7 +16131,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD",
@@ -16097,6 +16215,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -16517,6 +16638,10 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -16807,7 +16932,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -16893,7 +17019,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -17468,7 +17595,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -17511,7 +17639,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "AWD"
@@ -17553,6 +17682,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -18835,6 +18967,10 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -18876,6 +19012,9 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -19002,6 +19141,9 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -19634,7 +19776,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -19759,7 +19902,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -19964,7 +20108,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20006,7 +20151,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20050,7 +20196,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20094,7 +20241,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20138,7 +20286,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -20263,7 +20412,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20304,7 +20454,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20346,7 +20497,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20386,6 +20538,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -20428,7 +20583,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -20470,6 +20626,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -20875,7 +21034,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21044,7 +21204,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21086,7 +21247,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21129,7 +21291,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21171,7 +21334,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21215,7 +21379,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -21257,6 +21422,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -21575,6 +21743,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -21616,7 +21787,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -21660,6 +21832,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -21789,7 +21964,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -22266,7 +22442,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -22389,7 +22566,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -22433,7 +22611,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -22477,6 +22656,10 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan",
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -22516,6 +22699,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -22558,6 +22744,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -22598,6 +22787,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -22681,7 +22873,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -22727,7 +22920,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -22773,7 +22967,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -22855,6 +23050,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -22897,7 +23095,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -22979,6 +23178,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -23020,6 +23222,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -23060,6 +23265,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -23141,6 +23349,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -23467,7 +23678,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -23592,7 +23804,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -23673,7 +23886,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -23718,7 +23932,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -23761,6 +23976,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -23805,6 +24023,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -23848,6 +24069,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -24089,6 +24313,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -24128,6 +24355,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -24167,6 +24397,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -24282,6 +24515,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -24689,6 +24925,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -24729,6 +24968,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -24892,7 +25134,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -25659,6 +25902,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -25744,7 +25990,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -25788,7 +26035,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -25832,7 +26080,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -25877,6 +26126,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -25920,7 +26172,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -26013,7 +26266,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -26719,7 +26973,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -26776,7 +27031,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -26905,7 +27161,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -26950,7 +27207,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -26997,7 +27255,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -27128,7 +27387,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -27174,7 +27435,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -27218,7 +27480,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -27262,7 +27525,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -27309,7 +27573,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -27355,7 +27620,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -27440,6 +27706,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -27481,6 +27750,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -27653,6 +27925,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -27695,7 +27970,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -27738,7 +28014,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -27912,7 +28189,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -27957,7 +28235,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -28001,7 +28280,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -28046,7 +28326,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -28141,7 +28422,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -28183,6 +28465,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -28856,7 +29141,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -28902,7 +29188,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -28950,7 +29237,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -28996,7 +29284,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -29042,7 +29331,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -29239,6 +29529,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -29321,7 +29614,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -29366,7 +29660,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -29450,6 +29745,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -29616,6 +29914,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -29980,7 +30281,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -30067,7 +30369,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -30116,7 +30419,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -30166,6 +30470,10 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan",
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -30208,6 +30516,10 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -30248,6 +30560,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -30288,6 +30603,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -30329,6 +30647,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -30848,6 +31169,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -32009,7 +32333,9 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -32354,7 +32680,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -32433,6 +32760,9 @@
       "Inline-8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -32635,6 +32965,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -32754,7 +33087,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -32911,6 +33245,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -32954,7 +33291,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -32997,7 +33335,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -33041,6 +33381,10 @@
       "V6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -33164,7 +33508,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -33368,7 +33713,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -33622,6 +33968,9 @@
       "V6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -33662,7 +34011,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -34850,6 +35200,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -34891,6 +35245,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -35157,7 +35514,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -35247,6 +35605,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -35638,7 +35999,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -35891,6 +36253,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -35934,7 +36299,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -36022,7 +36388,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -36069,7 +36436,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -36113,7 +36481,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -36368,7 +36737,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -37378,6 +37749,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -37466,7 +37840,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -37510,6 +37885,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -37592,6 +37970,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -37811,6 +38192,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -37854,7 +38238,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -37898,7 +38283,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -37941,7 +38327,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -38237,7 +38624,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -38319,6 +38707,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -38362,7 +38753,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -38405,6 +38798,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -38445,6 +38841,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -38485,6 +38884,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -38526,6 +38928,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -38567,6 +38972,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -38651,7 +39060,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -38739,7 +39149,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -38829,7 +39240,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -38921,7 +39333,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -39049,7 +39463,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -39091,7 +39506,9 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -39266,7 +39683,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -39347,7 +39765,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -39392,7 +39811,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -40169,6 +40589,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -40344,7 +40767,9 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -40393,7 +40818,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -40620,7 +41046,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -40703,6 +41130,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -40791,7 +41221,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -41337,7 +41768,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -41420,6 +41852,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -41631,7 +42066,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -42077,6 +42513,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -42162,6 +42601,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -42285,7 +42727,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -42325,6 +42768,9 @@
       "V10"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -42366,7 +42812,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -42407,6 +42854,9 @@
       "V10"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -44957,7 +45407,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -45123,6 +45574,9 @@
       "Inline-2"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -45163,6 +45617,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -45205,7 +45662,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -45246,6 +45705,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -45425,7 +45887,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -45595,6 +46058,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -45969,6 +46435,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -46701,7 +47170,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -47438,7 +47908,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -48490,6 +48961,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -48532,6 +49006,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -49644,7 +50121,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -49691,7 +50169,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -49781,7 +50260,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -49826,7 +50306,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -50072,6 +50553,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -51525,7 +52009,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -51574,7 +52059,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -51617,7 +52103,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -51706,7 +52193,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -52016,7 +52504,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -52061,7 +52550,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -52107,7 +52597,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -52152,6 +52643,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -52314,6 +52808,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -52355,6 +52852,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -52398,6 +52898,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -52603,7 +53106,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -52648,7 +53152,9 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -52695,7 +53201,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -52743,7 +53250,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -53075,7 +53583,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -53256,7 +53765,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -53348,6 +53858,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -53806,7 +54319,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -53850,6 +54364,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -53933,7 +54450,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -53976,7 +54494,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -54018,6 +54537,10 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -54058,7 +54581,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -54105,7 +54629,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -54151,7 +54676,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -54198,7 +54724,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -54244,7 +54771,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -54340,6 +54868,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -54387,7 +54918,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -54662,7 +55194,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -54705,6 +55238,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -54745,6 +55281,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -54785,6 +55324,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -55335,7 +55877,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD",
@@ -55432,7 +55975,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD",
@@ -55477,6 +56021,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -55948,6 +56495,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -56283,6 +56833,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -56484,7 +57037,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -58840,6 +59394,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -58888,6 +59445,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -59292,7 +59852,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -59339,7 +59900,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -59511,7 +60073,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -59815,6 +60378,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -60287,6 +60853,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -60415,6 +60984,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -60538,6 +61110,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -60578,6 +61153,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -60620,7 +61199,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -60663,7 +61243,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -60708,7 +61289,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -60753,7 +61336,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -60801,7 +61385,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -60845,6 +61430,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -60927,7 +61515,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -60958,6 +61547,10 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "car_class": "Sedan",
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -61002,6 +61595,9 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "car_class": "Sedan",
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -61044,7 +61640,8 @@
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "car_class": "Hatchback",
     "pop_culture": null,
@@ -61087,7 +61684,8 @@
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "car_class": "Hatchback",
     "pop_culture": null,
@@ -61131,7 +61729,8 @@
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "car_class": "Hatchback",
     "pop_culture": null,
@@ -61175,6 +61774,10 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "car_class": "Hatchback",
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -61217,7 +61820,9 @@
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "car_class": "Hatchback",
     "pop_culture": null,
@@ -61263,6 +61868,10 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "car_class": "Hatchback",
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -61307,6 +61916,10 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "car_class": "Sedan",
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -61352,7 +61965,9 @@
     "country_of_origin": "Japanese",
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "car_class": "Sedan",
     "pop_culture": null,
@@ -61487,6 +62102,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -61979,6 +62597,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62020,6 +62641,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62060,6 +62684,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62647,6 +63274,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62689,6 +63320,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62730,6 +63365,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -62771,6 +63410,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62813,6 +63455,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -62854,6 +63499,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -63133,6 +63781,9 @@
       "Inline-2"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -63972,6 +64623,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -64243,6 +64897,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -64322,6 +64979,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -65541,6 +66201,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -65583,6 +66246,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -65625,6 +66291,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -65666,6 +66335,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -65709,6 +66381,9 @@
       "Inline-3"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -66127,6 +66802,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -66210,6 +66888,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -66504,6 +67185,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -66544,6 +67228,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -67159,6 +67846,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -67201,6 +67891,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -68205,7 +68898,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -69135,6 +69829,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -69178,6 +69875,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -69435,6 +70135,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -69476,6 +70179,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -69517,6 +70223,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -69911,6 +70620,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -69954,7 +70666,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -71237,6 +71950,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -71575,6 +72291,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -71618,6 +72337,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -71659,6 +72381,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -71743,6 +72469,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "FWD"
@@ -71830,6 +72560,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -71873,6 +72606,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -72376,6 +73112,9 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -72458,6 +73197,9 @@
       "V12"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -72544,6 +73286,10 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -73136,6 +73882,9 @@
       "V12"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -73568,7 +74317,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -73617,6 +74367,9 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -76120,6 +76873,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -76282,6 +77038,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -76325,6 +77085,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -76370,6 +77134,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -76415,7 +77182,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -77016,6 +77784,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -77094,7 +77865,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -77137,6 +77909,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -77179,6 +77954,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -77222,6 +78000,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -77442,6 +78223,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -77824,6 +78608,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -78089,6 +78876,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -78825,6 +79615,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -79151,7 +79944,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -79238,7 +80032,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -79488,7 +80283,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -79532,6 +80328,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -79572,6 +80371,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -80766,6 +81568,9 @@
       "Flat-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -80806,7 +81611,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -80886,7 +81692,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -80930,7 +81737,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -81228,7 +82037,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -81271,7 +82081,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -81352,6 +82163,9 @@
       "V4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -81392,6 +82206,9 @@
       "Flat-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -81434,7 +82251,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -81478,6 +82296,9 @@
       "V4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -85466,7 +86287,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -85592,7 +86414,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -85633,7 +86456,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -85674,6 +86498,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -85989,6 +86816,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -86069,7 +86899,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -86883,6 +87714,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -87081,7 +87915,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -87277,6 +88112,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -87634,6 +88472,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -87673,6 +88514,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -88488,7 +89332,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -90023,6 +90868,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -90070,7 +90918,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -90111,6 +90960,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -90152,7 +91004,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -90197,6 +91050,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -90241,6 +91097,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -90284,7 +91143,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -90328,6 +91188,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -90367,6 +91230,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -90410,7 +91277,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -90455,6 +91323,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -90499,7 +91370,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -90546,7 +91418,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -90802,6 +91675,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -91501,6 +92377,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -91585,6 +92464,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -91633,6 +92515,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -91677,6 +92562,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -91719,6 +92607,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -91759,6 +92650,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -91884,7 +92778,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -91931,7 +92826,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -92261,6 +93157,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -92708,6 +93607,9 @@
       "Rotary"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -92748,7 +93650,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -92790,7 +93693,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -92832,6 +93736,9 @@
       "Rotary"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -92874,7 +93781,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -92917,6 +93825,9 @@
       "Rotary"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -93870,6 +94781,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -94064,7 +94978,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -94110,7 +95025,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -94940,6 +95856,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -94985,6 +95904,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -95111,7 +96033,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -95485,7 +96408,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -95704,6 +96628,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -95879,6 +96806,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -95924,7 +96854,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -96150,7 +97081,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -96198,7 +97130,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -96247,7 +97180,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -96932,7 +97866,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -97080,7 +98015,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -97131,7 +98067,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -97426,6 +98363,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -97512,6 +98452,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -98467,7 +99410,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -98601,6 +99545,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -98644,6 +99591,9 @@
       "V12"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -98787,7 +99737,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -99542,6 +100493,9 @@
       "V8"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -99628,7 +100582,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -99801,7 +100756,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -99845,7 +100801,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -99971,6 +100928,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -100059,7 +101019,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -100102,6 +101063,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -100184,6 +101148,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -100268,6 +101235,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -100440,7 +101410,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -100532,6 +101503,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -100574,7 +101548,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -100622,7 +101597,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -100669,7 +101645,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -100839,7 +101816,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -101055,7 +102033,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -101858,6 +102837,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -101981,6 +102963,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -102021,6 +103006,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -102103,6 +103091,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -102142,6 +103133,10 @@
       "Inline-6"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -102688,6 +103683,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -103517,7 +104515,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -103693,7 +104692,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -103877,7 +104877,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -103920,6 +104921,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -104172,6 +105176,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -104215,7 +105222,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -104260,7 +105268,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -104305,7 +105314,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -104472,7 +105482,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD",
@@ -104517,6 +105528,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -104561,6 +105575,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -105512,6 +106529,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -105559,6 +106579,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -105606,7 +106629,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -105651,6 +106676,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -105697,6 +106726,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -105738,6 +106770,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -106458,6 +107493,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -107355,6 +108393,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -107396,6 +108437,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -107439,7 +108483,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -107481,7 +108526,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -107526,7 +108572,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -107568,6 +108615,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -107609,6 +108659,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -107772,6 +108825,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -108056,6 +109112,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -110037,6 +111096,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -110630,7 +111692,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -110677,7 +111740,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -110723,7 +111787,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -110806,6 +111871,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -111346,7 +112414,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -111390,7 +112460,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -111672,6 +112744,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -111718,7 +112793,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -111858,7 +112934,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -111899,6 +112976,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -111941,6 +113021,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -111983,6 +113066,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -112114,7 +113200,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -112158,7 +113245,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -112203,7 +113291,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -112248,7 +113337,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -112294,7 +113385,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -112340,6 +113432,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -112382,6 +113477,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -112424,6 +113522,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -112539,6 +113640,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -112699,6 +113803,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -112740,6 +113847,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -112944,6 +114054,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -113319,6 +114432,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -113360,7 +114476,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -113608,7 +114725,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113697,7 +114815,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113745,7 +114864,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113794,7 +114914,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113842,7 +114963,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113890,7 +115012,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113937,7 +115060,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -113986,6 +115110,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -114030,6 +115157,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -114074,6 +115204,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -114117,6 +115250,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -114203,7 +115339,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114250,7 +115387,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114295,7 +115433,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114341,7 +115480,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114387,7 +115527,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114431,7 +115572,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114476,7 +115618,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114519,6 +115662,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -114563,7 +115709,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -114608,6 +115755,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -114649,6 +115799,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -115039,6 +116192,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -115085,7 +116241,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -115129,7 +116286,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -115175,7 +116333,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -115222,7 +116381,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -115268,7 +116428,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -115352,6 +116513,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -115394,7 +116558,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -115438,7 +116603,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -115482,7 +116648,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -115527,6 +116694,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -115570,7 +116740,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -115653,6 +116825,10 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -115695,6 +116871,10 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -115735,6 +116915,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -115898,6 +117081,9 @@
       "V8"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -116561,6 +117747,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -116606,7 +117795,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -116654,7 +117844,9 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -116703,7 +117895,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -116750,7 +117943,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -116895,6 +118089,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -116980,6 +118177,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -117020,6 +118220,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -117104,6 +118307,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -117150,7 +118356,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -117196,6 +118403,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -117417,6 +118627,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -117770,7 +118983,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -117820,7 +119034,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -117865,7 +119080,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -117907,7 +119123,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -117949,7 +119166,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -117993,7 +119212,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -118041,7 +119261,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -118208,6 +119429,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -118427,6 +119651,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -118864,6 +120091,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -118952,6 +120182,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -118999,7 +120232,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -119046,7 +120280,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -119517,6 +120752,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -119771,7 +121009,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -119814,7 +121053,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -119943,7 +121183,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -120300,7 +121541,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -120389,7 +121631,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -120434,7 +121677,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -120526,7 +121770,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -120795,7 +122040,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -120886,7 +122132,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -120933,7 +122180,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -121153,7 +122401,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -121291,7 +122540,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -121774,6 +123024,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -121951,7 +123204,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122039,6 +123293,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -122126,7 +123383,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122174,7 +123432,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122305,6 +123564,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -122348,7 +123610,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122443,7 +123706,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122490,7 +123754,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122620,6 +123885,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -122710,7 +123978,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122754,7 +124023,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -122798,6 +124068,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -122921,6 +124194,9 @@
       "Electric"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "RWD",
@@ -123090,7 +124366,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -123135,7 +124412,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -123421,7 +124699,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123465,7 +124744,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123510,7 +124790,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123551,6 +124832,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -123594,7 +124878,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123638,7 +124923,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123682,7 +124968,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123728,7 +125015,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123772,7 +125060,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123818,7 +125107,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123863,7 +125153,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123907,7 +125198,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -123951,7 +125243,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -124140,7 +125433,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -124186,7 +125480,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -124304,7 +125599,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -124386,6 +125682,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -124428,6 +125727,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -124469,6 +125771,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -124510,6 +125815,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -124551,6 +125859,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -124794,6 +126105,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -124835,6 +126149,9 @@
       "V6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -125088,6 +126405,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -125129,7 +126449,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -125175,6 +126496,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -125216,7 +126540,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -125262,7 +126587,8 @@
     "body_style": "Coupe",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -125308,7 +126634,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -125354,7 +126681,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -125480,6 +126808,10 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -125521,6 +126853,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -125561,6 +126896,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -125609,7 +126947,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -125652,7 +126991,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -125695,7 +127035,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -125818,6 +127159,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -125862,7 +127206,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -125908,7 +127253,9 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -125952,7 +127299,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -126036,7 +127384,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -126081,7 +127430,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -126243,6 +127593,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -127800,6 +129154,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -127839,6 +129196,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -127881,6 +129241,9 @@
       "V8"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -127923,7 +129286,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -128005,7 +129369,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -128633,6 +129998,9 @@
       "Flat-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -128673,6 +130041,9 @@
       "Flat-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -128715,6 +130086,9 @@
       "Flat-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -128776,6 +130150,9 @@
       "Flat-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -128815,6 +130192,9 @@
       "Flat-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -128944,6 +130324,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -128993,7 +130376,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD",
@@ -129040,6 +130424,9 @@
       "V8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -129607,6 +130994,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -129736,7 +131126,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -129825,7 +131216,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -130232,6 +131624,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -130274,7 +131669,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -130572,6 +131968,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -131156,6 +132555,9 @@
       "Inline-4"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -131240,6 +132642,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -131718,7 +133123,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -131803,7 +133209,9 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -131848,7 +133256,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -131894,7 +133303,8 @@
     "body_style": "Hatchback",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -131940,7 +133350,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -132024,6 +133435,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -133299,6 +134713,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -133809,6 +135226,9 @@
       "V12"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -134809,7 +136229,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -135111,7 +136532,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -135155,7 +136577,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -135198,6 +136621,9 @@
       "V6"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -135400,6 +136826,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -135779,7 +137208,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -135862,6 +137292,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -136026,7 +137459,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -136074,7 +137508,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -136122,7 +137557,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -136459,6 +137895,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -136499,6 +137938,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -136739,6 +138181,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -136985,7 +138430,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -137542,7 +138988,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -137588,7 +139035,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -137635,7 +139083,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -137683,7 +139132,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -137771,6 +139221,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -138022,7 +139475,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -138068,7 +139522,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -138114,7 +139569,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -138582,6 +140038,9 @@
       "Inline-3"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -138856,6 +140315,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -138896,7 +140358,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -138938,7 +140401,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -138981,7 +140445,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139024,6 +140489,9 @@
       "Inline-8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -139065,7 +140533,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139107,7 +140576,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139231,7 +140701,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -139275,6 +140746,9 @@
       "Inline-8"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -139514,7 +140988,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139559,7 +141034,8 @@
     "body_style": "Sedan",
     "also_body_styles": [
       "Convertible",
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139603,7 +141079,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139647,7 +141124,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -139689,7 +141167,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -140632,7 +142111,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -140720,6 +142200,9 @@
       "Flat-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -140762,6 +142245,9 @@
       "Flat-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -140804,6 +142290,9 @@
       "Flat-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -141271,7 +142760,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -141315,7 +142805,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -141360,7 +142852,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -141486,6 +142980,9 @@
       "Flat-4"
     ],
     "body_style": "Wagon",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -141527,6 +143024,9 @@
       "Flat-6"
     ],
     "body_style": "Wagon",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -141568,6 +143068,9 @@
       "Flat-6"
     ],
     "body_style": "Wagon",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -142058,6 +143561,9 @@
       "Flat-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -142141,6 +143647,9 @@
       "Flat-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "AWD"
     ],
@@ -142312,6 +143821,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -142400,7 +143912,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -143613,7 +145126,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -143660,6 +145174,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "4WD"
@@ -143702,6 +145219,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "4WD"
@@ -143747,6 +145267,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "4WD"
@@ -143832,6 +145355,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -144225,6 +145751,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
@@ -145195,7 +146724,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -145239,7 +146769,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -145617,6 +147148,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -145706,7 +147240,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD"
@@ -146000,6 +147535,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -146041,6 +147579,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -146082,7 +147623,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "RWD"
@@ -146125,7 +147667,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -146170,7 +147713,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -146214,7 +147758,8 @@
     ],
     "body_style": "Coupe",
     "also_body_styles": [
-      "Convertible"
+      "Convertible",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -146258,6 +147803,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -146548,7 +148096,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -146637,7 +148186,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -146685,7 +148235,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -146729,7 +148280,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -146773,7 +148325,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -146817,7 +148371,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -146861,6 +148417,9 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD",
       "RWD"
@@ -146905,7 +148464,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -146951,7 +148512,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -146998,7 +148561,9 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback",
+      "Coupe"
     ],
     "drivetrain": [
       "FWD",
@@ -147043,7 +148608,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -147088,6 +148654,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -147130,7 +148699,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -147692,7 +149262,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -147734,7 +149305,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -147777,7 +149349,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -147823,7 +149396,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -150459,6 +152033,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -150946,6 +152523,9 @@
       "Inline-6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -150975,6 +152555,9 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -151014,6 +152597,9 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -151055,6 +152641,9 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -151098,6 +152687,9 @@
     ],
     "country_of_origin": "Japanese",
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -151373,6 +152965,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151413,7 +153008,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -151456,6 +153052,10 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151497,6 +153097,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151867,6 +153470,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151909,6 +153515,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151953,6 +153562,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -151998,6 +153610,9 @@
       "Inline-3"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD",
       "AWD"
@@ -152041,6 +153656,9 @@
       "V8"
     ],
     "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -152451,6 +154069,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -153147,6 +154768,10 @@
       "Inline-4"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback",
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -153188,7 +154813,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD"
@@ -153399,6 +155025,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -153441,6 +155070,9 @@
       "Inline-6"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -154327,7 +155959,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD",
@@ -154632,6 +156265,9 @@
       "V6"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -154762,6 +156398,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -155595,7 +157234,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "RWD",
@@ -156272,7 +157912,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD"
@@ -156710,7 +158351,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Hatchback"
     ],
     "drivetrain": [
       "FWD",
@@ -156843,6 +158485,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -156885,7 +158530,8 @@
     ],
     "body_style": "Hatchback",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Sedan"
     ],
     "drivetrain": [
       "FWD"
@@ -156929,6 +158575,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -156972,6 +158621,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -157016,6 +158668,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -157101,6 +158756,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -157142,6 +158800,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -157183,6 +158844,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -158453,7 +160117,8 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
-      "Wagon"
+      "Wagon",
+      "Coupe"
     ],
     "drivetrain": [
       "RWD"
@@ -158496,6 +160161,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "RWD"
     ],
@@ -158539,6 +160207,9 @@
       "Inline-4"
     ],
     "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -158581,6 +160252,9 @@
       "Inline-4"
     ],
     "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "FWD"
     ],
@@ -159059,6 +160733,9 @@
       "Electric"
     ],
     "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
     "drivetrain": [
       "RWD",
       "AWD"
