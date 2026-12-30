@@ -21,7 +21,7 @@ export const MATCH = {
   engine_layout: (c, v) => c.engine_layouts.includes(v),
   body_style: (c, v) => bodyStyleValues(c).includes(v),
   drivetrain: (c, v) => c.drivetrain.includes(v),
-  car_class: (c, v) => c.car_class === v,
+  car_class: (c, v) => carClassValues(c).includes(v),
   power_output: (c, v) => c.power_output_ranges.includes(v),
   transmission: (c, v) => c.transmission.includes(v),
   fuel_type: (c, v) => c.fuel_type.includes(v),
@@ -45,6 +45,19 @@ function bodyStyleValues(car) {
   return [car.body_style, ...(car.also_body_styles ?? [])];
 }
 
+/**
+ * The curated class, plus Wagon for a car also sold as one. Boards use "Wagon"
+ * both as a body style and as a class, under the same label, so a car that
+ * answers one has to answer the other.
+ *
+ * @param {import('./types').Car} car
+ * @returns {string[]}
+ */
+function carClassValues(car) {
+  return car.also_body_styles?.includes("Wagon") && car.car_class !== "Wagon"
+    ? [car.car_class, "Wagon"] : [car.car_class];
+}
+
 /** @type {Record<import('./types').ParameterType, (car: import('./types').Car) => string[]>} */
 export const VALUES = {
   brand: (c) => c.brands,
@@ -53,7 +66,7 @@ export const VALUES = {
   engine_layout: (c) => c.engine_layouts,
   body_style: bodyStyleValues,
   drivetrain: (c) => c.drivetrain,
-  car_class: (c) => [c.car_class],
+  car_class: carClassValues,
   power_output: (c) => c.power_output_ranges,
   transmission: (c) => c.transmission,
   fuel_type: (c) => c.fuel_type,

@@ -18,7 +18,7 @@ export interface Car {
   decades: string[];
   engine_layouts: string[];
   body_style: string;
-  /** Other body styles this generation was sold in. Only Convertible is filled in so far. */
+  /** Other body styles this generation was sold in. Only Convertible and Wagon are filled in so far. */
   also_body_styles?: string[];
   drivetrain: string[];
   car_class: string;

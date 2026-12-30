@@ -202,6 +202,9 @@ languages: 25,000+ is 1 point, 12,000+ is 2, 5,500+ is 3, 2,500+ is 4, and
 anything less, or no article, is 5. **A new nameplate must be added to a tier**
 or `curation.test.mjs` fails. Check that the article is about that car: an index
 page or a shared article gives a misleading count.
+A version of a car (Cayenne Coupe) scores at most one point above the main car;
+a test enforces it, and `OWN_CAR` there lists different cars that only share a
+name (Mustang Mach-E).
 Some tiers are set by hand on purpose: views measure curiosity, not how familiar
 a car is on the road (Ford Escape is 1, Porsche Cayenne 2). Do not "correct" them.
 
@@ -245,7 +248,7 @@ interface Car {
 | Engine Layout | `car.engine_layouts.includes(param)` |
 | Body Style | `car.body_style === param` or `car.also_body_styles?.includes(param)` |
 | Drivetrain | `car.drivetrain.includes(param)` |
-| Car Class | `car.car_class === param` |
+| Car Class | `car.car_class === param`; Wagon also accepts `also_body_styles` |
 | Power Output | `car.power_output_ranges.includes(param)` |
 | Transmission | `car.transmission.includes(param)` |
 | Fuel Type | `car.fuel_type.includes(param)` |
@@ -274,7 +277,7 @@ node scripts/derive-fields.mjs
 ### Curation Rules
 - HP figures pre-1972 are gross ratings (engine on stand); post-1972 are net (SAE). Use whichever figure is commonly cited in enthusiast references for consistency.
 - `body_style` is a single value — pick the primary/most iconic body for that model (e.g., Mustang → Coupe, not Fastback or Convertible)
-- `also_body_styles` lists other bodies **that same generation** was sold in, and counts as a correct answer. **Only Convertible is filled in so far** (515 records, 2026-12-30); wagons, sedans, hatchbacks and coupes still answer by main body only. `ALSO_BODY_STYLES` in `scripts/lib/curation.mjs` rejects any other style until the whole catalog has been checked for it, because a half-filled style accepts some cars and refuses others for no reason a player can see. Set it on every new record whose generation had a convertible. Leave it off when the open version is its own entry (Cayman/Boxster, Mini Cooper/Convertible, GranTurismo/GranCabrio), when it was a targa, a prototype or a one-off, and when a Wikipedia fact box lists it for the nameplate but not that generation (Mustang II, 1970–81 Camaro).
+- `also_body_styles` lists other bodies **that same generation** was sold in, and counts as a correct answer. **Only Convertible (515 records) and Wagon (551) are filled in so far**, 2026-12-30; sedans, hatchbacks and coupes still answer by main body only. `ALSO_BODY_STYLES` in `scripts/lib/curation.mjs` rejects any other style until the whole catalog has been checked for it, because a half-filled style accepts some cars and refuses others for no reason a player can see. Set it on every new record whose generation had a convertible or a wagon. A car tagged Wagon also answers the Wagon *class*, because boards show both under the same label. Leave it off when the open version is its own entry (Cayman/Boxster, Mini Cooper/Convertible, GranTurismo/GranCabrio), when it was a targa, a prototype or a one-off, and when a Wikipedia fact box lists it for the nameplate but not that generation (Mustang II, 1970–81 Camaro).
 - `manufacturer_still_active` refers to the **brand**, not the specific model
 - Production years use the **global launch**, not the US launch (Prius 1997, not 2001; Kicks 2016, not 2018). This covers the same car reaching a market later — it does not pull in an earlier car sold under a different name, so the VW Taos starts in 2020 even though the Tharu it restyles has been built in China since 2018.
 - Record the full line-up for the generation, including engines never sold in the US — that is what widens `fuel_type` and `power_output_ranges` correctly.
