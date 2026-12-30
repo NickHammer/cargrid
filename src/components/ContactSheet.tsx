@@ -10,6 +10,7 @@ import { localDateString, formatDisplayDate, weekDates } from "@/lib/date";
 import { peekGameState } from "@/lib/storage";
 import type { Car, GameState } from "@/lib/types";
 import { solvedCount } from "@/lib/game";
+import { nicheTotal, MAX_NICHE } from "@/lib/niche";
 import HowToPlay from "./HowToPlay";
 import ThemeToggle from "./ThemeToggle";
 import ShareResult from "./ShareResult";
@@ -148,6 +149,7 @@ export function ScoreRail({ state, archive, finished, stats, played }: {
     <EditionCar archive={archive} />
     <div className="score-pair" role="status">
       <div><strong>{solved}<small>/9</small></strong> Solved</div>
+      <div><strong>{nicheTotal(state, getCarById)}<small>/{MAX_NICHE}</small></strong> Niche</div>
       <div><strong>{9-state.guessesUsed}</strong> Guesses left</div>
     </div>
     </div>

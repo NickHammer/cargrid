@@ -19,9 +19,9 @@ export const MATCH = {
   country_of_origin: (c, v) => c.country_of_origin === v,
   decade: (c, v) => c.decades.includes(v),
   engine_layout: (c, v) => c.engine_layouts.includes(v),
-  body_style: (c, v) => c.body_style === v,
+  body_style: (c, v) => bodyStyleValues(c).includes(v),
   drivetrain: (c, v) => c.drivetrain.includes(v),
-  car_class: (c, v) => c.car_class === v,
+  car_class: (c, v) => carClassValues(c).includes(v),
   power_output: (c, v) => c.power_output_ranges.includes(v),
   transmission: (c, v) => c.transmission.includes(v),
   fuel_type: (c, v) => c.fuel_type.includes(v),
@@ -34,15 +34,41 @@ export const MATCH = {
   parent_group: (c, v) => parentGroupValues(c).includes(v),
 };
 
+/**
+ * The main body style, then any others that generation was also sold in, so a
+ * Mustang answers both Coupe and Convertible.
+ *
+ * @param {import('./types').Car} car
+ * @returns {string[]}
+ */
+function bodyStyleValues(car) {
+  return [car.body_style, ...(car.also_body_styles ?? [])];
+}
+
+/** Words that are both a body style and a class, shown under the same label. */
+const BODY_CLASSES = ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Truck"];
+
+/**
+ * The curated class, plus any body style that is also a class. A player sees
+ * only the word "Coupe" and cannot tell which kind a board means, so a car that
+ * answers the body style has to answer the class too.
+ *
+ * @param {import('./types').Car} car
+ * @returns {string[]}
+ */
+function carClassValues(car) {
+  return [...new Set([car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))])];
+}
+
 /** @type {Record<import('./types').ParameterType, (car: import('./types').Car) => string[]>} */
 export const VALUES = {
   brand: (c) => c.brands,
   country_of_origin: (c) => [c.country_of_origin],
   decade: (c) => c.decades,
   engine_layout: (c) => c.engine_layouts,
-  body_style: (c) => [c.body_style],
+  body_style: bodyStyleValues,
   drivetrain: (c) => c.drivetrain,
-  car_class: (c) => [c.car_class],
+  car_class: carClassValues,
   power_output: (c) => c.power_output_ranges,
   transmission: (c) => c.transmission,
   fuel_type: (c) => c.fuel_type,

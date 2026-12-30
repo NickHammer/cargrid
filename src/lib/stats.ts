@@ -2,6 +2,8 @@ import type { GameState } from "./types";
 import { PREFIX } from "./storage";
 import { isGameOver, solvedCount } from "./game";
 import { localDateString } from "./date";
+import { getCarById } from "./cars";
+import { nicheTotal, MAX_NICHE } from "./niche";
 
 /**
  * All-time stats and the shareable result card.
@@ -117,10 +119,10 @@ export function shareText(state: GameState, url = "cargrid.fun"): string {
     );
   }
 
-  // Two fractions side by side ("7/9 · 9/9 guesses") read as a contradiction,
-  // so the guess count is plain.
+  // No guess count: a board only ends when it is solved or nine guesses are
+  // spent, and nine squares need nine guesses, so it would always say nine.
   const score = solved === 9 ? "9/9 — perfect" : `${solved}/9`;
-  const guesses = `${state.guessesUsed} guess${state.guessesUsed === 1 ? "" : "es"}`;
+  const niche = `Niche ${nicheTotal(state, getCarById)}/${MAX_NICHE}`;
 
-  return [`CarGrid ${state.date}`, `${score} · ${guesses}`, "", ...rows, "", url].join("\n");
+  return [`CarGrid ${state.date}`, `${score} · ${niche}`, "", ...rows, "", url].join("\n");
 }

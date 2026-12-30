@@ -17,6 +17,79 @@ import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
 import { weekDates } from "../src/lib/date.ts";
+import { nichePoints, nicheTotal, rarestFind } from "../src/lib/niche.ts";
+
+test("every nameplate has exactly one niche tier", () => {
+  const read = f => JSON.parse(fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8"));
+  const tiers = read("niche.json");
+  assert.deepEqual(Object.keys(tiers), ["1", "2", "3", "4", "5"]);
+  const listed = Object.values(tiers).flat();
+  const names = new Set(groupByNameplate(read("cars.json")).keys());
+  assert.deepEqual(listed.filter((n, i) => listed.indexOf(n) !== i), [], "listed twice in data/niche.json");
+  assert.deepEqual([...names].filter(n => !listed.includes(n)), [], "add these to a tier in data/niche.json");
+  assert.deepEqual(listed.filter(n => !names.has(n)), [], "in data/niche.json but not in the game");
+});
+
+// Different cars that only borrow a famous name, so their points stand alone.
+const OWN_CAR = new Set([
+  "Ford Bronco Sport",
+  "Ford Mustang Mach-E",
+  "Ford Transit Connect",
+  "Land Rover Range Rover Velar",
+  "Mercedes-AMG GT 4-Door Coupé",
+  "Mitsubishi Eclipse Cross",
+  "Mitsubishi Pajero iO / Pinin",
+  "Toyota Prius v",
+  "Toyota Prius c / Aqua",
+  "BMW 6 Series Gran Turismo",
+  "Chrysler 300 Letter Series",
+  "Citroën C4 Cactus",
+  "Fiat 124 Spider",
+  "Fiat 500 Topolino",
+  "Ford Bronco II",
+  "Ford Explorer Sport Trac",
+  "Lincoln Continental Mark II",
+  "Lincoln Continental Mark III",
+  "Lincoln Continental Mark IV",
+  "Lincoln Continental Mark V",
+  "Lincoln Continental Mark VI",
+  "Mercedes-Benz 190 SL",
+  "Oldsmobile Cutlass Ciera",
+  "Oldsmobile Cutlass Calais",
+  "Volkswagen Atlas Cross Sport",
+  "Alpina B8 4.6",
+  "Buick Electra E5",
+  "Ford Ka Plus",
+  "Jeep Wagoneer S",
+  "Lotus Europa S",
+  "Suzuki Grand Vitara (India)",
+  "Suzuki Grand Vitara XL-7",
+]);
+
+test("a version of a car scores at most one point above the main car", () => {
+  const tiers = JSON.parse(fs.readFileSync(new URL("../data/niche.json", import.meta.url), "utf8"));
+  const points = new Map(Object.entries(tiers).flatMap(([p, names]) => names.map(n => [n, Number(p)])));
+  assert.deepEqual([...OWN_CAR].filter(n => !points.has(n)), [], "no longer in the game");
+  const over = [];
+  for (const [name, p] of points) {
+    if (OWN_CAR.has(name)) continue;
+    for (const [main, q] of points) {
+      if ((name.startsWith(main + " ") || name.startsWith(main + "-")) && p > q + 1) over.push(`${name} ${p}, ${main} ${q}`);
+    }
+  }
+  assert.deepEqual(over, [], "lower these, or add a truly different car to OWN_CAR");
+});
+
+test("niche score counts solved squares only and ignores cars that left the game", () => {
+  const cars = { a: { make: "Ford", model: "Mustang" }, b: { make: "Spyker", model: "C4" } };
+  const cell = (carId, solved = true) => ({ carId, solved });
+  const state = { cells: [cell("a"), cell("b"), cell("gone"), cell(null, false)] };
+  assert.equal(nichePoints(cars.a), 1);
+  assert.equal(nichePoints(cars.b), 5);
+  assert.equal(nicheTotal(state, id => cars[id]), 6);
+  assert.equal(rarestFind(state, id => cars[id]), cars.b);
+  assert.equal(rarestFind({ cells: [cell(null, false)] }, id => cars[id]), null);
+});
 
 test("weekly navigation starts Monday and keeps Sunday in the same week", () => {
   const days = weekDates("2026-12-24");
@@ -165,6 +238,39 @@ test("new image downloads reject incomplete, restrictive or mismatched license m
   assert.equal(reviewImageLicense({ ...meta, LicenseUrl: { value: "https://example.com/license" } }), null);
   assert.equal(reviewImageLicense({ ...meta, LicenseUrl: { value: "https://creativecommons.org/licenses/by/4.0/" } }), null);
   assert.equal(reviewImageLicense({ ...meta, Artist: { value: "" } }), null);
+});
+
+test("a car answers for every body style it was sold in, and only those", () => {
+  const byId = new Map(cars.map((c) => [c.id, c]));
+  const is = (id, style) => MATCH.body_style(byId.get(id), style);
+  for (const id of ["lexus-lc-g1", "ford-mustang-g1"]) {
+    assert.ok(is(id, "Coupe"), `${id} is still a Coupe`);
+    assert.ok(is(id, "Convertible"), `${id} also came as a Convertible`);
+  }
+  // No convertible was sold, or the open version is its own entry (Boxster).
+  for (const id of ["porsche-cayman-g1", "ford-mustang-g2", "chevrolet-camaro-g2", "toyota-2000gt-g1"]) {
+    assert.ok(!is(id, "Convertible"), `${id} was not sold as a Convertible`);
+  }
+  // "Wagon" is both a body style and a class, with one label on the board.
+  for (const id of ["bmw-3-series-g3", "mitsubishi-lancer-evolution-ix-g1"]) {
+    assert.ok(is(id, "Wagon") && is(id, "Sedan"), id);
+    assert.ok(MATCH.car_class(byId.get(id), "Wagon") && MATCH.car_class(byId.get(id), byId.get(id).car_class), id);
+  }
+  assert.ok(!is("mitsubishi-lancer-evolution-v-g1", "Wagon"), "only the Evolution IX came as a wagon");
+  for (const [id, style] of [["honda-civic-g6", "Sedan"], ["honda-civic-g6", "Coupe"], ["honda-civic-g10", "Hatchback"],
+    ["bmw-3-series-g3", "Coupe"], ["ford-mustang-g3", "Hatchback"], ["dodge-dart-g4", "Sedan"]]) {
+    assert.ok(is(id, style) && MATCH.car_class(byId.get(id), style), `${id} was sold as a ${style}`);
+  }
+  for (const [id, style] of [["honda-civic-g11", "Coupe"], ["ford-mustang-g7", "Hatchback"], ["bmw-3-series-g7", "Coupe"], ["holden-commodore-g1", "Coupe"]]) {
+    assert.ok(!is(id, style), `${id} was not sold as a ${style}`);
+  }
+  // Every car that shows under one of the shared words answers it either way.
+  for (const c of cars) for (const v of ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Truck", "Minivan", "Van"]) {
+    if (MATCH.body_style(c, v)) assert.ok(MATCH.car_class(c, v), `${c.id} ${v}`);
+  }
+  const lc = byId.get("lexus-lc-g1");
+  assert.ok(validateCar({ ...lc, also_body_styles: ["Coupe"] }).length && validateCar({ ...lc, also_body_styles: ["SUV"] }).length, "repeats or unchecked styles are rejected");
+  assert.ok(validateCar({ ...lc, also_body_styles: [] }).length, "an empty list is rejected");
 });
 
 test("current published cars satisfy schema invariants", () => {

@@ -4,6 +4,8 @@ import { MATCH, VALUES, IDENTITY_TYPES, nameplateKey, hasDistinctSolution } from
 import { canonicalMakeName } from "../make-names.mjs";
 
 export const CAR_CLASSES = ["Muscle Car", "Sports Car", "Supercar", "Hypercar", "Hot Hatch", "SUV", "Off-Road", "Pickup Truck", "Sedan", "Coupe", "Hatchback", "Wagon", "Minivan", "Van"];
+// Styles checked across the whole catalog. Add one only after doing the same for it.
+export const ALSO_BODY_STYLES = ["Convertible", "Wagon", "Sedan", "Hatchback", "Coupe"];
 export const FACT_FIELDS = ["engine_position", "powertrains"];
 const required = ["id", "make", "model", "generation", "brands", "country_of_origin", "production_start", "production_end", "decades", "engine_layouts", "body_style", "drivetrain", "car_class", "power_output_hp_min", "power_output_hp_max", "power_output_ranges", "transmission", "fuel_type", "pop_culture", "price_at_launch_usd", "manufacturer_still_active", "image_url"];
 const arrays = ["brands", "decades", "engine_layouts", "drivetrain", "power_output_ranges", "transmission", "fuel_type"];
@@ -33,6 +35,11 @@ export function validateCar(car) {
   if (!validPower) errors.push("invalid horsepower range");
   else if (!isDeepStrictEqual(car.power_output_ranges, derivePowerRanges(car.power_output_hp_min, car.power_output_hp_max))) errors.push("stale power buckets");
   if (!CAR_CLASSES.includes(car.car_class)) errors.push("unknown car_class");
+  if (car.also_body_styles !== undefined) {
+    const also = car.also_body_styles;
+    if (!Array.isArray(also) || !also.length || also.some((v) => !ALSO_BODY_STYLES.includes(v))) errors.push("invalid also_body_styles");
+    else if (also.includes(car.body_style) || new Set(also).size !== also.length) errors.push("duplicate also_body_styles values");
+  }
   if (typeof car.manufacturer_still_active !== "boolean") errors.push("manufacturer_still_active must be boolean");
   if (car.pop_culture !== null && (!Array.isArray(car.pop_culture) || car.pop_culture.some((v) => !nonempty(v)))) errors.push("invalid pop_culture");
   if (car.price_at_launch_usd !== null && (!Number.isFinite(car.price_at_launch_usd) || car.price_at_launch_usd < 0)) errors.push("invalid launch price");

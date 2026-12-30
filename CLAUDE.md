@@ -189,6 +189,25 @@ and the schedule was regenerated from the following day; dates through
 the id of the generation that filled it, and used nameplates are derived from it
 by `usedNameplateKeys`, so boards saved before the change still load.
 
+### Niche score
+
+Each correct answer earns 1 (everyone knows it) to 5 (deep cut) points, 45 at
+most. `data/niche.json` lists every nameplate under its points and
+`src/lib/niche.ts` reads it. Points are looked up from the saved `carId`, never
+stored, so old boards have a score too. The dropdown must not show points: that
+would tell the player which answer to pick.
+
+The tiers come from Wikipedia page views for November 2026, added up over seven
+languages: 25,000+ is 1 point, 12,000+ is 2, 5,500+ is 3, 2,500+ is 4, and
+anything less, or no article, is 5. **A new nameplate must be added to a tier**
+or `curation.test.mjs` fails. Check that the article is about that car: an index
+page or a shared article gives a misleading count.
+A version of a car (Cayenne Coupe) scores at most one point above the main car;
+a test enforces it, and `OWN_CAR` there lists different cars that only share a
+name (Mustang Mach-E).
+Some tiers are set by hand on purpose: views measure curiosity, not how familiar
+a car is on the road (Ford Escape is 1, Porsche Cayenne 2). Do not "correct" them.
+
 ## Car Data Schema
 
 ```typescript
@@ -203,7 +222,8 @@ interface Car {
   production_end: number | null;    // first gen end year — 1973, or null if still running
   decades: string[];                // ["1960s", "1970s"] — derived from production years, stored for lookup
   engine_layouts: string[];         // ["V8", "Inline-6"] — all options offered at release
-  body_style: string;               // "Coupe" — single value
+  body_style: string;               // "Coupe" — the main body, single value
+  also_body_styles?: string[];      // ["Convertible"] — other bodies this generation was sold in
   drivetrain: string[];             // ["RWD"] or ["RWD", "AWD"] if multiple offered
   car_class: string;                // "Muscle Car" — strict, curated, single value
   power_output_hp_min: number;      // weakest engine option at release
@@ -226,9 +246,9 @@ interface Car {
 | Country of Origin | `car.country_of_origin === param` |
 | Decade | `car.decades.includes(param)` |
 | Engine Layout | `car.engine_layouts.includes(param)` |
-| Body Style | `car.body_style === param` |
+| Body Style | `car.body_style === param` or `car.also_body_styles?.includes(param)` |
 | Drivetrain | `car.drivetrain.includes(param)` |
-| Car Class | `car.car_class === param` |
+| Car Class | `car.car_class === param`; Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck also accept any car with that body style |
 | Power Output | `car.power_output_ranges.includes(param)` |
 | Transmission | `car.transmission.includes(param)` |
 | Fuel Type | `car.fuel_type.includes(param)` |
@@ -257,6 +277,7 @@ node scripts/derive-fields.mjs
 ### Curation Rules
 - HP figures pre-1972 are gross ratings (engine on stand); post-1972 are net (SAE). Use whichever figure is commonly cited in enthusiast references for consistency.
 - `body_style` is a single value — pick the primary/most iconic body for that model (e.g., Mustang → Coupe, not Fastback or Convertible)
+- `also_body_styles` lists other bodies **that same generation** was sold in, and counts as a correct answer. Filled in 2026-12-30: Convertible (515 records), Wagon (551), Coupe (397), Hatchback (267), Sedan (225). `ALSO_BODY_STYLES` in `scripts/lib/curation.mjs` rejects any other style until the whole catalog has been checked for it, because a half-filled style accepts some cars and refuses others for no reason a player can see. Set it on every new record. Coupe means a two-door coupe or hardtop, not a two-door sedan, a "coupe utility" pickup or a folding hardtop. Hatchback includes sports coupes known for a rear hatch (Supra, 350Z, Fox Mustang, Corvette C4–C7). Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck are also *classes*, and boards show both under the same label, so a car with one of those bodies answers the class too: a Mustang answers a Coupe class square, a Wrangler an SUV one. `car_class` itself stays strict. Leave it off when the open version is its own entry (Cayman/Boxster, Mini Cooper/Convertible, GranTurismo/GranCabrio), when it was a targa, a prototype or a one-off, and when a Wikipedia fact box lists it for the nameplate but not that generation (Mustang II, 1970–81 Camaro).
 - `manufacturer_still_active` refers to the **brand**, not the specific model
 - Production years use the **global launch**, not the US launch (Prius 1997, not 2001; Kicks 2016, not 2018). This covers the same car reaching a market later — it does not pull in an earlier car sold under a different name, so the VW Taos starts in 2020 even though the Tharu it restyles has been built in China since 2018.
 - Record the full line-up for the generation, including engines never sold in the US — that is what widens `fuel_type` and `power_output_ranges` correctly.
