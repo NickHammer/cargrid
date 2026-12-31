@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Archivo_Black } from "next/font/google";
 import "./globals.css";
 import "./contact-sheet.css";
 import Analytics from "@/components/Analytics";
+import { SITE_URL } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -24,8 +25,13 @@ const display = Archivo_Black({
 });
 
 export const metadata: Metadata = {
-  title: "CarGrid.fun",
-  description: "A daily car guessing grid game.",
+  metadataBase: new URL(SITE_URL),
+  title: "CarGrid: the daily car guessing game",
+  description: "Nine squares, nine guesses. Name a car that fits both clues, and score more for rarer picks. Free, with a new grid every day.",
+  // The picture is src/app/opengraph-image.png. Titles and descriptions come
+  // from each page, so a shared archive link names its own date.
+  openGraph: { type: "website", siteName: "CarGrid", locale: "en_US" },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({

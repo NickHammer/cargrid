@@ -4,6 +4,7 @@ import { isGameOver, solvedCount } from "./game";
 import { localDateString } from "./date";
 import { getCarById } from "./cars";
 import { nicheTotal, MAX_NICHE } from "./niche";
+import { SITE_URL } from "./site";
 
 /**
  * All-time stats and the shareable result card.
@@ -106,8 +107,13 @@ export function loadStats(): Stats {
  * Deliberately spoiler-free: a solved cell is a green square and an unsolved
  * one is a dark square, so the shape of the board travels but no car name
  * does. Posting a result cannot hand today's answers to anyone.
+ *
+ * The link opens the board being shared. Today's goes to the front page, not
+ * its archive page: a reader west of the player may still be on yesterday, and
+ * the archive page would tell them the grid has not opened.
  */
-export function shareText(state: GameState, url = "cargrid.fun"): string {
+export function shareText(state: GameState): string {
+  const url = state.date === localDateString() ? SITE_URL : `${SITE_URL}/archive/${state.date}/`;
   const solved = solvedCount(state);
   const rows: string[] = [];
   for (let r = 0; r < 3; r++) {
