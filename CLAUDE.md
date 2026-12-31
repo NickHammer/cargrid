@@ -122,6 +122,12 @@ purely additive: narrowing a window removes answers. Narrowing Geely to
 modern Volvo clears 100 hp. Always run `validate-grids.mjs` after touching the
 table, and regenerate from tomorrow if anything fails.
 
+**Displacement, Aspiration and Engine Position are paused** (`PAUSED_TYPES`,
+2026-12-31). Only 31 to 46 of 3,783 cars had the data, so the boards passed the
+three-answer check while refusing hundreds of correct cars; a player reported
+it. Past boards still use them, so they stay in `MATCH`. Fill in the data for
+nearly every car before unpausing one.
+
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.
 - Car Class definitions are kept as strict as possible; each car has an explicit, curated class tag — not inferred.
@@ -247,11 +253,11 @@ interface Car {
 | Decade | `car.decades.includes(param)` |
 | Engine Layout | `car.engine_layouts.includes(param)` |
 | Body Style | `car.body_style === param` or `car.also_body_styles?.includes(param)` |
-| Drivetrain | `car.drivetrain.includes(param)` |
-| Car Class | `car.car_class === param`; Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck also accept any car with that body style |
+| Drivetrain | `car.drivetrain.includes(param)`; AWD and 4WD answer each other |
+| Car Class | `car.car_class === param`; Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck also accept any car with that body style; Supercar also accepts Hypercar |
 | Power Output | `car.power_output_ranges.includes(param)` |
-| Transmission | `car.transmission.includes(param)` |
-| Fuel Type | `car.fuel_type.includes(param)` |
+| Transmission | `car.transmission.includes(param)`; Automatic also accepts CVT |
+| Fuel Type | `car.fuel_type.includes(param)`; Hybrid also accepts Plug-in Hybrid |
 | Manufacturer Still Active | boolean match |
 
 ## Car Dataset

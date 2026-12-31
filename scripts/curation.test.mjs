@@ -675,3 +675,26 @@ test("a nameplate override names a car that exists without it", () => {
   const own = new Set(cars.filter((c) => !c.nameplate).map(nameplateKey));
   for (const c of cars) if (c.nameplate) assert.ok(own.has(c.nameplate), `${c.id}: ${c.nameplate}`);
 });
+
+// Three answers per square says nothing about the correct cars being refused.
+// On 2026-12-31 engine size was on live boards with data for 39 cars of 3,783.
+test("every clue on a new board has data for nearly every car", () => {
+  const cars = JSON.parse(fs.readFileSync(new URL("../data/cars.json", import.meta.url), "utf8"));
+  const { grids } = JSON.parse(fs.readFileSync(new URL("../data/grids.json", import.meta.url), "utf8"));
+  const used = new Set(grids.filter((g) => g.date >= "2027-01-01").flatMap((g) => [...g.rows, ...g.columns].map((p) => p.type)));
+  // Blank on purpose for some cars: electric and rotary engines have no
+  // cylinders, and an independent brand has no parent group.
+  for (const type of ["cylinder_count", "parent_group"]) used.delete(type);
+  for (const type of used) {
+    const share = cars.filter((c) => VALUES[type](c).length).length / cars.length;
+    assert.ok(share >= 0.95, `${type} is filled in for only ${Math.round(share * 100)}% of cars`);
+  }
+});
+
+test("broad clues accept the narrower kind, never the reverse", () => {
+  const car = { drivetrain: ["4WD"], transmission: ["CVT"], fuel_type: ["Plug-in Hybrid"], car_class: "Hypercar", body_style: "Coupe" };
+  assert.ok(MATCH.drivetrain(car, "AWD") && MATCH.drivetrain({ drivetrain: ["AWD"] }, "4WD"));
+  assert.ok(MATCH.transmission(car, "Automatic") && MATCH.fuel_type(car, "Hybrid") && MATCH.car_class(car, "Supercar"));
+  assert.ok(!MATCH.transmission({ transmission: ["Automatic"] }, "CVT") && !MATCH.fuel_type({ fuel_type: ["Hybrid"] }, "Plug-in Hybrid"));
+  assert.ok(!MATCH.car_class({ car_class: "Supercar", body_style: "Coupe" }, "Hypercar") && !MATCH.drivetrain({ drivetrain: ["RWD"] }, "AWD"));
+});

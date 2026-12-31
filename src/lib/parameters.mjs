@@ -20,11 +20,11 @@ export const MATCH = {
   decade: (c, v) => c.decades.includes(v),
   engine_layout: (c, v) => c.engine_layouts.includes(v),
   body_style: (c, v) => bodyStyleValues(c).includes(v),
-  drivetrain: (c, v) => c.drivetrain.includes(v),
+  drivetrain: (c, v) => drivetrainValues(c).includes(v),
   car_class: (c, v) => carClassValues(c).includes(v),
   power_output: (c, v) => c.power_output_ranges.includes(v),
-  transmission: (c, v) => c.transmission.includes(v),
-  fuel_type: (c, v) => c.fuel_type.includes(v),
+  transmission: (c, v) => transmissionValues(c).includes(v),
+  fuel_type: (c, v) => fuelTypeValues(c).includes(v),
   manufacturer_still_active: (c, v) => String(c.manufacturer_still_active) === v,
   aspiration: (c, v) => powertrainValues(c).includes(v),
   engine_position: (c, v) => c.engine_position === v,
@@ -51,13 +51,44 @@ const BODY_CLASSES = ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Tru
 /**
  * The curated class, plus any body style that is also a class. A player sees
  * only the word "Coupe" and cannot tell which kind a board means, so a car that
- * answers the body style has to answer the class too.
+ * answers the body style has to answer the class too. A hypercar is also a
+ * supercar, but not the other way round.
  *
  * @param {import('./types').Car} car
  * @returns {string[]}
  */
 function carClassValues(car) {
-  return [...new Set([car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))])];
+  const values = [car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))];
+  return withImplied(values, { Hypercar: ["Supercar"] });
+}
+
+/**
+ * Adds the broader words a value also counts as. The records keep the exact
+ * word; only the clue is generous, so a Prius (CVT) answers "Automatic" while
+ * an ordinary automatic still does not answer "CVT".
+ *
+ * @param {string[]} values
+ * @param {Record<string, string[]>} implied
+ * @returns {string[]}
+ */
+function withImplied(values, implied) {
+  return [...new Set(values.flatMap((v) => [v, ...(implied[v] ?? [])]))];
+}
+
+/** Carmakers use AWD and 4WD loosely, so each answers the other.
+ * @param {import('./types').Car} car */
+function drivetrainValues(car) {
+  return withImplied(car.drivetrain, { AWD: ["4WD"], "4WD": ["AWD"] });
+}
+
+/** @param {import('./types').Car} car */
+function transmissionValues(car) {
+  return withImplied(car.transmission, { CVT: ["Automatic"] });
+}
+
+/** @param {import('./types').Car} car */
+function fuelTypeValues(car) {
+  return withImplied(car.fuel_type, { "Plug-in Hybrid": ["Hybrid"] });
 }
 
 /** @type {Record<import('./types').ParameterType, (car: import('./types').Car) => string[]>} */
@@ -67,11 +98,11 @@ export const VALUES = {
   decade: (c) => c.decades,
   engine_layout: (c) => c.engine_layouts,
   body_style: bodyStyleValues,
-  drivetrain: (c) => c.drivetrain,
+  drivetrain: drivetrainValues,
   car_class: carClassValues,
   power_output: (c) => c.power_output_ranges,
-  transmission: (c) => c.transmission,
-  fuel_type: (c) => c.fuel_type,
+  transmission: transmissionValues,
+  fuel_type: fuelTypeValues,
   manufacturer_still_active: (c) => [String(c.manufacturer_still_active)],
   aspiration: powertrainValues,
   engine_position: (c) => c.engine_position ? [c.engine_position] : [],
@@ -346,6 +377,14 @@ export const IDENTITY_TYPES = new Set([
 ]);
 
 export const PARAMETER_TYPES = Object.keys(MATCH);
+
+/**
+ * Clues that may not be put on new boards, because almost no car has the data
+ * (31 to 46 of 3,783 on 2026-12-31), so correct answers were refused. They stay
+ * in MATCH because a few past boards use them. Fill in the data before removing
+ * one from this list.
+ */
+export const PAUSED_TYPES = new Set(["displacement", "aspiration", "engine_position"]);
 
 /** Human-facing axis label for a parameter value. */
 export function labelFor(type, value) {

@@ -25,7 +25,7 @@
 import { readFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
-import { MATCH, PARAMETER_TYPES, nameplateKey, hasDistinctSolution } from "./grid-params.mjs";
+import { MATCH, PARAMETER_TYPES, PAUSED_TYPES, nameplateKey, hasDistinctSolution } from "./grid-params.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const cars = JSON.parse(readFileSync(join(__dirname, "../data/cars.json"), "utf8"));
@@ -65,6 +65,7 @@ for (const grid of grids) {
   if (grid.rows.length !== 3 || grid.columns.length !== 3) problems.push("not a 3x3 grid");
   for (const p of params) {
     if (!PARAMETER_TYPES.includes(p.type)) problems.push(`unknown parameter type "${p.type}"`);
+    if (PAUSED_TYPES.has(p.type) && grid.date >= "2027-01-01") problems.push(`paused clue "${p.type}" on a new board`);
     if (!p.label) problems.push(`missing label for ${p.type}:${p.value}`);
   }
 

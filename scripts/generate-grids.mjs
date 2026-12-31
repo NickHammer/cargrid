@@ -54,6 +54,7 @@ import { fileURLToPath, pathToFileURL } from "url";
 import { dirname, join } from "path";
 import {
   MATCH,
+  PAUSED_TYPES,
   VALUES,
   TIER,
   IDENTITY_TYPES,
@@ -192,6 +193,7 @@ const toParam = (p) => ({ type: p.type, value: p.value, label: labelFor(p.type, 
 function buildPool(cars, minSupport) {
   const pool = [];
   for (const type of Object.keys(VALUES)) {
+    if (PAUSED_TYPES.has(type)) continue;
     // Support is counted in distinct NAMEPLATES, not records, because a guess
     // is Make + Model: a category backed by eight generations of two
     // nameplates offers a player two answers, not eight. Exactly one category
