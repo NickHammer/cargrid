@@ -37,20 +37,26 @@ export const allowedDomains = process.env.NEXT_PUBLIC_ANALYTICS_DOMAINS ?? "";
 
 export const analyticsEnabled = provider !== "none" && Boolean(siteId);
 
-/** Event names kept in one union so a typo cannot silently create a new metric. */
+/**
+ * Event names kept in one union so a typo cannot silently create a new metric.
+ *
+ * Keep these few and nearly bare. Umami's free plan stops recording for the
+ * month at 100,000 events, and every property counts as one more event.
+ * Reporting each guess with six properties cost about 80 a game, which is about
+ * 1,300 games a month; this set costs about 15. Page views already say which
+ * board was opened, and when, so events do not repeat it.
+ */
 export type GameEvent =
   | "daily_play"
   | "next_day_play"
   | "result_copied"
   | "copy_fallback"
-  | "grid_opened"
-  | "guess_correct"
-  | "guess_incorrect"
+  /** One per wrong scored guess: the board, the square and the car. Finds data mistakes. */
+  | "guess_rejected"
   | "grid_completed"
   | "keep_going"
   | "answers_shown"
   | "extra_completed"
-  | "archive_opened"
   | "rollover_prompted"
   | "result_shared"
   | "how_to_play_opened";

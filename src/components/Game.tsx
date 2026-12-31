@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useCallback, useEffect, useRef } from "react";
+import { useState, useMemo, useCallback, useEffect } from "react";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import ShareResult from "@/components/ShareResult";
@@ -128,28 +128,16 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       const inProgress = !!state && state.guessesUsed > 0 && guessing;
       if (inProgress) {
         setPendingDate(next);
-        track("rollover_prompted", { from: date, to: next });
+        track("rollover_prompted");
       } else {
         switchToDate(next);
       }
     },
-    [state, guessing, switchToDate, date]
+    [state, guessing, switchToDate]
   );
 
   // Archive routes are pinned to their date and must not roll over.
   useDailyRollover(date, handleNewDay, !dateProp);
-
-  // One per board so completion rate has a denominator. Keyed on the date so a
-  // midnight rollover counts as opening a new grid, not a re-render.
-  const opened = useRef<string | null>(null);
-  useEffect(() => {
-    if (!grid || opened.current === date) return;
-    opened.current = date;
-    track(isArchive ? "archive_opened" : "grid_opened", {
-      date,
-      resumed: (state?.guessesUsed ?? 0) > 0,
-    });
-  }, [date, grid, isArchive, state]);
 
   // All-time stats, derived from the finished boards already in localStorage.
   // Only read once the board is over, because that is the only place they are
@@ -166,8 +154,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     const next = { ...state, extraGuesses: 0 };
     setState(next);
     saveGameState(next);
-    track("keep_going", { date, solved: solvedCount(state), is_archive: isArchive });
-  }, [state, date, isArchive]);
+    track("keep_going");
+  }, [state]);
 
   const showAnswers = useCallback(() => {
     if (!state) return;
@@ -175,8 +163,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     setState(next);
     saveGameState(next);
     setSelectedCell(null);
-    track("answers_shown", { date, extra_solved: extraCount(state), is_archive: isArchive });
-  }, [state, date, isArchive]);
+    track("answers_shown");
+  }, [state]);
 
   const handleCellClick = useCallback((row: number, col: number) => {
     setSelectedCell({ row, col });
@@ -201,9 +189,9 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       try {
         const activity = recordPlay(localStorage, date, today, isArchive, design);
         if (activity) {
-          track("daily_play", { date, design });
+          track("daily_play");
           if (activity.previousDesign) {
-            track("next_day_play", { date: activity.yesterday, design: activity.previousDesign });
+            track("next_day_play");
           }
         }
       } catch { /* Storage access itself can be blocked. */ }
@@ -219,35 +207,24 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       const next = boardPhase(newState);
       if (correct || next === "choice" || next === "done") setSelectedCell(null);
 
-      // Extra guesses stay out of the fairness and completion numbers below,
-      // which describe the nine scored guesses.
+      // Extra guesses stay out of the numbers below, which describe the nine
+      // scored guesses.
       if (isGameOver(state)) {
-        if (next === "done") {
-          track("extra_completed", { date, extra_guesses: newState.extraGuesses ?? 0, is_archive: isArchive });
-        }
+        if (next === "done") track("extra_completed");
         return;
       }
 
-      // Which cells people get right, and what they guess when wrong, is what
-      // tells us whether a grid was fair. Cell is reported as a position, not
-      // the answer, so the beacon never carries the solution.
-      track(correct ? "guess_correct" : "guess_incorrect", {
-        date,
-        cell: `${row}-${col}`,
-        row_label: grid.rows[row].label,
-        col_label: grid.columns[col].label,
-        guess_number: newState.guessesUsed,
-        is_archive: isArchive,
-      });
+      // One text value, so Umami can count how many players were refused the
+      // same car on the same square. Many of them means the data may be wrong.
+      if (!correct) {
+        track("guess_rejected", {
+          guess: `${date} | ${grid.rows[row].label} x ${grid.columns[col].label} | ${nameplate.key}`,
+        });
+      }
 
       if (isGameOver(newState)) {
-        const solved = solvedCount(newState);
         track("grid_completed", {
-          design,
-          date,
-          solved,
-          guesses_used: newState.guessesUsed,
-          perfect: solved === 9,
+          solved: solvedCount(newState),
           niche: nicheTotal(newState, getCarById),
           is_archive: isArchive,
         });

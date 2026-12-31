@@ -27,12 +27,11 @@ export default function ShareResult({ state }: { state: GameState }) {
   const text = shareText(state);
 
   const handleShare = useCallback(async () => {
-    track("result_shared", { date: state.date });
-
     if (phone) {
       try {
         // The link is already in the text; passing `url` too would post it twice.
         await navigator.share({ text });
+        track("result_shared");
         return;
       } catch (error) {
         // Closing the menu is a choice, not a failure. Anything else falls back to copying.
@@ -42,14 +41,14 @@ export default function ShareResult({ state }: { state: GameState }) {
 
     try {
       await navigator.clipboard.writeText(text);
-      track("result_copied", { date: state.date });
+      track("result_copied");
       setStatus("copied");
       window.setTimeout(() => setStatus("idle"), 2200);
     } catch {
-      track("copy_fallback", { date: state.date });
+      track("copy_fallback");
       setStatus("manual");
     }
-  }, [text, state.date, phone]);
+  }, [text, phone]);
 
   return (
     <div className="flex w-full flex-col items-center gap-2">
