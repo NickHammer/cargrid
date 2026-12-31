@@ -7,7 +7,7 @@ export function collectModels(boards: Iterable<GameState | null>, lookup: (id: s
   for (const board of boards) {
     if (!Array.isArray(board?.cells)) continue;
     for (const cell of board.cells) {
-      const car = cell?.solved && cell.carId && lookup(cell.carId);
+      const car = cell?.carId && lookup(cell.carId);
       if (car) cars.set(nameplateKey(car), car);
     }
   }

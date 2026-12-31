@@ -10,9 +10,10 @@ interface Props {
   layout: GridLayout;
   cells: CellState[];
   selectedCell: { row: number; col: number } | null;
-  gameOver: boolean;
+  /** No more guesses are being taken. */
+  locked: boolean;
   onCellClick: (row: number, col: number) => void;
-  /** One valid answer per cell, revealed for unsolved cells once the game ends. */
+  /** One valid answer per cell, revealed for empty cells once the player asks for answers. */
   reveals?: (string | null)[];
 }
 
@@ -80,7 +81,7 @@ export default function Grid({
   layout,
   cells,
   selectedCell,
-  gameOver,
+  locked,
   onCellClick,
   reveals,
 }: Props) {
@@ -115,36 +116,44 @@ export default function Grid({
             const isSelected =
               selectedCell?.row === rowIdx && selectedCell?.col === colIdx;
             const car = cell.carId ? getCarById(cell.carId) : null;
+            // Found after the nine guesses: shown, but worth nothing.
+            const extra = !cell.solved && !!car;
+            const filled = cell.solved || extra;
             const reveal = reveals?.[cellIndex] ?? null;
 
             const axes = `${row.label} by ${col(layout, colIdx)}`;
             const ariaLabel = cell.solved && car
               ? `${axes}, solved: ${car.make} ${car.model}, ${nicheTier(car)}, niche points: ${nichePoints(car)}`
-              : gameOver
+              : extra && car
+              ? `${axes}, found after your nine guesses: ${car.make} ${car.model}`
+              : locked
               ? `${axes}, unsolved${reveal ? ", example: " + reveal : ""}`
               : `${axes}, empty — tap to guess`;
 
             return (
               <button
                 key={colIdx}
-                onClick={() => !cell.solved && !gameOver && onCellClick(rowIdx, colIdx)}
-                disabled={cell.solved || gameOver}
+                onClick={() => !filled && !locked && onCellClick(rowIdx, colIdx)}
+                disabled={filled || locked}
                 aria-label={ariaLabel}
                 className={`tile group relative aspect-[4/3] overflow-hidden rounded-xl outline-none focus-visible:ring-2 focus-visible:ring-hazard-400 focus-visible:ring-offset-2 focus-visible:ring-offset-asphalt-900
                   ${cell.solved
                     ? "tile-solved tile-sweep cursor-default"
+                    : extra
+                    ? "tile-solved tile-extra tile-sweep cursor-default"
                     : isSelected
                     ? "border-hazard-400 shadow-[0_0_0_3px_rgba(255,157,0,0.25)]"
-                    : gameOver
+                    : locked
                     ? "cursor-default opacity-60"
                     : "tile-open"
                   }`}
               >
-                {!gameOver && !cell.solved && <span aria-hidden="true" className="frame-id">0{cellIndex+1}</span>}
+                {!locked && !filled && <span aria-hidden="true" className="frame-id">0{cellIndex+1}</span>}
                 {cell.solved && car && (
                   <span aria-hidden="true" className={`niche-points niche-${nichePoints(car)}`} title={nicheTier(car)}>+{nichePoints(car)}</span>
                 )}
-                {cell.solved && car ? (
+                {extra && <span aria-hidden="true" className="niche-points niche-extra">Extra</span>}
+                {car ? (
                   car.image_url ? (
                     <>
                       <Image
@@ -176,7 +185,7 @@ export default function Grid({
                   )
                 ) : (
                   <div className="flex h-full flex-col items-center justify-center gap-1 px-2 text-center">
-                    {gameOver && reveal ? (
+                    {locked && reveal ? (
                       <>
                         <span className="text-[10px] uppercase tracking-wider text-gray-600">
                           Example
@@ -186,7 +195,7 @@ export default function Grid({
                         </span>
                       </>
                     ) : (
-                      !gameOver && (
+                      !locked && (
                         <span className="font-display text-2xl text-asphalt-500 transition-colors group-hover:text-hazard-500">
                           +
                         </span>

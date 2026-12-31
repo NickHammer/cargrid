@@ -23,7 +23,7 @@ const RULES: { title: string; body: string }[] = [
   },
   {
     title: `You get ${MAX_GUESSES} guesses for 9 squares`,
-    body: "Wrong guesses count too. Nine for nine is a perfect game.",
+    body: "Wrong guesses count too. Nine for nine is a perfect game. After that you can keep going for fun, but your score is locked.",
   },
   {
     title: "Each car can only be used once",

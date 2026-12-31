@@ -9,7 +9,7 @@ import { collectModels } from "@/lib/activity";
 import { localDateString, formatDisplayDate, weekDates } from "@/lib/date";
 import { peekGameState } from "@/lib/storage";
 import type { Car, GameState } from "@/lib/types";
-import { solvedCount } from "@/lib/game";
+import { extraCount, solvedCount, type Phase } from "@/lib/game";
 import { nicheTotal, MAX_NICHE } from "@/lib/niche";
 import HowToPlay from "./HowToPlay";
 import ThemeToggle from "./ThemeToggle";
@@ -136,10 +136,12 @@ function Coupe() {
   </>;
 }
 
-export function ScoreRail({ state, archive, finished, stats, played }: {
-  state: GameState; archive: boolean; finished: boolean; stats: () => void; played: boolean;
+export function ScoreRail({ state, archive, phase, stats, played, keepGoing, showAnswers }: {
+  state: GameState; archive: boolean; phase: Phase; stats: () => void; played: boolean;
+  keepGoing: () => void; showAnswers: () => void;
 }) {
   const solved = solvedCount(state);
+  const extra = extraCount(state);
   const issue = allGrids.findIndex(g => g.id === state.gridId) + 1;
   const date = new Date(state.date + "T12:00:00").toLocaleDateString("en-US", {month:"short", day:"numeric", year:"numeric"});
   return <aside className="score-rail">
@@ -153,10 +155,19 @@ export function ScoreRail({ state, archive, finished, stats, played }: {
       <div><strong>{9-state.guessesUsed}</strong> Guesses left</div>
     </div>
     </div>
-    {finished ? <div className="finish">
+    {phase !== "playing" ? <div className="finish">
+      {phase === "choice" && <div className="after">
+        <span>Score locked at {solved}/9. Keep going?</span>
+        <button className="btn-hazard" onClick={keepGoing}>Keep going</button>
+        <button onClick={showAnswers}>Show answers</button>
+      </div>}
+      {phase === "extra" && <div className="after">
+        <span>Score locked at {solved}/9. Guesses are free.</span></div>}
+      {phase === "done" && extra > 0 && <div className="after"><span>Score {solved}/9, plus {extra} found after.</span></div>}
       <ShareResult state={state} />
+      {phase === "extra" && <button onClick={showAnswers}>Show answers</button>}
       <button onClick={stats}>Stats</button>
-      {archive ? <Link href="/">Play today’s grid →</Link> : <p>Next grid at midnight</p>}
+      {phase === "done" && (archive ? <Link href="/">Play today’s grid →</Link> : <p>Next grid at midnight</p>)}
     </div> : <p className="instruction">Pick a square. Name a car that fits both clues.</p>}
     <Week played={played} board={state.date} />
   </aside>;

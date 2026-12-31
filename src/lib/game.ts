@@ -74,6 +74,48 @@ export function isGameOver(state: GameState): boolean {
   );
 }
 
+/**
+ * Where a board is.
+ *
+ * - playing: the nine scored guesses
+ * - choice: they are spent and squares are empty; keep going or see answers
+ * - extra: still guessing, for no score
+ * - done: every square filled, or the answers were shown
+ *
+ * The example answers appear only in "done", because they would give away the
+ * squares someone is still working on.
+ */
+export type Phase = "playing" | "choice" | "extra" | "done";
+
+export function boardPhase(state: GameState): Phase {
+  if (!isGameOver(state)) return "playing";
+  if (state.revealed || state.cells.every((c) => c.solved || c.carId)) return "done";
+  return state.extraGuesses === undefined ? "choice" : "extra";
+}
+
+/**
+ * The board after a guess; `carId` is null for a wrong one.
+ *
+ * A car found after the nine guesses is stored with `solved: false`. Everything
+ * that counts a result (score, niche points, stats, share text, archive list)
+ * reads `solved`, so the official result cannot move once the game is over.
+ */
+export function applyGuess(state: GameState, index: number, carId: string | null): GameState {
+  const extra = isGameOver(state);
+  return {
+    ...state,
+    cells: state.cells.map((cell, i) => (i === index && carId ? { solved: !extra, carId } : cell)),
+    ...(extra
+      ? { extraGuesses: (state.extraGuesses ?? 0) + 1 }
+      : { guessesUsed: state.guessesUsed + 1 }),
+  };
+}
+
+/** Squares filled after the nine guesses. */
+export function extraCount(state: GameState): number {
+  return state.cells.filter((c) => !c.solved && c.carId).length;
+}
+
 export function solvedCount(state: GameState): number {
   return state.cells.filter((c) => c.solved).length;
 }

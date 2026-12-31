@@ -18,7 +18,7 @@ export interface Car {
   decades: string[];
   engine_layouts: string[];
   body_style: string;
-  /** Other body styles this generation was sold in. Only Convertible and Wagon are filled in so far. */
+  /** Other body styles this generation was sold in. See ALSO_BODY_STYLES in scripts/lib/curation.mjs. */
   also_body_styles?: string[];
   drivetrain: string[];
   car_class: string;
@@ -91,6 +91,7 @@ export interface GridLayout {
 }
 
 export interface CellState {
+  /** Solved within the nine guesses. A car here with solved false was found after them. */
   solved: boolean;
   carId: string | null;
 }
@@ -101,4 +102,8 @@ export interface GameState {
   /** 9 elements in row-major order: index = row * 3 + col */
   cells: CellState[];
   guessesUsed: number;
+  /** Guesses made after the nine. Present, even at 0, once the player keeps going. */
+  extraGuesses?: number;
+  /** The player asked to see the example answers, which ends the board for good. */
+  revealed?: boolean;
 }

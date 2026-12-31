@@ -8,6 +8,9 @@ import Grid from "./Grid";
 import GuessInput from "./GuessInput";
 import type { GameState, Nameplate } from "@/lib/types";
 import {
+  applyGuess,
+  boardPhase,
+  extraCount,
   isValidAnswer,
   isGameOver,
   resolveAnswer,
@@ -63,7 +66,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // leave `lastResult` on "incorrect" the whole time, so without a value that
   // actually changes the effect would not re-run and the second notice would
   // inherit whatever was left of the first one's 3.5s.
-  const guessesUsed = state?.guessesUsed ?? 0;
+  const guessesUsed = (state?.guessesUsed ?? 0) + (state?.extraGuesses ?? 0);
   useEffect(() => {
     if (lastResult !== "incorrect") return;
     const t = setTimeout(() => setLastResult(null), 3500);
@@ -79,22 +82,24 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   );
 
   const gameOver = !!state && isGameOver(state);
+  const phase = state ? boardPhase(state) : "playing";
+  const guessing = phase === "playing" || phase === "extra";
 
   const showResults = gameOver && statsDate === date;
   function closeResults() {
     setStatsDate("");
   }
 
-  // One example answer per cell, shown for unsolved cells after the game ends
-  // so a 6/9 tells you what you missed.
+  // One example answer per empty cell, so a 6/9 tells you what you missed. Only
+  // once the board is done: it would spoil the squares of a player who keeps going.
   const reveals = useMemo(() => {
-    if (!grid || !gameOver) return undefined;
+    if (!grid || phase !== "done") return undefined;
     // Tracked by nameplate so the reveal cannot name one car twice — the board
     // it is describing could not have been filled that way either.
     const taken = new Set(usedNameplates);
     return grid.rows.flatMap((row, r) =>
       grid.columns.map((colParam, c) => {
-        if (state?.cells[3*r+c].solved) return null;
+        if (state?.cells[3*r+c].carId) return null;
         const hit = allCars.find(
           (car) => !taken.has(nameplateKey(car)) && isValidAnswer(car, row, colParam)
         );
@@ -103,7 +108,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         return nameplateKey(hit);
       })
     );
-  }, [grid, gameOver, usedNameplates, state]);
+  }, [grid, phase, usedNameplates, state]);
 
   /** Move the board to another date, loading whatever is saved for it. */
   const switchToDate = useCallback((next: string) => {
@@ -120,7 +125,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // banner and let the player decide.
   const handleNewDay = useCallback(
     (next: string) => {
-      const inProgress = !!state && state.guessesUsed > 0 && !isGameOver(state);
+      const inProgress = !!state && state.guessesUsed > 0 && guessing;
       if (inProgress) {
         setPendingDate(next);
         track("rollover_prompted", { from: date, to: next });
@@ -128,7 +133,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         switchToDate(next);
       }
     },
-    [state, switchToDate, date]
+    [state, guessing, switchToDate, date]
   );
 
   // Archive routes are pinned to their date and must not roll over.
@@ -155,6 +160,23 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   // still be showing the stats from before the first board was counted.
   // eslint-disable-next-line react-hooks/exhaustive-deps
   const stats = useMemo(() => (gameOver ? loadStats() : null), [gameOver, date]);
+
+  const keepGoing = useCallback(() => {
+    if (!state) return;
+    const next = { ...state, extraGuesses: 0 };
+    setState(next);
+    saveGameState(next);
+    track("keep_going", { date, solved: solvedCount(state), is_archive: isArchive });
+  }, [state, date, isArchive]);
+
+  const showAnswers = useCallback(() => {
+    if (!state) return;
+    const next = { ...state, revealed: true };
+    setState(next);
+    saveGameState(next);
+    setSelectedCell(null);
+    track("answers_shown", { date, extra_solved: extraCount(state), is_archive: isArchive });
+  }, [state, date, isArchive]);
 
   const handleCellClick = useCallback((row: number, col: number) => {
     setSelectedCell({ row, col });
@@ -189,18 +211,22 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
         setMiss(explainMiss(nameplate, [grid.rows[row], grid.columns[col]]));
       }
 
-      const newState: GameState = {
-        ...state,
-        cells: state.cells.map((cell, i) =>
-          i === row * 3 + col && answer ? { solved: true, carId: answer.id } : cell
-        ),
-        guessesUsed: state.guessesUsed + 1,
-      };
+      const newState = applyGuess(state, row * 3 + col, answer?.id ?? null);
 
       setState(newState);
       saveGameState(newState);
       setLastResult(correct ? "correct" : "incorrect");
-      if (correct || isGameOver(newState)) setSelectedCell(null);
+      const next = boardPhase(newState);
+      if (correct || next === "choice" || next === "done") setSelectedCell(null);
+
+      // Extra guesses stay out of the fairness and completion numbers below,
+      // which describe the nine scored guesses.
+      if (isGameOver(state)) {
+        if (next === "done") {
+          track("extra_completed", { date, extra_guesses: newState.extraGuesses ?? 0, is_archive: isArchive });
+        }
+        return;
+      }
 
       // Which cells people get right, and what they guess when wrong, is what
       // tells us whether a grid was fair. Cell is reported as a position, not
@@ -255,6 +281,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
   const solved = solvedCount(state);
   const rarest = rarestFind(state, getCarById);
+  const extraSolved = extraCount(state);
   const guessesLeft = MAX_GUESSES - state.guessesUsed;
   const activeRow = selectedCell ? grid.rows[selectedCell.row] : null;
   const activeCol = selectedCell ? grid.columns[selectedCell.col] : null;
@@ -263,7 +290,8 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
     <div className="contact-sheet">
       <Masthead state={state} />
       <main className="spread">
-        <ScoreRail state={state} archive={isArchive} finished={gameOver}
+        <ScoreRail state={state} archive={isArchive} phase={phase}
+          keepGoing={keepGoing} showAnswers={showAnswers}
           stats={() => setStatsDate(date)} played={played === localDateString()} />
         {pendingDate && (
           <div className="col-span-full row-start-1 mb-3 flex flex-wrap items-center justify-center gap-x-3 gap-y-1 rounded-xl border border-hazard-500/40 bg-hazard-500/10 px-4 py-2 text-center text-sm">
@@ -283,7 +311,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
           layout={grid}
           cells={state.cells}
           selectedCell={selectedCell}
-          gameOver={gameOver}
+          locked={!guessing}
           onCellClick={handleCellClick}
           reveals={reveals}
         />
@@ -319,6 +347,9 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
                 {state.guessesUsed} guess{state.guessesUsed !== 1 ? "es" : ""}
                 {state.guessesUsed > 0 && <> · {accuracyPercent(state)}% accuracy</>}
               </p>
+              {extraSolved > 0 && (
+                <p className="text-sm text-ink-dim">+{extraSolved} found after your {MAX_GUESSES} guesses</p>
+              )}
               <p className="mt-2 text-sm font-semibold text-ink">
                 Niche score {nicheTotal(state, getCarById)}/{MAX_NICHE}
               </p>
@@ -366,7 +397,7 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
       )}
 
       {/* Guess modal */}
-      {selectedCell && !gameOver && (
+      {selectedCell && guessing && (
         <div
           className="search-overlay fixed inset-0 z-50 flex items-start justify-center bg-black/60 p-4 backdrop-blur-sm"
           onKeyDown={e => { if (e.key === "Escape") handleCloseModal(); }}
@@ -403,7 +434,9 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
             </div>
 
             <p className="mt-3 shrink-0 text-center text-xs text-ink-faint">
-              {guessesLeft} guess{guessesLeft !== 1 ? "es" : ""} remaining
+              {phase === "extra"
+                ? "Unlimited guesses. Your score is locked."
+                : `${guessesLeft} guess${guessesLeft !== 1 ? "es" : ""} remaining`}
             </p>
           </div>
         </div>
