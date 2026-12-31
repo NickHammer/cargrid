@@ -17,6 +17,7 @@ import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
 import { weekDates } from "../src/lib/date.ts";
+import { applyGuess, boardPhase, extraCount, isGameOver, solvedCount, usedNameplateKeys } from "../src/lib/game.ts";
 import { nichePoints, nicheTotal, rarestFind } from "../src/lib/niche.ts";
 
 test("every nameplate has exactly one niche tier", () => {
@@ -91,6 +92,29 @@ test("niche score counts solved squares only and ignores cars that left the game
   assert.equal(rarestFind({ cells: [cell(null, false)] }, id => cars[id]), null);
 });
 
+test("keeping going after nine guesses fills the board without touching the score", () => {
+  const cars = Object.fromEntries("abcdefghi".split("").map(id => [id, { make: "Test", model: id }]));
+  const get = id => cars[id];
+  let s = { cells: Array.from({ length: 9 }, () => ({ solved: false, carId: null })), guessesUsed: 0 };
+  for (let i = 0; i < 6; i++) s = applyGuess(s, i, "abcdef"[i]);
+  for (let i = 0; i < 3; i++) { assert.equal(boardPhase(s), "playing"); s = applyGuess(s, 6, null); }
+  assert.equal(boardPhase(s), "choice");
+  assert.equal(boardPhase({ ...s, revealed: true }), "done");
+  const niche = nicheTotal(s, get);
+  s = { ...s, extraGuesses: 0 };
+  assert.equal(boardPhase(s), "extra");
+  s = applyGuess(applyGuess(s, 6, null), 6, "g");
+  assert.ok(usedNameplateKeys(s, get).has("Test g"), "an extra car cannot be used twice");
+  assert.equal(boardPhase(s), "extra");
+  s = applyGuess(applyGuess(s, 7, "h"), 8, "i");
+  assert.equal(boardPhase(s), "done");
+  assert.deepEqual([solvedCount(s), s.guessesUsed, s.extraGuesses, extraCount(s), nicheTotal(s, get)], [6, 9, 4, 3, niche]);
+  assert.ok(isGameOver(s));
+  let perfect = { ...s, cells: s.cells.map(() => ({ solved: false, carId: null })), guessesUsed: 0, extraGuesses: undefined };
+  for (let i = 0; i < 9; i++) perfect = applyGuess(perfect, i, "abcdefghi"[i]);
+  assert.equal(boardPhase(perfect), "done", "a perfect board has nothing left to offer");
+});
+
 test("weekly navigation starts Monday and keeps Sunday in the same week", () => {
   const days = weekDates("2026-12-24");
   assert.deepEqual(days.filter(d => d < "2026-12-24"), ["2026-12-21", "2026-12-22", "2026-12-23"]);
@@ -112,11 +136,13 @@ test("daily play counts once, across year boundaries, excluding stale and archiv
   assert.equal(recordPlay({ getItem() { throw Error(); } }, first, first, false, "pit"), null);
 });
 
-test("garage counts solved models across boards once and skips stale IDs", () => {
+test("garage counts found models across boards once and skips stale IDs", () => {
   const models = { a: {make:"Test", model:"One"}, b: {make:"Test", model:"One"}, c: {make:"Test", model:"Two"} };
   const board = (carId, solved = true) => ({cells:[{carId, solved}]});
-  assert.deepEqual(collectModels([null, board("a"), board("b"), board("c",false), board("gone")], id => models[id]),
+  assert.deepEqual(collectModels([null, board("a"), board("b"), board(null,false), board("gone")], id => models[id]),
     [["Test One", models.b]]);
+  // Found after the nine guesses: no score, but still a car the player found.
+  assert.equal(collectModels([board("c",false)], id => models[id]).length, 1);
 });
 
 test("incorrect guesses distinguish absent clues from different generations", () => {

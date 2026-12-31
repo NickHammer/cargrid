@@ -18,3 +18,6 @@
  */
 export const FEEDBACK_EMAIL =
   process.env.NEXT_PUBLIC_FEEDBACK_EMAIL ?? "cargridgame@gmail.com";
+
+/** The live address, without a trailing slash. Used by shared links and search engines. */
+export const SITE_URL = "https://cargrid.fun";

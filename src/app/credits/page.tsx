@@ -6,7 +6,8 @@ import { allCars } from "@/lib/cars";
 import creditsData from "../../../data/image-credits.json";
 
 export const metadata: Metadata = {
-  title: "Image credits · CarGrid.fun",
+  title: "Image credits · CarGrid",
+  alternates: { canonical: "/credits/" },
   description: "Photographers and licenses for every car image used in CarGrid.",
 };
 

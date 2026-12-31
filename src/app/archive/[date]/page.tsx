@@ -15,8 +15,9 @@ export function generateStaticParams() {
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { date } = await params;
   return {
-    title: `${formatDisplayDate(date)} · CarGrid.fun`,
-    description: `Replay the CarGrid puzzle from ${formatDisplayDate(date)}.`,
+    title: `CarGrid for ${formatDisplayDate(date)}`,
+    description: `Play the car guessing grid from ${formatDisplayDate(date)}. Nine squares, nine guesses: name a car that fits both clues.`,
+    alternates: { canonical: `/archive/${date}/` },
   };
 }
 

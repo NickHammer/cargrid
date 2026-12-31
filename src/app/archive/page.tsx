@@ -6,8 +6,9 @@ import SiteFooter from "@/components/SiteFooter";
 import { allGrids } from "@/lib/grids";
 
 export const metadata: Metadata = {
-  title: "Archive · CarGrid.fun",
-  description: "Replay past CarGrid puzzles.",
+  title: "Past car guessing grids · CarGrid",
+  description: "Play every past CarGrid puzzle for free. Nine squares, nine guesses, two clues each.",
+  alternates: { canonical: "/archive/" },
 };
 
 export default function ArchivePage() {
