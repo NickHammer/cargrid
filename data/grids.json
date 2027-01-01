@@ -13631,31 +13631,31 @@
           "label": "0–100 hp"
         },
         {
-          "type": "cylinder_count",
-          "value": "4",
-          "label": "4 cylinders"
+          "type": "manufacturer_still_active",
+          "value": "true",
+          "label": "Brand still active"
         }
       ],
       "columns": [
+        {
+          "type": "region",
+          "value": "Asian",
+          "label": "Asian"
+        },
         {
           "type": "decade",
           "value": "1970s",
           "label": "1970s"
         },
         {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        },
-        {
-          "type": "region",
-          "value": "Asian",
-          "label": "Asian"
+          "type": "brand",
+          "value": "Mazda",
+          "label": "Mazda"
         }
       ],
       "featured": "Rotary",
-      "minCandidates": 3,
-      "avgCandidates": 186.4
+      "minCandidates": 8,
+      "avgCandidates": 149.7
     },
     {
       "id": "grid-2027-09-20",
@@ -22600,41 +22600,41 @@
       "date": "2028-04-25",
       "rows": [
         {
-          "type": "region",
-          "value": "Asian",
-          "label": "Asian"
-        },
-        {
-          "type": "decade",
-          "value": "1980s",
-          "label": "1980s"
-        },
-        {
-          "type": "decade",
-          "value": "1970s",
-          "label": "1970s"
-        }
-      ],
-      "columns": [
-        {
-          "type": "engine_layout",
-          "value": "Rotary",
-          "label": "Rotary"
-        },
-        {
           "type": "drivetrain",
           "value": "RWD",
           "label": "RWD"
         },
         {
-          "type": "power_output",
-          "value": "101-200",
-          "label": "101–200 hp"
+          "type": "car_class",
+          "value": "Coupe",
+          "label": "Coupe"
+        },
+        {
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
         }
       ],
-      "featured": "Rotary",
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Citroën",
+          "label": "Citroën"
+        },
+        {
+          "type": "brand",
+          "value": "Ferrari",
+          "label": "Ferrari"
+        },
+        {
+          "type": "region",
+          "value": "North American",
+          "label": "North American"
+        }
+      ],
+      "featured": "Citroën",
       "minCandidates": 3,
-      "avgCandidates": 200.1
+      "avgCandidates": 136.9
     },
     {
       "id": "grid-2028-04-26",
