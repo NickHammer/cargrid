@@ -78,7 +78,9 @@ bottleneck that forced Region and Parent Group into existence.
       Also removes 8 files from `public/cars/` and 8 credit entries.
       Reversible later from `data/incoming/models-by-generation.json`, which still
       lists BYD 32, Geely 25, Great Wall 23, Xiaomi 3.
-- [x] **D2 · Strip `engine_position` and `powertrains` → YES.** Imported
+- [x] **D2 · Strip `engine_position` and `powertrains` → YES. REVERSED
+      2027-01-01:** the source-link rule was dropped and the data brought in.
+      Original decision: Imported
       records carry neither. Costs 4 of 211 categories. Add back per-brand with
       citations later.
 - [x] **D3 · Leave the 257 overlapping records untouched → YES.** Import only
@@ -443,7 +445,6 @@ generation come back.
 ## 4. What I am not doing without being asked
 
 - Touching any of the 257 existing records (D3).
-- Adding `engine_position` or `powertrains` without a citation (D2).
 - Re-pointing `image_url` at a file that does not exist.
 - Importing the Chinese brands the log removed, or re-removing our BYD records.
 

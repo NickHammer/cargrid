@@ -123,10 +123,17 @@ modern Volvo clears 100 hp. Always run `validate-grids.mjs` after touching the
 table, and regenerate from tomorrow if anything fails.
 
 **Displacement, Aspiration and Engine Position are paused** (`PAUSED_TYPES`,
-2026-12-31). Only 31 to 46 of 3,783 cars had the data, so the boards passed the
-three-answer check while refusing hundreds of correct cars; a player reported
-it. Past boards still use them, so they stay in `MATCH`. Fill in the data for
-nearly every car before unpausing one.
+2026-12-31). They ran on data for 31 to 46 cars, so boards refused hundreds of
+correct cars; a player reported it. On 2027-01-01 the import's engine data was
+brought in, covering 95% of non-electric cars. It lists 4–5 typical engines per
+car and was written from memory, so **check it for missing and wrong engines
+before unpausing**. `data/curation/engine-data-todo.json` is the work list. Past
+boards still use these types, so they stay in `MATCH`.
+
+Engine data does not need a source link. **Never match the import to our cars by
+id**: our `mercedes-benz-s-class-g4` is its `-g5`. Match make, model and years.
+An engine that belongs to a version with its own record (911 GT3, Golf GTI)
+stays off the base car.
 
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.
@@ -532,7 +539,7 @@ npm run build      # writes out/ (~736 pages, ~27 MB incl. images)
 
 ### Checks run automatically
 
-`.github/workflows/checks.yml` runs lint, the curation tests, the grid schedule
+`.github/workflows/checks.yml` runs lint, the curation tests, the car data check, the grid schedule
 check and the build on every push and pull request to `main` and `dev`.
 
 It exists because **Netlify only runs `npm run build`, which is `next build`**.
@@ -543,10 +550,8 @@ drops the `SUV x Honda` square on 2026-10-23 from 3 answers to 2, and
 `data:validate:grids` catches it and exits 1. 45 squares in the schedule sit at
 exactly the 3-answer minimum, so this is one careless edit away at all times.
 
-`validate-cars.mjs` is deliberately **not** in the workflow yet — it exits
-non-zero on 57 pre-existing provenance warnings, and a check that is always red
-is a check everyone ignores. It runs locally as `npm run data:validate:cars`,
-and joins the workflow once those are triaged.
+`validate-cars.mjs` runs there too, since 2027-01-01.
+
 - `trailingSlash` matters: without it the export emits both `archive/<date>.html`
   and a directory `archive/<date>/` holding RSC payloads, and static hosts
   disagree about which wins. Every route is `<path>/index.html` instead.
