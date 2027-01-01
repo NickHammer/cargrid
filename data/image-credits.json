@@ -40506,6 +40506,16 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Challenger_SRT_Demon_170,_orange,_front_right_side,_Golden_Super_Cruise_2026-10-03.jpg",
     "verified": true
   },
+  "aston-martin-v12-vantage-g1": {
+    "file": "/cars/aston-martin-v12-vantage-g1.webp",
+    "article": "Commons file: 2010 Aston Martin V12 Vantage.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Aston_Martin_V12_Vantage.jpg",
+    "verified": true
+  },
   "chevrolet-hhr-ss-g1": {
     "file": "/cars/chevrolet-hhr-ss-g1.webp",
     "article": "Commons file: 2008 Chevrolet HHR SS in Black, Front Left, 08-13-2022.jpg",
@@ -40584,6 +40594,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "SsmIntrigue",
     "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_Taurus_SHO,_Front_Left,_10-28-2020.jpg",
+    "verified": true
+  },
+  "honda-accord-type-r-g1": {
+    "file": "/cars/honda-accord-type-r-g1.webp",
+    "article": "Commons file: Honda Accord Type R (33080393958).jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Guillaume Vachey from Chalon sur Saone, France",
+    "source": "https://commons.wikimedia.org/wiki/File:Honda_Accord_Type_R_(33080393958).jpg",
     "verified": true
   },
   "jaguar-f-pace-svr-g1": {
@@ -40754,6 +40774,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "Reedred",
     "source": "https://commons.wikimedia.org/wiki/File:2009_Saturn_Sky_Redline.jpg",
+    "verified": true
+  },
+  "tesla-model-s-plaid-g1": {
+    "file": "/cars/tesla-model-s-plaid-g1.webp",
+    "article": "Commons file: Tesla Model S Plaid Autofrühling Ulm IMG 9278.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander-93",
+    "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg",
     "verified": true
   }
 }
