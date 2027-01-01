@@ -237,6 +237,62 @@
     "image_url": ""
   },
   {
+    "id": "dodge-power-wagon-2005-g2",
+    "make": "Dodge",
+    "model": "Power Wagon",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 345,
+    "power_output_hp_max": 345,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.7 Hemi V8",
+        "displacement_cc": 5654,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          345,
+          345
+        ],
+        "start": 2005,
+        "end": 2009
+      }
+    ]
+  },
+  {
     "id": "hennessey-exorcist-g1",
     "make": "Hennessey",
     "model": "Exorcist",
@@ -481,6 +537,67 @@
     "image_url": ""
   },
   {
+    "id": "honda-vigor-1981-g1",
+    "make": "Honda",
+    "model": "Vigor",
+    "generation": 1,
+    "nameplate": "Acura Vigor",
+    "brands": [
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1981,
+    "production_end": 1985,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 96,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.8",
+        "displacement_cc": 1829,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          96,
+          128
+        ],
+        "start": 1981,
+        "end": 1985
+      }
+    ]
+  },
+  {
     "id": "hsv-camaro-g1",
     "make": "HSV",
     "model": "Camaro",
@@ -519,6 +636,76 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": ""
+  },
+  {
+    "id": "hsv-grange-g1",
+    "make": "HSV",
+    "model": "Grange",
+    "generation": 1,
+    "brands": [
+      "HSV",
+      "Holden"
+    ],
+    "country_of_origin": "Australian",
+    "production_start": 1996,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 248,
+    "power_output_hp_max": 288,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 V8",
+        "displacement_cc": 4987,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          248,
+          248
+        ],
+        "start": 1996,
+        "end": 1999
+      },
+      {
+        "name": "5.7 Stroker V8",
+        "displacement_cc": 5737,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          288,
+          288
+        ],
+        "start": 1996,
+        "end": 1999
+      }
+    ]
   },
   {
     "id": "hsv-gtsr-w1-g1",

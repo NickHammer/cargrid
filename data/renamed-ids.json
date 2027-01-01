@@ -10,5 +10,15 @@
   "mercury-capri-g1": "mercury-capri-fox-g2",
   "mercury-capri-g2": "mercury-capri-roadster-g3",
   "toyota-chaser-g1": "toyota-chaser-x90-g5",
-  "toyota-chaser-g2": "toyota-chaser-x100-g6"
+  "toyota-chaser-g2": "toyota-chaser-x100-g6",
+  "acura-vigor-g1": "acura-vigor-1991-g3",
+  "honda-clarity-g1": "honda-clarity-2016-g2",
+  "opel-kadett-g1": "opel-kadett-a-g2",
+  "opel-kadett-g2": "opel-kadett-b-g3",
+  "opel-kadett-g3": "opel-kadett-c-g4",
+  "opel-kadett-g4": "opel-kadett-d-g5",
+  "opel-kadett-g5": "opel-kadett-e-g6",
+  "ford-anglia-g1": "ford-anglia-105e-g4",
+  "mg-mg3-g1": "mg-mg3-2011-g2",
+  "mg-mg3-g2": "mg-mg3-2024-g3"
 }

@@ -265,6 +265,8 @@ fiat-panda-g1,0.65 I2,1980,1986,https://en.wikipedia.org/wiki/Fiat_Panda,fixed,2
 fiat-panda-g1,0.9,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
 fiat-panda-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
 fiat-panda-g1,1.3 Diesel,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
+chevrolet-montana-g2,1.4 EconoFlex,2010,2021,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,,No output found for the South African 1.3 diesel.
+chevrolet-montana-g2,1.3 Multijet,2012,2017,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,2027-01-11,No output found for the South African 1.3 diesel.
 ford-econoline-e-series-g4,4.9 I6,1992,1996,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,4.2 V6,1997,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,no change needed,,"6-cylinders ended in 2003, diesels in 2010."
@@ -317,6 +319,9 @@ ford-crown-victoria-g2,4.6 Modular V8,2001,2012,https://en.wikipedia.org/wiki/Fo
 ford-crown-victoria-g2,4.6 Modular V8 (1998–2000),1998,2000,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,fixed,2027-01-17,200 hp version 1998–2000; 220 hp and up after that.
 jaguar-xk-g2,4.2 V8,2006,2009,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),fixed,2027-01-17,5.0 replaced the 4.2 in 2009.
 jaguar-xk-g2,5.0 V8,2009,2014,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),confirmed,,5.0 replaced the 4.2 in 2009.
+chevrolet-monza-2019-g2,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
+chevrolet-monza-2019-g2,1.3 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
+chevrolet-monza-2019-g2,1.5,2021,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,2027-01-21,
 chevrolet-impala-g9,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.9 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
@@ -359,6 +364,11 @@ alfa-romeo-145-146-g1,1.6 Boxer,1994,1997,https://en.wikipedia.org/wiki/Alfa_Rom
 alfa-romeo-145-146-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,no change needed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 JTD,1999,2000,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,confirmed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 TD,1994,1999,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
+ram-power-wagon-2010-g3,5.7 Hemi V8,2010,2013,https://en.wikipedia.org/wiki/Dodge_Power_Wagon,confirmed,2027-02-16,
+ram-power-wagon-2010-g3,6.4 Hemi V8,2014,now,https://en.wikipedia.org/wiki/Dodge_Power_Wagon,confirmed,,
+ford-taurus-2015-g7,1.5 EcoBoost,2015,2022,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,,No output found for the 1.5.
+ford-taurus-2015-g7,2.0 EcoBoost,2015,2022,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,,No output found for the 1.5.
+ford-taurus-2015-g7,2.7 EcoBoost V6,2015,2019,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,2027-02-23,No output found for the 1.5.
 citroen-berlingo-g2,1.6,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
 citroen-berlingo-g2,1.6 HDi,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
 citroen-berlingo-g2,Electric,2013,2018,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,fixed,2027-03-05,Electric version from 2013; end taken from the car's own production.
@@ -384,6 +394,10 @@ opel-rekord-g6,1.5 CIH,1966,1970,https://en.wikipedia.org/wiki/Opel_Rekord_Serie
 opel-rekord-g6,1.7 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,1.9 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,2.2 CIH I6,1966,1968,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,2027-03-26,
+datsun-bluebird-810-g5,1.6 L16,1976,1980,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,,
+datsun-bluebird-810-g5,1.8 L18,1976,1980,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,,
+datsun-bluebird-810-g5,2.0 L20B,1977,1980,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,,
+datsun-bluebird-810-g5,2.0 L20 Inline-6,1976,1979,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,2027-03-28,
 bmw-x5-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,35i 3.0,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),confirmed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,4.8i V8,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
@@ -513,6 +527,11 @@ bmw-x1-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The
 bmw-x1-g1,3.0,2009,2011,https://en.wikipedia.org/wiki/BMW_X1_(E84),confirmed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,35i 3.0,2013,2015,https://en.wikipedia.org/wiki/BMW_X1_(E84),fixed,2027-08-09,The 300 hp xDrive35i came in 2013.
+datsun-bluebird-910-g6,1.6,1979,1986,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
+datsun-bluebird-910-g6,1.8 Z18,1979,1982,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
+datsun-bluebird-910-g6,1.8 Turbo,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
+datsun-bluebird-910-g6,2.0 Z20S,1981,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
+datsun-bluebird-910-g6,2.0 Diesel,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,2027-09-07,No output found for the 1.6.
 cadillac-sts-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
 cadillac-sts-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
 cadillac-sts-g1,4.4 Supercharged STS-V,2005,2009,https://en.wikipedia.org/wiki/Cadillac_STS-V,fixed,2027-10-20,STS-V ended in 2009. It is a performance version without its own entry.
@@ -645,10 +664,15 @@ bmw-x6-g1,35i 3.0,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 4
 bmw-x6-g1,50i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,ActiveHybrid X6,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
+buick-park-avenue-2007-g3,2.8 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
+buick-park-avenue-2007-g3,3.6 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
+buick-park-avenue-2007-g3,3.0 V6,2010,2012,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
 buick-regal-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Buick_Regal,no change needed,,Both V6s sold 1997–2004.
 buick-regal-g4,3.8 Supercharged GS,,,https://en.wikipedia.org/wiki/Buick_Regal,no change needed,,Both V6s sold 1997–2004.
+cadillac-ct6-2023-g2,2.0 Turbo,2023,now,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
 cadillac-cts-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
 cadillac-cts-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
+chevrolet-aveo-2023-g3,1.5,2023,now,https://en.wikipedia.org/wiki/Chevrolet_Aveo,confirmed,,
 chevrolet-bel-air-g9,4.1 250 I6,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-bel-air-g9,3.8 229 V6,1980,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-bel-air-g9,5.0 305 V8,1977,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
@@ -657,8 +681,18 @@ chevrolet-camaro-g4,3.4 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fou
 chevrolet-camaro-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
 chevrolet-camaro-g4,5.7 LT1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
 chevrolet-camaro-g4,5.7 LS1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
+chevrolet-caprice-1999-g5,3.8 V6,1999,2006,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-1999-g5,5.7 LS1 V8,1999,2006,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-2006-g6,3.6 LY7 V6,2007,2010,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-2006-g6,3.6 LFX V6,2011,2017,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-2006-g6,6.0 L98 V8,2007,2010,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-2006-g6,6.0 L77 V8,2011,2017,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
 chevrolet-captiva-sport-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
 chevrolet-captiva-sport-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
+chevrolet-cavalier-2016-g4,1.5,2016,2021,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
+chevrolet-cobalt-2011-g2,1.4 EconoFlex,2011,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
+chevrolet-cobalt-2011-g2,1.5,2013,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
+chevrolet-cobalt-2011-g2,1.8 EconoFlex,2013,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
 chevrolet-cobalt-g1,2.2 Ecotec,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
 chevrolet-cobalt-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
 chevrolet-cobalt-g1,2.0 Supercharged SS,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
@@ -674,6 +708,10 @@ chevrolet-malibu-g7,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no c
 chevrolet-malibu-g7,Hybrid 2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
 chevrolet-metro-g1,1.0,,,https://edmunds.com/chevrolet/metro/2000/review,no change needed,,3-cylinder still sold for 2000.
 chevrolet-metro-g1,1.3,,,https://edmunds.com/chevrolet/metro/2000/review,no change needed,,3-cylinder still sold for 2000.
+chevrolet-orlando-g2,1.35 Turbo,2018,2023,https://en.wikipedia.org/wiki/Chevrolet_Orlando,confirmed,,
+chevrolet-s-10-2012-g3,2.4 Flexpower,2012,2016,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-2012-g3,2.5 Ecotec,2014,now,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-2012-g3,2.8 Duramax,2012,now,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
 chevrolet-s-10-g2,2.2,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,no change needed,,"4-cylinder to 2003, V6 to 2004."
 chevrolet-s-10-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,no change needed,,"4-cylinder to 2003, V6 to 2004."
 chevrolet-silverado-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
@@ -833,6 +871,10 @@ dodge-stratus-g1,2.0,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change n
 dodge-stratus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-stratus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-super-bee-g2,6.1 Hemi V8,2007,2009,https://en.wikipedia.org/wiki/Dodge_Super_Bee,confirmed,,
+ds-3-crossback-g2,1.2 PureTech,2018,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
+ds-3-crossback-g2,1.5 BlueHDi,2018,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
+ds-3-crossback-g2,E-Tense,2019,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
+ferrari-365-gt4-2-plus-2-g1,4.4 V12,1972,1976,"https://en.wikipedia.org/wiki/Ferrari_365_GT4_2%2B2,_400_and_412",confirmed,,
 fiat-bravo-brava-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,2.0 20V I5 HGT,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
@@ -875,6 +917,11 @@ fiat-panda-g2,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change 
 fiat-sedici-g1,1.6,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,1.9 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,2.0 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
+ford-anglia-100e-g3,1.2 Sidevalve,1953,1959,https://en.wikipedia.org/wiki/Ford_Anglia,confirmed,,
+ford-anglia-e04a-g1,0.9 Sidevalve,1939,1948,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
+ford-anglia-e04a-g1,1.2 Sidevalve,1948,1948,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
+ford-anglia-e494a-g2,0.9 Sidevalve,1949,1953,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
+ford-anglia-e494a-g2,1.2 Sidevalve,1949,1953,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
 ford-c-max-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
 ford-c-max-g1,1.8,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
 ford-c-max-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
@@ -962,6 +1009,8 @@ ford-super-duty-g1,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no cha
 ford-super-duty-g1,6.8 V10,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-super-duty-g1,7.3 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-super-duty-g1,6.0 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
+ford-taunus-transit-g1,1.2,1953,1965,https://de.wikipedia.org/wiki/Ford_Taunus_Transit,confirmed,,
+ford-taunus-transit-g1,1.5,1955,1965,https://de.wikipedia.org/wiki/Ford_Taunus_Transit,confirmed,,
 ford-taurus-sho-g2,3.0 Yamaha V6,1992,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 ford-taurus-sho-g2,3.2 Yamaha V6,1993,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 geo-prizm-g1,1.6 4A-FE,1989,1992,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
@@ -1006,7 +1055,18 @@ honda-civic-type-r-g3,2.0 K20A,,,https://en.wikipedia.org/wiki/Honda_Civic_Type_
 honda-cr-v-g3,2.0,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
 honda-cr-v-g3,2.4,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
 honda-cr-v-g3,2.2 i-CTDi,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
+honda-fcx-clarity-g1,Fuel cell,2008,2014,https://en.wikipedia.org/wiki/Honda_Clarity,confirmed,,
 honda-prelude-g5,2.2 H22,,,https://de.wikipedia.org/wiki/Honda_Prelude,no change needed,,One 4-cylinder; both power bands in both decades.
+honda-vigor-1985-g2,1.8 A18A,1985,1989,https://ja.wikipedia.org/wiki/ホンダ・ビガー,confirmed,,
+honda-vigor-1985-g2,1.8 B18A,1985,1989,https://ja.wikipedia.org/wiki/ホンダ・ビガー,confirmed,,
+honda-vigor-1985-g2,2.0 A20A,1987,1989,https://ja.wikipedia.org/wiki/ホンダ・ビガー,confirmed,,
+honda-vigor-1985-g2,2.0 B20A,1985,1989,https://ja.wikipedia.org/wiki/ホンダ・ビガー,confirmed,,
+hsv-grange-g2,3.8 Supercharged V6,1999,2000,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
+hsv-grange-g2,5.7 LS1 V8,1999,2003,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
+hsv-grange-g3,5.7 LS1 V8,2003,2004,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
+hsv-grange-g3,6.0 LS2 V8,2004,2007,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
+hsv-grange-g4,6.0 LS2 V8,2007,2008,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
+hsv-grange-g4,6.2 LS3 V8,2008,2013,https://en.wikipedia.org/wiki/HSV_Grange,confirmed,,
 hummer-h3-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
 hummer-h3-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
 hummer-h3-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
@@ -1036,6 +1096,10 @@ infiniti-m35-m45-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_M,no ch
 infiniti-m35-m45-g2,4.5 VK45DE V8,,,https://en.wikipedia.org/wiki/Infiniti_M,no change needed,,V6 and V8 to 2010.
 isuzu-amigo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
 isuzu-amigo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
+isuzu-gemini-g4,1.5 D15B,1993,1997,https://en.wikipedia.org/wiki/Isuzu_Gemini,confirmed,,
+isuzu-gemini-g4,1.6,1993,1997,https://en.wikipedia.org/wiki/Isuzu_Gemini,confirmed,,
+isuzu-gemini-g5,1.5 D15B,1997,2000,https://ja.wikipedia.org/wiki/ホンダ・ドマーニ,confirmed,,
+isuzu-gemini-g5,1.6 D16A,1997,2000,https://ja.wikipedia.org/wiki/ホンダ・ドマーニ,confirmed,,
 isuzu-hombre-g1,2.2,,,https://consumerguide.com/used/1996-00-isuzu-hombre,no change needed,,"V6 from 1997, still offered for 2000."
 isuzu-hombre-g1,4.3 V6,,,https://consumerguide.com/used/1996-00-isuzu-hombre,no change needed,,"V6 from 1997, still offered for 2000."
 isuzu-rodeo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder dropped for 2004; V6 throughout.
@@ -1056,6 +1120,17 @@ kia-carens-g4,1.4 T-GDi,2021,2023,https://en.wikipedia.org/wiki/Kia_Carens,confi
 kia-carens-g4,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,1.5 CRDi,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,Carens EV,2025,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+mazda-323-familia-g1,0.8,1963,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
+mazda-323-familia-g1,1.0 SOHC,1965,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
+mazda-323-familia-g1,1.0 OHV,1967,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
+mazda-323-familia-g2,1.0,1967,1973,https://en.wikipedia.org/wiki/Mazda_Familia,confirmed,,"The rotary car is its own entry, the Mazda R100."
+mazda-323-familia-g2,1.2,1968,1970,https://en.wikipedia.org/wiki/Mazda_Familia,confirmed,,"The rotary car is its own entry, the Mazda R100."
+mazda-323-familia-g2,1.3,1970,1973,https://en.wikipedia.org/wiki/Mazda_Familia,confirmed,,"The rotary car is its own entry, the Mazda R100."
+mazda-323-familia-g3,1.3,1973,1977,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,
+mazda-demio-g1,1.3 B3-ME,1996,1999,https://en.wikipedia.org/wiki/Mazda_Demio,confirmed,,No output found for the 1996-99 engines.
+mazda-demio-g1,1.5 B5-ME,1996,1999,https://en.wikipedia.org/wiki/Mazda_Demio,confirmed,,No output found for the 1996-99 engines.
+mazda-demio-g1,1.3 B3E,1999,2002,https://en.wikipedia.org/wiki/Mazda_Demio,confirmed,,No output found for the 1996-99 engines.
+mazda-demio-g1,1.5 B5E,2000,2002,https://en.wikipedia.org/wiki/Mazda_Demio,confirmed,,No output found for the 1996-99 engines.
 mercedes-benz-190-e-2-3-16-g1,2.3-16,1984,1988,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercedes-benz-190-e-2-3-16-g1,2.5-16,1988,1993,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercury-capri-mk1-g1,1.6 Kent,1970,1972,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
@@ -1063,6 +1138,9 @@ mercury-capri-mk1-g1,2.0 OHC,1971,1974,https://en.wikipedia.org/wiki/Mercury_Cap
 mercury-capri-mk1-g1,2.3 OHC,1976,1978,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
 mercury-capri-mk1-g1,2.6 V6,1972,1973,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
 mercury-capri-mk1-g1,2.8 V6,1974,1978,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mg-mg3-2008-g1,1.4,2008,2011,https://en.wikipedia.org/wiki/MG3_(automobile),confirmed,,
+mini-john-cooper-works-gp-g1,1.6 Supercharged,2006,2006,https://en.wikipedia.org/wiki/Tritec_engine,confirmed,,
+mini-john-cooper-works-gp-g2,1.6 Turbo,2012,2014,https://en.wikipedia.org/wiki/Prince_engine,confirmed,,
 mitsubishi-mirage-g2,1.2,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.3,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.5,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
@@ -1072,9 +1150,26 @@ mitsubishi-mirage-g2,1.8,1985,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lanc
 mitsubishi-mirage-g2,1.8 Diesel,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 nissan-almera-n17-g3,1.2 HR12DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
 nissan-almera-n17-g3,1.5 HR15DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-almera-n18-g4,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Nissan_HR_engine,confirmed,,"The 1.6 car is its own entry, the Nissan Versa."
+nissan-bluebird-u11-g7,1.6 CA16,1983,1990,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,"No output found for the other 1.6, 1.8 and 2.0 petrol engines."
+nissan-bluebird-u11-g7,1.8 CA18,1983,1990,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,"No output found for the other 1.6, 1.8 and 2.0 petrol engines."
+nissan-bluebird-u11-g7,2.0 CA20,1983,1985,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,"No output found for the other 1.6, 1.8 and 2.0 petrol engines."
+nissan-bluebird-u11-g7,1.8 Turbo CA18DET,1985,1987,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,"No output found for the other 1.6, 1.8 and 2.0 petrol engines."
+nissan-bluebird-u11-g7,2.0 Diesel,1984,1990,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,"No output found for the other 1.6, 1.8 and 2.0 petrol engines."
+nissan-bluebird-u14-g10,1.8 SR18DE,1996,2001,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.8 and standard 2.0 petrol engines.
+nissan-bluebird-u14-g10,1.8 QG18DE,1998,2001,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.8 and standard 2.0 petrol engines.
+nissan-bluebird-u14-g10,2.0 SR20DE,1996,2001,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.8 and standard 2.0 petrol engines.
+nissan-bluebird-u14-g10,2.0 SR20VE,1997,2001,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.8 and standard 2.0 petrol engines.
+nissan-bluebird-u14-g10,2.0 Diesel,1996,2001,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.8 and standard 2.0 petrol engines.
+nissan-cherry-n12-g4,1.0 E10,1982,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
+nissan-cherry-n12-g4,1.3 E13,1982,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
+nissan-cherry-n12-g4,1.5 E15,1982,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
+nissan-cherry-n12-g4,1.5 Turbo,1983,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
+nissan-cherry-n12-g4,1.7 Diesel,1983,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
 nissan-silvia-g1,1.6 R16,1965,1968,https://en.wikipedia.org/wiki/Nissan_Silvia,confirmed,,
 opel-diplomat-g2,2.8 I6,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
 opel-diplomat-g2,5.4 V8,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
+opel-kadett-1936-g1,1.1,1936,1940,https://en.wikipedia.org/wiki/Opel_Kadett,confirmed,,
 opel-kapitan-g2,2.5 I6,1948,1951,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
 opel-kapitan-g3,2.5 I6,1951,1953,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
 opel-kapitan-g4,2.5 I6,1953,1958,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
@@ -1084,6 +1179,12 @@ opel-kapitan-g7,2.6 I6,1964,1965,https://de.wikipedia.org/wiki/Opel_Kapitän,con
 opel-kapitan-g7,2.8 I6,1965,1968,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
 opel-kapitan-g7,4.6 V8,1965,1968,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
 opel-kapitan-g8,2.8 I6,1969,1970,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-olympia-g2,1.5,1937,1949,https://de.wikipedia.org/wiki/Opel_Olympia,confirmed,,
+opel-olympia-g3,1.5,1950,1953,https://de.wikipedia.org/wiki/Opel_Olympia,confirmed,,
+opel-olympia-g4,1.1 SR,1967,1970,https://en.wikipedia.org/wiki/Opel_Olympia,confirmed,,
+opel-olympia-g4,1.5,1967,1970,https://en.wikipedia.org/wiki/Opel_Olympia,confirmed,,
+opel-olympia-g4,1.7,1967,1970,https://en.wikipedia.org/wiki/Opel_Olympia,confirmed,,
+opel-olympia-g4,1.9,1967,1970,https://en.wikipedia.org/wiki/Opel_Olympia,confirmed,,
 opel-rekord-g2,1.2,1958,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
 opel-rekord-g2,1.5,1957,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
 opel-rekord-g2,1.7,1959,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
@@ -3808,13 +3909,13 @@ opel-insignia-g2,1.5 Turbo,,,https://en.wikipedia.org/wiki/Opel_Insignia,to chec
 opel-insignia-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Opel_Insignia,to check,2027-01-04,
 opel-insignia-g2,1.6 CDTI,,,https://en.wikipedia.org/wiki/Opel_Insignia,to check,2027-01-04,
 opel-insignia-g2,2.0 CDTI,,,https://en.wikipedia.org/wiki/Opel_Insignia,to check,2027-01-04,
-opel-kadett-g5,1.2,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,1.3,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,1.6,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,1.8,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,2.0 GSi 16V,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,1.6 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
-opel-kadett-g5,1.7 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.2,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.3,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.6,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.8,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,2.0 GSi 16V,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.6 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
+opel-kadett-e-g6,1.7 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-01-04,
 opel-omega-g1,1.8,,,https://en.wikipedia.org/wiki/Opel_Omega,to check,2027-01-04,
 opel-omega-g1,2.0,,,https://en.wikipedia.org/wiki/Opel_Omega,to check,2027-01-04,
 opel-omega-g1,2.6 I6,,,https://en.wikipedia.org/wiki/Opel_Omega,to check,2027-01-04,
@@ -4453,7 +4554,7 @@ toyota-prius-c-aqua-g1,1.5 Hybrid,,,https://en.wikipedia.org/wiki/Toyota_Prius_C
 ford-everest-g2,2.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Everest,to check,2027-01-07,
 ford-everest-g2,3.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Everest,to check,2027-01-11,
 ford-everest-g2,2.0 Bi-Turbo,,,https://en.wikipedia.org/wiki/Ford_Everest,to check,2027-01-07,
-honda-clarity-g1,1.5 PHEV,,,https://en.wikipedia.org/wiki/Honda_Clarity,to check,2027-01-07,
+honda-clarity-2016-g2,1.5 PHEV,,,https://en.wikipedia.org/wiki/Honda_Clarity,to check,2027-01-07,
 hyundai-ioniq-g1,1.6 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Ioniq,to check,2027-01-07,
 hyundai-ioniq-g1,1.6 PHEV,,,https://en.wikipedia.org/wiki/Hyundai_Ioniq,to check,2027-01-07,
 kia-niro-g1,1.6 Hybrid,,,https://en.wikipedia.org/wiki/Kia_Niro,to check,2027-01-07,
@@ -5292,10 +5393,10 @@ opel-ascona-g2,1.9,,,https://en.wikipedia.org/wiki/Opel_Ascona,to check,2027-03-
 opel-ascona-g2,2.0,,,https://en.wikipedia.org/wiki/Opel_Ascona,to check,2027-03-26,
 opel-ascona-g2,2.4 Ascona 400,,,https://en.wikipedia.org/wiki/Opel_Ascona,to check,2027-03-26,
 opel-ascona-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/Opel_Ascona,to check,2027-03-26,
-opel-kadett-g4,1.0,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
-opel-kadett-g4,1.2,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
-opel-kadett-g4,1.3,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
-opel-kadett-g4,1.6 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
+opel-kadett-d-g5,1.0,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
+opel-kadett-d-g5,1.2,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
+opel-kadett-d-g5,1.3,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
+opel-kadett-d-g5,1.6 Diesel,,,https://en.wikipedia.org/wiki/Opel_Kadett,to check,2027-03-26,
 opel-manta-g2,1.2,,,https://en.wikipedia.org/wiki/Opel_Manta,to check,2027-03-26,
 opel-manta-g2,1.6,,,https://en.wikipedia.org/wiki/Opel_Manta,to check,2027-03-26,
 opel-manta-g2,1.8,,,https://en.wikipedia.org/wiki/Opel_Manta,to check,2027-03-26,

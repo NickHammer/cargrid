@@ -968,7 +968,7 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `acura-tlx-g2`: Record used model years; production years are 2020-2025 (Wikipedia: Acura TLX).
 - `acura-tsx-g1`: Record used model years; production years are 2003-2008 (Wikipedia: Acura TSX).
 - `acura-tsx-g2`: Record used model years; production years are 2008-2014 (Wikipedia: Acura TSX).
-- `acura-vigor-g1`: Record used model years; production years are 1991-1994 (Wikipedia: Honda Vigor).
+- `acura-vigor-1991-g3`: Record used model years; production years are 1991-1994 (Wikipedia: Honda Vigor).
 - `acura-zdx-g1`: Record used model years; production years are 2009-2013 (Wikipedia: Acura ZDX).
 - `acura-zdx-g2`: Weakest version (A-Spec RWD) is 358 hp, not 340 (Wikipedia: Acura ZDX).
 - `datsun-200sx-g1`: Record used model years; production years are 1976-1979 (Wikipedia: Nissan Silvia; exported as the 200SX from 1976).
@@ -1516,8 +1516,8 @@ first and Y60 generations are missing.
 - `opel-grandland-g1`: Diesels made 118 hp. Sold as Grandland X until the facelift. Wikipedia: Opel Grandland
 - `opel-insignia-g1`: 2.0 CDTI came with 110 PS; 321 hp was the OPC/VXR, base V6 made 260 PS. Wikipedia: Opel Insignia
 - `opel-insignia-g2`: The 2020 1.5 diesel is a three-cylinder. Wikipedia: Opel Insignia
-- `opel-kadett-g1`: Strongest Kadett A engine made 48 PS. Wikipedia: Opel Kadett A
-- `opel-kadett-g3`: 113 hp was the GT/E coupe; saloons top out at the 75 PS 1.6S. Wikipedia: Opel Kadett C
+- `opel-kadett-a-g2`: Strongest Kadett A engine made 48 PS. Wikipedia: Opel Kadett A
+- `opel-kadett-c-g4`: 113 hp was the GT/E coupe; saloons top out at the 75 PS 1.6S. Wikipedia: Opel Kadett C
 - `opel-kapitan-g1`: One record covered eight generations and 32 years. Narrowed to the first (1938-1940, 2.5 six, 3-speed manual). 54 hp is the record's own floor and matches the 55 PS Wikipedia gives for the same engine in 1948. Wikipedia: Opel Kapitän
 - `opel-manta-g2`: 142 hp was the Manta 400 / i240; ordinary range tops out at 110 PS. Wikipedia: Opel Manta
 - `opel-meriva-g1`: 178 hp was the OPC/VXR; base range tops out at 125 PS. Wikipedia: Opel Meriva
@@ -1545,7 +1545,7 @@ first and Y60 generations are missing.
 - `saab-96-g1`: 1977-1980 V4 made 68 PS. Wikipedia: Saab 96
 - `saab-sonett-g2`: The V4 version ran to 1969. Wikipedia: Saab Sonett
 - `vauxhall-astra-g1`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona Guessed as one car with the later Astras.
-- `opel-kadett-g4`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona
+- `opel-kadett-d-g5`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona
 - `vauxhall-belmont-g1`: Saloon-only car classed as a hatchback. Wikipedia: Vauxhall Belmont
 - `vauxhall-carlton-g2`: 372 hp is the Lotus Carlton, which has its own record; GSi 3000 24v made 204 PS. Wikipedia: Opel Omega
 - `vauxhall-chevette-g1`: 135 bhp was the 2300 HS homologation car. Low-output export version made 49.5 bhp; 56 is the record's own figure for the standard 1256 engine. Wikipedia: Vauxhall Chevette
@@ -1566,8 +1566,8 @@ first and Y60 generations are missing.
 **Still unsure**
 
 - `opel-olympia-g1`: Photo is the two-door with the cloth roof closed (record says Sedan). The only sedan photo, "1936 Opel Olympia 4 cylinder.jpg", has a different grille and may be another Opel.
-- `opel-kadett-g1`: Wikipedia counts a 1936-1940 Kadett first, so the 1962 car is strictly the second. Numbering left alone.
-- `opel-kadett-g5`: 148 hp is the GSi 16V; kept because the bucket is the same either way.
+- `opel-kadett-a-g2`: Wikipedia counts a 1936-1940 Kadett first, so the 1962 car is strictly the second. Numbering left alone.
+- `opel-kadett-e-g6`: 148 hp is the GSi 16V; kept because the bucket is the same either way.
 - `opel-gt-g1`: 59-89 hp are DIN figures; Wikipedia gives 67 and 102 hp SAE gross, which would add the 101-200 bucket.
 - `vauxhall-viva-g2`: 104 hp is the Viva GT 2.0. No sourced figure for the next engine down, so left.
 - `vauxhall-belmont-g1`: 148 hp looks like the Kadett GSi 16V, which may never have been a Belmont. Not confirmed.
