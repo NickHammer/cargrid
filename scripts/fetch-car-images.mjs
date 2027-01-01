@@ -46,6 +46,7 @@ const UA = {
 // nameplate article's lead image is almost always the *current* car, and a
 // free-text search for "Ford GT" is swamped by Mustang GTs.
 const PINNED_FILES = {
+  "tata-nano-g1": "Tata Nano Yellow.jpg",
   "toyota-yaris-g1": "1999 Toyota Yaris GLS 1.0 (Front).jpg",
   "toyota-rav4-g1": "1997 Toyota Rav4, Front Left, 05-01-2021.jpg",
   "toyota-land-cruiser-g1": "Toyota jeep-bj 1951 pictures 1 b.jpg",

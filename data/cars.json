@@ -55610,13 +55610,19 @@
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1971,
+        "end": 1987,
+        "layout": "Inline-6"
       },
       {
         "name": "3.9 V6",
         "displacement_cc": 3916,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1988,
+        "end": 2003,
+        "layout": "V6"
       },
       {
         "name": "5.2 318 V8",
@@ -63739,31 +63745,40 @@
         "name": "1.2",
         "displacement_cc": 1242,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.4",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline"
       },
       {
         "name": "0.9 TwinAir",
         "displacement_cc": 875,
         "cylinders": 2,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2024,
+        "fuel": "Gasoline"
       },
       {
         "name": "1.0 Mild Hybrid",
         "displacement_cc": 999,
         "cylinders": 3,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2020,
+        "end": 2024,
+        "fuel": "Hybrid"
       },
       {
         "name": "1.3 Multijet",
         "displacement_cc": 1248,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -65845,7 +65860,9 @@
         "name": "0.65 I2",
         "displacement_cc": 652,
         "cylinders": 2,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1980,
+        "end": 1986
       },
       {
         "name": "0.9",
@@ -66197,25 +66214,55 @@
         "name": "1.2",
         "displacement_cc": 1242,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          59,
+          79
+        ]
       },
       {
         "name": "1.8 HGT",
         "displacement_cc": 1747,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2006,
+        "hp": [
+          128,
+          128
+        ]
       },
       {
         "name": "1.3 Multijet",
         "displacement_cc": 1248,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          68,
+          68
+        ]
       },
       {
         "name": "1.9 JTD",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          59,
+          85
+        ]
+      },
+      {
+        "name": "1.4 16V",
+        "displacement_cc": 1368,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006,
+        "hp": [
+          94,
+          94
+        ]
       }
     ]
   },
@@ -67052,19 +67099,33 @@
         "name": "2.0",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          119,
+          145
+        ]
       },
       {
         "name": "3.0 V6",
         "displacement_cc": 2946,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2010,
+        "hp": [
+          201,
+          201
+        ]
       },
       {
         "name": "2.0 JTD",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          107,
+          134
+        ]
       }
     ]
   },
@@ -68996,7 +69057,25 @@
         "name": "4.6 Modular V8",
         "displacement_cc": 4601,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2001,
+        "end": 2012,
+        "hp": [
+          220,
+          250
+        ]
+      },
+      {
+        "name": "4.6 Modular V8 (1998–2000)",
+        "displacement_cc": 4601,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "start": 1998,
+        "end": 2000,
+        "hp": [
+          200,
+          215
+        ]
       }
     ]
   },
@@ -69252,37 +69331,73 @@
         "name": "4.9 I6",
         "displacement_cc": 4917,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1992,
+        "end": 1996,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.2 V6",
         "displacement_cc": 4185,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2003,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.4 V8",
         "displacement_cc": 5408,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.8 V10",
         "displacement_cc": 6802,
         "cylinders": 10,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2019,
+        "fuel": "Gasoline"
       },
       {
         "name": "7.3 Godzilla V8",
         "displacement_cc": 7300,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2021,
+        "end": null,
+        "fuel": "Gasoline"
       },
       {
         "name": "7.3 Power Stroke",
         "displacement_cc": 7300,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1995,
+        "end": 2003,
+        "fuel": "Diesel"
+      },
+      {
+        "name": "7.3 IDI Diesel V8",
+        "displacement_cc": 7276,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "start": 1992,
+        "end": 1994,
+        "fuel": "Diesel"
+      },
+      {
+        "name": "6.0 Power Stroke",
+        "displacement_cc": 5954,
+        "cylinders": 8,
+        "aspiration": "Turbocharged",
+        "start": 2004,
+        "end": 2010,
+        "fuel": "Diesel"
       }
     ]
   },
@@ -69460,19 +69575,35 @@
         "name": "3.5 V6",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          265,
+          285
+        ]
       },
       {
         "name": "3.7 V6 Sport",
         "displacement_cc": 3726,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2014,
+        "hp": [
+          305,
+          305
+        ]
       },
       {
         "name": "2.0 EcoBoost",
         "cylinders": 4,
         "aspiration": "Turbocharged",
-        "displacement_cc": 1999
+        "displacement_cc": 1999,
+        "start": 2011,
+        "end": 2014,
+        "hp": [
+          240,
+          240
+        ]
       }
     ]
   },
@@ -70974,7 +71105,9 @@
         "name": "3.5 EcoBoost",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2017
       }
     ]
   },
@@ -231418,5 +231551,54 @@
       }
     ],
     "engine_position": "Front-engine"
+  },
+  {
+    "id": "tata-nano-g1",
+    "make": "Tata",
+    "model": "Nano",
+    "generation": 1,
+    "brands": [
+      "Tata"
+    ],
+    "country_of_origin": "Indian",
+    "production_start": 2008,
+    "production_end": 2018,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-2"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 37,
+    "power_output_hp_max": 38,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/tata-nano-g1.webp",
+    "engine_position": "Rear-engine",
+    "powertrains": [
+      {
+        "name": "0.6 I2",
+        "displacement_cc": 624,
+        "cylinders": 2,
+        "aspiration": "Naturally aspirated"
+      }
+    ]
   }
 ]

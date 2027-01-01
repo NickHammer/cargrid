@@ -141,6 +141,7 @@ const REGION_BY_COUNTRY = {
   Russian: "European",
   Swedish: "European",
   Chinese: "Asian",
+  Indian: "Asian",
   Japanese: "Asian",
   "South Korean": "Asian",
   Vietnamese: "Asian",
@@ -291,6 +292,7 @@ const PARENT_GROUP_SPANS = {
     { group: "Ford Motor Company", from: 1999, to: 2010 },
     { group: "Geely", from: 2010 },
   ],
+  Tata: [{ group: "Tata Motors" }],
   Jaguar: [
     { group: "Ford Motor Company", from: 1989, to: 2008 },
     { group: "Tata Motors", from: 2008 },

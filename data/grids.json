@@ -13785,41 +13785,41 @@
       "date": "2027-09-23",
       "rows": [
         {
-          "type": "engine_layout",
-          "value": "V10",
-          "label": "V10"
+          "type": "brand",
+          "value": "Peugeot",
+          "label": "Peugeot"
         },
         {
-          "type": "power_output",
-          "value": "201-300",
-          "label": "201–300 hp"
+          "type": "brand",
+          "value": "Alfa Romeo",
+          "label": "Alfa Romeo"
         },
         {
-          "type": "cylinder_count",
-          "value": "8",
-          "label": "8 cylinders"
+          "type": "decade",
+          "value": "2010s",
+          "label": "2010s"
         }
       ],
       "columns": [
         {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
+          "type": "car_class",
+          "value": "Hatchback",
+          "label": "Hatchback"
         },
         {
-          "type": "parent_group",
-          "value": "VW Group",
-          "label": "VW Group"
+          "type": "body_style",
+          "value": "Sedan",
+          "label": "Sedan"
         },
         {
-          "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
         }
       ],
-      "featured": "V10",
-      "minCandidates": 3,
-      "avgCandidates": 143.3
+      "featured": "Peugeot",
+      "minCandidates": 11,
+      "avgCandidates": 158.6
     },
     {
       "id": "grid-2027-09-24",
@@ -14565,40 +14565,40 @@
       "rows": [
         {
           "type": "transmission",
-          "value": "CVT",
-          "label": "CVT"
+          "value": "Automatic",
+          "label": "Automatic"
+        },
+        {
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
         },
         {
           "type": "drivetrain",
-          "value": "RWD",
-          "label": "RWD"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "10",
-          "label": "10 cylinders"
+          "value": "FWD",
+          "label": "FWD"
         }
       ],
       "columns": [
         {
+          "type": "brand",
+          "value": "MG",
+          "label": "MG"
+        },
+        {
+          "type": "brand",
+          "value": "Nissan",
+          "label": "Nissan"
+        },
+        {
           "type": "decade",
           "value": "2020s",
           "label": "2020s"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
-        },
-        {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
         }
       ],
-      "featured": "CVT",
-      "minCandidates": 3,
-      "avgCandidates": 166.6
+      "featured": "MG",
+      "minCandidates": 8,
+      "avgCandidates": 203.8
     },
     {
       "id": "grid-2027-10-13",
@@ -16122,31 +16122,14 @@
       "date": "2027-11-19",
       "rows": [
         {
-          "type": "cylinder_count",
-          "value": "10",
-          "label": "10 cylinders"
-        },
-        {
-          "type": "power_output",
-          "value": "401-500",
-          "label": "401–500 hp"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "columns": [
-        {
           "type": "brand",
-          "value": "Ford",
-          "label": "Ford"
+          "value": "Genesis",
+          "label": "Genesis"
         },
         {
-          "type": "region",
-          "value": "European",
-          "label": "European"
+          "type": "country_of_origin",
+          "value": "American",
+          "label": "American"
         },
         {
           "type": "decade",
@@ -16154,9 +16137,26 @@
           "label": "2020s"
         }
       ],
-      "featured": "10",
+      "columns": [
+        {
+          "type": "drivetrain",
+          "value": "RWD",
+          "label": "RWD"
+        },
+        {
+          "type": "engine_layout",
+          "value": "V8",
+          "label": "V8"
+        },
+        {
+          "type": "power_output",
+          "value": "201-300",
+          "label": "201–300 hp"
+        }
+      ],
+      "featured": "Genesis",
       "minCandidates": 3,
-      "avgCandidates": 229.2
+      "avgCandidates": 186.3
     },
     {
       "id": "grid-2027-11-20",
@@ -21780,41 +21780,41 @@
       "date": "2028-04-05",
       "rows": [
         {
+          "type": "parent_group",
+          "value": "BMW Group",
+          "label": "BMW Group"
+        },
+        {
+          "type": "brand",
+          "value": "Lancia",
+          "label": "Lancia"
+        },
+        {
           "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
-        },
-        {
-          "type": "region",
-          "value": "North American",
-          "label": "North American"
-        },
-        {
-          "type": "region",
-          "value": "European",
-          "label": "European"
+          "value": "2010s",
+          "label": "2010s"
         }
       ],
       "columns": [
         {
-          "type": "engine_layout",
-          "value": "V10",
-          "label": "V10"
-        },
-        {
           "type": "power_output",
-          "value": "301-400",
-          "label": "301–400 hp"
+          "value": "101-200",
+          "label": "101–200 hp"
         },
         {
-          "type": "transmission",
-          "value": "Manual",
-          "label": "Manual"
+          "type": "body_style",
+          "value": "Coupe",
+          "label": "Coupe"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         }
       ],
-      "featured": "V10",
-      "minCandidates": 3,
-      "avgCandidates": 237.8
+      "featured": "BMW Group",
+      "minCandidates": 12,
+      "avgCandidates": 153.9
     },
     {
       "id": "grid-2028-04-06",

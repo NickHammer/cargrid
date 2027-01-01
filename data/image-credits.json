@@ -40785,5 +40785,15 @@
     "artist": "Alexander-93",
     "source": "https://commons.wikimedia.org/wiki/File:Tesla_Model_S_Plaid_Autofr%C3%BChling_Ulm_IMG_9278.jpg",
     "verified": true
+  },
+  "tata-nano-g1": {
+    "file": "/cars/tata-nano-g1.webp",
+    "article": "Commons file: Tata Nano Yellow.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "artist": "The original uploader was Nikkul at English Wikipedia.",
+    "source": "https://commons.wikimedia.org/wiki/File:Tata_Nano_Yellow.jpg",
+    "verified": true
   }
 }
