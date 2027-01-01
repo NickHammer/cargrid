@@ -2307,19 +2307,53 @@
         "name": "1.6 Boxer",
         "displacement_cc": 1596,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1994,
+        "end": 1997,
+        "layout": "Flat-4",
+        "fuel": "Gasoline",
+        "hp": [
+          89,
+          127
+        ]
       },
       {
         "name": "2.0 Twin Spark",
         "displacement_cc": 1970,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "hp": [
+          102,
+          153
+        ]
       },
       {
         "name": "1.9 JTD",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1999,
+        "end": 2000,
+        "layout": "Inline-4",
+        "hp": [
+          104,
+          104
+        ]
+      },
+      {
+        "name": "1.9 TD",
+        "displacement_cc": 1929,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          89,
+          89
+        ],
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "start": 1994,
+        "end": 1999
       }
     ]
   },
@@ -2372,25 +2406,43 @@
         "name": "1.6 Twin Spark",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          104,
+          118
+        ]
       },
       {
         "name": "2.0 Twin Spark",
         "displacement_cc": 1970,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          148,
+          148
+        ]
       },
       {
         "name": "3.2 V6 GTA",
         "displacement_cc": 3179,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2005,
+        "hp": [
+          247,
+          247
+        ]
       },
       {
         "name": "1.9 JTD",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          99,
+          148
+        ]
       }
     ]
   },
@@ -2516,37 +2568,63 @@
         "name": "1.8 Twin Spark",
         "displacement_cc": 1747,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          118,
+          142
+        ]
       },
       {
         "name": "2.0 JTS",
         "displacement_cc": 1970,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          148,
+          163
+        ]
       },
       {
         "name": "2.5 V6",
         "displacement_cc": 2492,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          187,
+          189
+        ]
       },
       {
         "name": "3.2 V6 GTA",
         "displacement_cc": 3179,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2005,
+        "hp": [
+          247,
+          247
+        ]
       },
       {
         "name": "1.9 JTD",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          104,
+          148
+        ]
       },
       {
         "name": "2.4 JTD",
         "displacement_cc": 2387,
         "cylinders": 5,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          134,
+          173
+        ]
       }
     ]
   },
@@ -4311,7 +4389,9 @@
         "name": "0.9 TwinAir",
         "displacement_cc": 875,
         "cylinders": 2,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2018
       },
       {
         "name": "1.6 JTDm",
@@ -4478,19 +4558,47 @@
         "name": "2.0 Twin Spark",
         "displacement_cc": 1970,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          148,
+          163
+        ]
       },
       {
         "name": "3.0 V6",
         "displacement_cc": 2959,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1995,
+        "end": 2000,
+        "hp": [
+          189,
+          189
+        ]
       },
       {
         "name": "3.2 V6",
         "displacement_cc": 3179,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006,
+        "hp": [
+          237,
+          237
+        ]
+      },
+      {
+        "name": "3.0 V6 24V",
+        "displacement_cc": 2959,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          215,
+          215
+        ],
+        "start": 2000,
+        "end": 2003
       }
     ]
   },
@@ -5257,13 +5365,23 @@
         "name": "3.3 I6",
         "displacement_cc": 3346,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          276,
+          276
+        ]
       },
       {
         "name": "3.2 Supercharged B3 S",
         "displacement_cc": 3246,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2002,
+        "end": 2006,
+        "hp": [
+          301,
+          301
+        ]
       }
     ]
   },
@@ -6487,7 +6605,26 @@
         "name": "2.0 Bi-Turbo Diesel",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2008,
+        "end": 2013,
+        "hp": [
+          211,
+          211
+        ]
+      },
+      {
+        "name": "2.0 D3 Diesel",
+        "displacement_cc": 1995,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          197,
+          197
+        ],
+        "fuel": "Diesel",
+        "start": 2005,
+        "end": 2008
       }
     ]
   },
@@ -10425,19 +10562,39 @@
         "name": "1.4",
         "displacement_cc": 1390,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          74,
+          74
+        ]
       },
       {
         "name": "1.6 FSI",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2005,
+        "fuel": "Gasoline",
+        "hp": [
+          108,
+          108
+        ]
       },
       {
         "name": "1.4 TDI",
         "displacement_cc": 1422,
         "cylinders": 3,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2000,
+        "end": 2005,
+        "layout": "Inline-3",
+        "fuel": "Diesel",
+        "hp": [
+          61,
+          89
+        ]
       }
     ]
   },
@@ -10558,25 +10715,57 @@
         "name": "1.6",
         "displacement_cc": 1595,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          101,
+          113
+        ]
       },
       {
         "name": "2.0 TFSI",
         "displacement_cc": 1984,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          197,
+          200
+        ]
       },
       {
         "name": "3.2 VR6",
         "displacement_cc": 3189,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2009,
+        "layout": "V6",
+        "hp": [
+          247,
+          250
+        ]
       },
       {
         "name": "2.0 TDI",
         "displacement_cc": 1968,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          138,
+          168
+        ]
+      },
+      {
+        "name": "1.6 TDI",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          89,
+          104
+        ],
+        "fuel": "Diesel",
+        "start": 2009,
+        "end": 2013
       }
     ]
   },
@@ -12230,31 +12419,53 @@
         "name": "2.8 V6",
         "displacement_cc": 2771,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          172,
+          190
+        ]
       },
       {
         "name": "3.7 V8",
         "displacement_cc": 3697,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          227,
+          256
+        ]
       },
       {
         "name": "4.2 V8",
         "displacement_cc": 4172,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          296,
+          306
+        ]
       },
       {
         "name": "6.0 W12",
         "displacement_cc": 5998,
         "cylinders": 12,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2001,
+        "end": 2002,
+        "hp": [
+          414,
+          414
+        ]
       },
       {
         "name": "2.5 TDI",
         "displacement_cc": 2496,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          148,
+          178
+        ]
       }
     ]
   },
@@ -13065,37 +13276,45 @@
         "name": "2.0 TFSI",
         "displacement_cc": 1984,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 TFSI Hybrid",
         "displacement_cc": 1984,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2017,
+        "fuel": "Hybrid"
       },
       {
         "name": "3.2 FSI",
         "displacement_cc": 3197,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 TFSI",
         "displacement_cc": 2995,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 TDI",
         "displacement_cc": 1968,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "3.0 TDI",
         "displacement_cc": 2967,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -16224,7 +16443,10 @@
         "name": "3.2 VR6",
         "displacement_cc": 3189,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006,
+        "layout": "V6"
       }
     ]
   },
@@ -19814,31 +20036,79 @@
         "name": "1.8",
         "displacement_cc": 1895,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          104,
+          116
+        ]
       },
       {
         "name": "2.0",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          141,
+          148
+        ]
       },
       {
         "name": "330i 3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2000,
+        "end": 2006,
+        "hp": [
+          228,
+          228
+        ]
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          114,
+          148
+        ]
       },
       {
         "name": "3.0 Diesel",
         "displacement_cc": 2926,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1999,
+        "end": 2003,
+        "hp": [
+          181,
+          181
+        ]
+      },
+      {
+        "name": "328i 2.8",
+        "displacement_cc": 2793,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          190,
+          190
+        ],
+        "start": 1998,
+        "end": 2000
+      },
+      {
+        "name": "3.0 Diesel (2003)",
+        "displacement_cc": 2993,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "hp": [
+          201,
+          201
+        ],
+        "start": 2003,
+        "end": 2005
       }
     ]
   },
@@ -20534,6 +20804,20 @@
         "displacement_cc": 2926,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "520d 2.0",
+        "displacement_cc": 1951,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          134,
+          134
+        ],
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "start": 2000,
+        "end": 2003
       }
     ]
   },
@@ -20931,25 +21215,43 @@
         "name": "3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          302,
+          302
+        ]
       },
       {
         "name": "4.4 V8",
         "displacement_cc": 4395,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          402,
+          444
+        ]
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2010,
+        "end": 2017,
+        "hp": [
+          181,
+          188
+        ]
       },
       {
         "name": "3.0 Diesel",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          241,
+          308
+        ]
       }
     ]
   },
@@ -21582,31 +21884,38 @@
         "name": "740i 3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "750i 4.4 V8",
         "displacement_cc": 4395,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "760i 6.0 V12",
         "displacement_cc": 5972,
         "cylinders": 12,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 Diesel",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "ActiveHybrid 7",
         "displacement_cc": 4395,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2010,
+        "end": 2015,
+        "fuel": "Hybrid"
       }
     ]
   },
@@ -23768,19 +24077,45 @@
         "name": "2.0",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          148,
+          241
+        ]
       },
       {
         "name": "3.0",
         "displacement_cc": 2996,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2009,
+        "end": 2011,
+        "hp": [
+          215,
+          255
+        ]
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          114,
+          215
+        ]
+      },
+      {
+        "name": "35i 3.0",
+        "displacement_cc": 2979,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "hp": [
+          300,
+          302
+        ],
+        "start": 2013,
+        "end": 2015
       }
     ]
   },
@@ -24658,25 +24993,77 @@
         "name": "3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2000,
+        "end": 2006,
+        "fuel": "Gasoline",
+        "hp": [
+          228,
+          228
+        ]
       },
       {
         "name": "4.4 V8",
         "displacement_cc": 4398,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          282,
+          282
+        ]
       },
       {
         "name": "4.8is V8",
         "displacement_cc": 4799,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2004,
+        "end": 2006,
+        "fuel": "Gasoline",
+        "hp": [
+          355,
+          355
+        ]
       },
       {
         "name": "3.0 Diesel",
         "displacement_cc": 2926,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2001,
+        "end": 2006,
+        "fuel": "Diesel",
+        "hp": [
+          181,
+          215
+        ]
+      },
+      {
+        "name": "4.4 V8 N62",
+        "displacement_cc": 4398,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          315,
+          315
+        ],
+        "fuel": "Gasoline",
+        "start": 2003,
+        "end": 2006
+      },
+      {
+        "name": "4.6is V8",
+        "displacement_cc": 4619,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          342,
+          342
+        ],
+        "fuel": "Gasoline",
+        "start": 2001,
+        "end": 2003
       }
     ]
   },
@@ -24728,31 +25115,55 @@
         "name": "3.0",
         "displacement_cc": 2996,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          260,
+          268
+        ]
       },
       {
         "name": "35i 3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2013,
+        "hp": [
+          302,
+          302
+        ]
       },
       {
         "name": "4.8i V8",
         "displacement_cc": 4799,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          350,
+          350
+        ]
       },
       {
         "name": "50i 4.4 V8",
         "displacement_cc": 4395,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2013,
+        "hp": [
+          402,
+          402
+        ]
       },
       {
         "name": "3.0 Diesel",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          232,
+          302
+        ]
       }
     ]
   },
@@ -25611,25 +26022,43 @@
         "name": "1.8",
         "displacement_cc": 1796,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          114,
+          117
+        ]
       },
       {
         "name": "1.9",
         "displacement_cc": 1895,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          117,
+          138
+        ]
       },
       {
         "name": "2.8",
         "displacement_cc": 2793,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          189,
+          190
+        ]
       },
       {
         "name": "3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2000,
+        "end": 2002,
+        "hp": [
+          228,
+          228
+        ]
       }
     ]
   },
@@ -25746,19 +26175,45 @@
         "name": "2.0",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2016,
+        "hp": [
+          154,
+          241
+        ]
       },
       {
         "name": "30i 3.0",
         "displacement_cc": 2996,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          254,
+          255
+        ]
       },
       {
         "name": "35i 3.0",
         "displacement_cc": 2979,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          302,
+          335
+        ]
+      },
+      {
+        "name": "23i 2.5",
+        "displacement_cc": 2497,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          201,
+          201
+        ],
+        "start": 2009,
+        "end": 2011
       }
     ]
   },

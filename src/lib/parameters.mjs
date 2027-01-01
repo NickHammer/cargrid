@@ -403,7 +403,7 @@ export const PAUSED_TYPES = new Set(["displacement", "aspiration", "engine_posit
  * @param {string} value
  * @returns {boolean | undefined}
  */
-function engineMatches(engine, type, value) {
+export function engineMatches(engine, type, value) {
   const { layout, cylinders, fuel, displacement_cc, aspiration, hp } = engine;
   switch (type) {
     case "engine_layout":
@@ -434,7 +434,7 @@ function engineMatches(engine, type, value) {
 const soldIn = (engine, decade) =>
   engine.start === undefined || (engine.start <= decade + 9 && (engine.end ?? Infinity) >= decade);
 
-const ENGINE_TYPES = new Set(["engine_layout", "cylinder_count", "fuel_type", "displacement", "aspiration", "power_output"]);
+export const ENGINE_TYPES = new Set(["engine_layout", "cylinder_count", "fuel_type", "displacement", "aspiration", "power_output"]);
 
 /**
  * Was the engine behind this clue on sale in this decade? One single engine has

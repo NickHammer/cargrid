@@ -17,6 +17,7 @@ import {
 import { canonicalMakeName } from "./make-names.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
+import { parseCsv } from "./engine-years.mjs";
 import { versionClash, versionPairs } from "./lib/versions.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
@@ -787,4 +788,37 @@ test("typing a performance version or its nickname finds it first", () => {
   }
   for (const [nick, name] of Object.entries({ CLS63: "Mercedes-AMG CLS 63", JCW: "MINI John Cooper Works", TBSS: "Chevrolet Trailblazer SS", "TrailBlazer SS": "Chevrolet Trailblazer SS", SHO: "Ford Taurus SHO", "500E": "Mercedes-Benz 500 E", "190E Cosworth": "Mercedes-Benz 190 E 2.3-16", "F430 Scuderia": "Ferrari 430 Scuderia", "F-Type SVR": "Jaguar F-TYPE R", Plaid: "Tesla Model S Plaid", "SRT-4": "Dodge Caliber SRT4" }))
     assert.ok(searchNameplates(nick).slice(0, 3).some((n) => n.key === name), `${nick} -> ${searchNameplates(nick).slice(0, 3).map((n) => n.key)}`);
+});
+
+const tracker = parseCsv(fs.readFileSync(new URL("../docs/engine-years.csv", import.meta.url), "utf8"));
+
+test("the engine-year tracker matches the cars, and every year has a source", () => {
+  const byId = new Map(cars.map((c) => [c.id, c]));
+  const wrong = [], rows = new Set();
+  for (const r of tracker) {
+    const at = `${r.car} / ${r.engine}`, p = byId.get(r.car)?.powertrains?.find((p) => p.name === r.engine);
+    rows.add(at);
+    if (!["to check", "confirmed", "fixed", "no change needed", "can't confirm"].includes(r.status)) wrong.push(`${at}: status ${r.status}`);
+    if (!byId.has(r.car) || (!p && r.engine !== "(none listed)")) { wrong.push(`${at}: not in cars.json`); continue; }
+    const years = p?.start === undefined ? "," : `${p.start},${p.end ?? "now"}`;
+    if (`${r["start year"]},${r["end year"]}` !== years) wrong.push(`${at}: years differ from cars.json`);
+    if (p?.start !== undefined && !/^https:\/\//.test(r["source link"])) wrong.push(`${at}: no source`);
+  }
+  for (const c of cars) for (const p of c.powertrains ?? []) if (p.start !== undefined && !rows.has(`${c.id} / ${p.name}`)) wrong.push(`${c.id} / ${p.name}: not in the tracker`);
+  assert.deepEqual(wrong, [], "run node scripts/engine-years.mjs sync");
+});
+
+test("a new car with more than one engine has years and a source for each", () => {
+  const legacy = new Set(JSON.parse(fs.readFileSync(new URL("../data/curation/engine-years-legacy.json", import.meta.url), "utf8")));
+  const sourced = new Set(tracker.filter((r) => /^https:\/\//.test(r["source link"])).map((r) => `${r.car}|${r.engine}`));
+  const problems = (car) => {
+    const engines = car.powertrains ?? [];
+    if (legacy.has(car.id) || engines.length === 1) return [];
+    if (!engines.length) return [`${car.id}: no engines listed`];
+    return engines.filter((p) => p.start === undefined || !sourced.has(`${car.id}|${p.name}`)).map((p) => `${car.id}: ${p.name} needs years and a source`);
+  };
+  assert.deepEqual(cars.flatMap(problems), [], "see docs/ENGINE-YEARS.md");
+  assert.equal(problems({ id: "new-car-g1", powertrains: [{ name: "a" }, { name: "b", start: 2000, end: 2001 }] }).length, 2);
+  // The list of exempt cars was fixed on 2027-01-01 and may only shrink.
+  assert.ok(legacy.size <= 2858, "never add a car to engine-years-legacy.json");
 });
