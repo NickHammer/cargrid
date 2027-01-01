@@ -60,8 +60,8 @@ kept. If the wrong article is used, correct it in `data/curation/wiki-titles.jso
 | other bodies | 1936 | 532 | 1563 |
 | drivetrain | 1956 | 93 | 1982 |
 | engine position | 1847 | 4 | 2180 |
-| engine layouts | 2607 | 250 | 1174 |
-| fuel | 1014 | 526 | 2491 |
+| engine layouts | 2610 | 247 | 1174 |
+| fuel | 1015 | 525 | 2491 |
 | transmission | 2542 | 210 | 1279 |
 | power | 60 | 30 | 3941 |
 <!-- /progress -->

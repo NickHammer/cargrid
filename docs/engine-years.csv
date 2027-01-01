@@ -701,6 +701,30 @@ audi-s4-b9-g6,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A4_B9,can't confirm,
 audi-s4-b9-g6,3.0 TDI,2019,2023,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,The petrol V6's end year is for Germany only.
 bentley-continental-g1,6.75 V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,can't confirm,2027-01-04,The article lists these engines without years for each.
 bentley-continental-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,can't confirm,2027-01-04,The article lists these engines without years for each.
+bmw-7-series-g6,740i 3.0,,,https://de.wikipedia.org/wiki/BMW_G11,can't confirm,2027-01-04,The 740i's end year is for Germany only.
+bmw-7-series-g6,750i 4.4 V8,2015,2022,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-7-series-g6,M760i 6.6 V12,2016,2022,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-7-series-g6,3.0 Diesel,2015,2022,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-7-series-g6,745e PHEV,2019,2022,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-7-series-g6,730i 2.0,2016,2022,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-7-series-g6,725d 2.0 Diesel,2016,2019,https://de.wikipedia.org/wiki/BMW_G11,confirmed,,The 740i's end year is for Germany only.
+bmw-m3-g1,S14 2.3,,,https://de.wikipedia.org/wiki/BMW_E30,can't confirm,2027-01-04,The 2.3's end year differs for the convertible.
+bmw-m3-g1,S14 2.5 Sport Evolution,1990,1990,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,The 2.3's end year differs for the convertible.
+bmw-x5-m-g3,S63 4.4 V8,,,https://de.wikipedia.org/wiki/BMW_G05,can't confirm,2027-01-04,"The article starts the X5 M in 2020, our car in 2019."
+bmw-x6-m-g3,S63 4.4 V8,,,https://de.wikipedia.org/wiki/BMW_G06,can't confirm,2027-01-04,"The article starts the X6 M in 2020, our car in 2019."
+chevrolet-blazer-g3,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer_(crossover),can't confirm,2027-01-04,The 2.5's end year is not given.
+chevrolet-blazer-g3,2.0 Turbo,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Blazer_(crossover),confirmed,,The 2.5's end year is not given.
+chevrolet-blazer-g3,3.6 V6,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Blazer_(crossover),confirmed,,The 2.5's end year is not given.
+chevrolet-camaro-g6,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation),can't confirm,2027-01-04,The 2.0's end year is not given.
+chevrolet-camaro-g6,3.6 V6,2016,2024,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation),confirmed,,The 2.0's end year is not given.
+chevrolet-camaro-g6,6.2 LT1,2016,2024,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation),confirmed,,The 2.0's end year is not given.
+chevrolet-impala-g10,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,can't confirm,2027-01-04,The article gives no end years for the two four-cylinders.
+chevrolet-impala-g10,2.4 eAssist,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,can't confirm,2027-01-04,The article gives no end years for the two four-cylinders.
+chevrolet-impala-g10,3.6 V6,2014,2020,https://en.wikipedia.org/wiki/Chevrolet_Impala,confirmed,,The article gives no end years for the two four-cylinders.
+chevrolet-onix-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,can't confirm,2027-01-04,The article lists these engines without years for each.
+chevrolet-onix-g2,1.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,can't confirm,2027-01-04,The article lists these engines without years for each.
+chevrolet-spark-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,can't confirm,2027-01-04,The article lists these engines without years for each.
+chevrolet-spark-g2,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,can't confirm,2027-01-04,The article lists these engines without years for each.
 dodge-challenger-g3,3.5 V6,2008,2010,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-02-13,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,3.6 Pentastar V6,2011,2023,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-01-04,Hellcat from 2015; the 250 hp V6 ended in 2010.
@@ -779,8 +803,18 @@ bentley-bentayga-g1,4.0 V8 Twin-turbo,2018,now,https://de.wikipedia.org/wiki/Ben
 bentley-bentayga-g1,6.0 W12 Twin-turbo,2016,2023,https://de.wikipedia.org/wiki/Bentley_Bentayga,confirmed,,
 bentley-bentayga-g1,3.0 V6 PHEV,2019,now,https://de.wikipedia.org/wiki/Bentley_Bentayga,confirmed,,
 bentley-bentayga-g1,4.0 V8 Diesel,2017,2019,https://de.wikipedia.org/wiki/Bentley_Bentayga,fixed,2027-01-11,
+chevrolet-equinox-g3,1.5 Turbo,2018,2024,https://en.wikipedia.org/wiki/Chevrolet_Equinox,confirmed,,
+chevrolet-equinox-g3,2.0 Turbo,2018,2020,https://en.wikipedia.org/wiki/Chevrolet_Equinox,confirmed,,
+chevrolet-equinox-g3,1.6 Diesel,2018,2019,https://en.wikipedia.org/wiki/Chevrolet_Equinox,fixed,2027-01-11,
 chevrolet-montana-g2,1.4 EconoFlex,2010,2021,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,,No output found for the South African 1.3 diesel.
 chevrolet-montana-g2,1.3 Multijet,2012,2017,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,2027-01-11,No output found for the South African 1.3 diesel.
+chevrolet-silverado-g4,2.7 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+chevrolet-silverado-g4,5.3 V8,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+chevrolet-silverado-g4,6.2 V8,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+chevrolet-silverado-g4,3.0 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,fixed,2027-01-11,
+chevrolet-silverado-g4,6.6 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,fixed,2027-01-11,
+chevrolet-silverado-g4,4.3 V6,2019,2021,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+chevrolet-silverado-g4,6.6 V8,2020,2026,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
 ford-econoline-e-series-g4,4.9 I6,1992,1996,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,4.2 V6,1997,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,no change needed,,"6-cylinders ended in 2003, diesels in 2010."
@@ -952,6 +986,13 @@ toyota-soarer-g3,3.0 2JZ-GE I6,1994,2000,https://en.wikipedia.org/wiki/Toyota_So
 toyota-soarer-g3,4.0 1UZ-FE V8,1991,1997,https://en.wikipedia.org/wiki/Toyota_Soarer,fixed,2027-02-10,
 audi-tt-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,VR6 from 2003.
 audi-tt-g1,3.2 VR6,2003,2006,https://en.wikipedia.org/wiki/Audi_TT,fixed,2027-02-11,VR6 from 2003.
+cadillac-fleetwood-brougham-g1,7.0 V8,1977,1979,https://en.wikipedia.org/wiki/Cadillac_Brougham,confirmed,,
+cadillac-fleetwood-brougham-g1,6.0 V8-6-4,1980,1981,https://en.wikipedia.org/wiki/Cadillac_Brougham,confirmed,,
+cadillac-fleetwood-brougham-g1,4.1 HT4100 V8,1982,1985,https://en.wikipedia.org/wiki/Cadillac_Brougham,confirmed,,
+cadillac-fleetwood-brougham-g1,5.0 V8,1986,1992,https://en.wikipedia.org/wiki/Cadillac_Brougham,confirmed,,
+cadillac-fleetwood-brougham-g1,5.7 Diesel V8,1979,1985,https://en.wikipedia.org/wiki/Cadillac_Brougham,fixed,2027-06-27,
+cadillac-fleetwood-brougham-g1,4.1 V6,1981,1982,https://en.wikipedia.org/wiki/Cadillac_Brougham,fixed,2027-02-11,
+cadillac-fleetwood-brougham-g1,5.7 V8,1990,1992,https://en.wikipedia.org/wiki/Cadillac_Brougham,confirmed,,
 chevrolet-tracker-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),no change needed,,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.0,1999,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-03-28,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.5 V6,2002,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-02-11,V6 2002–2004; the 2.0 came with the 1999 redesign.
@@ -1011,6 +1052,21 @@ bmw-x5-g1,4.8is V8,2004,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,20
 bmw-x5-g1,3.0 Diesel,2001,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2027-03-15,Only the 282 hp V8 before 2000.
 bmw-x5-g1,4.4 V8 N62,2003,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2028-11-04,Only the 282 hp V8 before 2000.
 bmw-x5-g1,4.6is V8,2001,2003,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2028-11-04,Only the 282 hp V8 before 2000.
+chevrolet-blazer-g2,4.1 I6,1973,1982,https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer,fixed,2027-03-15,
+chevrolet-blazer-g2,5.7 350 V8,1973,1991,https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer,confirmed,,
+chevrolet-blazer-g2,6.2 Diesel V8,1982,1991,https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer,fixed,2027-09-07,
+chevrolet-blazer-g2,5.0 305 V8,1977,1987,https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer,confirmed,,
+chevrolet-blazer-g2,6.6 400 V8,1975,1979,https://en.wikipedia.org/wiki/Chevrolet_K5_Blazer,confirmed,,
+chevrolet-camaro-g3,2.5 Iron Duke,1982,1986,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation),fixed,2027-03-15,
+chevrolet-camaro-g3,2.8 V6,1982,1989,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation),confirmed,,
+chevrolet-camaro-g3,5.0 305 V8,1982,1992,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation),confirmed,,
+chevrolet-camaro-g3,5.7 350 V8,1987,1992,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation),confirmed,,
+chevrolet-camaro-g3,3.1 V6,1990,1992,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(third_generation),confirmed,,
+chevrolet-s-10-blazer-g1,1.9 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
+chevrolet-s-10-blazer-g1,2.8 V6,1983,1989,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,confirmed,,
+chevrolet-s-10-blazer-g1,4.3 V6,1988,1994,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,confirmed,,
+chevrolet-s-10-blazer-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
+chevrolet-s-10-blazer-g1,2.5 Iron Duke,1985,1988,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
 daewoo-matiz-g1,0.8,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,no change needed,,4-cylinder introduced in 2002.
 daewoo-matiz-g1,1.0,2002,2005,https://en.wikipedia.org/wiki/Chevrolet_Spark,fixed,2027-03-15,4-cylinder introduced in 2002.
 hyundai-matrix-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
@@ -1082,6 +1138,11 @@ bmw-5-series-g3,520i 2.0,1988,1996,https://de.wikipedia.org/wiki/BMW_E34,confirm
 bmw-5-series-g3,530i 3.0,1988,1990,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
 bmw-5-series-g3,530i 3.0 V8,1992,1996,https://de.wikipedia.org/wiki/BMW_E34,fixed,2027-04-30,
 bmw-5-series-g3,2.4 TD,1988,1991,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-7-series-g2,730i 3.0,1986,1994,https://de.wikipedia.org/wiki/BMW_E32,confirmed,,
+bmw-7-series-g2,735i 3.5,1986,1992,https://de.wikipedia.org/wiki/BMW_E32,confirmed,,
+bmw-7-series-g2,740i 4.0 V8,1992,1994,https://de.wikipedia.org/wiki/BMW_E32,fixed,2027-04-30,
+bmw-7-series-g2,750i 5.0 V12,1987,1994,https://de.wikipedia.org/wiki/BMW_E32,confirmed,,
+bmw-7-series-g2,730i 3.0 V8,1992,1994,https://de.wikipedia.org/wiki/BMW_E32,fixed,2027-04-30,
 audi-coupe-g2,2.0,1989,1991,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.3 20V,1988,1992,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.8 V6,1990,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
@@ -1181,6 +1242,31 @@ skoda-fabia-g1,1.4 TDI,2003,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,fi
 skoda-fabia-g1,1.9 TDI RS,2003,2006,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
 skoda-fabia-g1,1.9 SDI,1999,2005,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
 skoda-fabia-g1,1.9 TDI,1999,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+buick-century-g5,2.5 Iron Duke,1982,1992,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,2.2,1993,1996,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,3.3 V6,1989,1993,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,3.8 V6,1984,1988,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,4.3 Diesel V6,1982,1985,https://en.wikipedia.org/wiki/Buick_Century,fixed,2027-06-27,
+buick-century-g5,3.0 V6,1982,1985,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,2.8 V6,1986,1988,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+buick-century-g5,3.1 V6,1994,1996,https://en.wikipedia.org/wiki/Buick_Century,confirmed,,
+chevrolet-caprice-g3,4.1 I6,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Caprice,fixed,2028-01-01,
+chevrolet-caprice-g3,4.3 V6,1985,1990,https://en.wikipedia.org/wiki/Chevrolet_Caprice,fixed,,
+chevrolet-caprice-g3,5.0 305 V8,1977,1990,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-g3,5.7 350 V8,1977,1990,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-caprice-g3,5.7 Diesel V8,1980,1985,https://en.wikipedia.org/wiki/Chevrolet_Caprice,fixed,2027-06-27,
+chevrolet-caprice-g3,3.8 V6,1980,1984,https://en.wikipedia.org/wiki/Chevrolet_Caprice,fixed,,
+chevrolet-caprice-g3,4.4 267 V8,1980,1982,https://en.wikipedia.org/wiki/Chevrolet_Caprice,confirmed,,
+chevrolet-celebrity-g1,2.5 Iron Duke,1982,1990,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,confirmed,,
+chevrolet-celebrity-g1,2.8 V6,1982,1989,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,confirmed,,
+chevrolet-celebrity-g1,4.3 Diesel V6,1982,1985,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,fixed,2027-06-27,
+chevrolet-celebrity-g1,3.1 V6,1990,1990,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,confirmed,,
+chevrolet-s-10-g1,1.9 I4,1982,1985,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-g1,2.5 Iron Duke,1985,1993,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-g1,2.8 V6,1982,1993,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-g1,4.3 V6,1988,1993,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
+chevrolet-s-10-g1,2.2 Diesel,1984,1985,https://en.wikipedia.org/wiki/Chevrolet_S-10,fixed,2027-06-27,
 chevrolet-silverado-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
@@ -1247,6 +1333,9 @@ bmw-x1-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The
 bmw-x1-g1,3.0,2009,2011,https://en.wikipedia.org/wiki/BMW_X1_(E84),confirmed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,35i 3.0,2013,2015,https://en.wikipedia.org/wiki/BMW_X1_(E84),fixed,2027-08-09,The 300 hp xDrive35i came in 2013.
+chevrolet-suburban-g7,5.7 V8,1973,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g7,7.4 V8,1973,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g7,6.2 Diesel V8,1982,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,fixed,2027-09-07,
 datsun-bluebird-910-g6,1.6,1979,1986,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,1.8 Z18,1979,1982,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,1.8 Turbo,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
@@ -1310,6 +1399,10 @@ chrysler-new-yorker-1949-g3,5.4 331 Hemi V8,1951,1954,https://en.wikipedia.org/w
 acura-ilx-g1,R20A,2012,2015,https://en.wikipedia.org/wiki/Acura_ILX,confirmed,,
 acura-ilx-g1,K24Z7,2012,2022,https://en.wikipedia.org/wiki/Acura_ILX,confirmed,,
 acura-ilx-g1,LEA Hybrid,2012,2014,https://en.wikipedia.org/wiki/Acura_ILX,fixed,2028-05-15,
+chevrolet-malibu-g9,1.5 Turbo,2016,2025,https://en.wikipedia.org/wiki/Chevrolet_Malibu,confirmed,,
+chevrolet-malibu-g9,2.0 Turbo,2016,2022,https://en.wikipedia.org/wiki/Chevrolet_Malibu,confirmed,,
+chevrolet-malibu-g9,Hybrid 1.8,2016,2019,https://en.wikipedia.org/wiki/Chevrolet_Malibu,fixed,2028-05-15,
+chevrolet-malibu-g9,2.5,2016,2018,https://en.wikipedia.org/wiki/Chevrolet_Malibu,confirmed,,
 alpina-b3-g1,3.3 I6,,,https://en.wikipedia.org/wiki/Alpina_B3,no change needed,,B3 S (224 kW) from 2002.
 alpina-b3-g1,3.2 Supercharged B3 S,2002,2006,https://en.wikipedia.org/wiki/Alpina_B3,fixed,2028-11-04,B3 S (224 kW) from 2002.
 acura-mdx-type-s-g1,3.0 Turbo V6,2021,now,https://en.wikipedia.org/wiki/Acura_MDX,confirmed,,
@@ -1595,17 +1688,62 @@ bmw-7-series-g3,728i 2.8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no c
 bmw-7-series-g3,740i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,750i 5.4 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,2.5 TDS,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
+bmw-8-series-g2,840i 3.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G15,confirmed,,
+bmw-8-series-g2,M850i 4.4 V8,2018,2026,https://de.wikipedia.org/wiki/BMW_G15,confirmed,,
+bmw-8-series-g2,840d 3.0 Diesel,2018,2026,https://de.wikipedia.org/wiki/BMW_G15,confirmed,,
 bmw-m-roadster-m-coupe-g1,S52 3.2 (US),,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,Both power bands were sold in both decades.
 bmw-m-roadster-m-coupe-g1,S50 3.2,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,Both power bands were sold in both decades.
 bmw-m-roadster-m-coupe-g1,S54 3.2,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,Both power bands were sold in both decades.
+bmw-m2-g1,N55 3.0,2016,2018,https://de.wikipedia.org/wiki/BMW_F87,confirmed,,
+bmw-m2-g1,S55 3.0,2018,2021,https://de.wikipedia.org/wiki/BMW_F87,confirmed,,
+bmw-m5-g6,S63 4.4 V8,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-m8-g1,S63 4.4 V8,2019,2025,https://de.wikipedia.org/wiki/BMW_M8,confirmed,,
+bmw-x1-g2,1.5,2015,2022,https://de.wikipedia.org/wiki/BMW_F48,confirmed,,
+bmw-x1-g2,2.0,2015,2022,https://de.wikipedia.org/wiki/BMW_F48,confirmed,,
+bmw-x1-g2,2.0 Diesel,2015,2022,https://de.wikipedia.org/wiki/BMW_F48,confirmed,,
+bmw-x1-g2,25e PHEV,2020,2022,https://de.wikipedia.org/wiki/BMW_F48,confirmed,,
+bmw-x1-g2,1.5 Diesel,2015,2022,https://de.wikipedia.org/wiki/BMW_F48,confirmed,,
+bmw-x2-g1,1.5,2018,2023,https://de.wikipedia.org/wiki/BMW_F39,confirmed,,
+bmw-x2-g1,2.0,2018,2023,https://de.wikipedia.org/wiki/BMW_F39,confirmed,,
+bmw-x2-g1,M35i,2019,2023,https://de.wikipedia.org/wiki/BMW_F39,confirmed,,
+bmw-x2-g1,2.0 Diesel,2018,2023,https://de.wikipedia.org/wiki/BMW_F39,confirmed,,
+bmw-x2-g1,25e PHEV,2020,2023,https://de.wikipedia.org/wiki/BMW_F39,confirmed,,
 bmw-x3-g1,2.5,,,https://en.wikipedia.org/wiki/BMW_X3,no change needed,,Every type of engine ran to 2010.
 bmw-x3-g1,3.0,,,https://en.wikipedia.org/wiki/BMW_X3,no change needed,,Every type of engine ran to 2010.
 bmw-x3-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X3,no change needed,,Every type of engine ran to 2010.
 bmw-x3-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X3,no change needed,,Every type of engine ran to 2010.
+bmw-x3-g3,2.0,2017,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x3-g3,M40i 3.0,2017,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x3-g3,2.0 Diesel,2017,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x3-g3,3.0 Diesel,2017,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x3-g3,30e PHEV,2019,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x3-m-g1,S58 3.0,2019,2024,https://de.wikipedia.org/wiki/BMW_G01,confirmed,,
+bmw-x4-g2,2.0,2018,2025,https://de.wikipedia.org/wiki/BMW_G02,confirmed,,
+bmw-x4-g2,M40i 3.0,2018,2025,https://de.wikipedia.org/wiki/BMW_G02,confirmed,,
+bmw-x4-g2,2.0 Diesel,2018,2025,https://de.wikipedia.org/wiki/BMW_G02,confirmed,,
+bmw-x4-g2,3.0 Diesel,2018,2025,https://de.wikipedia.org/wiki/BMW_G02,confirmed,,
+bmw-x4-m-g1,S58 3.0,2019,2025,https://de.wikipedia.org/wiki/BMW_G02,confirmed,,
+bmw-x5-g4,40i 3.0,2018,now,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
+bmw-x5-g4,M60i 4.4 V8,2018,now,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
+bmw-x5-g4,3.0 Diesel,2018,now,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
+bmw-x5-g4,50e PHEV,2019,now,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
+bmw-x5-g4,30i 2.0,2019,2023,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
+bmw-x5-g4,25d 2.0 Diesel,2019,2023,https://de.wikipedia.org/wiki/BMW_G05,confirmed,,Years cover the earlier 50i/M50i and 45e versions too.
 bmw-x6-g1,35i 3.0,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,50i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,ActiveHybrid X6,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
+bmw-x6-g3,40i 3.0,2019,now,https://de.wikipedia.org/wiki/BMW_G06,confirmed,,
+bmw-x6-g3,M60i 4.4 V8,2019,now,https://de.wikipedia.org/wiki/BMW_G06,confirmed,,
+bmw-x6-g3,3.0 Diesel,2019,now,https://de.wikipedia.org/wiki/BMW_G06,confirmed,,
+bmw-x6-g3,30i 2.0,2019,2023,https://de.wikipedia.org/wiki/BMW_G06,confirmed,,
+bmw-x7-g1,40i 3.0,2019,now,https://de.wikipedia.org/wiki/BMW_G07,confirmed,,
+bmw-x7-g1,M60i 4.4 V8,2019,now,https://de.wikipedia.org/wiki/BMW_G07,confirmed,,
+bmw-x7-g1,3.0 Diesel,2019,now,https://de.wikipedia.org/wiki/BMW_G07,confirmed,,
+bmw-z4-g3,2.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G29,confirmed,,
+bmw-z4-g3,M40i 3.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G29,confirmed,,
+buick-envision-g1,2.5,2017,2020,https://en.wikipedia.org/wiki/Buick_Envision,confirmed,,
+buick-envision-g1,2.0 Turbo,2016,2020,https://en.wikipedia.org/wiki/Buick_Envision,confirmed,,
 buick-lacrosse-2023-g4,1.5 Turbo,2023,now,https://www.motor1.com/news/665818/buick-lacrosse-official-debut-in-china/,confirmed,,
 buick-lacrosse-2023-g4,2.0 Turbo,2023,now,https://www.motor1.com/news/665818/buick-lacrosse-official-debut-in-china/,confirmed,,
 buick-park-avenue-2007-g3,2.8 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
@@ -1613,17 +1751,40 @@ buick-park-avenue-2007-g3,3.6 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_P
 buick-park-avenue-2007-g3,3.0 V6,2010,2012,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
 buick-regal-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Buick_Regal,no change needed,,Both V6s sold 1997–2004.
 buick-regal-g4,3.8 Supercharged GS,,,https://en.wikipedia.org/wiki/Buick_Regal,no change needed,,Both V6s sold 1997–2004.
+buick-regal-g6,2.0 Turbo,2018,2020,https://en.wikipedia.org/wiki/Buick_Regal,confirmed,,
+buick-regal-g6,3.6 V6 GS,2018,2020,https://en.wikipedia.org/wiki/Buick_Regal,confirmed,,
+buick-skylark-g6,2.5,1986,1991,https://en.wikipedia.org/wiki/Buick_Skylark,confirmed,,
+buick-skylark-g6,2.3 Quad 4,1988,1991,https://en.wikipedia.org/wiki/Buick_Skylark,confirmed,,
+buick-skylark-g6,3.3 V6,1989,1991,https://en.wikipedia.org/wiki/Buick_Skylark,confirmed,,
+buick-skylark-g6,3.0 V6,1986,1988,https://en.wikipedia.org/wiki/Buick_Skylark,confirmed,,
+cadillac-allante-g1,4.1 V8,1987,1988,https://en.wikipedia.org/wiki/Cadillac_Allanté,confirmed,,
+cadillac-allante-g1,4.5 V8,1989,1992,https://en.wikipedia.org/wiki/Cadillac_Allanté,confirmed,,
+cadillac-allante-g1,4.6 Northstar V8,1993,1993,https://en.wikipedia.org/wiki/Cadillac_Allanté,confirmed,,
 cadillac-ct6-2023-g2,2.0 Turbo,2023,now,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
+cadillac-ct6-g1,2.0 Turbo,2016,2020,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
+cadillac-ct6-g1,3.6 V6,2016,2020,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
+cadillac-ct6-g1,3.0 Twin-turbo V6,2016,2020,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
+cadillac-ct6-g1,4.2 Blackwing Twin-turbo V8,2019,2020,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
+cadillac-ct6-g1,2.0 PHEV,2017,2018,https://en.wikipedia.org/wiki/Cadillac_CT6,confirmed,,
 cadillac-cts-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
 cadillac-cts-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
 cadillac-sts-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
 cadillac-sts-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
 cadillac-sts-v-g1,4.4 Supercharged V8,2005,2009,https://en.wikipedia.org/wiki/Cadillac_STS,confirmed,,
+cadillac-xt5-g1,2.0 Turbo,2017,now,https://en.wikipedia.org/wiki/Cadillac_XT5,confirmed,,
+cadillac-xt5-g1,3.6 V6,2017,now,https://en.wikipedia.org/wiki/Cadillac_XT5,confirmed,,
+chevrolet-astro-g1,2.5 I4,1985,1990,https://en.wikipedia.org/wiki/Chevrolet_Astro,confirmed,,
+chevrolet-astro-g1,4.3 V6,1985,1994,https://en.wikipedia.org/wiki/Chevrolet_Astro,confirmed,,
 chevrolet-aveo-2023-g3,1.5,2023,now,https://en.wikipedia.org/wiki/Chevrolet_Aveo,confirmed,,
 chevrolet-bel-air-g9,4.1 250 I6,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-bel-air-g9,3.8 229 V6,1980,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-bel-air-g9,5.0 305 V8,1977,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-bel-air-g9,5.7 350 V8,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
+chevrolet-beretta-g1,2.0,1987,1989,https://en.wikipedia.org/wiki/Chevrolet_Beretta,confirmed,,
+chevrolet-beretta-g1,2.3 Quad 4,1990,1994,https://en.wikipedia.org/wiki/Chevrolet_Beretta,confirmed,,
+chevrolet-beretta-g1,2.8 V6,1987,1989,https://en.wikipedia.org/wiki/Chevrolet_Beretta,confirmed,,
+chevrolet-beretta-g1,3.1 V6,1990,1996,https://en.wikipedia.org/wiki/Chevrolet_Beretta,confirmed,,
+chevrolet-beretta-g1,2.2,1990,1996,https://en.wikipedia.org/wiki/Chevrolet_Beretta,confirmed,,
 chevrolet-biscayne-1958-g1,3.9 I6,1958,1958,https://en.wikipedia.org/wiki/Chevrolet_Biscayne,confirmed,,Engine years from Wikipedia. Power range is that of the same-year Bel Air or Impala.
 chevrolet-biscayne-1958-g1,4.6 283 V8,1958,1958,https://en.wikipedia.org/wiki/Chevrolet_Biscayne,confirmed,,Engine years from Wikipedia. Power range is that of the same-year Bel Air or Impala.
 chevrolet-biscayne-1958-g1,5.7 348 V8,1958,1958,https://en.wikipedia.org/wiki/Chevrolet_Biscayne,confirmed,,Engine years from Wikipedia. Power range is that of the same-year Bel Air or Impala.
@@ -1662,6 +1823,10 @@ chevrolet-caprice-2006-g6,6.0 L77 V8,2011,2017,https://en.wikipedia.org/wiki/Che
 chevrolet-captiva-sport-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
 chevrolet-captiva-sport-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
 chevrolet-cavalier-2016-g4,1.5,2016,2021,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
+chevrolet-cavalier-g2,2.0,1988,1989,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
+chevrolet-cavalier-g2,2.2,1990,1994,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
+chevrolet-cavalier-g2,2.8 V6,1988,1989,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
+chevrolet-cavalier-g2,3.1 V6,1990,1994,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,confirmed,,
 chevrolet-cobalt-2011-g2,1.4 EconoFlex,2011,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
 chevrolet-cobalt-2011-g2,1.5,2013,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
 chevrolet-cobalt-2011-g2,1.8 EconoFlex,2013,now,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,confirmed,,No output found for the 1.4.
@@ -1674,6 +1839,18 @@ chevrolet-colorado-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,
 chevrolet-colorado-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
 chevrolet-colorado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
 chevrolet-colorado-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-colorado-g2,2.5,2015,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+chevrolet-colorado-g2,3.6 V6,2015,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+chevrolet-colorado-g2,2.8 Duramax Diesel,2016,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+chevrolet-corsica-g1,2.0,1987,1989,https://en.wikipedia.org/wiki/Chevrolet_Corsica,confirmed,,
+chevrolet-corsica-g1,2.2,1990,1996,https://en.wikipedia.org/wiki/Chevrolet_Corsica,confirmed,,
+chevrolet-corsica-g1,2.8 V6,1987,1989,https://en.wikipedia.org/wiki/Chevrolet_Corsica,confirmed,,
+chevrolet-corsica-g1,3.1 V6,1990,1996,https://en.wikipedia.org/wiki/Chevrolet_Corsica,confirmed,,
+chevrolet-corvette-g4,5.7 L98,1985,1991,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4),confirmed,,
+chevrolet-corvette-g4,5.7 LT1,1992,1996,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4),confirmed,,
+chevrolet-corvette-g4,5.7 L83,1984,1984,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4),confirmed,,
+chevrolet-corvette-g4,5.7 LT4,1996,1996,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C4),confirmed,,
+chevrolet-corvette-g5,5.7 LS1,1997,2004,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5),confirmed,,
 chevrolet-corvette-z06-g2,5.7 LS6 V8,2001,2004,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5),confirmed,,
 chevrolet-corvette-z06-g3,7.0 LS7 V8,2005,2013,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6),confirmed,,
 chevrolet-corvette-z06-g4,6.2 Supercharged V8,2014,2019,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7),confirmed,,
@@ -1705,6 +1882,8 @@ chevrolet-silverado-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverad
 chevrolet-silverado-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 chevrolet-silverado-g2,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 chevrolet-silverado-g2,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-suburban-g11,5.3 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g11,6.2 V8,2019,2020,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
 chevrolet-suburban-g2,3.5 216 I6,1941,1946,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,,
 chevrolet-suburban-g4,3.9 235 I6,1955,1959,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
 chevrolet-suburban-g4,4.3 265 V8,1955,1957,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
@@ -3222,156 +3401,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-bmw-7-series-g2,730i 3.0,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g2,735i 3.5,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g2,740i 4.0 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g2,750i 5.0 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g6,740i 3.0,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g6,750i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g6,M760i 6.6 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g6,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-7-series-g6,745e PHEV,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
-bmw-8-series-g2,840i 3.0,,,https://en.wikipedia.org/wiki/BMW_8_Series,to check,2027-01-04,
-bmw-8-series-g2,M850i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_8_Series,to check,2027-01-04,
-bmw-8-series-g2,840d 3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_8_Series,to check,2027-01-04,
-bmw-m2-g1,N55 3.0,,,https://en.wikipedia.org/wiki/BMW_M2,to check,2027-01-04,
-bmw-m2-g1,S55 3.0,,,https://en.wikipedia.org/wiki/BMW_M2,to check,2027-01-04,
-bmw-m3-g1,S14 2.3,,,https://en.wikipedia.org/wiki/BMW_M3,to check,2027-01-04,
-bmw-m3-g1,S14 2.5 Sport Evolution,,,https://en.wikipedia.org/wiki/BMW_M3,to check,2027-01-04,
-bmw-m5-g6,S63 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_M5,to check,2027-01-04,
-bmw-m8-g1,S63 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_M8,to check,2027-01-04,
-bmw-x1-g2,1.5,,,https://en.wikipedia.org/wiki/BMW_X1,to check,2027-01-04,
-bmw-x1-g2,2.0,,,https://en.wikipedia.org/wiki/BMW_X1,to check,2027-01-04,
-bmw-x1-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X1,to check,2027-01-04,
-bmw-x1-g2,25e PHEV,,,https://en.wikipedia.org/wiki/BMW_X1,to check,2027-01-04,
-bmw-x2-g1,1.5,,,https://en.wikipedia.org/wiki/BMW_X2,to check,2027-01-04,
-bmw-x2-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_X2,to check,2027-01-04,
-bmw-x2-g1,M35i,,,https://en.wikipedia.org/wiki/BMW_X2,to check,2027-01-04,
-bmw-x2-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X2,to check,2027-01-04,
-bmw-x2-g1,25e PHEV,,,https://en.wikipedia.org/wiki/BMW_X2,to check,2027-01-04,
-bmw-x3-g3,2.0,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x3-g3,M40i 3.0,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x3-g3,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x3-g3,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x3-g3,30e PHEV,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x3-m-g1,S58 3.0,,,https://en.wikipedia.org/wiki/BMW_X3,to check,2027-01-04,
-bmw-x4-g2,2.0,,,https://en.wikipedia.org/wiki/BMW_X4,to check,2027-01-04,
-bmw-x4-g2,M40i 3.0,,,https://en.wikipedia.org/wiki/BMW_X4,to check,2027-01-04,
-bmw-x4-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X4,to check,2027-01-04,
-bmw-x4-g2,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X4,to check,2027-01-04,
-bmw-x4-m-g1,S58 3.0,,,https://en.wikipedia.org/wiki/BMW_X4,to check,2027-01-04,
-bmw-x5-g4,40i 3.0,,,https://en.wikipedia.org/wiki/BMW_X5,to check,2027-01-04,
-bmw-x5-g4,M60i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X5,to check,2027-01-04,
-bmw-x5-g4,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X5,to check,2027-01-04,
-bmw-x5-g4,50e PHEV,,,https://en.wikipedia.org/wiki/BMW_X5,to check,2027-01-04,
-bmw-x5-m-g3,S63 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X5,to check,2027-01-04,
-bmw-x6-g3,40i 3.0,,,https://en.wikipedia.org/wiki/BMW_X6,to check,2027-01-04,
-bmw-x6-g3,M60i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,to check,2027-01-04,
-bmw-x6-g3,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X6,to check,2027-01-04,
-bmw-x6-m-g3,S63 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,to check,2027-01-04,
-bmw-x7-g1,40i 3.0,,,https://en.wikipedia.org/wiki/BMW_X7,to check,2027-01-04,
-bmw-x7-g1,M60i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X7,to check,2027-01-04,
-bmw-x7-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X7,to check,2027-01-04,
-bmw-z4-g3,2.0,,,https://en.wikipedia.org/wiki/BMW_Z,to check,2027-01-04,
-bmw-z4-g3,M40i 3.0,,,https://en.wikipedia.org/wiki/BMW_Z,to check,2027-01-04,
-buick-century-g5,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Buick_Century,to check,2027-01-04,
-buick-century-g5,2.2,,,https://en.wikipedia.org/wiki/Buick_Century,to check,2027-01-04,
-buick-century-g5,3.3 V6,,,https://en.wikipedia.org/wiki/Buick_Century,to check,2027-01-04,
-buick-century-g5,3.8 V6,,,https://en.wikipedia.org/wiki/Buick_Century,to check,2027-01-04,
-buick-century-g5,4.3 Diesel V6,,,https://en.wikipedia.org/wiki/Buick_Century,to check,2027-01-04,
-buick-envision-g1,2.5,,,https://en.wikipedia.org/wiki/Buick_Envision,to check,2027-01-04,
-buick-envision-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Buick_Envision,to check,2027-01-04,
-buick-regal-g6,2.0 Turbo,,,https://en.wikipedia.org/wiki/Buick_Regal,to check,2027-01-04,
-buick-regal-g6,3.6 V6 GS,,,https://en.wikipedia.org/wiki/Buick_Regal,to check,2027-01-04,
-buick-skylark-g6,2.5,,,https://en.wikipedia.org/wiki/Buick_Skylark,to check,2027-01-04,
-buick-skylark-g6,2.3 Quad 4,,,https://en.wikipedia.org/wiki/Buick_Skylark,to check,2027-01-04,
-buick-skylark-g6,3.3 V6,,,https://en.wikipedia.org/wiki/Buick_Skylark,to check,2027-01-04,
-cadillac-allante-g1,4.1 V8,,,https://en.wikipedia.org/wiki/Cadillac_Allant%C3%A9,to check,2027-01-04,
-cadillac-allante-g1,4.5 V8,,,https://en.wikipedia.org/wiki/Cadillac_Allant%C3%A9,to check,2027-01-04,
-cadillac-allante-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_Allant%C3%A9,to check,2027-01-04,
-cadillac-ct6-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Cadillac_CT6,to check,2027-01-04,
-cadillac-ct6-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_CT6,to check,2027-01-04,
-cadillac-ct6-g1,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Cadillac_CT6,to check,2027-01-04,
-cadillac-ct6-g1,4.2 Blackwing Twin-turbo V8,,,https://en.wikipedia.org/wiki/Cadillac_CT6,to check,2027-01-04,
-cadillac-ct6-g1,2.0 PHEV,,,https://en.wikipedia.org/wiki/Cadillac_CT6,to check,2027-01-04,
-cadillac-fleetwood-brougham-g1,7.0 V8,,,https://en.wikipedia.org/wiki/Cadillac_Fleetwood_Brougham,to check,2027-01-04,
-cadillac-fleetwood-brougham-g1,6.0 V8-6-4,,,https://en.wikipedia.org/wiki/Cadillac_Fleetwood_Brougham,to check,2027-01-04,
-cadillac-fleetwood-brougham-g1,4.1 HT4100 V8,,,https://en.wikipedia.org/wiki/Cadillac_Fleetwood_Brougham,to check,2027-01-04,
-cadillac-fleetwood-brougham-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Cadillac_Fleetwood_Brougham,to check,2027-01-04,
-cadillac-fleetwood-brougham-g1,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Cadillac_Fleetwood_Brougham,to check,2027-01-04,
-cadillac-xt5-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Cadillac_XT5,to check,2027-01-04,
-cadillac-xt5-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_XT5,to check,2027-01-04,
-chevrolet-astro-g1,2.5 I4,,,https://en.wikipedia.org/wiki/Chevrolet_Astro,to check,2027-01-04,
-chevrolet-astro-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Astro,to check,2027-01-04,
-chevrolet-beretta-g1,2.0,,,https://en.wikipedia.org/wiki/Chevrolet_Beretta,to check,2027-01-04,
-chevrolet-beretta-g1,2.3 Quad 4,,,https://en.wikipedia.org/wiki/Chevrolet_Beretta,to check,2027-01-04,
-chevrolet-beretta-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Beretta,to check,2027-01-04,
-chevrolet-beretta-g1,3.1 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Beretta,to check,2027-01-04,
-chevrolet-blazer-g2,4.1 I6,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-blazer-g2,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-blazer-g2,6.2 Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-blazer-g3,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-blazer-g3,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-blazer-g3,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Blazer,to check,2027-01-04,
-chevrolet-camaro-g3,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g3,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g3,5.0 305 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g3,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g6,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g6,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-camaro-g6,6.2 LT1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro,to check,2027-01-04,
-chevrolet-caprice-g3,4.1 I6,,,https://en.wikipedia.org/wiki/Chevrolet_Caprice,to check,2027-01-04,
-chevrolet-caprice-g3,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Caprice,to check,2027-01-04,
-chevrolet-caprice-g3,5.0 305 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Caprice,to check,2027-01-04,
-chevrolet-caprice-g3,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Caprice,to check,2027-01-04,
-chevrolet-caprice-g3,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_Caprice,to check,2027-01-04,
-chevrolet-cavalier-g2,2.0,,,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,to check,2027-01-04,
-chevrolet-cavalier-g2,2.2,,,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,to check,2027-01-04,
-chevrolet-cavalier-g2,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,to check,2027-01-04,
-chevrolet-cavalier-g2,3.1 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Cavalier,to check,2027-01-04,
-chevrolet-celebrity-g1,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,to check,2027-01-04,
-chevrolet-celebrity-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,to check,2027-01-04,
-chevrolet-celebrity-g1,4.3 Diesel V6,,,https://en.wikipedia.org/wiki/Chevrolet_Celebrity,to check,2027-01-04,
-chevrolet-colorado-g2,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-chevrolet-colorado-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-chevrolet-colorado-g2,2.8 Duramax Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-chevrolet-corsica-g1,2.0,,,https://en.wikipedia.org/wiki/Chevrolet_Corsica,to check,2027-01-04,
-chevrolet-corsica-g1,2.2,,,https://en.wikipedia.org/wiki/Chevrolet_Corsica,to check,2027-01-04,
-chevrolet-corsica-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Corsica,to check,2027-01-04,
-chevrolet-corsica-g1,3.1 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Corsica,to check,2027-01-04,
-chevrolet-corvette-g4,5.7 L98,,,https://en.wikipedia.org/wiki/Chevrolet_Corvette,to check,2027-01-04,
-chevrolet-corvette-g4,5.7 LT1,,,https://en.wikipedia.org/wiki/Chevrolet_Corvette,to check,2027-01-04,
-chevrolet-corvette-g5,5.7 LS1,,,https://en.wikipedia.org/wiki/Chevrolet_Corvette,to check,2027-01-04,
-chevrolet-equinox-g3,1.5 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Equinox,to check,2027-01-04,
-chevrolet-equinox-g3,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Equinox,to check,2027-01-04,
-chevrolet-equinox-g3,1.6 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Equinox,to check,2027-01-04,
-chevrolet-impala-g10,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,to check,2027-01-04,
-chevrolet-impala-g10,2.4 eAssist,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,to check,2027-01-04,
-chevrolet-impala-g10,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,to check,2027-01-04,
-chevrolet-malibu-g9,1.5 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,to check,2027-01-04,
-chevrolet-malibu-g9,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,to check,2027-01-04,
-chevrolet-malibu-g9,Hybrid 1.8,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,to check,2027-01-04,
-chevrolet-onix-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,to check,2027-01-04,
-chevrolet-onix-g2,1.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,to check,2027-01-04,
-chevrolet-s-10-blazer-g1,1.9 I4,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-chevrolet-s-10-blazer-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-chevrolet-s-10-blazer-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-chevrolet-s-10-g1,1.9 I4,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-04,
-chevrolet-s-10-g1,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-04,
-chevrolet-s-10-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-04,
-chevrolet-s-10-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-04,
-chevrolet-silverado-g4,2.7 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-chevrolet-silverado-g4,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-chevrolet-silverado-g4,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-chevrolet-silverado-g4,3.0 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-chevrolet-silverado-g4,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-chevrolet-spark-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,to check,2027-01-04,
-chevrolet-spark-g2,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,to check,2027-01-04,
-chevrolet-suburban-g11,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-chevrolet-suburban-g11,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-chevrolet-suburban-g7,5.7 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-chevrolet-suburban-g7,7.4 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-chevrolet-suburban-g7,6.2 Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
 chevrolet-tahoe-g4,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
 chevrolet-tahoe-g4,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
 chevrolet-traverse-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Traverse,to check,2027-01-04,
