@@ -19,7 +19,7 @@
  * scripts/grid-params.mjs re-exports this for the offline tooling.
  */
 
-import { MATCH } from "./parameters.mjs";
+import { answersSquare } from "./parameters.mjs";
 
 /**
  * The nameplate a record belongs to. Make + model and nothing else: generation
@@ -123,12 +123,7 @@ export function hasDistinctSolution(cellLists) {
  * @returns {import('./types').Car | null}
  */
 export function firstAnswering(cars, rowParam, colParam) {
-  return (
-    cars.find(
-      (car) =>
-        MATCH[rowParam.type](car, rowParam.value) && MATCH[colParam.type](car, colParam.value),
-    ) ?? null
-  );
+  return cars.find((car) => answersSquare(car, rowParam, colParam)) ?? null;
 }
 
 /**

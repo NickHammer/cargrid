@@ -54,6 +54,13 @@ export interface Powertrain {
   displacement_cc?: number;
   cylinders?: number;
   aspiration?: "Naturally aspirated" | "Turbocharged" | "Supercharged";
+  layout?: string;
+  fuel?: string;
+  /** Weakest and strongest output of this engine. */
+  hp?: [number, number];
+  /** Years it was sold in this car. `end: null` means still on sale. */
+  start?: number;
+  end?: number | null;
 }
 
 export type ParameterType =

@@ -1,6 +1,6 @@
 import { isDeepStrictEqual } from "node:util";
 import { deriveDecades, derivePowerRanges } from "../derive-fields.mjs";
-import { MATCH, VALUES, IDENTITY_TYPES, nameplateKey, hasDistinctSolution } from "../grid-params.mjs";
+import { MATCH, answersSquare, VALUES, IDENTITY_TYPES, nameplateKey, hasDistinctSolution } from "../grid-params.mjs";
 import { canonicalMakeName } from "../make-names.mjs";
 
 export const CAR_CLASSES = ["Muscle Car", "Sports Car", "Supercar", "Hypercar", "Hot Hatch", "SUV", "Off-Road", "Pickup Truck", "Sedan", "Coupe", "Hatchback", "Wagon", "Minivan", "Van"];
@@ -45,6 +45,12 @@ export function validateCar(car) {
   if (car.price_at_launch_usd !== null && (!Number.isFinite(car.price_at_launch_usd) || car.price_at_launch_usd < 0)) errors.push("invalid launch price");
   if (typeof car.image_url !== "string" || (car.image_url && car.image_url !== `/cars/${car.id}.webp`)) errors.push("invalid image path");
   errors.push(...validateFacts(car));
+  for (const p of Array.isArray(car.powertrains) ? car.powertrains : []) {
+    if (p?.layout !== undefined && !car.engine_layouts?.includes(p.layout)) errors.push(`engine layout not on the car: ${p.name}`);
+    if (p?.fuel !== undefined && !car.fuel_type?.includes(p.fuel)) errors.push(`engine fuel not on the car: ${p.name}`);
+    if (Array.isArray(p?.hp) && (p.hp[0] < car.power_output_hp_min || p.hp[1] > car.power_output_hp_max)) errors.push(`engine power outside the car's range: ${p.name}`);
+    if (p?.start !== undefined && (p.start < car.production_start || (p.end ?? p.start) > (car.production_end ?? Infinity) || (p.end === null && car.production_end !== null))) errors.push(`engine years outside the car's: ${p.name}`);
+  }
   return errors;
 }
 
@@ -58,10 +64,13 @@ export function validateFacts(facts) {
       if (!p || !nonempty(p.name)) { errors.push("powertrain needs a name"); continue; }
       if (names.has(p.name)) errors.push("duplicate powertrain name");
       names.add(p.name);
-      if (Object.keys(p).some((k) => !["name", "displacement_cc", "cylinders", "aspiration"].includes(k))) errors.push("unknown powertrain field");
+      if (Object.keys(p).some((k) => !["name", "displacement_cc", "cylinders", "aspiration", "layout", "fuel", "hp", "start", "end"].includes(k))) errors.push("unknown powertrain field");
       if (p.displacement_cc !== undefined && (!Number.isFinite(p.displacement_cc) || p.displacement_cc <= 0 || p.displacement_cc > 15000)) errors.push("invalid displacement_cc");
       if (p.cylinders !== undefined && (!Number.isInteger(p.cylinders) || p.cylinders < 1 || p.cylinders > 16)) errors.push("invalid cylinders");
       if (p.aspiration !== undefined && !["Naturally aspirated", "Turbocharged", "Supercharged"].includes(p.aspiration)) errors.push("unknown aspiration");
+      if (p.hp !== undefined && (!Array.isArray(p.hp) || p.hp.length !== 2 || p.hp.some((v) => !Number.isFinite(v) || v <= 0) || p.hp[0] > p.hp[1])) errors.push("invalid engine hp");
+      if ((p.start === undefined) !== (p.end === undefined)) errors.push("engine years need both start and end");
+      else if (p.start !== undefined && (!Number.isInteger(p.start) || (p.end !== null && (!Number.isInteger(p.end) || p.end < p.start)))) errors.push("invalid engine years");
     }
   }
   return errors;
@@ -153,7 +162,7 @@ export function coverage(cars, minSupport = 8, minCell = 3) {
   const intersections = [];
   for (const a of eligible.filter((p) => IDENTITY_TYPES.has(p.type))) {
     for (const b of eligible.filter((p) => !IDENTITY_TYPES.has(p.type))) {
-      const members = cars.filter((c) => MATCH[a.type](c, a.value) && MATCH[b.type](c, b.value));
+      const members = cars.filter((c) => answersSquare(c, a, b));
       const count = members.length;
       const nameplates = new Set(members.map(nameplateKey)).size;
       intersections.push({ identity: `${a.type}:${a.value}`, attribute: `${b.type}:${b.value}`, count, nameplates, playable: nameplates >= minCell && count < a.count && count < b.count });
@@ -170,7 +179,7 @@ export function validateSchedule(cars, grids, minCell = 3) {
     // Answers are nameplates: a guess is Make + Model, so five generations of
     // Honda Civic in one square are one answer, and using a nameplate consumes
     // all of them.
-    const cells = grid.rows.flatMap((r) => grid.columns.map((col) => [...new Set(cars.filter((c) => MATCH[r.type](c, r.value) && MATCH[col.type](c, col.value)).map(nameplateKey))]));
+    const cells = grid.rows.flatMap((r) => grid.columns.map((col) => [...new Set(cars.filter((c) => answersSquare(c, r, col)).map(nameplateKey))]));
     if (cells.some((c) => c.length < minCell)) errors.push(`${grid.date}: cell below ${minCell} answers`);
     if (!hasDistinctSolution(cells)) errors.push(`${grid.date}: no distinct-nameplate solution`);
   }

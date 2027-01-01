@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import {
   MATCH,
+  answersSquare,
   VALUES,
   labelFor,
   nameplateKey,
@@ -442,7 +443,7 @@ const schedule = JSON.parse(
 ).grids;
 
 const answersTo = (row, col) =>
-  cars.filter((c) => MATCH[row.type](c, row.value) && MATCH[col.type](c, col.value));
+  cars.filter((c) => answersSquare(c, row, col));
 
 const eachSquare = (visit) => {
   for (const grid of schedule) {
@@ -727,4 +728,34 @@ test("the 1971 Demon and the modern one are both offered, and each answers its o
   const modern = found.find((np) => np.key === "Dodge Challenger SRT Demon");
   const years = new Set(modern.cars.flatMap((c) => c.decades));
   assert.deepEqual([...years].sort(), ["2010s", "2020s"]);
+});
+
+test("an engine with years only answers the decades it was sold in", () => {
+  const car = { decades: ["1990s", "2000s", "2010s"], engine_layouts: ["V8", "Inline-4"], fuel_type: ["Gasoline", "Diesel"], power_output_ranges: ["101-200", "201-300", "301-400"] };
+  const v8 = { name: "V8", cylinders: 8 }, i4 = { name: "I4", cylinders: 4, fuel: "Diesel", start: 2017, end: 2022 };
+  const ok = (powertrains, type, value, decade) => {
+    const a = { type, value }, b = { type: "decade", value: decade }, c = { ...car, powertrains };
+    assert.equal(answersSquare(c, a, b), answersSquare(c, b, a));
+    return answersSquare(c, a, b);
+  };
+  assert.deepEqual(["1990s", "2000s", "2010s"].map((d) => ok([v8, i4], "cylinder_count", "4", d)), [false, false, true]);
+  assert.equal(ok([v8, i4], "engine_layout", "Inline-4", "2000s"), false);
+  assert.equal(ok([v8, i4], "engine_layout", "V8", "2000s"), true);
+  // No years, or an engine that might be the one asked about: as before.
+  assert.equal(ok([v8, { name: "I4", cylinders: 4 }], "cylinder_count", "4", "1990s"), true);
+  assert.equal(ok([v8, i4], "fuel_type", "Diesel", "2000s"), true);
+  assert.equal(ok([{ ...v8, fuel: "Gasoline" }, i4], "fuel_type", "Diesel", "2000s"), false);
+  assert.equal(ok(undefined, "cylinder_count", "4", "1990s"), true);
+  // Power is the span of the engines on sale that decade.
+  const weak = { name: "a", hp: [150, 250] }, strong = { name: "b", hp: [390, 400], start: 2015, end: null };
+  assert.equal(ok([weak, strong], "power_output", "301-400", "2000s"), false);
+  assert.equal(ok([weak, strong], "power_output", "301-400", "2010s"), true);
+  assert.equal(ok([{ name: "a" }, strong], "power_output", "301-400", "2000s"), true);
+});
+
+test("the full-size GM vans had no 4-cylinder before 2017", () => {
+  for (const id of ["chevrolet-express-g1", "gmc-savana-g1"]) {
+    const answers = (decade) => answersSquare(cars.find((c) => c.id === id), { type: "cylinder_count", value: "4" }, { type: "decade", value: decade });
+    assert.deepEqual(["1990s", "2000s", "2010s", "2020s"].map(answers), [false, false, true, true], id);
+  }
 });

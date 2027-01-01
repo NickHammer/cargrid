@@ -54,6 +54,7 @@ import { fileURLToPath, pathToFileURL } from "url";
 import { dirname, join } from "path";
 import {
   MATCH,
+  answersSquare,
   PAUSED_TYPES,
   VALUES,
   TIER,
@@ -267,9 +268,26 @@ function buildWorld(cars, config) {
     return n;
   });
 
+  // Cars whose engines carry years can match both clues and still not answer
+  // the square, so a decade is intersected through its own per-partner mask.
+  const dated = cars.flatMap((car, i) => (car.powertrains?.some((p) => p.start !== undefined) ? [i] : []));
+  const pairMasks = new Map();
+  const both = (a, b) => {
+    if (pool[a].type !== "decade" && pool[b].type !== "decade") return bits[b];
+    const key = a * pool.length + b;
+    let mask = pairMasks.get(key);
+    if (!mask) {
+      mask = bits[b].slice();
+      for (const i of dated) if (!answersSquare(cars[i], pool[a], pool[b])) mask[i >>> 5] &= ~(1 << (i & 31));
+      pairMasks.set(key, mask);
+    }
+    return mask;
+  };
+
   const cellSize = (a, b) => {
     let n = 0;
-    for (let w = 0; w < words; w++) n += popcount(bits[a][w] & bits[b][w]);
+    const other = both(a, b);
+    for (let w = 0; w < words; w++) n += popcount(bits[a][w] & other[w]);
     return n;
   };
   // Which nameplate each car belongs to, as an index, so a square's distinct
@@ -293,8 +311,9 @@ function buildWorld(cars, config) {
    */
   const eachPlate = (a, b, visit) => {
     stampGen++;
+    const other = both(a, b);
     for (let w = 0; w < words; w++) {
-      let word = bits[a][w] & bits[b][w];
+      let word = bits[a][w] & other[w];
       while (word) {
         const lsb = word & -word;
         const plate = plateOf[(w << 5) + (31 - Math.clz32(lsb))];

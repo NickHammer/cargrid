@@ -39264,7 +39264,11 @@
         "name": "2.8 Duramax",
         "cylinders": 4,
         "aspiration": "Turbocharged",
-        "displacement_cc": 2776
+        "displacement_cc": 2776,
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "start": 2017,
+        "end": 2022
       }
     ]
   },
@@ -55325,31 +55329,71 @@
         "name": "3.5 V6",
         "displacement_cc": 3518,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          250,
+          250
+        ],
+        "start": 2008,
+        "end": 2010
       },
       {
         "name": "3.6 Pentastar V6",
         "displacement_cc": 3604,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          303,
+          305
+        ],
+        "start": 2011,
+        "end": 2023
       },
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          372,
+          375
+        ]
       },
       {
         "name": "6.4 Hemi 392",
         "displacement_cc": 6417,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          470,
+          485
+        ],
+        "start": 2011,
+        "end": 2023
       },
       {
         "name": "6.2 Supercharged Hellcat",
         "displacement_cc": 6166,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "hp": [
+          707,
+          807
+        ],
+        "start": 2015,
+        "end": 2023
+      },
+      {
+        "name": "6.1 Hemi SRT8",
+        "displacement_cc": 6059,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          425,
+          425
+        ],
+        "start": 2008,
+        "end": 2010
       }
     ]
   },
@@ -79778,6 +79822,13 @@
         "displacement_cc": 3198,
         "cylinders": 5,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "E-Transit",
+        "layout": "Electric",
+        "fuel": "Electric",
+        "start": 2021,
+        "end": null
       }
     ]
   },
@@ -81279,7 +81330,11 @@
         "name": "2.8 Duramax",
         "displacement_cc": 2776,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "start": 2017,
+        "end": 2022
       },
       {
         "name": "6.6 Duramax",
@@ -101646,31 +101701,40 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 Supercharged V6",
         "displacement_cc": 2995,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "P400e PHEV",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Plug-in Hybrid",
+        "start": 2020,
+        "end": 2025
       },
       {
         "name": "3.0 Ingenium I6 MHEV",
         "displacement_cc": 2996,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "Inline-6",
+        "start": 2020,
+        "end": 2025
       }
     ]
   },
@@ -106224,31 +106288,60 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline",
+        "hp": [
+          270,
+          270
+        ]
       },
       {
         "name": "3.6 Pentastar V6",
         "displacement_cc": 3604,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          285,
+          285
+        ]
       },
       {
         "name": "3.0 EcoDiesel V6",
         "displacement_cc": 2987,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          260,
+          260
+        ]
       },
       {
         "name": "6.4 Hemi 392 V8",
         "displacement_cc": 6417,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          470,
+          470
+        ],
+        "start": 2021,
+        "end": null
       },
       {
         "name": "4xe PHEV",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Plug-in Hybrid",
+        "hp": [
+          375,
+          375
+        ],
+        "start": 2021,
+        "end": 2025
       }
     ]
   },
@@ -116784,7 +116877,8 @@
     "engine_layouts": [
       "Inline-4",
       "V6",
-      "V8"
+      "V8",
+      "Inline-6"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -116818,31 +116912,48 @@
         "name": "2.0 Ingenium",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 Supercharged V6",
         "displacement_cc": 2995,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.0 Supercharged SVAutobiography V8",
         "displacement_cc": 5000,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 Diesel V6",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "P400e PHEV",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Plug-in Hybrid",
+        "start": 2020,
+        "end": null
+      },
+      {
+        "name": "3.0 Ingenium I6 MHEV",
+        "displacement_cc": 2996,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 2020,
+        "end": null
       }
     ]
   },
@@ -118263,31 +118374,53 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          241,
+          241
+        ]
       },
       {
         "name": "2.5 V6",
         "displacement_cc": 2499,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          204,
+          204
+        ]
       },
       {
         "name": "3.5 V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          306,
+          311
+        ]
       },
       {
         "name": "2.5 Hybrid",
         "displacement_cc": 2494,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          178,
+          220
+        ]
       },
       {
         "name": "5.0 IS 500 V8",
         "displacement_cc": 4969,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          472,
+          472
+        ],
+        "start": 2021,
+        "end": 2025
       }
     ]
   },
@@ -154883,6 +155016,13 @@
         "displacement_cc": 1461,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "e-NV200",
+        "layout": "Electric",
+        "fuel": "Electric",
+        "start": 2014,
+        "end": 2021
       }
     ]
   },
@@ -184869,6 +185009,13 @@
         "displacement_cc": 1461,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "Z.E.",
+        "layout": "Electric",
+        "fuel": "Electric",
+        "start": 2011,
+        "end": 2021
       }
     ]
   },
@@ -220398,13 +220545,19 @@
         "name": "2.5",
         "displacement_cc": 2480,
         "cylinders": 5,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-5",
+        "start": 2006,
+        "end": 2011
       },
       {
         "name": "3.2 VR6 RSi",
         "displacement_cc": 3189,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "start": 2000,
+        "end": 2003
       },
       {
         "name": "1.9 TDI",

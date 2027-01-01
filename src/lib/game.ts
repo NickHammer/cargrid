@@ -1,5 +1,5 @@
 import type { Car, GridParameter, GameState, Nameplate } from "./types";
-import { MATCH } from "./parameters.mjs";
+import { MATCH, answersSquare } from "./parameters.mjs";
 import { nameplateKey, firstAnswering } from "./nameplates.mjs";
 
 export const MAX_GUESSES = 9;
@@ -13,7 +13,7 @@ export function isValidAnswer(
   rowParam: GridParameter,
   colParam: GridParameter
 ): boolean {
-  return carMatchesParameter(car, rowParam) && carMatchesParameter(car, colParam);
+  return answersSquare(car, rowParam, colParam);
 }
 
 /**

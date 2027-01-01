@@ -16,9 +16,13 @@ export function collectModels(boards: Iterable<GameState | null>, lookup: (id: s
 
 export function explainMiss(nameplate: Nameplate, axes: GridParameter[]) {
   const missing = axes.filter(axis => !nameplate.cars.some(car => MATCH[axis.type](car, axis.value)));
-  return nameplate.key + (missing.length
-    ? " doesn’t match " + missing.map(axis => axis.label).join(" or ") + "."
-    : " matches each clue in different generations.");
+  if (missing.length) return nameplate.key + " doesn’t match " + missing.map(axis => axis.label).join(" or ") + ".";
+  // One generation has both clues, so the engine is from another decade.
+  if (nameplate.cars.some(car => axes.every(axis => MATCH[axis.type](car, axis.value)))) {
+    const decade = axes.find(axis => axis.type === "decade"), engine = axes.find(axis => axis !== decade);
+    return `${nameplate.key} wasn’t sold with ${engine?.label} in the ${decade?.label}.`;
+  }
+  return nameplate.key + " matches each clue in different generations.";
 }
 
 // One local marker per live play date. Returning after a missed day starts a new pair.

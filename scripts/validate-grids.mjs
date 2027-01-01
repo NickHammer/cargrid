@@ -25,7 +25,7 @@
 import { readFileSync } from "fs";
 import { fileURLToPath } from "url";
 import { dirname, join } from "path";
-import { MATCH, PARAMETER_TYPES, PAUSED_TYPES, nameplateKey, hasDistinctSolution } from "./grid-params.mjs";
+import { answersSquare, PARAMETER_TYPES, PAUSED_TYPES, nameplateKey, hasDistinctSolution } from "./grid-params.mjs";
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const cars = JSON.parse(readFileSync(join(__dirname, "../data/cars.json"), "utf8"));
@@ -48,7 +48,7 @@ function todayLocal() {
 function candidates(row, col) {
   const plates = new Set();
   for (const c of cars) {
-    if (MATCH[row.type](c, row.value) && MATCH[col.type](c, col.value)) {
+    if (answersSquare(c, row, col)) {
       plates.add(nameplateKey(c));
     }
   }
