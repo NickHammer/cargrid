@@ -49,19 +49,19 @@ kept. If the wrong article is used, correct it in `data/curation/wiki-titles.jso
 ## Progress
 
 <!-- progress -->
-- **15 generations to check**, in 15 models. 40 more models only skip a number.
-- **3970 cars**, 3970 with a source link, 3210 matched to a dated fact box.
+- **14 generations to check**, in 14 models. 45 more models only skip a number.
+- **4009 cars**, 4009 with a source link, 3215 matched to a dated fact box.
 
 | Field | Matches | Differs | No data |
 |---|---|---|---|
-| start year | 3078 | 132 | 760 |
-| end year | 2785 | 425 | 760 |
-| body | 2330 | 110 | 1530 |
-| other bodies | 1912 | 528 | 1530 |
-| drivetrain | 1936 | 94 | 1940 |
-| engine position | 1828 | 4 | 2138 |
-| engine layouts | 2581 | 248 | 1141 |
-| fuel | 1013 | 524 | 2433 |
-| transmission | 2521 | 205 | 1244 |
-| power | 62 | 28 | 3880 |
+| start year | 3082 | 133 | 794 |
+| end year | 2789 | 426 | 794 |
+| body | 2334 | 110 | 1565 |
+| other bodies | 1915 | 529 | 1565 |
+| drivetrain | 1940 | 94 | 1975 |
+| engine position | 1832 | 4 | 2173 |
+| engine layouts | 2583 | 251 | 1175 |
+| fuel | 1013 | 525 | 2471 |
+| transmission | 2525 | 206 | 1278 |
+| power | 60 | 30 | 3919 |
 <!-- /progress -->

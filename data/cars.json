@@ -1276,10 +1276,9 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 290,
-    "power_output_hp_max": 355,
+    "power_output_hp_max": 290,
     "power_output_ranges": [
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -1298,12 +1297,61 @@
         "displacement_cc": 3471,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "acura-mdx-type-s-g1",
+    "make": "Acura",
+    "model": "MDX Type S",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-mdx-type-s-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "J30AC Type S",
-        "displacement_cc": 2996,
+        "name": "3.0 Turbo V6",
+        "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          355,
+          355
+        ],
+        "start": 2021,
+        "end": null
       }
     ]
   },
@@ -2031,10 +2079,9 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 272,
-    "power_output_hp_max": 355,
+    "power_output_hp_max": 272,
     "power_output_ranges": [
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -2053,12 +2100,61 @@
         "displacement_cc": 1996,
         "cylinders": 4,
         "aspiration": "Turbocharged"
-      },
+      }
+    ]
+  },
+  {
+    "id": "acura-tlx-type-s-g1",
+    "make": "Acura",
+    "model": "TLX Type S",
+    "generation": 1,
+    "brands": [
+      "Acura"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 2021,
+    "production_end": 2025,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 355,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-tlx-type-s-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "J30AC Type S",
-        "displacement_cc": 2996,
+        "name": "3.0 Turbo V6",
+        "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          355,
+          355
+        ],
+        "start": 2021,
+        "end": 2025
       }
     ]
   },
@@ -35328,11 +35424,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 255,
-    "power_output_hp_max": 469,
+    "power_output_hp_max": 320,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -35365,18 +35460,61 @@
           320,
           320
         ]
-      },
+      }
+    ]
+  },
+  {
+    "id": "cadillac-sts-v-g1",
+    "make": "Cadillac",
+    "model": "STS-V",
+    "generation": 1,
+    "brands": [
+      "Cadillac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 469,
+    "power_output_hp_max": 469,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/cadillac-sts-v-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "4.4 Supercharged STS-V",
+        "name": "4.4 Supercharged V8",
         "displacement_cc": 4371,
         "cylinders": 8,
         "aspiration": "Supercharged",
-        "start": 2005,
-        "end": 2009,
+        "layout": "V8",
+        "fuel": "Gasoline",
         "hp": [
           469,
           469
-        ]
+        ],
+        "start": 2005,
+        "end": 2009
       }
     ]
   },
@@ -37436,12 +37574,11 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 140,
-    "power_output_hp_max": 425,
+    "power_output_hp_max": 375,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -37471,12 +37608,6 @@
       {
         "name": "6.5 396 V8",
         "displacement_cc": 6489,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "7.0 427 ZL1",
-        "displacement_cc": 6996,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       },
@@ -37720,8 +37851,7 @@
     ],
     "power_output_ranges": [
       "301-400",
-      "401-500",
-      "501-600"
+      "401-500"
     ],
     "image_url": "/cars/chevrolet-camaro-g5.webp",
     "id": "chevrolet-camaro-g5",
@@ -37746,7 +37876,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 304,
-    "power_output_hp_max": 580,
+    "power_output_hp_max": 426,
     "transmission": [
       "Manual",
       "Automatic"
@@ -37763,18 +37893,6 @@
       {
         "name": "6.2 LS3",
         "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 LSA Supercharged ZL1",
-        "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
-        "name": "7.0 LS7 Z/28",
-        "displacement_cc": 7008,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
@@ -37794,9 +37912,7 @@
     "power_output_ranges": [
       "201-300",
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700"
+      "401-500"
     ],
     "image_url": "/cars/chevrolet-camaro-g6.webp",
     "id": "chevrolet-camaro-g6",
@@ -37822,7 +37938,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 275,
-    "power_output_hp_max": 650,
+    "power_output_hp_max": 455,
     "transmission": [
       "Manual",
       "Automatic"
@@ -37847,12 +37963,181 @@
         "displacement_cc": 6162,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-zl1-g1",
+    "make": "Chevrolet",
+    "model": "Camaro ZL1",
+    "generation": 1,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1969,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 430,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-camaro-zl1-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "6.2 LT4 Supercharged ZL1",
+        "name": "7.0 427 V8",
+        "displacement_cc": 6997,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          425,
+          430
+        ],
+        "start": 1969,
+        "end": 1969
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-zl1-g2",
+    "make": "Chevrolet",
+    "model": "Camaro ZL1",
+    "generation": 2,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2012,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 580,
+    "power_output_hp_max": 580,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-camaro-zl1-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
         "displacement_cc": 6162,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          580,
+          580
+        ],
+        "start": 2012,
+        "end": 2015
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-zl1-g3",
+    "make": "Chevrolet",
+    "model": "Camaro ZL1",
+    "generation": 3,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 650,
+    "power_output_hp_max": 650,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-camaro-zl1-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6162,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          650,
+          650
+        ],
+        "start": 2017,
+        "end": 2024
       }
     ]
   },
@@ -39075,10 +39360,9 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 145,
-    "power_output_hp_max": 205,
+    "power_output_hp_max": 173,
     "power_output_ranges": [
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -39104,18 +39388,79 @@
         "displacement_cc": 2384,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-cobalt-ss-g1",
+    "make": "Chevrolet",
+    "model": "Cobalt SS",
+    "generation": 1,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Sedan"
+    ],
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 205,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-cobalt-ss-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "2.0 Supercharged SS",
+        "name": "2.0 Supercharged",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          205,
+          205
+        ],
+        "start": 2005,
+        "end": 2007
       },
       {
-        "name": "2.0 Turbo SS",
+        "name": "2.0 Turbo",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          260,
+          260
+        ],
+        "start": 2008,
+        "end": 2010
       }
     ]
   },
@@ -39730,11 +40075,10 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 205,
-    "power_output_hp_max": 405,
+    "power_output_hp_max": 330,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -39758,12 +40102,6 @@
       {
         "name": "5.7 LT1",
         "displacement_cc": 5733,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.7 LT5 ZR-1",
-        "displacement_cc": 5727,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
@@ -39797,10 +40135,9 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 345,
-    "power_output_hp_max": 405,
+    "power_output_hp_max": 350,
     "power_output_ranges": [
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -39817,12 +40154,6 @@
     "powertrains": [
       {
         "name": "5.7 LS1",
-        "displacement_cc": 5665,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.7 LS6 Z06",
         "displacement_cc": 5665,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
@@ -39857,12 +40188,10 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 400,
-    "power_output_hp_max": 638,
+    "power_output_hp_max": 436,
     "power_output_ranges": [
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700"
+      "401-500"
     ],
     "transmission": [
       "Manual",
@@ -39888,18 +40217,6 @@
         "displacement_cc": 6162,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "7.0 LS7 Z06",
-        "displacement_cc": 7008,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 LS9 Supercharged ZR1",
-        "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -39930,12 +40247,9 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 455,
-    "power_output_hp_max": 755,
+    "power_output_hp_max": 460,
     "power_output_ranges": [
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "401-500"
     ],
     "transmission": [
       "Manual",
@@ -39955,18 +40269,6 @@
         "displacement_cc": 6162,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 LT4 Supercharged Z06",
-        "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
-        "name": "6.2 LT5 Supercharged ZR1",
-        "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -39997,15 +40299,11 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 490,
-    "power_output_hp_max": 1250,
+    "power_output_hp_max": 655,
     "power_output_ranges": [
       "401-500",
       "501-600",
-      "601-700",
-      "701-800",
-      "801-900",
-      "901-1000",
-      "1000+"
+      "601-700"
     ],
     "transmission": [
       "Automatic"
@@ -40027,22 +40325,482 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "5.5 LT6 Z06",
-        "displacement_cc": 5463,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
         "name": "6.2 LT2 E-Ray Hybrid",
         "displacement_cc": 6162,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-z06-g2",
+    "make": "Chevrolet",
+    "model": "Corvette Z06",
+    "generation": 2,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2001,
+    "production_end": 2004,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 385,
+    "power_output_hp_max": 405,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-z06-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "5.5 LT7 Twin-turbo ZR1",
+        "name": "5.7 LS6 V8",
+        "displacement_cc": 5665,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          385,
+          405
+        ],
+        "start": 2001,
+        "end": 2004
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-z06-g3",
+    "make": "Chevrolet",
+    "model": "Corvette Z06",
+    "generation": 3,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 505,
+    "power_output_hp_max": 505,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-z06-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "7.0 LS7 V8",
+        "displacement_cc": 7011,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          505,
+          505
+        ],
+        "start": 2005,
+        "end": 2013
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-z06-g4",
+    "make": "Chevrolet",
+    "model": "Corvette Z06",
+    "generation": 4,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible",
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 650,
+    "power_output_hp_max": 650,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-z06-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6162,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          650,
+          650
+        ],
+        "start": 2014,
+        "end": 2019
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-z06-g5",
+    "make": "Chevrolet",
+    "model": "Corvette Z06",
+    "generation": 5,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 670,
+    "power_output_hp_max": 670,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-z06-g5.webp",
+    "engine_position": "Mid-engine",
+    "powertrains": [
+      {
+        "name": "5.5 V8",
         "displacement_cc": 5463,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          670,
+          670
+        ],
+        "start": 2022,
+        "end": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-zr-1-g1",
+    "make": "Chevrolet",
+    "model": "Corvette ZR1",
+    "generation": 1,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1990,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 375,
+    "power_output_hp_max": 405,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-zr-1-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.7 LT5 V8",
+        "displacement_cc": 5727,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          375,
+          405
+        ],
+        "start": 1990,
+        "end": 1995
+      }
+    ],
+    "aliases": [
+      "Corvette ZR-1"
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-zr1-g2",
+    "make": "Chevrolet",
+    "model": "Corvette ZR1",
+    "generation": 2,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 638,
+    "power_output_hp_max": 638,
+    "power_output_ranges": [
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-zr1-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6162,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          638,
+          638
+        ],
+        "start": 2009,
+        "end": 2013
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-zr1-g3",
+    "make": "Chevrolet",
+    "model": "Corvette ZR1",
+    "generation": 3,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2018,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible",
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 755,
+    "power_output_hp_max": 755,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-zr1-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6162,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          755,
+          755
+        ],
+        "start": 2018,
+        "end": 2019
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-zr1-g4",
+    "make": "Chevrolet",
+    "model": "Corvette ZR1",
+    "generation": 4,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2025,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 1064,
+    "power_output_hp_max": 1064,
+    "power_output_ranges": [
+      "1000+"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-corvette-zr1-g4.webp",
+    "engine_position": "Mid-engine",
+    "powertrains": [
+      {
+        "name": "5.5 Twin-turbo V8",
+        "displacement_cc": 5463,
+        "cylinders": 8,
+        "aspiration": "Turbocharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          1064,
+          1064
+        ],
+        "start": 2025,
+        "end": null
       }
     ]
   },
@@ -41524,10 +42282,9 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 180,
-    "power_output_hp_max": 240,
+    "power_output_hp_max": 200,
     "power_output_ranges": [
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Automatic"
@@ -41552,12 +42309,6 @@
         "displacement_cc": 3791,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.8 Supercharged SS",
-        "displacement_cc": 3791,
-        "cylinders": 6,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -41675,6 +42426,61 @@
         "displacement_cc": 5733,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-impala-ss-g8",
+    "make": "Chevrolet",
+    "model": "Impala SS",
+    "generation": 8,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-impala-ss-g8.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.8 Supercharged V6",
+        "displacement_cc": 3791,
+        "cylinders": 6,
+        "aspiration": "Supercharged",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          240,
+          240
+        ],
+        "start": 2003,
+        "end": 2005
       }
     ]
   },
@@ -42916,8 +43722,7 @@
       "2000s"
     ],
     "engine_layouts": [
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Coupe",
     "drivetrain": [
@@ -42925,11 +43730,10 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 180,
-    "power_output_hp_max": 303,
+    "power_output_hp_max": 242,
     "power_output_ranges": [
       "101-200",
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -42950,16 +43754,109 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "3.8 Supercharged SS",
+        "name": "3.8 V6",
         "displacement_cc": 3791,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Naturally aspirated"
       },
       {
-        "name": "5.3 V8 SS",
+        "name": "3.5 V6",
+        "displacement_cc": 3510,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "3.9 V6",
+        "displacement_cc": 3880,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-monte-carlo-ss-g6",
+    "make": "Chevrolet",
+    "model": "Monte Carlo SS",
+    "generation": 6,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1999,
+    "production_end": 2007,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 303,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-monte-carlo-ss-g6.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.8 V6",
+        "displacement_cc": 3791,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          200,
+          200
+        ],
+        "start": 1999,
+        "end": 2005
+      },
+      {
+        "name": "3.8 Supercharged V6",
+        "displacement_cc": 3791,
+        "cylinders": 6,
+        "aspiration": "Supercharged",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          240,
+          240
+        ],
+        "start": 2003,
+        "end": 2005
+      },
+      {
+        "name": "5.3 V8",
         "displacement_cc": 5328,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          303,
+          303
+        ],
+        "start": 2005,
+        "end": 2007
       }
     ]
   },
@@ -47062,12 +47959,11 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 190,
-    "power_output_hp_max": 425,
+    "power_output_hp_max": 360,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -47096,12 +47992,6 @@
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.1 Hemi SRT8",
-        "displacement_cc": 6059,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
@@ -47134,11 +48024,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 292,
-    "power_output_hp_max": 485,
+    "power_output_hp_max": 363,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -47161,12 +48050,6 @@
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.4 Hemi SRT8",
-        "displacement_cc": 6417,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
@@ -47293,6 +48176,128 @@
         "displacement_cc": 7206,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "chrysler-300-srt8-g1",
+    "make": "Chrysler",
+    "model": "300 SRT8",
+    "generation": 1,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-300-srt8-g1.webp",
+    "aliases": [
+      "300C SRT8"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.1 Hemi V8",
+        "displacement_cc": 6059,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          425,
+          425
+        ],
+        "start": 2005,
+        "end": 2010
+      }
+    ]
+  },
+  {
+    "id": "chrysler-300-srt8-g2",
+    "make": "Chrysler",
+    "model": "300 SRT8",
+    "generation": 2,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 470,
+    "power_output_hp_max": 470,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-300-srt8-g2.webp",
+    "aliases": [
+      "300 SRT",
+      "300C SRT8"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.4 Hemi V8",
+        "displacement_cc": 6417,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          470,
+          470
+        ],
+        "start": 2011,
+        "end": 2021
       }
     ]
   },
@@ -47835,10 +48840,9 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 215,
-    "power_output_hp_max": 330,
+    "power_output_hp_max": 215,
     "power_output_ranges": [
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -47858,12 +48862,65 @@
         "displacement_cc": 3199,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "chrysler-crossfire-srt-6-g1",
+    "make": "Chrysler",
+    "model": "Crossfire SRT-6",
+    "generation": 1,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2004,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible",
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 330,
+    "power_output_hp_max": 330,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-crossfire-srt-6-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "3.2 Supercharged SRT-6",
+        "name": "3.2 Supercharged V6",
         "displacement_cc": 3199,
         "cylinders": 6,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          330,
+          330
+        ],
+        "start": 2004,
+        "end": 2007
       }
     ]
   },
@@ -58897,11 +59954,7 @@
     "power_output_ranges": [
       "201-300",
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800",
-      "801-900"
+      "401-500"
     ],
     "image_url": "/cars/dodge-challenger-g3.webp",
     "id": "dodge-challenger-g3",
@@ -58924,7 +59977,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 250,
-    "power_output_hp_max": 807,
+    "power_output_hp_max": 485,
     "transmission": [
       "Manual",
       "Automatic"
@@ -58976,18 +60029,6 @@
           485
         ],
         "start": 2011,
-        "end": 2023
-      },
-      {
-        "name": "6.2 Supercharged Hellcat",
-        "displacement_cc": 6166,
-        "cylinders": 8,
-        "aspiration": "Supercharged",
-        "hp": [
-          707,
-          807
-        ],
-        "start": 2015,
         "end": 2023
       },
       {
@@ -59107,6 +60148,67 @@
       }
     ],
     "engine_position": "Front-engine"
+  },
+  {
+    "id": "dodge-challenger-srt-hellcat-g1",
+    "make": "Dodge",
+    "model": "Challenger SRT Hellcat",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 707,
+    "power_output_hp_max": 807,
+    "power_output_ranges": [
+      "701-800",
+      "801-900"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-challenger-srt-hellcat-g1.webp",
+    "aliases": [
+      "Challenger Hellcat"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6166,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          707,
+          807
+        ],
+        "start": 2014,
+        "end": 2023
+      }
+    ]
   },
   {
     "id": "dodge-charger-daytona-g2",
@@ -59558,12 +60660,11 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 190,
-    "power_output_hp_max": 425,
+    "power_output_hp_max": 370,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -59594,12 +60695,6 @@
         "displacement_cc": 5654,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.1 Hemi SRT8",
-        "displacement_cc": 6059,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
       }
     ]
   },
@@ -59617,10 +60712,7 @@
     "power_output_ranges": [
       "201-300",
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "401-500"
     ],
     "image_url": "/cars/dodge-charger-g7.webp",
     "id": "dodge-charger-g7",
@@ -59643,7 +60735,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 292,
-    "power_output_hp_max": 797,
+    "power_output_hp_max": 485,
     "transmission": [
       "Automatic"
     ],
@@ -59667,12 +60759,6 @@
         "displacement_cc": 6417,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 Supercharged Hellcat",
-        "displacement_cc": 6166,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -59722,6 +60808,121 @@
         "displacement_cc": 2995,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "dodge-charger-srt-hellcat-g1",
+    "make": "Dodge",
+    "model": "Charger SRT Hellcat",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 707,
+    "power_output_hp_max": 797,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-srt-hellcat-g1.webp",
+    "aliases": [
+      "Charger Hellcat"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6166,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          707,
+          797
+        ],
+        "start": 2014,
+        "end": 2023
+      }
+    ]
+  },
+  {
+    "id": "dodge-charger-srt8-g1",
+    "make": "Dodge",
+    "model": "Charger SRT8",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-charger-srt8-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.1 Hemi V8",
+        "displacement_cc": 6059,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          425,
+          425
+        ],
+        "start": 2005,
+        "end": 2010
       }
     ]
   },
@@ -60604,11 +61805,10 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 93,
-    "power_output_hp_max": 224,
+    "power_output_hp_max": 174,
     "power_output_ranges": [
       "0-100",
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -60636,16 +61836,74 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.2 Turbo IV Shelby",
-        "displacement_cc": 2213,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "3.0 V6",
         "displacement_cc": 2972,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "2.2 Turbo",
+        "displacement_cc": 2213,
+        "cylinders": 4,
+        "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "dodge-daytona-iroc-r-t-g1",
+    "make": "Dodge",
+    "model": "Daytona IROC R/T",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1993,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 224,
+    "power_output_hp_max": 224,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-daytona-iroc-r-t-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.2 Turbo",
+        "displacement_cc": 2213,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          224,
+          224
+        ],
+        "start": 1991,
+        "end": 1993
       }
     ]
   },
@@ -60937,14 +62195,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 290,
-    "power_output_hp_max": 710,
+    "power_output_hp_max": 360,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -60969,18 +62223,123 @@
         "displacement_cc": 5654,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "dodge-durango-srt-g1",
+    "make": "Dodge",
+    "model": "Durango SRT",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 475,
+    "power_output_hp_max": 475,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-durango-srt-g1.webp",
+    "aliases": [
+      "Durango SRT 392"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "6.4 Hemi 392 SRT",
+        "name": "6.4 Hemi V8",
         "displacement_cc": 6417,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          475,
+          475
+        ],
+        "start": 2017,
+        "end": 2024
+      }
+    ]
+  },
+  {
+    "id": "dodge-durango-srt-hellcat-g1",
+    "make": "Dodge",
+    "model": "Durango SRT Hellcat",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2020,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 710,
+    "power_output_hp_max": 710,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-durango-srt-hellcat-g1.webp",
+    "aliases": [
+      "Durango Hellcat"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "6.2 Supercharged Hellcat",
+        "name": "6.2 Supercharged V8",
         "displacement_cc": 6166,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          710,
+          710
+        ],
+        "start": 2020,
+        "end": null
       }
     ]
   },
@@ -61936,12 +63295,11 @@
     ],
     "car_class": "Wagon",
     "power_output_hp_min": 190,
-    "power_output_hp_max": 425,
+    "power_output_hp_max": 350,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -61972,12 +63330,61 @@
         "displacement_cc": 5654,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
+      }
+    ]
+  },
+  {
+    "id": "dodge-magnum-srt8-g1",
+    "make": "Dodge",
+    "model": "Magnum SRT8",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 425,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-magnum-srt8-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "6.1 Hemi SRT8",
+        "name": "6.1 Hemi V8",
         "displacement_cc": 6059,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          425,
+          425
+        ],
+        "start": 2005,
+        "end": 2008
       }
     ]
   },
@@ -62699,7 +64106,6 @@
     "engine_layouts": [
       "V6",
       "V8",
-      "V10",
       "Inline-6"
     ],
     "body_style": "Pickup Truck",
@@ -62709,11 +64115,10 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 210,
-    "power_output_hp_max": 500,
+    "power_output_hp_max": 350,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -62745,12 +64150,6 @@
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "8.3 V10 SRT-10",
-        "displacement_cc": 8285,
-        "cylinders": 10,
         "aspiration": "Naturally aspirated"
       },
       {
@@ -62830,6 +64229,63 @@
         "displacement_cc": 6690,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "dodge-ram-srt-10-g1",
+    "make": "Dodge",
+    "model": "Ram SRT-10",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2003,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V10"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 510,
+    "power_output_ranges": [
+      "401-500",
+      "501-600"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-ram-srt-10-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "8.3 V10",
+        "displacement_cc": 8277,
+        "cylinders": 10,
+        "aspiration": "Naturally aspirated",
+        "layout": "V10",
+        "fuel": "Gasoline",
+        "hp": [
+          500,
+          510
+        ],
+        "start": 2003,
+        "end": 2006
       }
     ]
   },
@@ -76339,8 +77795,7 @@
       "2020s"
     ],
     "engine_layouts": [
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Pickup Truck",
     "drivetrain": [
@@ -76348,12 +77803,9 @@
     ],
     "car_class": "Off-Road",
     "power_output_hp_min": 450,
-    "power_output_hp_max": 720,
+    "power_output_hp_max": 450,
     "power_output_ranges": [
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "401-500"
     ],
     "transmission": [
       "Automatic"
@@ -76372,12 +77824,62 @@
         "displacement_cc": 3496,
         "cylinders": 6,
         "aspiration": "Turbocharged"
-      },
+      }
+    ]
+  },
+  {
+    "id": "ford-f-150-raptor-r-g1",
+    "make": "Ford",
+    "model": "F-150 Raptor R",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2022,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "Off-Road",
+    "power_output_hp_min": 700,
+    "power_output_hp_max": 720,
+    "power_output_ranges": [
+      "601-700",
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-f-150-raptor-r-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "5.2 Supercharged Raptor R",
+        "name": "5.2 Supercharged V8",
         "displacement_cc": 5163,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          700,
+          720
+        ],
+        "start": 2022,
+        "end": null
       }
     ]
   },
@@ -82041,7 +83543,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 145,
-    "power_output_hp_max": 390,
+    "power_output_hp_max": 310,
     "transmission": [
       "Manual",
       "Automatic"
@@ -82060,12 +83562,6 @@
         "displacement_cc": 4601,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "4.6 Supercharged Cobra",
-        "displacement_cc": 4601,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -82083,9 +83579,7 @@
     "power_output_ranges": [
       "201-300",
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700"
+      "401-500"
     ],
     "image_url": "/cars/ford-mustang-g5.webp",
     "id": "ford-mustang-g5",
@@ -82110,7 +83604,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 210,
-    "power_output_hp_max": 662,
+    "power_output_hp_max": 444,
     "transmission": [
       "Manual",
       "Automatic"
@@ -82161,12 +83655,6 @@
           412,
           444
         ]
-      },
-      {
-        "name": "5.8 Supercharged Shelby GT500",
-        "displacement_cc": 5812,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -82183,10 +83671,7 @@
     ],
     "power_output_ranges": [
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "401-500"
     ],
     "image_url": "/cars/ford-mustang-g6.webp",
     "id": "ford-mustang-g6",
@@ -82212,7 +83697,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 305,
-    "power_output_hp_max": 760,
+    "power_output_hp_max": 480,
     "transmission": [
       "Manual",
       "Automatic"
@@ -82237,18 +83722,6 @@
         "displacement_cc": 4951,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.2 Voodoo GT350",
-        "displacement_cc": 5163,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.2 Supercharged GT500",
-        "displacement_cc": 5163,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -82351,6 +83824,293 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/ford-mustang-mach-e-g1.webp"
+  },
+  {
+    "id": "ford-mustang-shelby-gt350-g3",
+    "make": "Ford",
+    "model": "Mustang Shelby GT350",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 526,
+    "power_output_hp_max": 526,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-mustang-shelby-gt350-g3.webp",
+    "aliases": [
+      "Shelby GT350",
+      "Mustang GT350"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.2 V8",
+        "displacement_cc": 5163,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          526,
+          526
+        ],
+        "start": 2015,
+        "end": 2020
+      }
+    ]
+  },
+  {
+    "id": "ford-mustang-shelby-gt500-g3",
+    "make": "Ford",
+    "model": "Mustang Shelby GT500",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 500,
+    "power_output_hp_max": 662,
+    "power_output_ranges": [
+      "401-500",
+      "501-600",
+      "601-700"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-mustang-shelby-gt500-g3.webp",
+    "aliases": [
+      "Shelby GT500",
+      "Mustang GT500"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.4 Supercharged V8",
+        "displacement_cc": 5409,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          500,
+          550
+        ],
+        "start": 2006,
+        "end": 2012
+      },
+      {
+        "name": "5.8 Supercharged V8",
+        "displacement_cc": 5812,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          662,
+          662
+        ],
+        "start": 2012,
+        "end": 2014
+      }
+    ]
+  },
+  {
+    "id": "ford-mustang-shelby-gt500-g4",
+    "make": "Ford",
+    "model": "Mustang Shelby GT500",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2019,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 760,
+    "power_output_hp_max": 760,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-mustang-shelby-gt500-g4.webp",
+    "aliases": [
+      "Shelby GT500",
+      "Mustang GT500"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.2 Supercharged V8",
+        "displacement_cc": 5163,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          760,
+          760
+        ],
+        "start": 2019,
+        "end": 2022
+      }
+    ]
+  },
+  {
+    "id": "ford-mustang-svt-cobra-g2",
+    "make": "Ford",
+    "model": "Mustang SVT Cobra",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1994,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 390,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-mustang-svt-cobra-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 V8",
+        "displacement_cc": 4942,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          240,
+          240
+        ],
+        "start": 1994,
+        "end": 1995
+      },
+      {
+        "name": "4.6 V8",
+        "displacement_cc": 4601,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          305,
+          320
+        ],
+        "start": 1996,
+        "end": 2001
+      },
+      {
+        "name": "4.6 Supercharged V8",
+        "displacement_cc": 4601,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          390,
+          390
+        ],
+        "start": 2003,
+        "end": 2004
+      }
+    ]
   },
   {
     "id": "ford-pinto-g1",
@@ -113188,11 +114948,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 210,
-    "power_output_hp_max": 420,
+    "power_output_hp_max": 357,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -113222,12 +114981,6 @@
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.1 Hemi SRT8 V8",
-        "displacement_cc": 6059,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       },
@@ -113265,14 +115018,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 240,
-    "power_output_hp_max": 707,
+    "power_output_hp_max": 360,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500",
-      "501-600",
-      "601-700",
-      "701-800"
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -113298,18 +115047,6 @@
         "displacement_cc": 5654,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.4 Hemi SRT V8",
-        "displacement_cc": 6417,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 Supercharged Trackhawk V8",
-        "displacement_cc": 6166,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       },
       {
         "name": "3.0 EcoDiesel V6",
@@ -113436,6 +115173,177 @@
         "displacement_cc": 5654,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "jeep-grand-cherokee-srt8-g1",
+    "make": "Jeep",
+    "model": "Grand Cherokee SRT8",
+    "generation": 1,
+    "brands": [
+      "Jeep"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 420,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jeep-grand-cherokee-srt8-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.1 Hemi V8",
+        "displacement_cc": 6059,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          420,
+          420
+        ],
+        "start": 2006,
+        "end": 2010
+      }
+    ]
+  },
+  {
+    "id": "jeep-grand-cherokee-srt8-g2",
+    "make": "Jeep",
+    "model": "Grand Cherokee SRT8",
+    "generation": 2,
+    "brands": [
+      "Jeep"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 470,
+    "power_output_hp_max": 475,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jeep-grand-cherokee-srt8-g2.webp",
+    "aliases": [
+      "Grand Cherokee SRT"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.4 Hemi V8",
+        "displacement_cc": 6417,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          470,
+          475
+        ],
+        "start": 2011,
+        "end": 2021
+      }
+    ]
+  },
+  {
+    "id": "jeep-grand-cherokee-trackhawk-g1",
+    "make": "Jeep",
+    "model": "Grand Cherokee Trackhawk",
+    "generation": 1,
+    "brands": [
+      "Jeep"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2021,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 707,
+    "power_output_hp_max": 707,
+    "power_output_ranges": [
+      "701-800"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jeep-grand-cherokee-trackhawk-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 Supercharged V8",
+        "displacement_cc": 6166,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          707,
+          707
+        ],
+        "start": 2017,
+        "end": 2021
       }
     ]
   },
@@ -125268,7 +127176,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 237,
-    "power_output_hp_max": 567,
+    "power_output_hp_max": 518,
     "power_output_ranges": [
       "201-300",
       "301-400",
@@ -125296,12 +127204,6 @@
         "aspiration": "Supercharged"
       },
       {
-        "name": "5.0 Supercharged SVR V8",
-        "displacement_cc": 5000,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
         "name": "3.0 TDV6",
         "displacement_cc": 2993,
         "cylinders": 6,
@@ -125312,6 +127214,12 @@
         "displacement_cc": 1997,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "5.0 Supercharged V8",
+        "displacement_cc": 5000,
+        "cylinders": 8,
+        "aspiration": "Supercharged"
       }
     ]
   },
@@ -125384,6 +127292,62 @@
         "displacement_cc": 2996,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "land-rover-range-rover-sport-svr-g1",
+    "make": "Land Rover",
+    "model": "Range Rover Sport SVR",
+    "generation": 1,
+    "brands": [
+      "Land Rover"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2014,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 542,
+    "power_output_hp_max": 567,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/land-rover-range-rover-sport-svr-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 Supercharged V8",
+        "displacement_cc": 5000,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          542,
+          567
+        ],
+        "start": 2014,
+        "end": 2022
       }
     ]
   },
@@ -189134,8 +191098,7 @@
       "2000s"
     ],
     "engine_layouts": [
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -189143,11 +191106,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 200,
-    "power_output_hp_max": 303,
+    "power_output_hp_max": 260,
     "power_output_ranges": [
       "101-200",
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -189172,12 +191134,61 @@
         "displacement_cc": 3791,
         "cylinders": 6,
         "aspiration": "Supercharged"
-      },
+      }
+    ]
+  },
+  {
+    "id": "pontiac-grand-prix-gxp-g1",
+    "make": "Pontiac",
+    "model": "Grand Prix GXP",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2008,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 303,
+    "power_output_hp_max": 303,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-grand-prix-gxp-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
       {
-        "name": "5.3 LS4 V8 GXP",
+        "name": "5.3 V8",
         "displacement_cc": 5328,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          303,
+          303
+        ],
+        "start": 2005,
+        "end": 2008
       }
     ]
   },
@@ -190691,6 +192702,108 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/pontiac-tempest-g2.webp"
+  },
+  {
+    "id": "pontiac-tempest-g3",
+    "make": "Pontiac",
+    "model": "Tempest",
+    "generation": 3,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1968,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 155,
+    "power_output_hp_max": 330,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-tempest-g3.webp",
+    "powertrains": [
+      {
+        "name": "4.1 OHC I6",
+        "displacement_cc": 4093,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          175,
+          230
+        ],
+        "start": 1968,
+        "end": 1969
+      },
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4093,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          155,
+          155
+        ],
+        "start": 1970,
+        "end": 1970
+      },
+      {
+        "name": "5.7 350 V8",
+        "displacement_cc": 5735,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          255,
+          330
+        ],
+        "start": 1968,
+        "end": 1970
+      },
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          265,
+          330
+        ],
+        "start": 1970,
+        "end": 1970
+      }
+    ],
+    "engine_position": "Front-engine"
   },
   {
     "id": "pontiac-torrent-g1",

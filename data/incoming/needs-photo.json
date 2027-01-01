@@ -196,6 +196,61 @@
     "image_url": ""
   },
   {
+    "id": "chevrolet-camaro-z-28-g5",
+    "make": "Chevrolet",
+    "model": "Camaro Z/28",
+    "generation": 5,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "power_output_hp_min": 505,
+    "power_output_hp_max": 505,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "7.0 V8",
+        "displacement_cc": 7008,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          505,
+          505
+        ],
+        "start": 2014,
+        "end": 2015
+      }
+    ]
+  },
+  {
     "id": "chevrolet-lumina-2006-g4",
     "make": "Chevrolet",
     "model": "Lumina",
@@ -987,49 +1042,6 @@
     ],
     "transmission": [
       "Manual"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": null,
-    "manufacturer_still_active": false,
-    "image_url": ""
-  },
-  {
-    "id": "pontiac-tempest-g3",
-    "make": "Pontiac",
-    "model": "Tempest",
-    "generation": 3,
-    "brands": [
-      "Pontiac"
-    ],
-    "country_of_origin": "American",
-    "production_start": 1968,
-    "production_end": 1970,
-    "decades": [
-      "1960s",
-      "1970s"
-    ],
-    "engine_layouts": [
-      "Inline-6",
-      "V8"
-    ],
-    "body_style": "Sedan",
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Sedan",
-    "power_output_hp_min": 155,
-    "power_output_hp_max": 330,
-    "power_output_ranges": [
-      "101-200",
-      "201-300",
-      "301-400"
-    ],
-    "transmission": [
-      "Manual",
-      "Automatic"
     ],
     "fuel_type": [
       "Gasoline"

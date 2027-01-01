@@ -6,7 +6,7 @@
  * they do; reviewed exceptions are in data/curation/shared-power.json.
  */
 const SUFFIX =
-  /^(GTI|GTS|GT|R|RS|RS ?\d|S|SS|ST|SVR|SHO|SRT.*|GXP|Red Line|Plaid|Raptor|Quadrifoglio|Type R|Type S|GT-R.*|STI|VXR|OPC|Nismo.*|N|Williams|HF Integrale|Grand National|GT[234].*|Turbo.*|Spyder|M|M Coupe|F|V|GT500|Black Series|Competition|John Cooper Works.*|R32|Cup|Trophy|Abarth|Demon.*|Hellcat.*|SRT Demon|2\.3-16|Scuderia)$/i;
+  /^(GTI|GTS|GT|R|RS|RS ?\d|S|SS|ST|SVR|SHO|SRT.*|GXP|Red Line|Plaid|Raptor|Quadrifoglio|Type R|Type S|GT-R.*|STI|VXR|OPC|Nismo.*|N|Williams|HF Integrale|Grand National|GT[234].*|Turbo.*|Spyder|M|M Coupe|F|V|GT500|Black Series|Competition|John Cooper Works.*|R32|Cup|Trophy|Abarth|Demon.*|Hellcat.*|SRT Demon|2\.3-16|Scuderia|ZL1|Z\/28|Z06|ZR-?1|Trackhawk|SVT Cobra|Shelby GT\d+|IROC R\/T)$/i;
 
 // Versions whose name does not start with the regular car's name.
 const NAMED = [
@@ -20,6 +20,7 @@ const NAMED = [
   [/^BMW M2$/, () => "BMW 2 Series"],
   [/^BMW (X\d) M$/, (m) => m.slice(0, -2)],
   [/^Audi (?:RS|S) ?\d/, (m) => m.replace(/(?:RS|S) ?(\d).*/, "A$1")],
+  [/^Cadillac STS-V$/, () => "Cadillac STS"],
   [/^Jaguar XFR$/, () => "Jaguar XF"],
 ];
 
