@@ -2267,7 +2267,7 @@ chrysler-lebaron-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,
 citroen-gs-gsa-g1,1.0 Flat-4,,,https://de.wikipedia.org/wiki/Citroën_GS,can't confirm,2027-02-24,The articles do not give full years for each flat-four.
 citroen-gs-gsa-g1,1.2 Flat-4,,,https://de.wikipedia.org/wiki/Citroën_GS,can't confirm,2027-02-24,The articles do not give full years for each flat-four.
 citroen-gs-gsa-g1,1.3 Flat-4,,,https://de.wikipedia.org/wiki/Citroën_GS,can't confirm,2027-02-24,The articles do not give full years for each flat-four.
-citroen-gs-gsa-g1,GS Birotor Rotary,1973,1975,https://de.wikipedia.org/wiki/Citroën_GS,fixed,2027-09-19,The articles do not give full years for each flat-four.
+citroen-gs-gsa-g1,GS Birotor Rotary,1973,1975,https://de.wikipedia.org/wiki/Citroën_GS,fixed,,The articles do not give full years for each flat-four.
 dodge-aspen-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Dodge_Aspen,can't confirm,2027-03-26,The article lists these engines without years for each.
 dodge-aspen-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Aspen,can't confirm,2027-02-24,The article lists these engines without years for each.
 dodge-aspen-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Dodge_Aspen,can't confirm,2027-02-24,The article lists these engines without years for each.
@@ -2369,6 +2369,68 @@ oldsmobile-442-g2,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_442,c
 oldsmobile-442-g4,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_442,can't confirm,2027-02-24,The article lists these engines without years for each.
 oldsmobile-88-g6,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_88,can't confirm,2027-02-24,The article lists these engines without years for each.
 oldsmobile-88-g8,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_88,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-98-g10,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_98,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-cutlass-supreme-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,can't confirm,2027-03-26,The article lists these engines without years for each.
+oldsmobile-cutlass-supreme-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,can't confirm,2027-03-26,The article lists these engines without years for each.
+oldsmobile-cutlass-supreme-g1,5.0 307 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-cutlass-supreme-g1,5.7 350 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-cutlass-supreme-g1,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-f-85-g3,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,can't confirm,2027-02-24,The article lists these engines without years for each.
+oldsmobile-starfire-g2,2.3 Vega I4,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,can't confirm,2027-03-26,The article does not give full years for the 2.3 and the V8.
+oldsmobile-starfire-g2,2.5 Iron Duke,1978,1980,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,confirmed,,The article does not give full years for the 2.3 and the V8.
+oldsmobile-starfire-g2,3.8 Buick V6,1975,1980,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,confirmed,,The article does not give full years for the 2.3 and the V8.
+oldsmobile-starfire-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,can't confirm,2027-02-24,The article does not give full years for the 2.3 and the V8.
+oldsmobile-toronado-g3,5.7 350 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,can't confirm,2027-02-24,The article does not say when the 350 ended.
+oldsmobile-toronado-g3,5.0 307 V8,1980,1985,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,confirmed,,The article does not say when the 350 ended.
+oldsmobile-toronado-g3,4.1 Buick V6,1981,1984,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,fixed,2027-03-26,The article does not say when the 350 ended.
+oldsmobile-toronado-g3,5.7 Diesel V8,1979,1985,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,confirmed,,The article does not say when the 350 ended.
+oldsmobile-vista-cruiser-g2,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_Vista_Cruiser,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-gran-fury-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,can't confirm,2027-03-26,The article lists these engines without years for each.
+plymouth-gran-fury-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-gran-fury-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-gran-fury-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-road-runner-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-road-runner-g1,5.6 340 V8,1971,1973,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,confirmed,,The article does not give full years for the other engines.
+plymouth-road-runner-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-road-runner-g1,6.3 383 V8,1968,1971,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,confirmed,,The article does not give full years for the other engines.
+plymouth-road-runner-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-road-runner-g1,7.0 426 Hemi V8,1968,1971,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,confirmed,,The article does not give full years for the other engines.
+plymouth-road-runner-g1,6.6 400 V8,1972,1974,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,confirmed,,The article does not give full years for the other engines.
+plymouth-satellite-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,can't confirm,2027-02-27,The article does not give full years for the other engines.
+plymouth-satellite-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-satellite-g1,6.3 383 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-satellite-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,can't confirm,2027-02-24,The article does not give full years for the other engines.
+plymouth-satellite-g1,7.0 426 Hemi V8,1966,1971,https://en.wikipedia.org/wiki/Plymouth_Satellite,confirmed,,The article does not give full years for the other engines.
+plymouth-trailduster-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Trailduster,can't confirm,2027-03-26,The article lists these engines without years for each.
+plymouth-trailduster-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Trailduster,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-trailduster-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Plymouth_Trailduster,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-trailduster-g1,6.6 400 V8,,,https://en.wikipedia.org/wiki/Plymouth_Trailduster,can't confirm,2027-02-24,The article lists these engines without years for each.
+plymouth-trailduster-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Trailduster,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-bonneville-g9,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Bonneville,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-catalina-g3,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Catalina,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-catalina-g5,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Catalina,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-firebird-g2,3.8 Buick V6,1977,1981,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),confirmed,,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,4.1 I6,1970,1976,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),fixed,,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,5.7 350 V8,,,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),can't confirm,2027-02-24,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,6.6 400 V8,1970,1979,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),confirmed,,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,7.5 455 SD V8,1973,1974,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),confirmed,,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,4.9 301 Turbo V8,1980,1981,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),confirmed,,The article does not give full years for the 350 and 400.
+pontiac-firebird-g2,7.5 455 V8,1971,1976,https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation),confirmed,,The article does not give full years for the 350 and 400.
+pontiac-grand-am-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,can't confirm,2027-03-26,The article lists these engines without years for each.
+pontiac-grand-am-g2,4.9 301 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-grand-am-g2,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-grand-am-g2,6.6 400 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-grand-prix-g5,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,can't confirm,2027-03-26,The article does not give full years for the other engines.
+pontiac-grand-prix-g5,4.3 V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,can't confirm,2027-03-26,The article does not give full years for the other engines.
+pontiac-grand-prix-g5,4.9 301 V8,1978,1981,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,The article does not give full years for the other engines.
+pontiac-grand-prix-g5,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,can't confirm,2027-02-24,The article does not give full years for the other engines.
+pontiac-grand-prix-g5,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,can't confirm,2027-02-24,The article does not give full years for the other engines.
+pontiac-lemans-g4,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_LeMans,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-lemans-g6,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_LeMans,can't confirm,2027-02-24,The article lists these engines without years for each.
+pontiac-sunbird-g1,2.3 Vega I4,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,can't confirm,2027-03-26,The article does not give full years for the 2.3 and the V8.
+pontiac-sunbird-g1,2.5 Iron Duke,1977,1980,https://en.wikipedia.org/wiki/Pontiac_Sunbird,confirmed,,The article does not give full years for the 2.3 and the V8.
+pontiac-sunbird-g1,3.8 Buick V6,1976,1980,https://en.wikipedia.org/wiki/Pontiac_Sunbird,confirmed,,The article does not give full years for the 2.3 and the V8.
+pontiac-sunbird-g1,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,can't confirm,2027-02-24,The article does not give full years for the 2.3 and the V8.
 holden-kingswood-premier-g1,2.6 I6,,,https://en.wikipedia.org/wiki/Holden_HT,can't confirm,2027-02-27,Also the Holden HK article.
 holden-kingswood-premier-g1,3.0 I6,,,https://en.wikipedia.org/wiki/Holden_HT,can't confirm,2027-02-27,Also the Holden HK article.
 holden-kingswood-premier-g1,5.0 308 V8,1969,1971,https://en.wikipedia.org/wiki/Holden_HT,confirmed,,Also the Holden HK article.
@@ -2376,6 +2438,9 @@ holden-kingswood-premier-g1,5.7 350 Chev V8,1969,1971,https://en.wikipedia.org/w
 holden-monaro-g1,2.6 I6,,,https://en.wikipedia.org/wiki/Holden_HT,can't confirm,2027-02-27,Also the Holden HK article.
 holden-monaro-g1,5.0 308 V8,1969,1971,https://en.wikipedia.org/wiki/Holden_HT,confirmed,,Also the Holden HK article.
 holden-monaro-g1,5.7 350 Chev V8,1969,1971,https://en.wikipedia.org/wiki/Holden_HT,confirmed,,Also the Holden HK article.
+oldsmobile-cutlass-g3,4.1 I6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,can't confirm,2027-02-27,The article does not say when the six ended.
+oldsmobile-cutlass-g3,5.7 350 V8,1968,1972,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,confirmed,,The article does not say when the six ended.
+oldsmobile-cutlass-g3,7.5 455 V8,1970,1972,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,confirmed,,The article does not say when the six ended.
 volkswagen-phaeton-g1,3.2 VR6,2002,2008,https://de.wikipedia.org/wiki/VW_Phaeton,confirmed,,
 volkswagen-phaeton-g1,3.6 VR6,2008,2015,https://de.wikipedia.org/wiki/VW_Phaeton,confirmed,,
 volkswagen-phaeton-g1,4.2 V8,2003,2016,https://de.wikipedia.org/wiki/VW_Phaeton,confirmed,,
@@ -2485,6 +2550,16 @@ buick-special-g1,4.3 Nailhead V8,1954,1955,https://en.wikipedia.org/wiki/Buick_S
 buick-super-g1,4.1 Straight-8,,,https://en.wikipedia.org/wiki/Buick_Super,can't confirm,2027-03-18,The article does not give years for each straight-eight.
 buick-super-g1,5.3 Nailhead V8,1953,1956,https://en.wikipedia.org/wiki/Buick_Super,fixed,2027-11-17,The article does not give years for each straight-eight.
 buick-super-g1,6.0 Nailhead V8,1957,1958,https://en.wikipedia.org/wiki/Buick_Super,fixed,2027-11-17,The article does not give years for each straight-eight.
+pontiac-chieftain-g1,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Chieftain,can't confirm,2027-03-18,The article lists these engines without years for each.
+alfa-romeo-alfetta-g1,1.8,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,can't confirm,2027-03-26,The article does not give full years for the 1.8 and the diesel.
+alfa-romeo-alfetta-g1,2.0,1977,1984,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,confirmed,,The article does not give full years for the 1.8 and the diesel.
+alfa-romeo-alfetta-g1,2.0 Turbodiesel,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,can't confirm,2027-03-26,The article does not give full years for the 1.8 and the diesel.
+alfa-romeo-alfetta-gt-g1,1.8,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,can't confirm,2027-03-26,The article does not say when the 1.8 ended.
+alfa-romeo-alfetta-gt-g1,2.0,1976,1987,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,confirmed,,The article does not say when the 1.8 ended.
+alfa-romeo-alfetta-gt-g1,2.5 V6 GTV6,1980,1987,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,fixed,2027-03-26,The article does not say when the 1.8 ended.
+alpina-b7-turbo-coupe-g1,(none listed),,,https://de.wikipedia.org/wiki/BMW_E24,can't confirm,2027-03-26,The article lists these engines without years for each.
+bmw-6-series-g1,628CSi 2.8,,,https://de.wikipedia.org/wiki/BMW_E24,can't confirm,2027-03-26,The article lists these engines without years for each.
+bmw-6-series-g1,635CSi 3.4,,,https://de.wikipedia.org/wiki/BMW_E24,can't confirm,2027-03-26,The article lists these engines without years for each.
 buick-electra-g5,4.1 V6,1980,1984,https://en.wikipedia.org/wiki/Buick_Electra,fixed,2027-03-26,Also the Buick LeSabre article.
 buick-electra-g5,5.7 V8,1977,1980,https://en.wikipedia.org/wiki/Buick_Electra,confirmed,,Also the Buick LeSabre article.
 buick-electra-g5,5.7 Diesel V8,1980,1984,https://en.wikipedia.org/wiki/Buick_Electra,fixed,2027-09-07,Also the Buick LeSabre article.
@@ -2493,6 +2568,9 @@ chevrolet-camaro-g2,4.1 I6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sec
 chevrolet-camaro-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation),can't confirm,2027-03-26,The article does not give full years for the two six-cylinders.
 chevrolet-camaro-g2,5.7 350 V8,1970,1981,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation),confirmed,,The article does not give full years for the two six-cylinders.
 chevrolet-camaro-g2,6.5 396 V8,1970,1972,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(second_generation),confirmed,,The article does not give full years for the two six-cylinders.
+chevrolet-chevette-g1,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Chevette,can't confirm,2027-03-26,The article does not say when the 1.4 ended.
+chevrolet-chevette-g1,1.6,1976,1987,https://en.wikipedia.org/wiki/Chevrolet_Chevette,confirmed,,The article does not say when the 1.4 ended.
+chevrolet-chevette-g1,1.8 Diesel,1981,1986,https://en.wikipedia.org/wiki/Chevrolet_Chevette,confirmed,,The article does not say when the 1.4 ended.
 chevrolet-corvette-g1,3.9 Blue Flame I6,1953,1955,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1),fixed,2027-03-26,
 chevrolet-corvette-g1,4.6 283 V8,1957,1961,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1),confirmed,,
 chevrolet-corvette-g1,5.4 327 V8,1962,1962,https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C1),confirmed,,
@@ -2504,9 +2582,22 @@ chrysler-newport-g1,5.9 361 V8,1961,1964,https://en.wikipedia.org/wiki/Chrysler_
 chrysler-newport-g1,7.2 440 V8,1966,1978,https://en.wikipedia.org/wiki/Chrysler_Newport,confirmed,,
 chrysler-newport-g1,5.9 360 V8,1974,1981,https://en.wikipedia.org/wiki/Chrysler_Newport,confirmed,,
 chrysler-newport-g1,5.2 318 V8,1979,1981,https://en.wikipedia.org/wiki/Chrysler_Newport,confirmed,,
+citroen-ln-lna-g1,0.6 Flat-2,,,https://en.wikipedia.org/wiki/Citroën_LNA,can't confirm,2027-03-27,The article does not say when the flat-twin ended.
+citroen-ln-lna-g1,1.1,1982,1986,https://en.wikipedia.org/wiki/Citroën_LNA,fixed,2027-03-26,The article does not say when the flat-twin ended.
+datsun-200sx-g2,2.0 Z20,,,https://en.wikipedia.org/wiki/Nissan_Silvia,can't confirm,2027-03-26,The article does not say when the Z20 ended.
+datsun-200sx-g2,2.2 Z22,1982,1983,https://en.wikipedia.org/wiki/Nissan_Silvia,confirmed,,The article does not say when the Z20 ended.
+datsun-200sx-g2,2.0 L20B,1979,1980,https://en.wikipedia.org/wiki/Nissan_Silvia,confirmed,,The article does not say when the Z20 ended.
+datsun-720-pickup-g1,2.0 Z20,,,https://en.wikipedia.org/wiki/Datsun_Truck,can't confirm,2027-03-26,The article does not give full years for the 2.0 and the diesel.
+datsun-720-pickup-g1,2.4 Z24,1983,1986,https://en.wikipedia.org/wiki/Datsun_Truck,confirmed,,The article does not give full years for the 2.0 and the diesel.
+datsun-720-pickup-g1,2.2 Diesel SD22,,,https://en.wikipedia.org/wiki/Datsun_Truck,can't confirm,2027-03-26,The article does not give full years for the 2.0 and the diesel.
+dodge-challenger-g2,1.6,,,https://en.wikipedia.org/wiki/Dodge_Challenger,can't confirm,2027-03-26,The article lists these engines without years for each.
+dodge-challenger-g2,2.6,,,https://en.wikipedia.org/wiki/Dodge_Challenger,can't confirm,2027-03-26,The article lists these engines without years for each.
 dodge-diplomat-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Dodge_Diplomat,can't confirm,2027-03-26,
 dodge-diplomat-g1,5.2 318 V8,1977,1989,https://en.wikipedia.org/wiki/Dodge_Diplomat,confirmed,,
 dodge-diplomat-g1,5.9 360 V8,1978,1979,https://en.wikipedia.org/wiki/Dodge_Diplomat,confirmed,,
+fiat-127-g1,0.9,1971,1983,https://en.wikipedia.org/wiki/Fiat_127,confirmed,,The article does not give full years for the 1.05.
+fiat-127-g1,1.05,,,https://en.wikipedia.org/wiki/Fiat_127,can't confirm,2027-03-26,The article does not give full years for the 1.05.
+fiat-127-g1,1.3 Diesel,1981,1983,https://en.wikipedia.org/wiki/Fiat_127,confirmed,,The article does not give full years for the 1.05.
 ford-bronco-g1,2.8 I6,,,https://en.wikipedia.org/wiki/Ford_Bronco,can't confirm,2027-03-26,The article does not say when the 170 six ended.
 ford-bronco-g1,4.7 289 V8,1966,1968,https://en.wikipedia.org/wiki/Ford_Bronco,confirmed,,The article does not say when the 170 six ended.
 ford-bronco-g1,5.0 302 V8,1969,1977,https://en.wikipedia.org/wiki/Ford_Bronco,confirmed,,The article does not say when the 170 six ended.
@@ -2838,6 +2929,8 @@ citroen-berlingo-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Berling
 ford-fiesta-g4,1.25 Zetec-SE,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,no change needed,,The only engine over 100 hp came in 2000.
 ford-fiesta-g4,1.6 Zetec,2000,2001,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,fixed,2027-05-25,The only engine over 100 hp came in 2000.
 ford-fiesta-g4,1.8 Diesel,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,no change needed,,The only engine over 100 hp came in 2000.
+alpine-a310-g1,1.6,1971,1976,https://en.wikipedia.org/wiki/Alpine_A310,fixed,2027-05-31,
+alpine-a310-g1,2.7 PRV V6,1976,1984,https://en.wikipedia.org/wiki/Alpine_A310,confirmed,,
 oldsmobile-cutlass-supreme-g2,2.8 V6,1988,1989,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,confirmed,,
 oldsmobile-cutlass-supreme-g2,3.1 V6,1989,1997,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,confirmed,,
 oldsmobile-cutlass-supreme-g2,2.3 Quad 4,1990,1991,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,fixed,2027-05-31,
@@ -3026,6 +3119,18 @@ bmw-x1-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The
 bmw-x1-g1,3.0,2009,2011,https://en.wikipedia.org/wiki/BMW_X1_(E84),confirmed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,35i 3.0,2013,2015,https://en.wikipedia.org/wiki/BMW_X1_(E84),fixed,2027-08-09,The 300 hp xDrive35i came in 2013.
+jaguar-xj-g1,2.8 XK I6,1968,1973,https://en.wikipedia.org/wiki/Jaguar_XJ,confirmed,,
+jaguar-xj-g1,4.2 XK I6,1968,1973,https://en.wikipedia.org/wiki/Jaguar_XJ,confirmed,,
+jaguar-xj-g1,5.3 V12,1972,1973,https://en.wikipedia.org/wiki/Jaguar_XJ,fixed,2027-08-15,
+alfa-romeo-alfa-6-g1,2.5 V6,1979,1986,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfa_6,confirmed,,
+alfa-romeo-alfa-6-g1,2.5 TD,1983,1986,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfa_6,fixed,2027-09-07,
+audi-80-g2,1.6,1978,1986,https://de.wikipedia.org/wiki/Audi_80_B2,confirmed,,
+audi-80-g2,2.1 quattro,1982,1984,https://de.wikipedia.org/wiki/Audi_80_B2,fixed,2028-09-30,
+audi-80-g2,1.6 TD,1982,1986,https://de.wikipedia.org/wiki/Audi_80_B2,fixed,2027-09-07,
+audi-80-g2,1.6 D,1980,1986,https://de.wikipedia.org/wiki/Audi_80_B2,fixed,2027-09-07,
+audi-80-g2,1.8,1983,1986,https://de.wikipedia.org/wiki/Audi_80_B2,confirmed,,
+audi-80-g2,1.9,1981,1983,https://de.wikipedia.org/wiki/Audi_80_B2,fixed,2028-09-30,
+audi-80-g2,2.0,1983,1984,https://de.wikipedia.org/wiki/Audi_80_B2,fixed,2028-09-30,
 buick-riviera-g6,3.8 Turbo V6,1979,1985,https://en.wikipedia.org/wiki/Buick_Riviera,confirmed,,
 buick-riviera-g6,5.0 V8,1980,1985,https://en.wikipedia.org/wiki/Buick_Riviera,confirmed,,
 buick-riviera-g6,5.7 Diesel V8,1981,1985,https://en.wikipedia.org/wiki/Buick_Riviera,fixed,2027-09-07,
@@ -3034,6 +3139,13 @@ buick-riviera-g6,4.1 V6,1981,1984,https://en.wikipedia.org/wiki/Buick_Riviera,co
 chevrolet-suburban-g7,5.7 V8,1973,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
 chevrolet-suburban-g7,7.4 V8,1973,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
 chevrolet-suburban-g7,6.2 Diesel V8,1982,1991,https://en.wikipedia.org/wiki/Chevrolet_Suburban,fixed,2027-09-07,
+citroen-visa-g1,0.65 Flat-2,1978,1988,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
+citroen-visa-g1,1.1,1978,1988,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
+citroen-visa-g1,1.6 GTi,1984,1988,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
+citroen-visa-g1,1.8 Diesel,1984,1988,https://de.wikipedia.org/wiki/Citroën_Visa,fixed,2027-09-07,
+citroen-visa-g1,0.95,1981,1988,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
+citroen-visa-g1,1.2,1980,1982,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
+citroen-visa-g1,1.4,1982,1987,https://de.wikipedia.org/wiki/Citroën_Visa,confirmed,,
 datsun-bluebird-910-g6,1.6,1979,1986,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,1.8 Z18,1979,1982,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,1.8 Turbo,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
@@ -3177,6 +3289,9 @@ alfa-romeo-brera-g1,3.2 JTS V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_
 alfa-romeo-brera-g1,2.4 JTDm,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
 alfa-romeo-giulia-g2,2.0 Turbo,2016,now,https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952),confirmed,,
 alfa-romeo-giulia-g2,2.2 Diesel,2016,now,https://de.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952),confirmed,,
+alfa-romeo-giulietta-g2,1.6,1977,1985,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1977),confirmed,,
+alfa-romeo-giulietta-g2,2.0,1980,1985,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1977),confirmed,,
+alfa-romeo-giulietta-g2,2.0 Turbodelta,1983,1985,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(1977),confirmed,,
 alfa-romeo-giulietta-g3,1.4 TB,2010,2020,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(940),confirmed,,
 alfa-romeo-giulietta-g3,1.75 TBi,2010,2020,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(940),confirmed,,
 alfa-romeo-giulietta-g3,1.6 JTDm,2010,2020,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta_(940),confirmed,,
@@ -3199,6 +3314,7 @@ alpina-b12-g1,5.7 V12,1995,1998,https://de.wikipedia.org/wiki/Alpina_B12,confirm
 alpina-b12-g1,6.0 V12,1999,2001,https://de.wikipedia.org/wiki/Alpina_B12,confirmed,,
 alpina-b5-g1,4.4 Supercharged V8,2005,2010,https://en.wikipedia.org/wiki/Alpina_B5,confirmed,,
 alpina-b5-g3,4.4 Bi-Turbo V8,2017,2024,https://de.wikipedia.org/wiki/Alpina_B5,confirmed,,
+alpina-b6-2-8-g1,2.8 M30,1978,1983,https://en.wikipedia.org/wiki/Alpina_B6,confirmed,,
 alpina-b6-g1,4.4 Supercharged V8,2005,2010,https://en.wikipedia.org/wiki/Alpina_B6,confirmed,,
 alpina-b7-g2,4.4 Bi-Turbo V8,2009,2015,https://en.wikipedia.org/wiki/Alpina_B7,confirmed,,
 alpina-b7-g3,4.4 Bi-Turbo V8,2016,2022,https://de.wikipedia.org/wiki/Alpina_B7,confirmed,,
@@ -3213,6 +3329,7 @@ apollo-gumpert-apollo-g1,4.2 V8 Biturbo,2005,2012,https://en.wikipedia.org/wiki/
 ariel-atom-g3,(none listed),,,https://de.wikipedia.org/wiki/Ariel_Atom,no change needed,,4-cylinder throughout; the V8 Atom 500 is a separate car.
 aston-martin-db11-g1,4.0 V8 Twin-turbo,2017,2023,https://de.wikipedia.org/wiki/Aston_Martin_DB11,confirmed,,
 aston-martin-db11-g1,5.2 V12 Twin-turbo,2016,2023,https://de.wikipedia.org/wiki/Aston_Martin_DB11,confirmed,,
+aston-martin-db6-g1,4.0 I6,1965,1971,https://en.wikipedia.org/wiki/Aston_Martin_DB6,confirmed,,
 aston-martin-db9-g1,5.9 V12,2004,2016,https://de.wikipedia.org/wiki/Aston_Martin_DB9,confirmed,,
 aston-martin-dbs-g1,4.0 I6,1967,1972,https://en.wikipedia.org/wiki/Aston_Martin_DBS,confirmed,,
 aston-martin-dbs-g1,5.3 V8,1969,1972,https://en.wikipedia.org/wiki/Aston_Martin_DBS,confirmed,,
@@ -3223,6 +3340,11 @@ aston-martin-vantage-g2,4.0 V8 Twin-turbo,2018,now,https://en.wikipedia.org/wiki
 audi-100-g1,1.8,1968,1976,https://de.wikipedia.org/wiki/Audi_100_C1,confirmed,,
 audi-100-g1,1.9,1970,1976,https://de.wikipedia.org/wiki/Audi_100_C1,confirmed,,
 audi-100-g1,1.6,1974,1976,https://de.wikipedia.org/wiki/Audi_100_C1,confirmed,,
+audi-100-g2,2.0,1976,1978,https://de.wikipedia.org/wiki/Audi_100_C2,confirmed,,
+audi-100-g2,2.1,1977,1982,https://de.wikipedia.org/wiki/Audi_100_C2,confirmed,,
+audi-100-g2,2.0 D,1978,1982,https://de.wikipedia.org/wiki/Audi_100_C2,confirmed,,
+audi-100-g2,1.6,1976,1982,https://de.wikipedia.org/wiki/Audi_100_C2,confirmed,,
+audi-100-g2,1.9,1980,1982,https://de.wikipedia.org/wiki/Audi_100_C2,confirmed,,
 audi-100-g3,1.8,1982,1990,https://en.wikipedia.org/wiki/Audi_100,confirmed,,
 audi-100-g3,2.3E,1986,1990,https://en.wikipedia.org/wiki/Audi_100,confirmed,,
 audi-100-g3,2.2 Turbo,1986,1990,https://en.wikipedia.org/wiki/Audi_100,confirmed,,
@@ -3394,6 +3516,15 @@ bmw-2002-g1,2.0 tii,1971,1975,https://de.wikipedia.org/wiki/BMW_02,confirmed,,
 bmw-2002-g1,2002 Turbo,1973,1974,https://de.wikipedia.org/wiki/BMW_02,confirmed,,
 bmw-2002-g1,2.0,1968,1975,https://de.wikipedia.org/wiki/BMW_02,confirmed,,
 bmw-2002-g1,1.8,1971,1975,https://de.wikipedia.org/wiki/BMW_02,confirmed,,
+bmw-3-0-cs-csl-g1,2.8,1968,1971,https://de.wikipedia.org/wiki/BMW_E9,confirmed,,
+bmw-3-0-cs-csl-g1,3.0 CSL,1973,1975,https://de.wikipedia.org/wiki/BMW_E9,confirmed,,
+bmw-3-0-cs-csl-g1,3.0,1971,1975,https://de.wikipedia.org/wiki/BMW_E9,confirmed,,
+bmw-3-0-cs-csl-g1,2.5,1974,1975,https://de.wikipedia.org/wiki/BMW_E9,confirmed,,
+bmw-3-series-g1,1.6,1975,1983,https://de.wikipedia.org/wiki/BMW_E21,confirmed,,
+bmw-3-series-g1,2.0,1975,1977,https://de.wikipedia.org/wiki/BMW_E21,confirmed,,
+bmw-3-series-g1,323i 2.3,1978,1982,https://de.wikipedia.org/wiki/BMW_E21,confirmed,,
+bmw-3-series-g1,1.8,1975,1982,https://de.wikipedia.org/wiki/BMW_E21,confirmed,,
+bmw-3-series-g1,320 2.0 I6,1977,1982,https://de.wikipedia.org/wiki/BMW_E21,confirmed,,
 bmw-3-series-g2,1.8,1982,1994,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
 bmw-3-series-g2,325i 2.5,1985,1992,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
 bmw-3-series-g2,2.4 TD,1987,1991,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
@@ -3416,6 +3547,14 @@ bmw-3-series-g7,M340i 3.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confir
 bmw-3-series-g7,2.0 Diesel,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
 bmw-3-series-g7,3.0 Diesel,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
 bmw-3-series-g7,330e PHEV,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
+bmw-5-series-g1,1.8,1974,1980,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,528i 2.8,1977,1981,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,M535i 3.5,1980,1981,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,2.0,1972,1979,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,520 2.0 I6,1977,1981,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,2.5,1973,1981,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,2.8,1974,1977,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
+bmw-5-series-g1,3.0,1974,1977,https://de.wikipedia.org/wiki/BMW_E12,confirmed,,
 bmw-5-series-g5,2.5,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,535i 3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
@@ -3435,6 +3574,15 @@ bmw-6-series-gran-turismo-g1,2.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G32
 bmw-6-series-gran-turismo-g1,3.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
 bmw-6-series-gran-turismo-g1,3.0 Diesel,2017,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
 bmw-6-series-gran-turismo-g1,2.0 Diesel,2018,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
+bmw-7-series-g1,728i 2.8,1979,1986,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,735i 3.4,1979,1986,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,745i 3.2 Turbo,1980,1983,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,728 2.8,1977,1979,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,730 3.0,1977,1979,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,733i 3.2,1977,1979,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,732i 3.2,1979,1986,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,725i 2.5,1979,1986,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
+bmw-7-series-g1,745i 3.4 Turbo,1983,1986,https://de.wikipedia.org/wiki/BMW_E23,confirmed,,
 bmw-7-series-g3,728i 2.8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,740i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,750i 5.4 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
@@ -4377,6 +4525,9 @@ isuzu-rodeo-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,
 isuzu-trooper-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
 isuzu-trooper-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
 isuzu-trooper-g2,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
+jaguar-mark-2-g1,2.4 XK I6,1959,1967,https://en.wikipedia.org/wiki/Jaguar_Mark_2,confirmed,,
+jaguar-mark-2-g1,3.4 XK I6,1959,1967,https://en.wikipedia.org/wiki/Jaguar_Mark_2,confirmed,,
+jaguar-mark-2-g1,3.8 XK I6,1959,1967,https://en.wikipedia.org/wiki/Jaguar_Mark_2,confirmed,,
 jaguar-xj-g4,2.9 AJ6,1986,1990,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
 jaguar-xj-g4,3.6 AJ6,1986,1989,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
 jaguar-xj-g4,4.0 AJ6,1990,1994,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
@@ -4389,6 +4540,8 @@ jaguar-xk-g1,4.0 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change nee
 jaguar-xk-g1,4.0 Supercharged XKR V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
 jaguar-xk-g1,4.2 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
 jaguar-xk-g1,4.2 Supercharged V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
+jaguar-xk150-g1,3.4 XK I6,1957,1961,https://en.wikipedia.org/wiki/Jaguar_XK150,confirmed,,
+jaguar-xk150-g1,3.8 XK I6,1960,1961,https://en.wikipedia.org/wiki/Jaguar_XK150,confirmed,,
 jeep-cherokee-g1,4.2 I6,1974,1983,https://en.wikipedia.org/wiki/Jeep_Cherokee_(SJ),confirmed,,
 jeep-cherokee-g1,5.9 360 V8,1974,1983,https://en.wikipedia.org/wiki/Jeep_Cherokee_(SJ),confirmed,,
 jeep-cherokee-g1,6.6 401 V8,1974,1978,https://en.wikipedia.org/wiki/Jeep_Cherokee_(SJ),confirmed,,
@@ -5255,6 +5408,8 @@ plymouth-acclaim-g1,2.5,1989,1995,https://en.wikipedia.org/wiki/Plymouth_Acclaim
 plymouth-acclaim-g1,2.5 Turbo,1989,1992,https://en.wikipedia.org/wiki/Plymouth_Acclaim,confirmed,,
 plymouth-acclaim-g1,3.0 Mitsubishi V6,1989,1995,https://en.wikipedia.org/wiki/Plymouth_Acclaim,confirmed,,
 plymouth-belvedere-1951-g1,3.6 Flathead I6,1951,1953,https://en.wikipedia.org/wiki/Plymouth_Belvedere,confirmed,,
+plymouth-gtx-g1,7.2 440 Super Commando V8,1967,1971,https://en.wikipedia.org/wiki/Plymouth_GTX,confirmed,,
+plymouth-gtx-g1,7.0 426 Hemi V8,1967,1971,https://en.wikipedia.org/wiki/Plymouth_GTX,confirmed,,
 plymouth-horizon-g1,1.7 VW,1978,1983,https://en.wikipedia.org/wiki/Plymouth_Horizon,confirmed,,
 plymouth-horizon-g1,1.6 Peugeot,1983,1986,https://en.wikipedia.org/wiki/Plymouth_Horizon,confirmed,,
 plymouth-horizon-g1,2.2,1981,1990,https://en.wikipedia.org/wiki/Plymouth_Horizon,confirmed,,
@@ -5281,10 +5436,16 @@ pontiac-g6-g1,3.6 V6,2006,2010,https://en.wikipedia.org/wiki/Pontiac_G6,confirme
 pontiac-grand-am-g5,2.4 Twin Cam,1999,2002,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,confirmed,,
 pontiac-grand-am-g5,2.2 Ecotec,2002,2005,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,confirmed,,
 pontiac-grand-am-g5,3.4 V6,1999,2005,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,confirmed,,
+pontiac-grand-prix-g3,6.6 400 V8,1969,1972,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
+pontiac-grand-prix-g3,7.0 428 V8,1969,1969,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
+pontiac-grand-prix-g3,7.5 455 V8,1970,1972,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
 pontiac-grand-prix-g7,3.1 V6,1997,2003,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
 pontiac-grand-prix-g7,3.8 V6,1997,2003,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
 pontiac-grand-prix-g7,3.8 Supercharged V6,1997,2003,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
 pontiac-grand-prix-gxp-g1,5.3 V8,2005,2008,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,confirmed,,
+pontiac-gto-g2,6.6 400 V8,1968,1972,https://en.wikipedia.org/wiki/Pontiac_GTO,confirmed,,
+pontiac-gto-g2,6.6 400 Ram Air IV,1969,1970,https://en.wikipedia.org/wiki/Pontiac_GTO,confirmed,,
+pontiac-gto-g2,7.5 455 V8,1970,1972,https://en.wikipedia.org/wiki/Pontiac_GTO,confirmed,,
 pontiac-tempest-g3,4.1 OHC I6,1968,1969,https://en.wikipedia.org/wiki/Pontiac_Tempest,confirmed,,
 pontiac-tempest-g3,4.1 I6,1970,1970,https://en.wikipedia.org/wiki/Pontiac_Tempest,confirmed,,
 pontiac-tempest-g3,5.7 350 V8,1968,1970,https://en.wikipedia.org/wiki/Pontiac_Tempest,confirmed,,
@@ -5570,6 +5731,9 @@ subaru-forester-g5,2.0 Boxer,2018,2024,https://de.wikipedia.org/wiki/Subaru_Fore
 subaru-forester-g5,2.5 Boxer,2018,2024,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
 subaru-forester-g5,2.0 e-Boxer,2018,2024,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
 subaru-forester-g5,1.8 Turbo Boxer,2020,2024,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
+subaru-leone-g2,1.6 Boxer,1979,1984,https://en.wikipedia.org/wiki/Subaru_Leone,confirmed,,
+subaru-leone-g2,1.8 Boxer,1979,1984,https://en.wikipedia.org/wiki/Subaru_Leone,confirmed,,
+subaru-leone-g2,1.8 Turbo Boxer,1983,1984,https://en.wikipedia.org/wiki/Subaru_Leone,confirmed,,
 subaru-levorg-g1,1.6 Turbo Boxer,2014,2020,https://de.wikipedia.org/wiki/Subaru_Levorg,confirmed,,
 subaru-levorg-g1,2.0 DIT Turbo Boxer,2014,2020,https://de.wikipedia.org/wiki/Subaru_Levorg,confirmed,,
 subaru-levorg-g1,2.0 Boxer,2019,2020,https://de.wikipedia.org/wiki/Subaru_Levorg,confirmed,,
@@ -5975,143 +6139,6 @@ volvo-xc90-g2,2.0 B5/B6 MHEV,2019,now,https://de.wikipedia.org/wiki/Volvo_XC90,c
 volvo-xc90-g2,2.0 T8 PHEV,2015,now,https://de.wikipedia.org/wiki/Volvo_XC90,confirmed,,
 volvo-xc90-g2,2.0 D5,2015,2024,https://de.wikipedia.org/wiki/Volvo_XC90,confirmed,,
 volvo-xc90-g2,2.0 T5/T6,2015,2019,https://de.wikipedia.org/wiki/Volvo_XC90,confirmed,,
-oldsmobile-98-g10,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_98,to check,2027-02-24,
-oldsmobile-cutlass-g3,4.1 I6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,to check,2027-02-27,
-oldsmobile-cutlass-g3,5.7 350 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,to check,2027-02-24,
-oldsmobile-cutlass-g3,7.5 455 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,to check,2027-02-24,
-oldsmobile-cutlass-supreme-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,to check,2027-03-26,
-oldsmobile-cutlass-supreme-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,to check,2027-03-26,
-oldsmobile-cutlass-supreme-g1,5.0 307 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,to check,2027-02-24,
-oldsmobile-cutlass-supreme-g1,5.7 350 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,to check,2027-02-24,
-oldsmobile-cutlass-supreme-g1,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass_Supreme,to check,2027-02-24,
-oldsmobile-f-85-g3,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_Cutlass,to check,2027-02-24,
-oldsmobile-starfire-g2,2.3 Vega I4,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,to check,2027-03-26,
-oldsmobile-starfire-g2,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,to check,2027-03-26,
-oldsmobile-starfire-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,to check,2027-03-26,
-oldsmobile-starfire-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Starfire,to check,2027-02-24,
-oldsmobile-toronado-g3,5.7 350 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,to check,2027-02-24,
-oldsmobile-toronado-g3,5.0 307 V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,to check,2027-02-24,
-oldsmobile-toronado-g3,4.1 Buick V6,,,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,to check,2027-03-26,
-oldsmobile-toronado-g3,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Oldsmobile_Toronado,to check,2027-02-24,
-oldsmobile-vista-cruiser-g2,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_Vista_Cruiser,to check,2027-02-24,
-plymouth-gran-fury-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,to check,2027-03-26,
-plymouth-gran-fury-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,to check,2027-02-24,
-plymouth-gran-fury-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,to check,2027-02-24,
-plymouth-gran-fury-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Gran_Fury,to check,2027-02-24,
-plymouth-gtx-g1,7.2 440 Super Commando V8,,,https://en.wikipedia.org/wiki/Plymouth_GTX,to check,2027-02-24,
-plymouth-gtx-g1,7.0 426 Hemi V8,,,https://en.wikipedia.org/wiki/Plymouth_GTX,to check,2027-02-24,
-plymouth-road-runner-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-road-runner-g1,5.6 340 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-road-runner-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-road-runner-g1,6.3 383 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-road-runner-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-road-runner-g1,7.0 426 Hemi V8,,,https://en.wikipedia.org/wiki/Plymouth_Road_Runner,to check,2027-02-24,
-plymouth-satellite-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,to check,2027-02-27,
-plymouth-satellite-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,to check,2027-02-24,
-plymouth-satellite-g1,6.3 383 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,to check,2027-02-24,
-plymouth-satellite-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,to check,2027-02-24,
-plymouth-satellite-g1,7.0 426 Hemi V8,,,https://en.wikipedia.org/wiki/Plymouth_Satellite,to check,2027-02-24,
-plymouth-trailduster-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-03-26,
-plymouth-trailduster-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-02-24,
-plymouth-trailduster-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-02-24,
-plymouth-trailduster-g1,6.6 400 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-02-24,
-plymouth-trailduster-g1,7.2 440 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-02-24,
-pontiac-bonneville-g9,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Bonneville,to check,2027-02-24,
-pontiac-catalina-g3,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Catalina,to check,2027-02-24,
-pontiac-catalina-g5,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Catalina,to check,2027-02-24,
-pontiac-firebird-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-03-26,
-pontiac-firebird-g2,4.1 I6,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-03-26,
-pontiac-firebird-g2,5.7 350 V8,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-02-24,
-pontiac-firebird-g2,6.6 400 V8,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-02-24,
-pontiac-firebird-g2,7.5 455 SD V8,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-02-24,
-pontiac-firebird-g2,4.9 301 Turbo V8,,,https://en.wikipedia.org/wiki/Pontiac_Firebird,to check,2027-02-24,
-pontiac-grand-am-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,to check,2027-03-26,
-pontiac-grand-am-g2,4.9 301 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,to check,2027-02-24,
-pontiac-grand-am-g2,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,to check,2027-02-24,
-pontiac-grand-am-g2,6.6 400 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Am,to check,2027-02-24,
-pontiac-grand-prix-g3,6.6 400 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-grand-prix-g3,7.0 428 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-grand-prix-g3,7.5 455 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-grand-prix-g5,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-03-26,
-pontiac-grand-prix-g5,4.3 V6,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-03-26,
-pontiac-grand-prix-g5,4.9 301 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-grand-prix-g5,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-grand-prix-g5,5.7 Diesel V8,,,https://en.wikipedia.org/wiki/Pontiac_Grand_Prix,to check,2027-02-24,
-pontiac-gto-g2,6.6 400 V8,,,https://en.wikipedia.org/wiki/Pontiac_GTO,to check,2027-02-24,
-pontiac-gto-g2,6.6 400 Ram Air IV,,,https://en.wikipedia.org/wiki/Pontiac_GTO,to check,2027-02-24,
-pontiac-gto-g2,7.5 455 V8,,,https://en.wikipedia.org/wiki/Pontiac_GTO,to check,2027-02-24,
-pontiac-lemans-g4,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_LeMans,to check,2027-02-24,
-pontiac-lemans-g6,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_LeMans,to check,2027-02-24,
-pontiac-sunbird-g1,2.3 Vega I4,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,to check,2027-03-26,
-pontiac-sunbird-g1,2.5 Iron Duke,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,to check,2027-03-26,
-pontiac-sunbird-g1,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,to check,2027-03-26,
-pontiac-sunbird-g1,5.0 305 V8,,,https://en.wikipedia.org/wiki/Pontiac_Sunbird,to check,2027-02-24,
-subaru-leone-g2,1.6 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Leone,to check,2027-02-24,
-subaru-leone-g2,1.8 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Leone,to check,2027-02-24,
-subaru-leone-g2,1.8 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Leone,to check,2027-02-24,
-aston-martin-db6-g1,4.0 I6,,,https://en.wikipedia.org/wiki/Aston_Martin_DB6,to check,2027-02-27,
-bmw-3-0-cs-csl-g1,2.8,,,https://en.wikipedia.org/wiki/BMW_E9,to check,2027-02-27,
-bmw-3-0-cs-csl-g1,3.0 CSL,,,https://en.wikipedia.org/wiki/BMW_E9,to check,2027-02-27,
-jaguar-mark-2-g1,2.4 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_Mark_2,to check,2027-02-27,
-jaguar-mark-2-g1,3.4 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_Mark_2,to check,2027-02-27,
-jaguar-mark-2-g1,3.8 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_Mark_2,to check,2027-02-27,
-jaguar-xj-g1,2.8 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-02-27,
-jaguar-xj-g1,4.2 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-02-27,
-jaguar-xj-g1,5.3 V12,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-02-27,
-jaguar-xk150-g1,3.4 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XK150,to check,2027-02-27,
-jaguar-xk150-g1,3.8 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XK150,to check,2027-02-27,
-pontiac-chieftain-g1,(none listed),,,https://en.wikipedia.org/wiki/Pontiac_Chieftain,to check,2027-03-18,
-alfa-romeo-alfa-6-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfa_6,to check,2027-03-26,
-alfa-romeo-alfa-6-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfa_6,to check,2027-03-28,
-alfa-romeo-alfetta-g1,1.8,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-alfetta-g1,2.0,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-alfetta-g1,2.0 Turbodiesel,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-alfetta-gt-g1,1.8,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-alfetta-gt-g1,2.0,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-alfetta-gt-g1,2.5 V6 GTV6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Alfetta,to check,2027-03-26,
-alfa-romeo-giulietta-g2,1.6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta,to check,2027-03-26,
-alfa-romeo-giulietta-g2,2.0,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta,to check,2027-03-26,
-alfa-romeo-giulietta-g2,2.0 Turbodelta,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Giulietta,to check,2027-03-26,
-alpina-b6-2-8-g1,2.8 M30,,,https://en.wikipedia.org/wiki/BMW_3_Series_(E21),to check,2027-03-26,
-alpina-b7-turbo-coupe-g1,(none listed),,,https://en.wikipedia.org/wiki/BMW_6_Series_(E24),to check,2027-03-26,
-alpine-a310-g1,1.6,,,https://en.wikipedia.org/wiki/Alpine_A310,to check,2027-03-26,
-alpine-a310-g1,2.7 PRV V6,,,https://en.wikipedia.org/wiki/Alpine_A310,to check,2027-03-26,
-audi-100-g2,2.0,,,https://en.wikipedia.org/wiki/Audi_100,to check,2027-03-26,
-audi-100-g2,2.1,,,https://en.wikipedia.org/wiki/Audi_100,to check,2027-03-27,
-audi-100-g2,2.0 D,,,https://en.wikipedia.org/wiki/Audi_100,to check,2027-03-27,
-audi-80-g2,1.6,,,https://en.wikipedia.org/wiki/Audi_80,to check,2027-03-26,
-audi-80-g2,2.1 quattro,,,https://en.wikipedia.org/wiki/Audi_80,to check,2027-03-27,
-audi-80-g2,1.6 TD,,,https://en.wikipedia.org/wiki/Audi_80,to check,2027-03-26,
-bmw-3-series-g1,1.6,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-03-26,
-bmw-3-series-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-03-26,
-bmw-3-series-g1,323i 2.3,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-03-26,
-bmw-5-series-g1,1.8,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-03-26,
-bmw-5-series-g1,528i 2.8,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-03-26,
-bmw-5-series-g1,M535i 3.5,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-03-26,
-bmw-6-series-g1,628CSi 2.8,,,https://en.wikipedia.org/wiki/BMW_6_Series,to check,2027-03-26,
-bmw-6-series-g1,635CSi 3.4,,,https://en.wikipedia.org/wiki/BMW_6_Series,to check,2027-03-26,
-bmw-7-series-g1,728i 2.8,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-03-26,
-bmw-7-series-g1,735i 3.4,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-03-26,
-bmw-7-series-g1,745i 3.2 Turbo,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-03-26,
-chevrolet-chevette-g1,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Chevette,to check,2027-03-26,
-chevrolet-chevette-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Chevette,to check,2027-03-26,
-chevrolet-chevette-g1,1.8 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Chevette,to check,2027-03-26,
-citroen-ln-lna-g1,0.6 Flat-2,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_LNA,to check,2027-03-27,
-citroen-ln-lna-g1,1.1,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_LNA,to check,2027-03-26,
-citroen-visa-g1,0.65 Flat-2,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa,to check,2027-03-27,
-citroen-visa-g1,1.1,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa,to check,2027-03-26,
-citroen-visa-g1,1.6 GTi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa,to check,2027-03-26,
-citroen-visa-g1,1.8 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Visa,to check,2027-03-26,
-datsun-200sx-g2,2.0 Z20,,,https://en.wikipedia.org/wiki/Nissan_Silvia,to check,2027-03-26,
-datsun-200sx-g2,2.2 Z22,,,https://en.wikipedia.org/wiki/Nissan_Silvia,to check,2027-03-26,
-datsun-720-pickup-g1,2.0 Z20,,,https://en.wikipedia.org/wiki/Datsun_truck,to check,2027-03-26,
-datsun-720-pickup-g1,2.4 Z24,,,https://en.wikipedia.org/wiki/Datsun_truck,to check,2027-03-26,
-datsun-720-pickup-g1,2.2 Diesel SD22,,,https://en.wikipedia.org/wiki/Datsun_truck,to check,2027-03-26,
-dodge-challenger-g2,1.6,,,https://en.wikipedia.org/wiki/Dodge_Challenger,to check,2027-03-26,
-dodge-challenger-g2,2.6,,,https://en.wikipedia.org/wiki/Dodge_Challenger,to check,2027-03-26,
-fiat-127-g1,0.9,,,https://en.wikipedia.org/wiki/Fiat_127,to check,2027-03-26,
-fiat-127-g1,1.05,,,https://en.wikipedia.org/wiki/Fiat_127,to check,2027-03-26,
-fiat-127-g1,1.3 Diesel,,,https://en.wikipedia.org/wiki/Fiat_127,to check,2027-03-26,
 fiat-131-g1,1.3,,,https://en.wikipedia.org/wiki/Fiat_131,to check,2027-03-26,
 fiat-131-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_131,to check,2027-03-26,
 fiat-131-g1,2.0 Twin Cam,,,https://en.wikipedia.org/wiki/Fiat_131,to check,2027-03-26,
