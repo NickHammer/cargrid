@@ -25,6 +25,14 @@ import { weekDates } from "../src/lib/date.ts";
 import { applyGuess, boardPhase, extraCount, isGameOver, solvedCount, usedNameplateKeys } from "../src/lib/game.ts";
 import { nichePoints, nicheTotal, rarestFind } from "../src/lib/niche.ts";
 
+test("searching a brand lists every one of its cars", () => {
+  for (const make of ["Porsche", "Ford"]) {
+    const found = new Set(searchNameplates(make).map((np) => np.key));
+    const missing = cars.filter((c) => c.make === make).map((c) => c.nameplate ?? `${c.make} ${c.model}`).filter((n) => !found.has(n));
+    assert.deepEqual([...new Set(missing)], []);
+  }
+});
+
 test("every nameplate has exactly one niche tier", () => {
   const read = f => JSON.parse(fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8"));
   const tiers = read("niche.json");

@@ -183,6 +183,9 @@ got worse with every record added: because the 10-result cap was applied *after*
 filtering, "civic" and "skyline" filled all ten dropdown slots with one car and
 pushed every other match out.
 
+The cap is gone (2027-01-01): the dropdown lists every match, alphabetically within
+a rank, and scrolls. Typing a brand must show all of its cars; a test checks it.
+
 **Do not re-add generation or year disambiguation to the dropdown.** Years hand
 over `Decade`. Generation numbers are the compromise that was tried and was
 worse than both alternatives, because they ask the player to choose with nothing
