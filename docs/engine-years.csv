@@ -791,11 +791,64 @@ fiat-tipo-g1,1.1,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01
 fiat-tipo-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
 fiat-tipo-g1,2.0 16V,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
 fiat-tipo-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-uno-g2,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Uno,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-uno-g2,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Uno,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-uno-g2,1.4,,,https://en.wikipedia.org/wiki/Fiat_Uno,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-uno-g2,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Uno,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-econoline-e-series-g3,4.9 300 I6,,,https://en.wikipedia.org/wiki/Ford_E-Series,can't confirm,2027-01-04,The petrol engines' years are not given.
+ford-econoline-e-series-g3,5.0 302 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,can't confirm,2027-01-04,The petrol engines' years are not given.
+ford-econoline-e-series-g3,5.8 351 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,can't confirm,2027-01-04,The petrol engines' years are not given.
+ford-econoline-e-series-g3,7.5 460 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,can't confirm,2027-01-04,The petrol engines' years are not given.
+ford-econoline-e-series-g3,6.9 IDI Diesel,1983,1987,https://en.wikipedia.org/wiki/Ford_E-Series,confirmed,,The petrol engines' years are not given.
+ford-econoline-e-series-g3,7.3 IDI Diesel,1988,1991,https://en.wikipedia.org/wiki/Ford_E-Series,confirmed,,The petrol engines' years are not given.
+ford-ecosport-g2,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_EcoSport,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-ecosport-g2,1.5,,,https://en.wikipedia.org/wiki/Ford_EcoSport,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-ecosport-g2,2.0,,,https://en.wikipedia.org/wiki/Ford_EcoSport,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-ecosport-g2,1.5 TDCi,,,https://en.wikipedia.org/wiki/Ford_EcoSport,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-escort-europe-g4,1.4 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-escort-europe-g4,1.6 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-escort-europe-g4,1.6 RS Turbo,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-escort-europe-g4,1.8 Diesel,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-falcon-au-g5,3.2 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(EA),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-falcon-au-g5,3.9 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(EA),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-falcon-au-g5,4.0 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(EA),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-falcon-au-g5,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Falcon_(EA),can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-ka-plus-g1,1.2,,,https://de.wikipedia.org/wiki/Ford_Ka,can't confirm,2027-01-04,"The article covers European engines only, from 2016."
+ford-ka-plus-g1,1.5 TDCi,,,https://de.wikipedia.org/wiki/Ford_Ka,can't confirm,2027-01-04,"The article covers European engines only, from 2016."
+ford-kuga-g3,1.5 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_Kuga,can't confirm,2027-01-04,"The article's table starts in 2020, our car in 2019."
+ford-kuga-g3,2.0 EcoBlue,,,https://de.wikipedia.org/wiki/Ford_Kuga,can't confirm,2027-01-04,"The article's table starts in 2020, our car in 2019."
+ford-kuga-g3,2.5 Hybrid,,,https://de.wikipedia.org/wiki/Ford_Kuga,can't confirm,2027-01-04,"The article's table starts in 2020, our car in 2019."
+ford-kuga-g3,2.5 PHEV,,,https://de.wikipedia.org/wiki/Ford_Kuga,can't confirm,2027-01-04,"The article's table starts in 2020, our car in 2019."
+ford-mondeo-g5,1.0 EcoBoost,2015,2018,https://de.wikipedia.org/wiki/Ford_Mondeo,fixed,2027-01-04,
+ford-mondeo-g5,1.5 EcoBoost,2014,2019,https://de.wikipedia.org/wiki/Ford_Mondeo,fixed,2027-01-04,
+ford-mondeo-g5,2.0 EcoBoost,2014,2018,https://de.wikipedia.org/wiki/Ford_Mondeo,fixed,2027-01-04,
+ford-mondeo-g5,2.0 TDCi,2014,2021,https://de.wikipedia.org/wiki/Ford_Mondeo,confirmed,,
+ford-mondeo-g5,2.0 Hybrid,2014,2022,https://de.wikipedia.org/wiki/Ford_Mondeo,confirmed,,
+ford-mondeo-g5,1.5 TDCi,2015,2018,https://de.wikipedia.org/wiki/Ford_Mondeo,confirmed,,
+ford-mondeo-g5,1.6 TDCi,2014,2015,https://de.wikipedia.org/wiki/Ford_Mondeo,confirmed,,
+ford-ranger-g4,2.3 EcoBoost,2019,2022,https://en.wikipedia.org/wiki/Ford_Ranger_(T6),confirmed,,The diesels' years are not given.
+ford-ranger-g4,2.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Ranger_(T6),can't confirm,2027-01-04,The diesels' years are not given.
+ford-ranger-g4,3.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Ranger_(T6),can't confirm,2027-01-04,The diesels' years are not given.
+ford-ranger-g4,2.0 EcoBlue Bi-Turbo,,,https://en.wikipedia.org/wiki/Ford_Ranger_(T6),can't confirm,2027-01-04,The diesels' years are not given.
+ford-sierra-g1,1.6 Pinto,,,https://de.wikipedia.org/wiki/Ford_Sierra,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-sierra-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_Sierra,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-sierra-g1,2.8 Cologne V6,,,https://de.wikipedia.org/wiki/Ford_Sierra,can't confirm,2027-01-04,The article lists these engines without years for each.
+ford-sierra-g1,2.3 Diesel,,,https://de.wikipedia.org/wiki/Ford_Sierra,can't confirm,2027-01-04,The article lists these engines without years for each.
 ford-transit-g7,3.7 V6,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,3.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,3.2 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,E-Transit,2021,now,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-05-01,E-Transit built from November 2021.
+genesis-g70-g1,2.0 Turbo,2017,2023,https://de.wikipedia.org/wiki/Genesis_G70,confirmed,,The 2.5's start year is not given.
+genesis-g70-g1,2.5 Turbo,,,https://de.wikipedia.org/wiki/Genesis_G70,can't confirm,2027-01-04,The 2.5's start year is not given.
+genesis-g70-g1,3.3 Twin-turbo V6,2017,now,https://de.wikipedia.org/wiki/Genesis_G70,confirmed,,The 2.5's start year is not given.
+genesis-g70-g1,2.2 Diesel,2017,2024,https://de.wikipedia.org/wiki/Genesis_G70,confirmed,,The 2.5's start year is not given.
+holden-commodore-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VN),can't confirm,2027-01-04,The article lists these engines without years for each.
+holden-commodore-g2,3.8 Supercharged V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VN),can't confirm,2027-01-04,The article lists these engines without years for each.
+holden-commodore-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VN),can't confirm,2027-01-04,The article lists these engines without years for each.
+holden-jackaroo-g1,2.0,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
+holden-jackaroo-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
+holden-jackaroo-g1,2.8 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
 jaguar-f-pace-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-04,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-04,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-07,Plug-in and 6-cylinder mild hybrid from 09/2020.
@@ -890,6 +943,20 @@ ford-econoline-e-series-g4,7.3 Godzilla V8,2021,now,https://en.wikipedia.org/wik
 ford-econoline-e-series-g4,7.3 Power Stroke,1995,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,7.3 IDI Diesel V8,1992,1994,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,6.0 Power Stroke,2004,2010,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
+ford-puma-g2,1.0 EcoBoost,2019,2021,https://de.wikipedia.org/wiki/Ford_Puma_(SUV),confirmed,,
+ford-puma-g2,1.0 EcoBoost Hybrid,2019,now,https://de.wikipedia.org/wiki/Ford_Puma_(SUV),confirmed,,
+ford-puma-g2,1.5 EcoBoost ST,2020,2024,https://de.wikipedia.org/wiki/Ford_Puma_(SUV),confirmed,,
+ford-puma-g2,1.5 EcoBlue,2020,2021,https://de.wikipedia.org/wiki/Ford_Puma_(SUV),fixed,2027-01-11,
+gmc-sierra-g5,2.7 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+gmc-sierra-g5,5.3 V8,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+gmc-sierra-g5,6.2 V8,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+gmc-sierra-g5,3.0 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,fixed,2027-01-11,
+gmc-sierra-g5,6.6 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,fixed,2027-01-11,
+gmc-sierra-g5,4.3 V6,2019,2021,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+gmc-sierra-g5,6.6 V8,2020,2026,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+gmc-terrain-g2,1.5 Turbo,2018,2024,https://en.wikipedia.org/wiki/GMC_Terrain,confirmed,,
+gmc-terrain-g2,2.0 Turbo,2018,2020,https://en.wikipedia.org/wiki/GMC_Terrain,confirmed,,
+gmc-terrain-g2,1.6 Diesel,2018,2019,https://en.wikipedia.org/wiki/GMC_Terrain,fixed,2027-01-11,
 kia-carens-g3,1.6 GDI,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,2.0 GDI,2013,2022,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,1.7 CRDi,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-01-11,
@@ -1063,6 +1130,13 @@ cadillac-fleetwood-brougham-g1,5.7 V8,1990,1992,https://en.wikipedia.org/wiki/Ca
 chevrolet-tracker-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),no change needed,,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.0,1999,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-03-28,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.5 V6,2002,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-02-11,V6 2002–2004; the 2.0 came with the 1999 redesign.
+ford-mustang-g3,2.3,1979,1993,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),confirmed,,
+ford-mustang-g3,2.3 Turbo SVO,1984,1986,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),confirmed,,
+ford-mustang-g3,5.0 V8,1979,1993,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),confirmed,,
+ford-mustang-g3,2.8 V6,1979,1979,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),fixed,2027-02-11,
+ford-mustang-g3,4.2 V8,1980,1982,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),confirmed,,
+ford-mustang-g3,3.3 I6,1981,1982,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),fixed,2027-03-15,
+ford-mustang-g3,3.8 V6,1983,1986,https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation),fixed,2027-02-11,
 hyundai-starex-h-1-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
 hyundai-starex-h-1-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
 hyundai-starex-h-1-g1,3.0 V6,2000,2007,https://en.wikipedia.org/wiki/Hyundai_Starex,fixed,2027-02-11,V6 added for 2000.
@@ -1086,6 +1160,16 @@ alfa-romeo-145-146-g1,1.9 JTD,1999,2000,https://en.wikipedia.org/wiki/Alfa_Romeo
 alfa-romeo-145-146-g1,1.9 TD,1994,1999,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
 ram-power-wagon-2010-g3,5.7 Hemi V8,2010,2013,https://en.wikipedia.org/wiki/Dodge_Power_Wagon,confirmed,2027-02-16,
 ram-power-wagon-2010-g3,6.4 Hemi V8,2014,now,https://en.wikipedia.org/wiki/Dodge_Power_Wagon,confirmed,,
+ford-fusion-g2,1.5 EcoBoost,2014,2020,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-fusion-g2,2.0 EcoBoost,2013,2020,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-fusion-g2,2.5,2013,2020,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-fusion-g2,2.7 EcoBoost Sport,2017,2019,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),fixed,2027-02-23,
+ford-fusion-g2,2.0 Hybrid,2013,2020,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-fusion-g2,2.0 Energi PHEV,2013,2020,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-fusion-g2,1.6 EcoBoost,2013,2014,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),confirmed,,
+ford-mustang-g6,2.3 EcoBoost,2015,2023,https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation),confirmed,,
+ford-mustang-g6,3.7 V6,2015,2017,https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation),fixed,2027-02-23,
+ford-mustang-g6,5.0 Coyote,2015,2023,https://en.wikipedia.org/wiki/Ford_Mustang_(sixth_generation),confirmed,,
 ford-taurus-2015-g7,1.5 EcoBoost,2015,2022,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,,No output found for the 1.5.
 ford-taurus-2015-g7,2.0 EcoBoost,2015,2022,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,,No output found for the 1.5.
 ford-taurus-2015-g7,2.7 EcoBoost V6,2015,2019,https://en.wikipedia.org/wiki/Ford_Taurus_(China),confirmed,2027-02-23,No output found for the 1.5.
@@ -1136,6 +1220,15 @@ chevrolet-s-10-blazer-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrole
 chevrolet-s-10-blazer-g1,2.5 Iron Duke,1985,1988,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
 daewoo-matiz-g1,0.8,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,no change needed,,4-cylinder introduced in 2002.
 daewoo-matiz-g1,1.0,2002,2005,https://en.wikipedia.org/wiki/Chevrolet_Spark,fixed,2027-03-15,4-cylinder introduced in 2002.
+ford-aerostar-g1,2.3,1986,1987,https://en.wikipedia.org/wiki/Ford_Aerostar,fixed,2027-03-15,
+ford-aerostar-g1,3.0 V6,1986,1997,https://en.wikipedia.org/wiki/Ford_Aerostar,confirmed,,
+ford-aerostar-g1,4.0 V6,1990,1997,https://en.wikipedia.org/wiki/Ford_Aerostar,confirmed,,
+ford-aerostar-g1,2.8 V6,1986,1986,https://en.wikipedia.org/wiki/Ford_Aerostar,confirmed,,
+gmc-s-15-jimmy-jimmy-g1,1.9 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
+gmc-s-15-jimmy-jimmy-g1,2.8 V6,1983,1989,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,confirmed,,
+gmc-s-15-jimmy-jimmy-g1,4.3 V6,1988,1994,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,confirmed,,
+gmc-s-15-jimmy-jimmy-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
+gmc-s-15-jimmy-jimmy-g1,2.5 Iron Duke,1985,1988,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
 fiat-tipo-g2,1.4,2015,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
 fiat-tipo-g2,1.0 FireFly Turbo,2021,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-03-16,
 fiat-tipo-g2,1.5 Hybrid,2022,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-04-21,
@@ -1202,6 +1295,16 @@ fiat-500l-g1,1.4 T-Jet,2014,2018,https://de.wikipedia.org/wiki/Fiat_500L,confirm
 fiat-500l-g1,0.9 TwinAir,2012,2018,https://de.wikipedia.org/wiki/Fiat_500L,fixed,2027-04-13,
 fiat-500l-g1,1.3 Multijet,2012,2022,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
 fiat-500l-g1,1.6 Multijet,2013,2020,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
+ford-galaxy-g3,1.5 EcoBoost,2015,2020,https://de.wikipedia.org/wiki/Ford_Galaxy,confirmed,,
+ford-galaxy-g3,2.0 EcoBoost,2015,2018,https://de.wikipedia.org/wiki/Ford_Galaxy,confirmed,,
+ford-galaxy-g3,2.0 EcoBlue,2018,2021,https://de.wikipedia.org/wiki/Ford_Galaxy,confirmed,,
+ford-galaxy-g3,2.5 Hybrid,2021,2023,https://de.wikipedia.org/wiki/Ford_Galaxy,fixed,2027-04-21,
+ford-galaxy-g3,2.0 TDCi,2015,2018,https://de.wikipedia.org/wiki/Ford_Galaxy,confirmed,,
+ford-s-max-g2,1.5 EcoBoost,2015,2020,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
+ford-s-max-g2,2.0 EcoBoost,2015,2018,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
+ford-s-max-g2,2.0 EcoBlue,2018,2021,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
+ford-s-max-g2,2.5 Hybrid,2021,2023,https://de.wikipedia.org/wiki/Ford_S-Max,fixed,2027-04-21,
+ford-s-max-g2,2.0 TDCi,2015,2018,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
 toyota-innova-g1,2.0 1TR,2004,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.7 2TR,2005,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.5 D-4D,2004,2016,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
@@ -1226,6 +1329,10 @@ dodge-dakota-g1,2.5,1989,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,confirm
 dodge-dakota-g1,3.9 V6,1987,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,confirmed,,
 dodge-dakota-g1,5.2 318 V8,1991,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,fixed,2027-04-30,
 dodge-dakota-g1,2.2,1987,1988,https://en.wikipedia.org/wiki/Dodge_Dakota,confirmed,,
+ford-thunderbird-g10,3.8 V6,1989,1997,https://en.wikipedia.org/wiki/Ford_Thunderbird_(tenth_generation),confirmed,,
+ford-thunderbird-g10,3.8 Supercharged SC,1989,1995,https://en.wikipedia.org/wiki/Ford_Thunderbird_(tenth_generation),confirmed,,
+ford-thunderbird-g10,4.6 V8,1994,1997,https://en.wikipedia.org/wiki/Ford_Thunderbird_(tenth_generation),fixed,2027-04-30,
+ford-thunderbird-g10,5.0 V8,1991,1993,https://en.wikipedia.org/wiki/Ford_Thunderbird_(tenth_generation),fixed,2027-04-30,
 audi-coupe-g2,2.0,1989,1991,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.3 20V,1988,1992,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.8 V6,1990,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
@@ -1237,6 +1344,12 @@ dodge-shadow-g1,2.5,1988,1994,https://en.wikipedia.org/wiki/Dodge_Shadow,confirm
 dodge-shadow-g1,2.2 Turbo,1987,1990,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
 dodge-shadow-g1,3.0 V6,1992,1994,https://en.wikipedia.org/wiki/Dodge_Shadow,fixed,2027-05-05,
 dodge-shadow-g1,2.5 Turbo,1989,1992,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
+ford-probe-g1,2.2 Mazda,1989,1992,https://en.wikipedia.org/wiki/Ford_Probe,confirmed,,
+ford-probe-g1,2.2 Turbo GT,1989,1992,https://en.wikipedia.org/wiki/Ford_Probe,confirmed,,
+ford-probe-g1,3.0 Vulcan V6,1990,1992,https://en.wikipedia.org/wiki/Ford_Probe,fixed,2027-05-05,
+ford-tempo-g1,2.3 HSC,1984,1994,https://en.wikipedia.org/wiki/Ford_Tempo,confirmed,,
+ford-tempo-g1,3.0 V6,1992,1994,https://en.wikipedia.org/wiki/Ford_Tempo,fixed,2027-05-05,
+ford-tempo-g1,2.0 Mazda Diesel,1984,1986,https://en.wikipedia.org/wiki/Ford_Tempo,fixed,2027-06-27,
 isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
@@ -1368,6 +1481,17 @@ fiat-regata-g1,1.5,1983,1989,https://de.wikipedia.org/wiki/Fiat_Regata,confirmed
 fiat-regata-g1,1.6,1983,1990,https://de.wikipedia.org/wiki/Fiat_Regata,confirmed,,
 fiat-regata-g1,1.9 Diesel,1984,1989,https://de.wikipedia.org/wiki/Fiat_Regata,fixed,2027-06-27,
 fiat-regata-g1,1.7 Diesel,1983,1989,https://de.wikipedia.org/wiki/Fiat_Regata,fixed,2027-06-27,
+ford-escort-na-g1,1.6 CVH,1981,1985,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),confirmed,,
+ford-escort-na-g1,1.9 CVH,1985,1990,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),confirmed,,
+ford-escort-na-g1,2.0 Mazda Diesel,1984,1987,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),fixed,2027-06-27,
+ford-ranger-g1,2.0,1983,1988,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,2.3,1983,1992,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,2.9 V6,1986,1992,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,4.0 V6,1990,1992,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,2.2 Mazda Diesel,1983,1984,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),fixed,2027-06-27,
+ford-ranger-g1,2.8 V6,1983,1985,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,3.0 V6,1991,1992,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,
+ford-ranger-g1,2.3 Turbo Diesel,1985,1986,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),fixed,2027-06-27,
 gmc-sierra-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
@@ -1434,6 +1558,12 @@ datsun-bluebird-910-g6,1.8 Z18,1979,1982,https://ja.wikipedia.org/wiki/日産・
 datsun-bluebird-910-g6,1.8 Turbo,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,2.0 Z20S,1981,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,,No output found for the 1.6.
 datsun-bluebird-910-g6,2.0 Diesel,1980,1983,https://ja.wikipedia.org/wiki/日産・ブルーバード,confirmed,2027-09-07,No output found for the 1.6.
+gmc-vandura-g1,4.1 I6,1971,1984,https://en.wikipedia.org/wiki/Chevrolet_van,fixed,2028-01-01,
+gmc-vandura-g1,4.3 V6,1985,1996,https://en.wikipedia.org/wiki/Chevrolet_van,fixed,,
+gmc-vandura-g1,5.7 350 V8,1971,1996,https://en.wikipedia.org/wiki/Chevrolet_van,confirmed,,
+gmc-vandura-g1,6.2 Diesel V8,1982,1993,https://en.wikipedia.org/wiki/Chevrolet_van,fixed,2027-09-07,
+gmc-vandura-g1,7.4 V8,1988,1996,https://en.wikipedia.org/wiki/Chevrolet_van,confirmed,,
+gmc-vandura-g1,6.5 Diesel V8,1994,1996,https://en.wikipedia.org/wiki/Chevrolet_van,fixed,2027-09-07,
 audi-q5-g1,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q5,no change needed,,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
 audi-q5-g1,2.0 TFSI Hybrid,2011,2017,https://en.wikipedia.org/wiki/Audi_Q5,fixed,2027-11-02,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
 audi-q5-g1,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_Q5,no change needed,,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
@@ -2338,11 +2468,30 @@ fiat-panda-g2,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change 
 fiat-sedici-g1,1.6,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,1.9 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,2.0 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
+fiat-toro-g1,1.8 E.torQ,2016,2021,https://de.wikipedia.org/wiki/Fiat_Toro,confirmed,,
+fiat-toro-g1,1.3 Turbo,2021,now,https://de.wikipedia.org/wiki/Fiat_Toro,confirmed,,
+fiat-toro-g1,2.0 Multijet,2016,2025,https://de.wikipedia.org/wiki/Fiat_Toro,confirmed,,
+fiat-toro-g1,2.4 Tigershark,2016,2021,https://de.wikipedia.org/wiki/Fiat_Toro,confirmed,,
+fiat-toro-g1,2.2 Turbodiesel,2025,now,https://de.wikipedia.org/wiki/Fiat_Toro,confirmed,,
+fiat-uno-g1,0.9,1983,1993,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.0 FIRE,1985,1994,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.4 Turbo i.e.,1990,1995,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.7 Diesel,1986,1995,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.1,1983,1994,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.3,1983,1992,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.3 Turbo i.e.,1985,1990,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.4,1990,1995,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.5,1987,1993,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.3 Diesel,1983,1989,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
+fiat-uno-g1,1.4 Turbo Diesel,1986,1995,https://en.wikipedia.org/wiki/Fiat_Uno,confirmed,,
 ford-anglia-100e-g3,1.2 Sidevalve,1953,1959,https://en.wikipedia.org/wiki/Ford_Anglia,confirmed,,
 ford-anglia-e04a-g1,0.9 Sidevalve,1939,1948,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
 ford-anglia-e04a-g1,1.2 Sidevalve,1948,1948,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
 ford-anglia-e494a-g2,0.9 Sidevalve,1949,1953,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
 ford-anglia-e494a-g2,1.2 Sidevalve,1949,1953,https://en.wikipedia.org/wiki/Ford_Popular,confirmed,,No output found for the 933 cc engine; 1172 cc was for export.
+ford-bronco-g4,4.9 I6,1987,1991,https://en.wikipedia.org/wiki/Ford_Bronco,confirmed,,
+ford-bronco-g4,5.0 V8,1987,1991,https://en.wikipedia.org/wiki/Ford_Bronco,confirmed,,
+ford-bronco-g4,5.8 V8,1987,1991,https://en.wikipedia.org/wiki/Ford_Bronco,confirmed,,
 ford-c-max-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
 ford-c-max-g1,1.8,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
 ford-c-max-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
@@ -2351,11 +2500,17 @@ ford-c-max-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change need
 ford-contour-g1,2.0 Zetec,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
 ford-contour-g1,2.5 Duratec V6,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
 ford-contour-g1,2.5 SVT V6,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
+ford-edge-g2,2.0 EcoBoost,2015,2024,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
+ford-edge-g2,2.7 EcoBoost ST,2015,2024,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
+ford-edge-g2,3.5 V6,2015,2018,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
+ford-edge-g2,2.0 TDCi,2016,2018,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
+ford-edge-g2,2.0 EcoBlue,2018,2024,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
 ford-edge-g3,2.0 EcoBoost,2023,now,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
 ford-edge-g3,2.0 EcoBoost Hybrid,2023,now,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
 ford-escape-g2,2.5,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
 ford-escape-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
 ford-escape-g2,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
+ford-expedition-g4,3.5 EcoBoost,2018,2024,https://en.wikipedia.org/wiki/Ford_Expedition,confirmed,,
 ford-explorer-g2,4.0 OHV V6,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
 ford-explorer-g2,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
 ford-explorer-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
@@ -2366,6 +2521,12 @@ ford-explorer-sport-trac-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Explorer
 ford-f-150-g10,4.2 V6,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
 ford-f-150-g10,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
 ford-f-150-g10,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
+ford-f-150-g13,3.3 V6,2018,2020,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
+ford-f-150-g13,2.7 EcoBoost,2015,2020,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
+ford-f-150-g13,3.5 EcoBoost,2015,2020,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
+ford-f-150-g13,5.0 Coyote,2015,2020,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
+ford-f-150-g13,3.0 Power Stroke,2018,2020,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
+ford-f-150-g13,3.5 V6,2015,2017,https://en.wikipedia.org/wiki/Ford_F-Series_(thirteenth_generation),confirmed,,
 ford-f-150-raptor-r-g1,5.2 Supercharged V8,2022,now,https://en.wikipedia.org/wiki/Ford_Raptor,confirmed,,
 ford-f-series-g2,3.5 215 I6,1953,1953,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
 ford-f-series-g2,3.9 239 Flathead V8,1953,1953,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
@@ -2382,12 +2543,30 @@ ford-f-series-g6,6.4 390 V8,1973,1976,https://en.wikipedia.org/wiki/Ford_F-Serie
 ford-f-series-g6,5.8 351M V8,1977,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
 ford-f-series-g6,6.6 400 V8,1977,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
 ford-f-series-g6,7.5 460 V8,1973,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g8,4.9 300 I6,1987,1991,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-f-series-g8,5.0 302 V8,1987,1991,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-f-series-g8,5.8 351 V8,1987,1991,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-f-series-g8,7.5 460 V8,1987,1991,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-f-series-g8,7.3 IDI Diesel,1988,1991,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-f-series-g8,6.9 IDI Diesel,1987,1987,https://en.wikipedia.org/wiki/Ford_F-Series_(eighth_generation),confirmed,,
+ford-fiesta-g3,1.1,1989,1996,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.3,1991,1996,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.6 RS Turbo,1989,1992,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.8 Zetec XR2i,1992,1994,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.8 Diesel,1989,1996,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.4,1989,1995,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.6 XR2i,1989,1993,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
+ford-fiesta-g3,1.6 16V,1994,1995,https://de.wikipedia.org/wiki/Ford_Fiesta_’89,confirmed,,
 ford-fiesta-g5,1.25,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
 ford-fiesta-g5,1.4,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
 ford-fiesta-g5,1.4 TDCi,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
 ford-fiesta-g5,1.6 TDCi,2005,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
 ford-fiesta-g5,1.3,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
 ford-fiesta-g5,1.6,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g7,1.1,2017,2023,https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation),confirmed,,
+ford-fiesta-g7,1.0 EcoBoost,2017,2023,https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation),confirmed,,
+ford-fiesta-g7,1.5 EcoBoost ST,2018,2023,https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation),confirmed,,
+ford-fiesta-g7,1.5 TDCi,2017,2023,https://en.wikipedia.org/wiki/Ford_Fiesta_(seventh_generation),confirmed,,
 ford-fiesta-st-g1,2.0 Duratec,2005,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,confirmed,,
 ford-focus-g1,1.4,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
 ford-focus-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
@@ -2399,6 +2578,11 @@ ford-focus-g2,2.0,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"
 ford-focus-g2,2.5 Turbo ST,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
 ford-focus-g2,1.6 TDCi,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
 ford-focus-g2,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g4,1.0 EcoBoost,2018,2025,https://de.wikipedia.org/wiki/Ford_Focus,confirmed,,
+ford-focus-g4,1.5 EcoBoost,2018,2022,https://de.wikipedia.org/wiki/Ford_Focus,confirmed,,
+ford-focus-g4,2.3 EcoBoost ST,2019,2025,https://de.wikipedia.org/wiki/Ford_Focus,confirmed,,
+ford-focus-g4,1.5 EcoBlue,2018,2025,https://de.wikipedia.org/wiki/Ford_Focus,confirmed,,
+ford-focus-g4,2.0 EcoBlue,2018,2021,https://de.wikipedia.org/wiki/Ford_Focus,confirmed,,
 ford-fusion-g1,2.3,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
 ford-fusion-g1,2.5,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
 ford-fusion-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
@@ -2428,22 +2612,56 @@ ford-s-max-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5
 ford-s-max-g1,2.0 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
 ford-s-max-g1,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
 ford-s-max-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
+ford-scorpio-g1,2.0,1985,1994,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.9 Cologne V6,1986,1994,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.9 24V Cosworth V6,1991,1994,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.5 TD,1988,1994,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,1.8,1985,1987,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.4 V6,1986,1994,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.8 V6,1985,1986,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
+ford-scorpio-g1,2.5 Diesel,1986,1989,https://de.wikipedia.org/wiki/Ford_Scorpio,confirmed,,
 ford-super-duty-g1,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-super-duty-g1,6.8 V10,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-super-duty-g1,7.3 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-super-duty-g1,6.0 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
+ford-super-duty-g3,6.2 V8,2017,2022,https://en.wikipedia.org/wiki/Ford_Super_Duty,confirmed,,
+ford-super-duty-g3,7.3 Godzilla V8,2020,2022,https://en.wikipedia.org/wiki/Ford_Super_Duty,confirmed,,
+ford-super-duty-g3,6.7 Power Stroke,2017,2022,https://en.wikipedia.org/wiki/Ford_Super_Duty,confirmed,,
 ford-taunus-transit-g1,1.2,1953,1965,https://de.wikipedia.org/wiki/Ford_Taunus_Transit,confirmed,,
 ford-taunus-transit-g1,1.5,1955,1965,https://de.wikipedia.org/wiki/Ford_Taunus_Transit,confirmed,,
+ford-taurus-g1,2.5,1986,1991,https://en.wikipedia.org/wiki/Ford_Taurus_(first_generation),confirmed,,
+ford-taurus-g1,3.0 Vulcan V6,1986,1991,https://en.wikipedia.org/wiki/Ford_Taurus_(first_generation),confirmed,,
+ford-taurus-g1,3.8 V6,1988,1991,https://en.wikipedia.org/wiki/Ford_Taurus_(first_generation),confirmed,,
 ford-taurus-sho-g2,3.0 Yamaha V6,1992,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 ford-taurus-sho-g2,3.2 Yamaha V6,1993,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
+genesis-g80-g1,3.8 V6,2016,2020,https://en.wikipedia.org/wiki/Genesis_G80,confirmed,,
+genesis-g80-g1,3.3 Twin-turbo V6,2016,2020,https://en.wikipedia.org/wiki/Genesis_G80,confirmed,,
+genesis-g80-g1,5.0 V8,2016,2020,https://en.wikipedia.org/wiki/Genesis_G80,confirmed,,
+genesis-g80-g1,2.0 Turbo,2017,2020,https://en.wikipedia.org/wiki/Genesis_G80,confirmed,,
+genesis-g80-g1,2.2 Diesel,2018,2020,https://en.wikipedia.org/wiki/Genesis_G80,confirmed,,
+genesis-g90-g1,3.8 V6,2016,2021,https://de.wikipedia.org/wiki/Genesis_G90,confirmed,,
+genesis-g90-g1,3.3 Twin-turbo V6,2016,2021,https://de.wikipedia.org/wiki/Genesis_G90,confirmed,,
+genesis-g90-g1,5.0 V8,2016,2021,https://de.wikipedia.org/wiki/Genesis_G90,confirmed,,
 geo-prizm-g1,1.6 4A-FE,1989,1992,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
 geo-prizm-g1,1.6 4A-GE GSi,1990,1992,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
 geo-prizm-g2,1.6 4A-FE,1992,1997,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
 geo-prizm-g2,1.8 7A-FE,1993,1997,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
+gmc-acadia-g2,2.5,2017,2021,https://en.wikipedia.org/wiki/GMC_Acadia,confirmed,,
+gmc-acadia-g2,2.0 Turbo,2020,2023,https://en.wikipedia.org/wiki/GMC_Acadia,confirmed,,
+gmc-acadia-g2,3.6 V6,2017,2023,https://en.wikipedia.org/wiki/GMC_Acadia,confirmed,,
 gmc-canyon-g1,2.8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
 gmc-canyon-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
 gmc-canyon-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
 gmc-canyon-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
+gmc-canyon-g2,2.5,2015,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+gmc-canyon-g2,3.6 V6,2015,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+gmc-canyon-g2,2.8 Duramax,2016,2022,https://en.wikipedia.org/wiki/Chevrolet_Colorado,confirmed,,
+gmc-sierra-g1,4.3 V6,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
+gmc-sierra-g1,5.7 350 V8,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
+gmc-sierra-g1,7.4 454 V8,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
+gmc-sierra-g1,6.5 Turbo Diesel V8,1992,1998,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
+gmc-sierra-g1,5.0 305 V8,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
+gmc-sierra-g1,6.2 Diesel V8,1988,1993,https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation),confirmed,,
 gmc-sierra-g3,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 gmc-sierra-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 gmc-sierra-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
@@ -2453,10 +2671,17 @@ gmc-yukon-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change ne
 gmc-yukon-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
 gmc-yukon-g3,6.2 Denali V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
 gmc-yukon-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
+gmc-yukon-g4,5.3 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,confirmed,,
+gmc-yukon-g4,6.2 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,confirmed,,
+gmc-yukon-xl-g3,5.3 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+gmc-yukon-xl-g3,6.2 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
 holden-captiva-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
 holden-captiva-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
 holden-captiva-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
 holden-captiva-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
+holden-commodore-g5,2.0 Turbo,2018,2020,https://en.wikipedia.org/wiki/Holden_Commodore_(ZB),confirmed,,
+holden-commodore-g5,3.6 V6,2018,2020,https://en.wikipedia.org/wiki/Holden_Commodore_(ZB),confirmed,,
+holden-commodore-g5,2.0 Diesel,2018,2020,https://en.wikipedia.org/wiki/Holden_Commodore_(ZB),confirmed,,
 holden-cruze-g1,1.8,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
 holden-cruze-g1,1.4 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
 holden-cruze-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
@@ -3583,187 +3808,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-fiat-toro-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
-fiat-toro-g1,1.3 Turbo,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
-fiat-toro-g1,2.0 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
-fiat-toro-g1,2.4 Tigershark,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
-fiat-uno-g1,0.9,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g1,1.4 Turbo i.e.,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g1,1.7 Diesel,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g2,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g2,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g2,1.4,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-fiat-uno-g2,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Uno,to check,2027-01-04,
-ford-aerostar-g1,2.3,,,https://en.wikipedia.org/wiki/Ford_Aerostar,to check,2027-01-04,
-ford-aerostar-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Aerostar,to check,2027-01-04,
-ford-aerostar-g1,4.0 V6,,,https://en.wikipedia.org/wiki/Ford_Aerostar,to check,2027-01-04,
-ford-bronco-g4,4.9 I6,,,https://en.wikipedia.org/wiki/Ford_Bronco,to check,2027-01-04,
-ford-bronco-g4,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Bronco,to check,2027-01-04,
-ford-bronco-g4,5.8 V8,,,https://en.wikipedia.org/wiki/Ford_Bronco,to check,2027-01-04,
-ford-econoline-e-series-g3,4.9 300 I6,,,https://en.wikipedia.org/wiki/Ford_E-Series,to check,2027-01-04,
-ford-econoline-e-series-g3,5.0 302 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,to check,2027-01-04,
-ford-econoline-e-series-g3,5.8 351 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,to check,2027-01-04,
-ford-econoline-e-series-g3,7.5 460 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,to check,2027-01-04,
-ford-econoline-e-series-g3,6.9 IDI Diesel,,,https://en.wikipedia.org/wiki/Ford_E-Series,to check,2027-01-04,
-ford-ecosport-g2,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_EcoSport,to check,2027-01-04,
-ford-ecosport-g2,1.5,,,https://en.wikipedia.org/wiki/Ford_EcoSport,to check,2027-01-04,
-ford-ecosport-g2,2.0,,,https://en.wikipedia.org/wiki/Ford_EcoSport,to check,2027-01-04,
-ford-ecosport-g2,1.5 TDCi,,,https://en.wikipedia.org/wiki/Ford_EcoSport,to check,2027-01-04,
-ford-edge-g2,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Edge,to check,2027-01-04,
-ford-edge-g2,2.7 EcoBoost ST,,,https://en.wikipedia.org/wiki/Ford_Edge,to check,2027-01-04,
-ford-edge-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Ford_Edge,to check,2027-01-04,
-ford-edge-g2,2.0 TDCi,,,https://en.wikipedia.org/wiki/Ford_Edge,to check,2027-01-04,
-ford-escort-europe-g4,1.4 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),to check,2027-01-04,
-ford-escort-europe-g4,1.6 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),to check,2027-01-04,
-ford-escort-europe-g4,1.6 RS Turbo,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),to check,2027-01-04,
-ford-escort-europe-g4,1.8 Diesel,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),to check,2027-01-04,
-ford-escort-na-g1,1.6 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),to check,2027-01-04,
-ford-escort-na-g1,1.9 CVH,,,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),to check,2027-01-04,
-ford-escort-na-g1,2.0 Mazda Diesel,,,https://en.wikipedia.org/wiki/Ford_Escort_(North_America),to check,2027-01-04,
-ford-expedition-g4,3.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Expedition,to check,2027-01-04,
-ford-f-150-g13,3.3 V6,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-150-g13,2.7 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-150-g13,3.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-150-g13,5.0 Coyote,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-150-g13,3.0 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-series-g8,4.9 300 I6,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-series-g8,5.0 302 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-series-g8,5.8 351 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-series-g8,7.5 460 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-f-series-g8,7.3 IDI Diesel,,,https://en.wikipedia.org/wiki/Ford_F-Series,to check,2027-01-04,
-ford-falcon-au-g5,3.2 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),to check,2027-01-04,
-ford-falcon-au-g5,3.9 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),to check,2027-01-04,
-ford-falcon-au-g5,4.0 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),to check,2027-01-04,
-ford-falcon-au-g5,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),to check,2027-01-04,
-ford-fiesta-g3,1.1,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g3,1.3,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g3,1.6 RS Turbo,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g3,1.8 Zetec XR2i,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g3,1.8 Diesel,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g7,1.1,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g7,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g7,1.5 EcoBoost ST,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-fiesta-g7,1.5 TDCi,,,https://en.wikipedia.org/wiki/Ford_Fiesta,to check,2027-01-04,
-ford-focus-g4,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Focus,to check,2027-01-04,
-ford-focus-g4,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Focus,to check,2027-01-04,
-ford-focus-g4,2.3 EcoBoost ST,,,https://en.wikipedia.org/wiki/Ford_Focus,to check,2027-01-04,
-ford-focus-g4,1.5 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Focus,to check,2027-01-04,
-ford-focus-g4,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Focus,to check,2027-01-04,
-ford-fusion-g2,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-fusion-g2,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-fusion-g2,2.5,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-fusion-g2,2.7 EcoBoost Sport,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-fusion-g2,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-fusion-g2,2.0 Energi PHEV,,,https://en.wikipedia.org/wiki/Ford_Fusion,to check,2027-01-04,
-ford-galaxy-g3,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Galaxy,to check,2027-01-04,
-ford-galaxy-g3,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Galaxy,to check,2027-01-04,
-ford-galaxy-g3,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Galaxy,to check,2027-01-04,
-ford-galaxy-g3,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Galaxy,to check,2027-01-04,
-ford-ka-plus-g1,1.2,,,https://en.wikipedia.org/wiki/Ford_Figo,to check,2027-01-04,
-ford-ka-plus-g1,1.5 TDCi,,,https://en.wikipedia.org/wiki/Ford_Figo,to check,2027-01-04,
-ford-kuga-g3,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Kuga,to check,2027-01-04,
-ford-kuga-g3,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Kuga,to check,2027-01-04,
-ford-kuga-g3,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Kuga,to check,2027-01-04,
-ford-kuga-g3,2.5 PHEV,,,https://en.wikipedia.org/wiki/Ford_Kuga,to check,2027-01-04,
-ford-mondeo-g5,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Mondeo,to check,2027-01-04,
-ford-mondeo-g5,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Mondeo,to check,2027-01-04,
-ford-mondeo-g5,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Mondeo,to check,2027-01-04,
-ford-mondeo-g5,2.0 TDCi,,,https://en.wikipedia.org/wiki/Ford_Mondeo,to check,2027-01-04,
-ford-mondeo-g5,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Mondeo,to check,2027-01-04,
-ford-mustang-g3,2.3,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-mustang-g3,2.3 Turbo SVO,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-mustang-g3,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-mustang-g6,2.3 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-mustang-g6,3.7 V6,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-mustang-g6,5.0 Coyote,,,https://en.wikipedia.org/wiki/Ford_Mustang,to check,2027-01-04,
-ford-probe-g1,2.2 Mazda,,,https://en.wikipedia.org/wiki/Ford_Probe,to check,2027-01-04,
-ford-probe-g1,2.2 Turbo GT,,,https://en.wikipedia.org/wiki/Ford_Probe,to check,2027-01-04,
-ford-probe-g1,3.0 Vulcan V6,,,https://en.wikipedia.org/wiki/Ford_Probe,to check,2027-01-04,
-ford-puma-g2,1.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Puma,to check,2027-01-04,
-ford-puma-g2,1.0 EcoBoost Hybrid,,,https://en.wikipedia.org/wiki/Ford_Puma,to check,2027-01-04,
-ford-puma-g2,1.5 EcoBoost ST,,,https://en.wikipedia.org/wiki/Ford_Puma,to check,2027-01-04,
-ford-ranger-g1,2.0,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g1,2.3,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g1,2.9 V6,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g1,4.0 V6,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g1,2.2 Mazda Diesel,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g4,2.3 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g4,2.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g4,3.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-ranger-g4,2.0 EcoBlue Bi-Turbo,,,https://en.wikipedia.org/wiki/Ford_Ranger,to check,2027-01-04,
-ford-s-max-g2,1.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_S-Max,to check,2027-01-04,
-ford-s-max-g2,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_S-Max,to check,2027-01-04,
-ford-s-max-g2,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_S-Max,to check,2027-01-04,
-ford-s-max-g2,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_S-Max,to check,2027-01-04,
-ford-scorpio-g1,2.0,,,https://en.wikipedia.org/wiki/Ford_Scorpio,to check,2027-01-04,
-ford-scorpio-g1,2.9 Cologne V6,,,https://en.wikipedia.org/wiki/Ford_Scorpio,to check,2027-01-04,
-ford-scorpio-g1,2.9 24V Cosworth V6,,,https://en.wikipedia.org/wiki/Ford_Scorpio,to check,2027-01-04,
-ford-scorpio-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Ford_Scorpio,to check,2027-01-04,
-ford-sierra-g1,1.6 Pinto,,,https://en.wikipedia.org/wiki/Ford_Sierra,to check,2027-01-04,
-ford-sierra-g1,2.0,,,https://en.wikipedia.org/wiki/Ford_Sierra,to check,2027-01-04,
-ford-sierra-g1,2.8 Cologne V6,,,https://en.wikipedia.org/wiki/Ford_Sierra,to check,2027-01-04,
-ford-sierra-g1,2.3 Diesel,,,https://en.wikipedia.org/wiki/Ford_Sierra,to check,2027-01-04,
-ford-super-duty-g3,6.2 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,to check,2027-01-04,
-ford-super-duty-g3,7.3 Godzilla V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,to check,2027-01-04,
-ford-super-duty-g3,6.7 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,to check,2027-01-04,
-ford-taurus-g1,2.5,,,https://en.wikipedia.org/wiki/Ford_Taurus,to check,2027-01-04,
-ford-taurus-g1,3.0 Vulcan V6,,,https://en.wikipedia.org/wiki/Ford_Taurus,to check,2027-01-04,
-ford-taurus-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Ford_Taurus,to check,2027-01-04,
-ford-tempo-g1,2.3 HSC,,,https://en.wikipedia.org/wiki/Ford_Tempo,to check,2027-01-04,
-ford-tempo-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Tempo,to check,2027-01-04,
-ford-tempo-g1,2.0 Mazda Diesel,,,https://en.wikipedia.org/wiki/Ford_Tempo,to check,2027-01-04,
-ford-thunderbird-g10,3.8 V6,,,https://en.wikipedia.org/wiki/Ford_Thunderbird,to check,2027-01-04,
-ford-thunderbird-g10,3.8 Supercharged SC,,,https://en.wikipedia.org/wiki/Ford_Thunderbird,to check,2027-01-04,
-ford-thunderbird-g10,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Thunderbird,to check,2027-01-04,
-ford-thunderbird-g10,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Thunderbird,to check,2027-01-04,
-genesis-g70-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Genesis_G70,to check,2027-01-04,
-genesis-g70-g1,2.5 Turbo,,,https://en.wikipedia.org/wiki/Genesis_G70,to check,2027-01-04,
-genesis-g70-g1,3.3 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Genesis_G70,to check,2027-01-04,
-genesis-g80-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Genesis_G80,to check,2027-01-04,
-genesis-g80-g1,3.3 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Genesis_G80,to check,2027-01-04,
-genesis-g80-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Genesis_G80,to check,2027-01-04,
-genesis-g90-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Genesis_G90,to check,2027-01-04,
-genesis-g90-g1,3.3 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Genesis_G90,to check,2027-01-04,
-genesis-g90-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Genesis_G90,to check,2027-01-04,
-gmc-acadia-g2,2.5,,,https://en.wikipedia.org/wiki/GMC_Acadia,to check,2027-01-04,
-gmc-acadia-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/GMC_Acadia,to check,2027-01-04,
-gmc-acadia-g2,3.6 V6,,,https://en.wikipedia.org/wiki/GMC_Acadia,to check,2027-01-04,
-gmc-canyon-g2,2.5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-gmc-canyon-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-gmc-canyon-g2,2.8 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,to check,2027-01-04,
-gmc-s-15-jimmy-jimmy-g1,1.9 I4,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-gmc-s-15-jimmy-jimmy-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-gmc-s-15-jimmy-jimmy-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,to check,2027-01-04,
-gmc-sierra-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g1,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g1,7.4 454 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g1,6.5 Turbo Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g5,2.7 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g5,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g5,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g5,3.0 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-sierra-g5,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado,to check,2027-01-04,
-gmc-terrain-g2,1.5 Turbo,,,https://en.wikipedia.org/wiki/GMC_Terrain,to check,2027-01-04,
-gmc-terrain-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/GMC_Terrain,to check,2027-01-04,
-gmc-terrain-g2,1.6 Diesel,,,https://en.wikipedia.org/wiki/GMC_Terrain,to check,2027-01-04,
-gmc-vandura-g1,4.1 I6,,,https://en.wikipedia.org/wiki/Chevrolet_van,to check,2027-01-04,
-gmc-vandura-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_van,to check,2027-01-04,
-gmc-vandura-g1,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_van,to check,2027-01-04,
-gmc-vandura-g1,6.2 Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_van,to check,2027-01-04,
-gmc-yukon-g4,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
-gmc-yukon-g4,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
-gmc-yukon-xl-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-gmc-yukon-xl-g3,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Suburban,to check,2027-01-04,
-holden-commodore-g2,3.8 Buick V6,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-commodore-g2,3.8 Supercharged V6,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-commodore-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-commodore-g5,2.0 Turbo,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-commodore-g5,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-commodore-g5,2.0 Diesel,,,https://en.wikipedia.org/wiki/Holden_Commodore,to check,2027-01-04,
-holden-jackaroo-g1,2.0,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-holden-jackaroo-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-holden-jackaroo-g1,2.8 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
 honda-accord-g10,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
 honda-accord-g10,2.0 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
 honda-accord-g10,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
