@@ -5237,8 +5237,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023_Mitsubishi_ASX_1.3_DI-T_front.jpg",
     "verified": true
   },
-  "mitsubishi-colt-g1": {
-    "file": "/cars/mitsubishi-colt-g1.webp",
+  "mitsubishi-colt-2002-g10": {
+    "file": "/cars/mitsubishi-colt-2002-g10.webp",
     "article": "Commons search: Mitsubishi Colt Z30",
     "matched": "search",
     "license": "CC BY-SA 3.0",
@@ -5247,8 +5247,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_Z30_(Seit_2004)_%22Young_Edition%22_front.jpg",
     "verified": true
   },
-  "mitsubishi-colt-g2": {
-    "file": "/cars/mitsubishi-colt-g2.webp",
+  "mitsubishi-colt-2023-g11": {
+    "file": "/cars/mitsubishi-colt-2023-g11.webp",
     "article": "Commons search: Mitsubishi Colt 2025",
     "matched": "search",
     "license": "CC BY-SA 4.0",
@@ -13173,8 +13173,8 @@
     ],
     "verified": true
   },
-  "chrysler-imperial-g1": {
-    "file": "/cars/chrysler-imperial-g1.webp",
+  "chrysler-imperial-1990-g7": {
+    "file": "/cars/chrysler-imperial-1990-g7.webp",
     "article": "Commons search: Chrysler Imperial Y-body",
     "matched": "search",
     "license": "CC BY-SA 4.0",
@@ -30152,8 +30152,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:1968_Plymouth_Barracuda_Hardtop_in_Matador_Red,_Front_Left,_07-27-2019.jpg",
     "verified": true
   },
-  "plymouth-belvedere-g1": {
-    "file": "/cars/plymouth-belvedere-g1.webp",
+  "plymouth-belvedere-1954-g2": {
+    "file": "/cars/plymouth-belvedere-1954-g2.webp",
     "article": "Commons file: Plymouth Belvedere 4-door Saloon (1957) - 21069462986.jpg",
     "matched": "pinned",
     "license": "CC BY 2.0",
@@ -40056,8 +40056,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Studebaker_-_1928_-_100_hp_-_8_cyl_-_Kolkata_2013-01-13_3143.JPG",
     "verified": true
   },
-  "studebaker-president-g2": {
-    "file": "/cars/studebaker-president-g2.webp",
+  "studebaker-president-1955-g4": {
+    "file": "/cars/studebaker-president-1955-g4.webp",
     "article": "Commons file: 1956 Studebaker President Sedan (47416698902).jpg",
     "matched": "pinned",
     "license": "CC BY 2.0",
@@ -41814,6 +41814,236 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "Calreyn88",
     "source": "https://commons.wikimedia.org/wiki/File:2012_Mini_JCW_GP_2_4.jpg",
+    "verified": true
+  },
+  "toyota-chaser-x70-g3": {
+    "file": "/cars/toyota-chaser-x70-g3.webp",
+    "article": "Commons file: GX71 CHASER GT.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "jimbo 2006",
+    "source": "https://commons.wikimedia.org/wiki/File:GX71_CHASER_GT.jpg",
+    "verified": true
+  },
+  "toyota-celica-camry-g1": {
+    "file": "/cars/toyota-celica-camry-g1.webp",
+    "article": "Commons file: Toyota E-RA55 Celica 4 DOOR CAMRY 2000GT (24041409393).jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "先従隗始",
+    "source": "https://commons.wikimedia.org/wiki/File:Toyota_E-RA55_Celica_4_DOOR_CAMRY_2000GT_(24041409393).jpg",
+    "verified": true
+  },
+  "audi-cabriolet-g1": {
+    "file": "/cars/audi-cabriolet-g1.webp",
+    "article": "Commons file: Audi B4 Cabriolet front 20071002.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Rudolf Stricker",
+    "source": "https://commons.wikimedia.org/wiki/File:Audi_B4_Cabriolet_front_20071002.jpg",
+    "verified": true
+  },
+  "renault-kaptur-g1": {
+    "file": "/cars/renault-kaptur-g1.webp",
+    "article": "Commons file: Renault Kaptur 9900 (cropped).jpg",
+    "matched": "pinned",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "artist": "putnik",
+    "source": "https://commons.wikimedia.org/wiki/File:Renault_Kaptur_9900_(cropped).jpg",
+    "verified": true
+  },
+  "citroen-c6-2016-g2": {
+    "file": "/cars/citroen-c6-2016-g2.webp",
+    "article": "Commons file: 2017 Dongfeng-Citroën C6, front 8.3.18.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Kevauto",
+    "source": "https://commons.wikimedia.org/wiki/File:2017_Dongfeng-Citro%C3%ABn_C6,_front_8.3.18.jpg",
+    "verified": true
+  },
+  "buick-lacrosse-2023-g4": {
+    "file": "/cars/buick-lacrosse-2023-g4.webp",
+    "article": "Commons file: Buick LaCrosse (君越) CN IV 001 China 2025-03-28.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Buick_LaCrosse_(%E5%90%9B%E8%B6%8A)_CN_IV_001_China_2025-03-28.jpg",
+    "verified": true
+  },
+  "kia-sephia-1997-g2": {
+    "file": "/cars/kia-sephia-1997-g2.webp",
+    "article": "Commons file: 1999-2001 Kia Sephia.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Bull-Doser",
+    "source": "https://commons.wikimedia.org/wiki/File:1999-2001_Kia_Sephia.jpg",
+    "verified": true
+  },
+  "chevrolet-nomad-g2": {
+    "file": "/cars/chevrolet-nomad-g2.webp",
+    "article": "Commons file: 1960 Chevrolet Nomad.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Josephew",
+    "source": "https://commons.wikimedia.org/wiki/File:1960_Chevrolet_Nomad.jpg",
+    "verified": true
+  },
+  "mitsubishi-colt-600-g1": {
+    "file": "/cars/mitsubishi-colt-600-g1.webp",
+    "article": "Commons file: Mitsubishi Colt 600.JPG",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Yones",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_600.JPG",
+    "verified": true
+  },
+  "mitsubishi-colt-1000-g2": {
+    "file": "/cars/mitsubishi-colt-1000-g2.webp",
+    "article": "Commons file: 1966 Mitsubishi Colt 1000.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "TTTNIS",
+    "source": "https://commons.wikimedia.org/wiki/File:1966_Mitsubishi_Colt_1000.jpg",
+    "verified": true
+  },
+  "mitsubishi-colt-1100f-g3": {
+    "file": "/cars/mitsubishi-colt-1100f-g3.webp",
+    "article": "Commons file: Mitsubishi Colt 1100F (15263638276).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jeremy from Sydney, Australia",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi_Colt_1100F_(15263638276).jpg",
+    "verified": true
+  },
+  "mitsubishi-colt-1500-g4": {
+    "file": "/cars/mitsubishi-colt-1500-g4.webp",
+    "article": "Commons file: Mitsubishi-Colt1500.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "Ypy31",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitsubishi-Colt1500.jpg",
+    "verified": true
+  },
+  "studebaker-commander-1937-g2": {
+    "file": "/cars/studebaker-commander-1937-g2.webp",
+    "article": "Commons file: 1940 Studebaker Commander Coupe (4813317179).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Don O'Brien from Piketon, Ohio, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:1940_Studebaker_Commander_Coupe_(4813317179).jpg",
+    "verified": true
+  },
+  "studebaker-president-1934-g2": {
+    "file": "/cars/studebaker-president-1934-g2.webp",
+    "article": "Commons file: 1934 Studebaker President Year Ahead Land Cruiser, Greenwich, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1934_Studebaker_President_Year_Ahead_Land_Cruiser,_Greenwich,_front_left.jpg",
+    "verified": true
+  },
+  "studebaker-president-1941-g3": {
+    "file": "/cars/studebaker-president-1941-g3.webp",
+    "article": "Commons file: 1941 Studebaker President (4320930944).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "JOHN LLOYD from Concrete, Washington, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:1941_Studebaker_President_(4320930944).jpg",
+    "verified": true
+  },
+  "chrysler-imperial-1926-g1": {
+    "file": "/cars/chrysler-imperial-1926-g1.webp",
+    "article": "Commons file: 1927 Chrysler Imperial 80 Roadster (22239694486).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Sicnag",
+    "source": "https://commons.wikimedia.org/wiki/File:1927_Chrysler_Imperial_80_Roadster_(22239694486).jpg",
+    "verified": true
+  },
+  "chrysler-imperial-1931-g2": {
+    "file": "/cars/chrysler-imperial-1931-g2.webp",
+    "article": "Commons file: Chrysler Imperial CG front-right 2016 Shanghai Auto Museum.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Morio",
+    "source": "https://commons.wikimedia.org/wiki/File:Chrysler_Imperial_CG_front-right_2016_Shanghai_Auto_Museum.jpg",
+    "verified": true
+  },
+  "chrysler-imperial-1937-g4": {
+    "file": "/cars/chrysler-imperial-1937-g4.webp",
+    "article": "Commons file: 1937 Chrysler Imperial Custom Town Car, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1937_Chrysler_Imperial_Custom_Town_Car,_front_left.jpg",
+    "verified": true
+  },
+  "chrysler-imperial-1934-g3": {
+    "file": "/cars/chrysler-imperial-1934-g3.webp",
+    "article": "Commons file: 1935 Chrysler Imperial Airflow Coupe C-2 in Polo Green, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1935_Chrysler_Imperial_Airflow_Coupe_C-2_in_Polo_Green,_front_left.jpg",
+    "verified": true
+  },
+  "chrysler-imperial-1949-g6": {
+    "file": "/cars/chrysler-imperial-1949-g6.webp",
+    "article": "Commons file: 1953 Chrysler Imperial (4254994785).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "JOHN LLOYD from Concrete, Washington, United States",
+    "source": "https://commons.wikimedia.org/wiki/File:1953_Chrysler_Imperial_(4254994785).jpg",
+    "verified": true
+  },
+  "studebaker-champion-1942-g2": {
+    "file": "/cars/studebaker-champion-1942-g2.webp",
+    "article": "Commons file: Flickr - DVS1mn - 46 Studebaker Skyway Champion (1).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVS1mn_-_46_Studebaker_Skyway_Champion_(1).jpg",
+    "verified": true
+  },
+  "plymouth-belvedere-1951-g1": {
+    "file": "/cars/plymouth-belvedere-1951-g1.webp",
+    "article": "Commons file: 1951 Plymouth Belvedere (19999683266).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Greg Gjerdingen from Willmar, USA",
+    "source": "https://commons.wikimedia.org/wiki/File:1951_Plymouth_Belvedere_(19999683266).jpg",
+    "verified": true
+  },
+  "chevrolet-lumina-1998-g3": {
+    "file": "/cars/chevrolet-lumina-1998-g3.webp",
+    "article": "Commons file: 2003 Chevrolet Lumina 3.8 (24339476850).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Riley from Christchurch, New Zealand",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Chevrolet_Lumina_3.8_(24339476850).jpg",
     "verified": true
   }
 }

@@ -38,6 +38,7 @@ test("every nameplate has exactly one niche tier", () => {
 
 // Different cars that only borrow a famous name, so their points stand alone.
 const OWN_CAR = new Set([
+  "Toyota Celica Camry",
   "Ford Bronco Sport",
   "Ford Mustang Mach-E",
   "Ford Transit Connect",

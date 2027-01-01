@@ -12831,6 +12831,151 @@
     ]
   },
   {
+    "id": "audi-cabriolet-g1",
+    "make": "Audi",
+    "model": "Cabriolet",
+    "generation": 1,
+    "brands": [
+      "Audi"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1991,
+    "production_end": 2000,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-5",
+      "V6",
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 89,
+    "power_output_hp_max": 172,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/audi-cabriolet-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.3",
+        "displacement_cc": 2309,
+        "cylinders": 5,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-5",
+        "fuel": "Gasoline",
+        "hp": [
+          131,
+          131
+        ],
+        "start": 1991,
+        "end": 1994
+      },
+      {
+        "name": "2.8 V6",
+        "displacement_cc": 2771,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          172,
+          172
+        ],
+        "start": 1992,
+        "end": 2000
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1984,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          114,
+          114
+        ],
+        "start": 1993,
+        "end": 1998
+      },
+      {
+        "name": "2.6 V6",
+        "displacement_cc": 2598,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          148,
+          148
+        ],
+        "start": 1993,
+        "end": 2000
+      },
+      {
+        "name": "2.0 16V",
+        "displacement_cc": 1984,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          138,
+          138
+        ],
+        "start": 1995,
+        "end": 1996
+      },
+      {
+        "name": "1.9 TDI",
+        "displacement_cc": 1896,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          89,
+          89
+        ],
+        "start": 1995,
+        "end": 2000
+      },
+      {
+        "name": "1.8",
+        "displacement_cc": 1781,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          123,
+          123
+        ],
+        "start": 1997,
+        "end": 2000
+      }
+    ]
+  },
+  {
     "id": "audi-coupe-g1",
     "make": "Audi",
     "model": "Coupe",
@@ -28952,6 +29097,76 @@
     ]
   },
   {
+    "id": "buick-lacrosse-2023-g4",
+    "make": "Buick",
+    "model": "LaCrosse",
+    "generation": 4,
+    "brands": [
+      "Buick"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": null,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 169,
+    "power_output_hp_max": 237,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/buick-lacrosse-2023-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.5 Turbo",
+        "displacement_cc": 1499,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          169,
+          169
+        ],
+        "start": 2023,
+        "end": null
+      },
+      {
+        "name": "2.0 Turbo",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          237,
+          237
+        ],
+        "start": 2023,
+        "end": null
+      }
+    ]
+  },
+  {
     "id": "buick-lacrosse-g1",
     "make": "Buick",
     "model": "LaCrosse",
@@ -41464,6 +41679,64 @@
     ]
   },
   {
+    "id": "chevrolet-lumina-1998-g3",
+    "make": "Chevrolet",
+    "model": "Lumina",
+    "generation": 3,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1998,
+    "production_end": 2006,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 200,
+    "power_output_hp_max": 207,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-lumina-1998-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.8 V6",
+        "displacement_cc": 3791,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          200,
+          207
+        ],
+        "start": 1998,
+        "end": 2004
+      }
+    ]
+  },
+  {
     "id": "chevrolet-lumina-apv-g1",
     "make": "Chevrolet",
     "model": "Lumina APV",
@@ -42909,6 +43182,108 @@
         "displacement_cc": 4638,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-nomad-g2",
+    "make": "Chevrolet",
+    "model": "Nomad",
+    "generation": 2,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1958,
+    "production_end": 1961,
+    "decades": [
+      "1950s",
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 360,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-nomad-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.9 I6",
+        "displacement_cc": 3859,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          145
+        ],
+        "start": 1958,
+        "end": 1961
+      },
+      {
+        "name": "4.6 283 V8",
+        "displacement_cc": 4638,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          170,
+          290
+        ],
+        "start": 1958,
+        "end": 1961
+      },
+      {
+        "name": "5.7 348 V8",
+        "displacement_cc": 5702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          250,
+          350
+        ],
+        "start": 1958,
+        "end": 1961
+      },
+      {
+        "name": "6.7 409 V8",
+        "displacement_cc": 6702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          360,
+          360
+        ],
+        "start": 1961,
+        "end": 1961
       }
     ]
   },
@@ -47593,10 +47968,363 @@
     ]
   },
   {
-    "id": "chrysler-imperial-g1",
+    "id": "chrysler-imperial-1926-g1",
     "make": "Chrysler",
     "model": "Imperial",
     "generation": 1,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1926,
+    "production_end": 1930,
+    "decades": [
+      "1920s",
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 92,
+    "power_output_hp_max": 92,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-imperial-1926-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.7 I6",
+        "displacement_cc": 4730,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          92,
+          92
+        ],
+        "start": 1926,
+        "end": 1928
+      },
+      {
+        "name": "5.1 I6",
+        "displacement_cc": 5069,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1928,
+        "end": 1930
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1931-g2",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 2,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1931,
+    "production_end": 1933,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 125,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-imperial-1931-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.3 Straight-8",
+        "displacement_cc": 6306,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          125,
+          125
+        ],
+        "start": 1931,
+        "end": 1933
+      },
+      {
+        "name": "4.9 Straight-8",
+        "displacement_cc": 4894,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "start": 1932,
+        "end": 1933
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1934-g3",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 3,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1934,
+    "production_end": 1936,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-imperial-1934-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          130,
+          138
+        ],
+        "start": 1934,
+        "end": 1936
+      },
+      {
+        "name": "6.3 Straight-8",
+        "displacement_cc": 6306,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "start": 1934,
+        "end": 1936
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1937-g4",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 4,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1937,
+    "production_end": 1939,
+    "decades": [
+      "1930s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 130,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-imperial-1937-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.9 Straight-8",
+        "displacement_cc": 4894,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "start": 1937,
+        "end": 1939
+      },
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          130,
+          138
+        ],
+        "start": 1937,
+        "end": 1939
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1949-g6",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 6,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1954,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-8",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-imperial-1949-g6.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1949,
+        "end": 1950
+      },
+      {
+        "name": "5.4 331 V8",
+        "displacement_cc": 5426,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          180,
+          235
+        ],
+        "start": 1951,
+        "end": 1954
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1990-g7",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 7,
     "brands": [
       "Chrysler"
     ],
@@ -47628,7 +48356,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-imperial-g1.webp",
+    "image_url": "/cars/chrysler-imperial-1990-g7.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -51221,6 +51949,77 @@
         "displacement_cc": 1598,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "citroen-c6-2016-g2",
+    "make": "Citroën",
+    "model": "C6",
+    "generation": 2,
+    "brands": [
+      "Citroën"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 165,
+    "power_output_hp_max": 208,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/citroen-c6-2016-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.6 THP",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          165,
+          165
+        ],
+        "start": 2016,
+        "end": 2023
+      },
+      {
+        "name": "1.8 THP",
+        "displacement_cc": 1751,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          201,
+          208
+        ],
+        "start": 2016,
+        "end": 2023
       }
     ]
   },
@@ -116506,6 +117305,86 @@
     ]
   },
   {
+    "id": "kia-sephia-1997-g2",
+    "make": "Kia",
+    "model": "Sephia",
+    "generation": 2,
+    "brands": [
+      "Kia"
+    ],
+    "country_of_origin": "South Korean",
+    "production_start": 1997,
+    "production_end": 2003,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Hatchback"
+    ],
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 125,
+    "power_output_hp_max": 125,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/kia-sephia-1997-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.5",
+        "displacement_cc": 1498,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "start": 1997,
+        "end": 2003
+      },
+      {
+        "name": "1.6",
+        "displacement_cc": 1597,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "start": 1997,
+        "end": 2003
+      },
+      {
+        "name": "1.8",
+        "displacement_cc": 1793,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          125,
+          125
+        ],
+        "start": 1997,
+        "end": 2003
+      }
+    ]
+  },
+  {
     "id": "kia-sephia-g1",
     "make": "Kia",
     "model": "Sephia",
@@ -155403,10 +156282,246 @@
     ]
   },
   {
-    "id": "mitsubishi-colt-g1",
+    "id": "mitsubishi-colt-1000-g2",
     "make": "Mitsubishi",
     "model": "Colt",
-    "generation": 1,
+    "generation": 2,
+    "brands": [
+      "Mitsubishi"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1963,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 50,
+    "power_output_hp_max": 65,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mitsubishi-colt-1000-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.0",
+        "displacement_cc": 977,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          50,
+          54
+        ],
+        "start": 1963,
+        "end": 1966
+      },
+      {
+        "name": "1.1",
+        "displacement_cc": 1088,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          57,
+          57
+        ],
+        "start": 1966,
+        "end": 1968
+      },
+      {
+        "name": "1.2",
+        "displacement_cc": 1189,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          61,
+          65
+        ],
+        "start": 1968,
+        "end": 1970
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-colt-1100f-g3",
+    "make": "Mitsubishi",
+    "model": "Colt",
+    "generation": 3,
+    "brands": [
+      "Mitsubishi"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1965,
+    "production_end": 1971,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "also_body_styles": [
+      "Sedan",
+      "Coupe",
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 44,
+    "power_output_hp_max": 72,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mitsubishi-colt-1100f-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "0.8",
+        "displacement_cc": 843,
+        "cylinders": 3,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-3",
+        "fuel": "Gasoline",
+        "hp": [
+          44,
+          44
+        ],
+        "start": 1965,
+        "end": 1968
+      },
+      {
+        "name": "1.0",
+        "displacement_cc": 977,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          54,
+          54
+        ],
+        "start": 1966,
+        "end": 1969
+      },
+      {
+        "name": "1.1",
+        "displacement_cc": 1088,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          57,
+          72
+        ],
+        "start": 1968,
+        "end": 1971
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-colt-1500-g4",
+    "make": "Mitsubishi",
+    "model": "Colt",
+    "generation": 4,
+    "brands": [
+      "Mitsubishi"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 69,
+    "power_output_hp_max": 84,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mitsubishi-colt-1500-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.5",
+        "displacement_cc": 1498,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          69,
+          84
+        ],
+        "start": 1965,
+        "end": 1970
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-colt-2002-g10",
+    "make": "Mitsubishi",
+    "model": "Colt",
+    "generation": 10,
     "brands": [
       "Mitsubishi"
     ],
@@ -155447,7 +156562,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/mitsubishi-colt-g1.webp",
+    "image_url": "/cars/mitsubishi-colt-2002-g10.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -155483,10 +156598,10 @@
     ]
   },
   {
-    "id": "mitsubishi-colt-g2",
+    "id": "mitsubishi-colt-2023-g11",
     "make": "Mitsubishi",
     "model": "Colt",
-    "generation": 2,
+    "generation": 11,
     "brands": [
       "Mitsubishi",
       "Renault"
@@ -155523,7 +156638,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/mitsubishi-colt-g2.webp",
+    "image_url": "/cars/mitsubishi-colt-2023-g11.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -155543,6 +156658,64 @@
         "displacement_cc": 1598,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "mitsubishi-colt-600-g1",
+    "make": "Mitsubishi",
+    "model": "Colt",
+    "generation": 1,
+    "brands": [
+      "Mitsubishi"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1962,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-2"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 25,
+    "power_output_hp_max": 25,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mitsubishi-colt-600-g1.webp",
+    "engine_position": "Rear-engine",
+    "powertrains": [
+      {
+        "name": "0.6",
+        "displacement_cc": 594,
+        "cylinders": 2,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-2",
+        "fuel": "Gasoline",
+        "hp": [
+          25,
+          25
+        ],
+        "start": 1962,
+        "end": 1965
       }
     ]
   },
@@ -183552,10 +184725,65 @@
     ]
   },
   {
-    "id": "plymouth-belvedere-g1",
+    "id": "plymouth-belvedere-1951-g1",
     "make": "Plymouth",
     "model": "Belvedere",
     "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1951,
+    "production_end": 1953,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 97,
+    "power_output_hp_max": 100,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-belvedere-1951-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.6 Flathead I6",
+        "displacement_cc": 3569,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          97,
+          100
+        ],
+        "start": 1951,
+        "end": 1953
+      }
+    ]
+  },
+  {
+    "id": "plymouth-belvedere-1954-g2",
+    "make": "Plymouth",
+    "model": "Belvedere",
+    "generation": 2,
     "brands": [
       "Plymouth"
     ],
@@ -183600,7 +184828,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
-    "image_url": "/cars/plymouth-belvedere-g1.webp",
+    "image_url": "/cars/plymouth-belvedere-1954-g2.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -197014,6 +198242,93 @@
     ]
   },
   {
+    "id": "renault-kaptur-g1",
+    "make": "Renault",
+    "model": "Kaptur",
+    "generation": 1,
+    "brands": [
+      "Renault"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2016,
+    "production_end": 2023,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 148,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/renault-kaptur-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.6",
+        "displacement_cc": 1597,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          113,
+          118
+        ],
+        "start": 2016,
+        "end": 2023
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          141,
+          146
+        ],
+        "start": 2016,
+        "end": 2023
+      },
+      {
+        "name": "1.3 Turbo",
+        "displacement_cc": 1332,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          148,
+          148
+        ],
+        "start": 2020,
+        "end": 2023
+      }
+    ]
+  },
+  {
     "id": "renault-koleos-g1",
     "make": "Renault",
     "model": "Koleos",
@@ -207384,6 +208699,64 @@
     ]
   },
   {
+    "id": "studebaker-champion-1942-g2",
+    "make": "Studebaker",
+    "model": "Champion",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1942,
+    "production_end": 1946,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 80,
+    "power_output_hp_max": 80,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-champion-1942-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.8 I6",
+        "displacement_cc": 2779,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          80,
+          80
+        ],
+        "start": 1942,
+        "end": 1946
+      }
+    ]
+  },
+  {
     "id": "studebaker-champion-g1",
     "make": "Studebaker",
     "model": "Champion",
@@ -207555,6 +208928,65 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/studebaker-champion-g5.webp"
+  },
+  {
+    "id": "studebaker-commander-1937-g2",
+    "make": "Studebaker",
+    "model": "Commander",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1937,
+    "production_end": 1942,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 90,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-commander-1937-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.7 I6",
+        "displacement_cc": 3706,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          90,
+          90
+        ],
+        "start": 1937,
+        "end": 1942
+      }
+    ]
   },
   {
     "id": "studebaker-commander-g1",
@@ -208299,6 +209731,180 @@
     "image_url": "/cars/studebaker-lark-g3.webp"
   },
   {
+    "id": "studebaker-president-1934-g2",
+    "make": "Studebaker",
+    "model": "President",
+    "generation": 2,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1934,
+    "production_end": 1940,
+    "decades": [
+      "1930s",
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 110,
+    "power_output_hp_max": 110,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-president-1934-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.1 Straight-8",
+        "displacement_cc": 4097,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          110,
+          110
+        ],
+        "start": 1934,
+        "end": 1940
+      }
+    ]
+  },
+  {
+    "id": "studebaker-president-1941-g3",
+    "make": "Studebaker",
+    "model": "President",
+    "generation": 3,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1941,
+    "production_end": 1942,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 117,
+    "power_output_hp_max": 117,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-president-1941-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.1 Straight-8",
+        "displacement_cc": 4097,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          117,
+          117
+        ],
+        "start": 1941,
+        "end": 1942
+      }
+    ]
+  },
+  {
+    "id": "studebaker-president-1955-g4",
+    "make": "Studebaker",
+    "model": "President",
+    "generation": 4,
+    "brands": [
+      "Studebaker"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon",
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/studebaker-president-1955-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.2 259 V8",
+        "displacement_cc": 4245,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "4.7 289 V8",
+        "displacement_cc": 4737,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
     "id": "studebaker-president-g1",
     "make": "Studebaker",
     "model": "President",
@@ -208342,65 +209948,6 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
     "image_url": "/cars/studebaker-president-g1.webp"
-  },
-  {
-    "id": "studebaker-president-g2",
-    "make": "Studebaker",
-    "model": "President",
-    "generation": 2,
-    "brands": [
-      "Studebaker"
-    ],
-    "country_of_origin": "American",
-    "production_start": 1955,
-    "production_end": 1958,
-    "decades": [
-      "1950s"
-    ],
-    "engine_layouts": [
-      "V8"
-    ],
-    "body_style": "Sedan",
-    "also_body_styles": [
-      "Wagon",
-      "Coupe"
-    ],
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Sedan",
-    "power_output_hp_min": 175,
-    "power_output_hp_max": 225,
-    "power_output_ranges": [
-      "101-200",
-      "201-300"
-    ],
-    "transmission": [
-      "Manual",
-      "Automatic"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": null,
-    "manufacturer_still_active": false,
-    "image_url": "/cars/studebaker-president-g2.webp",
-    "engine_position": "Front-engine",
-    "powertrains": [
-      {
-        "name": "4.2 259 V8",
-        "displacement_cc": 4245,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "4.7 289 V8",
-        "displacement_cc": 4737,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      }
-    ]
   },
   {
     "id": "studebaker-silver-hawk-g1",
@@ -217528,6 +219075,92 @@
     ]
   },
   {
+    "id": "toyota-celica-camry-g1",
+    "make": "Toyota",
+    "model": "Celica Camry",
+    "generation": 1,
+    "brands": [
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1979,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 87,
+    "power_output_hp_max": 104,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/toyota-celica-camry-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.6 12T-U",
+        "displacement_cc": 1588,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          87,
+          87
+        ],
+        "start": 1979,
+        "end": 1982
+      },
+      {
+        "name": "1.8 13T-U",
+        "displacement_cc": 1770,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          94,
+          94
+        ],
+        "start": 1979,
+        "end": 1982
+      },
+      {
+        "name": "1.8 3T-EU",
+        "displacement_cc": 1770,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          104,
+          104
+        ],
+        "start": 1980,
+        "end": 1982
+      }
+    ]
+  },
+  {
     "id": "toyota-celica-g1",
     "make": "Toyota",
     "model": "Celica",
@@ -218521,6 +220154,115 @@
         ],
         "start": 1982,
         "end": 1984
+      }
+    ]
+  },
+  {
+    "id": "toyota-chaser-x70-g3",
+    "make": "Toyota",
+    "model": "Chaser",
+    "generation": 3,
+    "brands": [
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1984,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "Inline-6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 104,
+    "power_output_hp_max": 182,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/toyota-chaser-x70-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.8 1S-U",
+        "displacement_cc": 1832,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "start": 1984,
+        "end": 1988
+      },
+      {
+        "name": "2.0 1G-EU",
+        "displacement_cc": 1988,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          104,
+          104
+        ],
+        "start": 1984,
+        "end": 1988
+      },
+      {
+        "name": "2.0 Turbo M-TEU",
+        "displacement_cc": 1988,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          143,
+          143
+        ],
+        "start": 1984,
+        "end": 1985
+      },
+      {
+        "name": "2.0 1G-GEU",
+        "displacement_cc": 1988,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          138,
+          138
+        ],
+        "start": 1984,
+        "end": 1988
+      },
+      {
+        "name": "2.0 Twin Turbo 1G-GTEU",
+        "displacement_cc": 1988,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          182,
+          182
+        ],
+        "start": 1985,
+        "end": 1988
       }
     ]
   },

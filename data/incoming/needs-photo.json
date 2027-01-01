@@ -196,6 +196,63 @@
     "image_url": ""
   },
   {
+    "id": "chevrolet-lumina-2006-g4",
+    "make": "Chevrolet",
+    "model": "Lumina",
+    "generation": 4,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 240,
+    "power_output_hp_max": 240,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.6 V6",
+        "displacement_cc": 3564,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          240,
+          240
+        ],
+        "start": 2006,
+        "end": 2013
+      }
+    ]
+  },
+  {
     "id": "datsun-810-g1",
     "make": "Datsun",
     "model": "810",

@@ -319,6 +319,13 @@ ford-crown-victoria-g2,4.6 Modular V8,2001,2012,https://en.wikipedia.org/wiki/Fo
 ford-crown-victoria-g2,4.6 Modular V8 (1998–2000),1998,2000,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,fixed,2027-01-17,200 hp version 1998–2000; 220 hp and up after that.
 jaguar-xk-g2,4.2 V8,2006,2009,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),fixed,2027-01-17,5.0 replaced the 4.2 in 2009.
 jaguar-xk-g2,5.0 V8,2009,2014,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),confirmed,,5.0 replaced the 4.2 in 2009.
+audi-cabriolet-g1,2.3,1991,1994,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,2027-01-19,
+audi-cabriolet-g1,2.8 V6,1992,2000,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
+audi-cabriolet-g1,2.0,1993,1998,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
+audi-cabriolet-g1,2.6 V6,1993,2000,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
+audi-cabriolet-g1,2.0 16V,1995,1996,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
+audi-cabriolet-g1,1.9 TDI,1995,2000,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
+audi-cabriolet-g1,1.8,1997,2000,https://de.wikipedia.org/wiki/Audi_Cabriolet,confirmed,,
 chevrolet-monza-2019-g2,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.3 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.5,2021,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,2027-01-21,
@@ -427,6 +434,9 @@ mercedes-benz-w108-g1,2.8 I6,1967,1972,https://de.wikipedia.org/wiki/Mercedes-Be
 mercedes-benz-w108-g1,3.0 I6,1965,1967,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,,
 mercedes-benz-w108-g1,3.5 V8,1970,1972,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,2027-04-07,
 mercedes-benz-w108-g1,4.5 V8,1971,1972,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,2027-04-07,
+toyota-celica-camry-g1,1.6 12T-U,1979,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,,
+toyota-celica-camry-g1,1.8 13T-U,1979,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,,
+toyota-celica-camry-g1,1.8 3T-EU,1980,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,2027-04-10,
 isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
@@ -549,6 +559,8 @@ bmw-7-series-g5,ActiveHybrid 7,2010,2015,https://en.wikipedia.org/wiki/BMW_7_Ser
 honda-fit-jazz-g2,1.3,,,https://en.wikipedia.org/wiki/Honda_Fit,no change needed,,Hybrid from October 2010.
 honda-fit-jazz-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_Fit,no change needed,,Hybrid from October 2010.
 honda-fit-jazz-g2,1.3 IMA Hybrid,2010,2014,https://en.wikipedia.org/wiki/Honda_Fit,confirmed,2027-11-02,Hybrid from October 2010.
+chrysler-imperial-1949-g6,5.3 Straight-8,1949,1950,https://auto.howstuffworks.com/1951-1954-chrysler-imperial.htm,confirmed,,1950 figure: https://savoymuseum.org/portfolio-items/1950-chrysler-imperial-4-door-sedan/. 1954 figure: https://www.dodgegarage.com/news/article/heritage/2025/06/gen-i-hemisup-sup-engine-heritage
+chrysler-imperial-1949-g6,5.4 331 V8,1951,1954,https://auto.howstuffworks.com/1951-1954-chrysler-imperial.htm,confirmed,2027-11-17,1950 figure: https://savoymuseum.org/portfolio-items/1950-chrysler-imperial-4-door-sedan/. 1954 figure: https://www.dodgegarage.com/news/article/heritage/2025/06/gen-i-hemisup-sup-engine-heritage
 alpina-b3-g1,3.3 I6,,,https://en.wikipedia.org/wiki/Alpina_B3,no change needed,,B3 S (224 kW) from 2002.
 alpina-b3-g1,3.2 Supercharged B3 S,2002,2006,https://en.wikipedia.org/wiki/Alpina_B3,fixed,2028-11-04,B3 S (224 kW) from 2002.
 acura-tl-g4,J35Z6,,,https://en.wikipedia.org/wiki/Acura_TL,no change needed,,Both engines were sold from 2009 to the end.
@@ -664,6 +676,8 @@ bmw-x6-g1,35i 3.0,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 4
 bmw-x6-g1,50i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,ActiveHybrid X6,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
+buick-lacrosse-2023-g4,1.5 Turbo,2023,now,https://www.motor1.com/news/665818/buick-lacrosse-official-debut-in-china/,confirmed,,
+buick-lacrosse-2023-g4,2.0 Turbo,2023,now,https://www.motor1.com/news/665818/buick-lacrosse-official-debut-in-china/,confirmed,,
 buick-park-avenue-2007-g3,2.8 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
 buick-park-avenue-2007-g3,3.6 V6,2007,2009,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
 buick-park-avenue-2007-g3,3.0 V6,2010,2012,https://en.wikipedia.org/wiki/Buick_Park_Avenue,confirmed,,
@@ -702,12 +716,17 @@ chevrolet-colorado-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,
 chevrolet-colorado-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
 chevrolet-colorado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
 chevrolet-colorado-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-lumina-1998-g3,3.8 V6,1998,2004,https://www.auto-data.net/en/compare?carId1=11800,confirmed,,Built by Holden; output is the Commodore's. The V8 SS is left off as a performance version.
 chevrolet-malibu-g7,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
 chevrolet-malibu-g7,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
 chevrolet-malibu-g7,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
 chevrolet-malibu-g7,Hybrid 2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
 chevrolet-metro-g1,1.0,,,https://edmunds.com/chevrolet/metro/2000/review,no change needed,,3-cylinder still sold for 2000.
 chevrolet-metro-g1,1.3,,,https://edmunds.com/chevrolet/metro/2000/review,no change needed,,3-cylinder still sold for 2000.
+chevrolet-nomad-g2,3.9 I6,1958,1961,https://over-drive-magazine.com/2023/03/27/1959-chevrolet-full-size-cars-fact-sheet,confirmed,,1961 figures: https://348-409.com/1961factpage.html
+chevrolet-nomad-g2,4.6 283 V8,1958,1961,https://over-drive-magazine.com/2023/03/27/1959-chevrolet-full-size-cars-fact-sheet,confirmed,,1961 figures: https://348-409.com/1961factpage.html
+chevrolet-nomad-g2,5.7 348 V8,1958,1961,https://over-drive-magazine.com/2023/03/27/1959-chevrolet-full-size-cars-fact-sheet,confirmed,,1961 figures: https://348-409.com/1961factpage.html
+chevrolet-nomad-g2,6.7 409 V8,1961,1961,https://over-drive-magazine.com/2023/03/27/1959-chevrolet-full-size-cars-fact-sheet,confirmed,,1961 figures: https://348-409.com/1961factpage.html
 chevrolet-orlando-g2,1.35 Turbo,2018,2023,https://en.wikipedia.org/wiki/Chevrolet_Orlando,confirmed,,
 chevrolet-s-10-2012-g3,2.4 Flexpower,2012,2016,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
 chevrolet-s-10-2012-g3,2.5 Ecotec,2014,now,https://en.wikipedia.org/wiki/Chevrolet_S-10,confirmed,,
@@ -744,6 +763,14 @@ chrysler-cirrus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no cha
 chrysler-concorde-g2,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
 chrysler-concorde-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
 chrysler-concorde-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
+chrysler-imperial-1926-g1,4.7 I6,1926,1928,https://en.wikipedia.org/wiki/Chrysler_Imperial,confirmed,,No output found for the larger six.
+chrysler-imperial-1926-g1,5.1 I6,1928,1930,https://en.wikipedia.org/wiki/Chrysler_Imperial,confirmed,,No output found for the larger six.
+chrysler-imperial-1931-g2,6.3 Straight-8,1931,1933,https://www.conceptcarz.com/w10316/chrysler-cl-custom-imperial.aspx,confirmed,,No output found for the smaller eight.
+chrysler-imperial-1931-g2,4.9 Straight-8,1932,1933,https://www.conceptcarz.com/w10316/chrysler-cl-custom-imperial.aspx,confirmed,,No output found for the smaller eight.
+chrysler-imperial-1934-g3,5.3 Straight-8,1934,1936,https://auto.howstuffworks.com/1934-1937-chrysler-airflow.htm,confirmed,,No output found for the larger eight.
+chrysler-imperial-1934-g3,6.3 Straight-8,1934,1936,https://auto.howstuffworks.com/1934-1937-chrysler-airflow.htm,confirmed,,No output found for the larger eight.
+chrysler-imperial-1937-g4,4.9 Straight-8,1937,1939,https://www.web.imperialclub.info/Yr/1937/specs.htm,confirmed,,1937 figures; no output found for the other eights.
+chrysler-imperial-1937-g4,5.3 Straight-8,1937,1939,https://www.web.imperialclub.info/Yr/1937/specs.htm,confirmed,,1937 figures; no output found for the other eights.
 chrysler-sebring-g4,2.4,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
 chrysler-sebring-g4,2.7 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
 chrysler-sebring-g4,3.5 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
@@ -768,6 +795,8 @@ citroen-c5-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change n
 citroen-c5-g2,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,3.0 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-c6-2016-g2,1.6 THP,2016,2023,https://fr.wikipedia.org/wiki/Citroën_C6_(2016),confirmed,,
+citroen-c6-2016-g2,1.8 THP,2016,2023,https://fr.wikipedia.org/wiki/Citroën_C6_(2016),confirmed,,
 citroen-saxo-g1,1.1,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
 citroen-saxo-g1,1.6 VTS 16V,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
 citroen-saxo-g1,1.5 Diesel,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
@@ -1120,6 +1149,9 @@ kia-carens-g4,1.4 T-GDi,2021,2023,https://en.wikipedia.org/wiki/Kia_Carens,confi
 kia-carens-g4,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,1.5 CRDi,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,Carens EV,2025,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-sephia-1997-g2,1.5,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
+kia-sephia-1997-g2,1.6,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
+kia-sephia-1997-g2,1.8,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
 mazda-323-familia-g1,0.8,1963,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
 mazda-323-familia-g1,1.0 SOHC,1965,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
 mazda-323-familia-g1,1.0 OHV,1967,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
@@ -1141,6 +1173,14 @@ mercury-capri-mk1-g1,2.8 V6,1974,1978,https://en.wikipedia.org/wiki/Mercury_Capr
 mg-mg3-2008-g1,1.4,2008,2011,https://en.wikipedia.org/wiki/MG3_(automobile),confirmed,,
 mini-john-cooper-works-gp-g1,1.6 Supercharged,2006,2006,https://en.wikipedia.org/wiki/Tritec_engine,confirmed,,
 mini-john-cooper-works-gp-g2,1.6 Turbo,2012,2014,https://en.wikipedia.org/wiki/Prince_engine,confirmed,,
+mitsubishi-colt-1000-g2,1.0,1963,1966,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
+mitsubishi-colt-1000-g2,1.1,1966,1968,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
+mitsubishi-colt-1000-g2,1.2,1968,1970,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
+mitsubishi-colt-1100f-g3,0.8,1965,1968,https://en.wikipedia.org/wiki/Mitsubishi_Colt_800,confirmed,,
+mitsubishi-colt-1100f-g3,1.0,1966,1969,https://en.wikipedia.org/wiki/Mitsubishi_Colt_800,confirmed,,
+mitsubishi-colt-1100f-g3,1.1,1968,1971,https://en.wikipedia.org/wiki/Mitsubishi_Colt_800,confirmed,,
+mitsubishi-colt-1500-g4,1.5,1965,1970,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
+mitsubishi-colt-600-g1,0.6,1962,1965,https://en.wikipedia.org/wiki/Mitsubishi_Colt_600,confirmed,,
 mitsubishi-mirage-g2,1.2,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.3,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.5,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
@@ -1211,6 +1251,14 @@ opel-rekord-g8,2.1 Diesel,1977,1978,https://en.wikipedia.org/wiki/Opel_Rekord_Se
 opel-rekord-g8,2.0 Diesel,1977,1982,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
 opel-rekord-g8,2.3 Diesel,1978,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
 opel-rekord-g8,2.3 Turbodiesel,1984,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+plymouth-belvedere-1951-g1,3.6 Flathead I6,1951,1953,https://en.wikipedia.org/wiki/Plymouth_Belvedere,confirmed,,
+renault-kaptur-g1,1.6,2016,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
+renault-kaptur-g1,2.0,2016,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
+renault-kaptur-g1,1.3 Turbo,2020,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
+studebaker-champion-1942-g2,2.8 I6,1942,1946,https://macsmotorcitygarage.com/studebakers-forgotten-year-1946/,confirmed,,
+studebaker-commander-1937-g2,3.7 I6,1937,1942,https://blog.consumerguide.com/1938-studebaker-state-commander/,confirmed,,Output is the 1938 figure.
+studebaker-president-1934-g2,4.1 Straight-8,1934,1940,https://www.conceptcarz.com/s17060/studebaker-president.aspx,confirmed,,
+studebaker-president-1941-g3,4.1 Straight-8,1941,1942,https://curbsideclassic.com/curbside-classics-american/curbside-classic-1941-studebaker-president-skyway-cruising-sedan-the-ex-president-2,confirmed,,
 toyota-chaser-x30-g1,1.8 3T-U / 13T-U,1977,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x30-g1,2.0 18R-U,1977,1978,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x30-g1,2.0 21R-U,1978,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
@@ -1225,6 +1273,11 @@ toyota-chaser-x60-g2,2.0 M-TEU Turbo I6,1981,1984,https://ja.wikipedia.org/wiki/
 toyota-chaser-x60-g2,2.8 5M-EU I6,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x60-g2,2.2 L Diesel,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x60-g2,2.4 2L-TE Turbodiesel,1982,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x70-g3,1.8 1S-U,1984,1988,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,No output found for the 1.8.
+toyota-chaser-x70-g3,2.0 1G-EU,1984,1988,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,No output found for the 1.8.
+toyota-chaser-x70-g3,2.0 Turbo M-TEU,1984,1985,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,No output found for the 1.8.
+toyota-chaser-x70-g3,2.0 1G-GEU,1984,1988,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,No output found for the 1.8.
+toyota-chaser-x70-g3,2.0 Twin Turbo 1G-GTEU,1985,1988,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,No output found for the 1.8.
 toyota-chaser-x80-g4,1.8 4S-Fi / 4S-FE,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
 toyota-chaser-x80-g4,2.0 1G-FE I6,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
 toyota-chaser-x80-g4,2.0 1G-GE I6,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
@@ -1646,11 +1699,11 @@ mini-cooper-hatch-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Mini,to check,202
 mini-cooper-hatch-g2,1.6 Diesel,,,https://en.wikipedia.org/wiki/Mini,to check,2027-01-02,
 mitsubishi-3000gt-gto-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,to check,2027-01-02,
 mitsubishi-3000gt-gto-g1,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,to check,2027-01-02,
-mitsubishi-colt-g1,1.1,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
-mitsubishi-colt-g1,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-g1,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-g1,1.5 Turbo CZT,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-g1,1.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
+mitsubishi-colt-2002-g10,1.1,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
+mitsubishi-colt-2002-g10,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
+mitsubishi-colt-2002-g10,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
+mitsubishi-colt-2002-g10,1.5 Turbo CZT,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
+mitsubishi-colt-2002-g10,1.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
 mitsubishi-delica-d-5-g1,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
 mitsubishi-delica-d-5-g1,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
 mitsubishi-delica-d-5-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
@@ -4733,11 +4786,11 @@ oldsmobile-98-g3,(none listed),,,https://en.wikipedia.org/wiki/Oldsmobile_98,to 
 peugeot-403-g1,1.3,,,https://en.wikipedia.org/wiki/Peugeot_403,to check,2027-01-15,
 peugeot-403-g1,1.5,,,https://en.wikipedia.org/wiki/Peugeot_403,to check,2027-01-15,
 peugeot-403-g1,1.8 Diesel,,,https://en.wikipedia.org/wiki/Peugeot_403,to check,2027-01-15,
-plymouth-belvedere-g1,3.6 Flathead I6,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-02-04,
-plymouth-belvedere-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-02-04,
-plymouth-belvedere-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
-plymouth-belvedere-g1,6.3 383 V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
-plymouth-belvedere-g1,7.0 426 Hemi V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
+plymouth-belvedere-1954-g2,3.6 Flathead I6,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-02-04,
+plymouth-belvedere-1954-g2,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-02-04,
+plymouth-belvedere-1954-g2,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
+plymouth-belvedere-1954-g2,6.3 383 V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
+plymouth-belvedere-1954-g2,7.0 426 Hemi V8,,,https://en.wikipedia.org/wiki/Plymouth_Belvedere,to check,2027-01-15,
 plymouth-fury-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Plymouth_Fury,to check,2027-02-27,
 plymouth-fury-g1,5.0 303 V8,,,https://en.wikipedia.org/wiki/Plymouth_Fury,to check,2027-01-15,
 plymouth-fury-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Plymouth_Fury,to check,2027-01-15,
