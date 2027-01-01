@@ -78748,6 +78748,183 @@
     ]
   },
   {
+    "id": "ford-taurus-sho-g2",
+    "make": "Ford",
+    "model": "Taurus SHO",
+    "generation": 2,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-taurus-sho-g2.webp",
+    "aliases": [
+      "SHO"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.0 Yamaha V6",
+        "displacement_cc": 2986,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          220,
+          220
+        ],
+        "start": 1992,
+        "end": 1995
+      },
+      {
+        "name": "3.2 Yamaha V6",
+        "displacement_cc": 3191,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          220,
+          220
+        ],
+        "start": 1993,
+        "end": 1995
+      }
+    ]
+  },
+  {
+    "id": "ford-taurus-sho-g3",
+    "make": "Ford",
+    "model": "Taurus SHO",
+    "generation": 3,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1996,
+    "production_end": 1999,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 235,
+    "power_output_hp_max": 235,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-taurus-sho-g3.webp",
+    "aliases": [
+      "SHO"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.4 Yamaha V8",
+        "displacement_cc": 3392,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          235,
+          235
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ford-taurus-sho-g4",
+    "make": "Ford",
+    "model": "Taurus SHO",
+    "generation": 4,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2010,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 365,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-taurus-sho-g4.webp",
+    "aliases": [
+      "SHO"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.5 EcoBoost V6",
+        "displacement_cc": 3496,
+        "cylinders": 6,
+        "aspiration": "Turbocharged",
+        "hp": [
+          365,
+          365
+        ]
+      }
+    ]
+  },
+  {
     "id": "ford-tempo-g1",
     "make": "Ford",
     "model": "Tempo",
@@ -146114,6 +146291,118 @@
         "displacement_cc": 1496,
         "cylinders": 3,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "mini-john-cooper-works-g2",
+    "make": "MINI",
+    "model": "John Cooper Works",
+    "generation": 2,
+    "brands": [
+      "MINI"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2008,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 208,
+    "power_output_hp_max": 208,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mini-john-cooper-works-g2.webp",
+    "aliases": [
+      "JCW"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.6 Turbo",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          208,
+          208
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mini-john-cooper-works-g3",
+    "make": "MINI",
+    "model": "John Cooper Works",
+    "generation": 3,
+    "brands": [
+      "MINI"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 228,
+    "power_output_hp_max": 228,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mini-john-cooper-works-g3.webp",
+    "aliases": [
+      "JCW"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          228,
+          228
+        ]
       }
     ]
   },
