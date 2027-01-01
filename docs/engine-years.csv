@@ -725,11 +725,72 @@ chevrolet-onix-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,can't confi
 chevrolet-onix-g2,1.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Onix,can't confirm,2027-01-04,The article lists these engines without years for each.
 chevrolet-spark-g2,1.0,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,can't confirm,2027-01-04,The article lists these engines without years for each.
 chevrolet-spark-g2,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,can't confirm,2027-01-04,The article lists these engines without years for each.
+chrysler-lebaron-g3,2.5,1987,1995,https://en.wikipedia.org/wiki/Chrysler_LeBaron,confirmed,,The turbo engines' start years are not given.
+chrysler-lebaron-g3,2.5 Turbo,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,can't confirm,2027-01-04,The turbo engines' start years are not given.
+chrysler-lebaron-g3,2.2 Turbo II,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,can't confirm,2027-01-04,The turbo engines' start years are not given.
+chrysler-lebaron-g3,3.0 V6,1989,1995,https://en.wikipedia.org/wiki/Chrysler_LeBaron,confirmed,,The turbo engines' start years are not given.
+chrysler-tc-by-maserati-g1,2.2 Turbo,1989,1989,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,confirmed,,The Maserati engine's end year is not given.
+chrysler-tc-by-maserati-g1,2.2 16V Turbo (Maserati),,,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,can't confirm,2027-01-04,The Maserati engine's end year is not given.
+chrysler-tc-by-maserati-g1,3.0 V6,1990,1991,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,fixed,2027-05-05,The Maserati engine's end year is not given.
+citroen-ax-g1,1.0,,,https://de.wikipedia.org/wiki/Citroën_AX,can't confirm,2027-01-04,The article gives start years only.
+citroen-ax-g1,1.4 GTi,,,https://de.wikipedia.org/wiki/Citroën_AX,can't confirm,2027-01-04,The article gives start years only.
+citroen-ax-g1,1.5 Diesel,,,https://de.wikipedia.org/wiki/Citroën_AX,can't confirm,2027-01-04,The article gives start years only.
+citroen-berlingo-g3,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citroën_Berlingo,can't confirm,2027-01-04,The article lists these engines without years for each.
+citroen-berlingo-g3,1.5 BlueHDi,,,https://en.wikipedia.org/wiki/Citroën_Berlingo,can't confirm,2027-01-04,The article lists these engines without years for each.
+citroen-cx-g1,2.0,,,https://de.wikipedia.org/wiki/Citroën_CX,can't confirm,2027-01-04,The other engines' end years are not given.
+citroen-cx-g1,2.4,1977,1983,https://de.wikipedia.org/wiki/Citroën_CX,confirmed,,The other engines' end years are not given.
+citroen-cx-g1,2.5 GTi Turbo,1984,1989,https://de.wikipedia.org/wiki/Citroën_CX,confirmed,,The other engines' end years are not given.
+citroen-cx-g1,2.5 Turbo Diesel,,,https://de.wikipedia.org/wiki/Citroën_CX,can't confirm,2027-01-04,The other engines' end years are not given.
+dacia-logan-g2,0.9 TCe,,,https://de.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-04,The article lists these engines without years for each.
+dacia-logan-g2,1.2,,,https://de.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-04,The article lists these engines without years for each.
+dacia-logan-g2,1.5 dCi,,,https://de.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-04,The article lists these engines without years for each.
+daewoo-lemans-racer-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,can't confirm,2027-01-04,"The article ends these engines in 1994, our car in 1997."
+daewoo-lemans-racer-g1,1.6,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,can't confirm,2027-01-04,"The article ends these engines in 1994, our car in 1997."
+daewoo-lemans-racer-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,can't confirm,2027-01-04,"The article ends these engines in 1994, our car in 1997."
+daewoo-royale-g1,1.9,,,https://en.wikipedia.org/wiki/Daewoo_Royale,can't confirm,2027-01-04,The article lists these engines without years for each.
+daewoo-royale-g1,2.0,,,https://en.wikipedia.org/wiki/Daewoo_Royale,can't confirm,2027-01-04,The article lists these engines without years for each.
 dodge-challenger-g3,3.5 V6,2008,2010,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-02-13,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,3.6 Pentastar V6,2011,2023,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-01-04,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,6.4 Hemi 392,2011,2023,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,6.1 Hemi SRT8,2008,2010,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,,Hellcat from 2015; the 250 hp V6 ended in 2010.
+dodge-colt-g1,1.4,,,https://en.wikipedia.org/wiki/Dodge_Colt,can't confirm,2027-01-04,The article lists these engines without years for each.
+dodge-colt-g1,1.6,,,https://en.wikipedia.org/wiki/Dodge_Colt,can't confirm,2027-01-04,The article lists these engines without years for each.
+dodge-colt-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Dodge_Colt,can't confirm,2027-01-04,The article lists these engines without years for each.
+dodge-daytona-g1,2.2,,,https://en.wikipedia.org/wiki/Dodge_Daytona,can't confirm,2027-01-04,The 2.2's end year is not given.
+dodge-daytona-g1,2.5,1986,1993,https://en.wikipedia.org/wiki/Dodge_Daytona,confirmed,,The 2.2's end year is not given.
+dodge-daytona-g1,3.0 V6,1990,1993,https://en.wikipedia.org/wiki/Dodge_Daytona,fixed,2027-05-05,The 2.2's end year is not given.
+dodge-daytona-g1,2.2 Turbo,,,https://en.wikipedia.org/wiki/Dodge_Daytona,can't confirm,2027-01-04,The 2.2's end year is not given.
+dodge-durango-g3,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Dodge_Durango,can't confirm,2027-01-04,The article lists these engines without years for each.
+dodge-durango-g3,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,can't confirm,2027-01-04,The article lists these engines without years for each.
+dodge-ramcharger-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,can't confirm,2027-01-04,The six-cylinder's years are not given.
+dodge-ramcharger-g1,5.2 318 V8,1974,1993,https://en.wikipedia.org/wiki/Dodge_Ramcharger,confirmed,,The six-cylinder's years are not given.
+dodge-ramcharger-g1,5.9 360 V8,1974,1993,https://en.wikipedia.org/wiki/Dodge_Ramcharger,confirmed,,The six-cylinder's years are not given.
+fiat-500x-g1,1.0 FireFly Turbo,2018,now,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,1.3 FireFly Turbo,2018,2022,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,1.4 MultiAir Turbo,2014,2018,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,2.4 Tigershark,,,https://de.wikipedia.org/wiki/Fiat_500X,can't confirm,2027-01-04,The 2.4 is not in the article's table.
+fiat-500x-g1,1.6 Multijet,2014,2022,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,1.6 E-torQ,2014,2019,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,1.5 Hybrid,2022,now,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,1.3 Multijet,2014,2021,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-500x-g1,2.0 Multijet,2014,2019,https://de.wikipedia.org/wiki/Fiat_500X,confirmed,,The 2.4 is not in the article's table.
+fiat-argo-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Argo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-argo-g1,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Argo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-argo-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Argo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-croma-g1,2.0,,,https://en.wikipedia.org/wiki/Fiat_Croma,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-croma-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Fiat_Croma,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-croma-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Fiat_Croma,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-croma-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Fiat_Croma,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-cronos-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Cronos,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-cronos-g1,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Cronos,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-cronos-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Cronos,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-mobi-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Mobi,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-mobi-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Mobi,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-tipo-g1,1.1,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-tipo-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-tipo-g1,2.0 16V,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
+fiat-tipo-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Fiat_Tipo,can't confirm,2027-01-04,The article lists these engines without years for each.
 ford-transit-g7,3.7 V6,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,3.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
 ford-transit-g7,2.0 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Transit,fixed,2027-01-04,E-Transit built from November 2021.
@@ -781,6 +842,8 @@ audi-a8-g1,3.7 V8,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 
 audi-a8-g1,4.2 V8,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
 audi-a8-g1,6.0 W12,2001,2002,https://en.wikipedia.org/wiki/Audi_A8,fixed,2027-01-06,W12 only from 2001.
 audi-a8-g1,2.5 TDI,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
+chevrolet-traverse-g2,2.0 Turbo,2018,2019,https://en.wikipedia.org/wiki/Chevrolet_Traverse,fixed,2027-01-07,
+chevrolet-traverse-g2,3.6 V6,2018,2023,https://en.wikipedia.org/wiki/Chevrolet_Traverse,confirmed,,
 toyota-4runner-g5,2.7 2TR-FE,2009,2010,https://en.wikipedia.org/wiki/Toyota_TR_engine,fixed,2027-01-07,
 toyota-4runner-g5,4.0 1GR-FE V6,2009,2024,https://en.wikipedia.org/wiki/Toyota_TR_engine,confirmed,,
 alfa-romeo-mito-g1,1.4,,,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,no change needed,,Source gives the 2011 start; end taken from the car's own production.
@@ -815,6 +878,10 @@ chevrolet-silverado-g4,3.0 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevro
 chevrolet-silverado-g4,6.6 Duramax,2020,now,https://en.wikipedia.org/wiki/Chevrolet_Silverado,fixed,2027-01-11,
 chevrolet-silverado-g4,4.3 V6,2019,2021,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
 chevrolet-silverado-g4,6.6 V8,2020,2026,https://en.wikipedia.org/wiki/Chevrolet_Silverado,confirmed,,
+fiat-panda-g3,1.2,2011,2020,https://de.wikipedia.org/wiki/Fiat_Panda,confirmed,,
+fiat-panda-g3,0.9 TwinAir,2011,2022,https://de.wikipedia.org/wiki/Fiat_Panda,confirmed,,
+fiat-panda-g3,1.0 Mild Hybrid,2020,now,https://de.wikipedia.org/wiki/Fiat_Panda,fixed,2027-03-16,
+fiat-panda-g3,1.3 Multijet,2012,2018,https://de.wikipedia.org/wiki/Fiat_Panda,fixed,2027-01-11,
 ford-econoline-e-series-g4,4.9 I6,1992,1996,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,4.2 V6,1997,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,no change needed,,"6-cylinders ended in 2003, diesels in 2010."
@@ -1069,6 +1136,13 @@ chevrolet-s-10-blazer-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrole
 chevrolet-s-10-blazer-g1,2.5 Iron Duke,1985,1988,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
 daewoo-matiz-g1,0.8,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,no change needed,,4-cylinder introduced in 2002.
 daewoo-matiz-g1,1.0,2002,2005,https://en.wikipedia.org/wiki/Chevrolet_Spark,fixed,2027-03-15,4-cylinder introduced in 2002.
+fiat-tipo-g2,1.4,2015,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
+fiat-tipo-g2,1.0 FireFly Turbo,2021,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-03-16,
+fiat-tipo-g2,1.5 Hybrid,2022,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-04-21,
+fiat-tipo-g2,1.3 Multijet,2015,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
+fiat-tipo-g2,1.6 Multijet,2015,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
+fiat-tipo-g2,1.4 T-Jet,2016,2020,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
+fiat-tipo-g2,1.6 E.torQ,2016,2020,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
 hyundai-matrix-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.8,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.5 CRDi,2001,2005,https://de.wikipedia.org/wiki/Hyundai_Matrix,fixed,2027-03-16,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
@@ -1123,6 +1197,11 @@ mercedes-benz-w108-g1,4.5 V8,1971,1972,https://de.wikipedia.org/wiki/Mercedes-Be
 toyota-celica-camry-g1,1.6 12T-U,1979,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,,
 toyota-celica-camry-g1,1.8 13T-U,1979,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,,
 toyota-celica-camry-g1,1.8 3T-EU,1980,1982,https://en.wikipedia.org/wiki/Toyota_T_engine,confirmed,2027-04-10,
+fiat-500l-g1,1.4,2012,2022,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
+fiat-500l-g1,1.4 T-Jet,2014,2018,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
+fiat-500l-g1,0.9 TwinAir,2012,2018,https://de.wikipedia.org/wiki/Fiat_500L,fixed,2027-04-13,
+fiat-500l-g1,1.3 Multijet,2012,2022,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
+fiat-500l-g1,1.6 Multijet,2013,2020,https://de.wikipedia.org/wiki/Fiat_500L,confirmed,,
 toyota-innova-g1,2.0 1TR,2004,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.7 2TR,2005,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.5 D-4D,2004,2016,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
@@ -1143,12 +1222,21 @@ bmw-7-series-g2,735i 3.5,1986,1992,https://de.wikipedia.org/wiki/BMW_E32,confirm
 bmw-7-series-g2,740i 4.0 V8,1992,1994,https://de.wikipedia.org/wiki/BMW_E32,fixed,2027-04-30,
 bmw-7-series-g2,750i 5.0 V12,1987,1994,https://de.wikipedia.org/wiki/BMW_E32,confirmed,,
 bmw-7-series-g2,730i 3.0 V8,1992,1994,https://de.wikipedia.org/wiki/BMW_E32,fixed,2027-04-30,
+dodge-dakota-g1,2.5,1989,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,confirmed,,
+dodge-dakota-g1,3.9 V6,1987,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,confirmed,,
+dodge-dakota-g1,5.2 318 V8,1991,1996,https://en.wikipedia.org/wiki/Dodge_Dakota,fixed,2027-04-30,
+dodge-dakota-g1,2.2,1987,1988,https://en.wikipedia.org/wiki/Dodge_Dakota,confirmed,,
 audi-coupe-g2,2.0,1989,1991,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.3 20V,1988,1992,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.8 V6,1990,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
 audi-coupe-g2,2.0 E,1989,1996,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.3 E,1988,1994,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
 audi-coupe-g2,2.6 V6,1992,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
+dodge-shadow-g1,2.2,1987,1994,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
+dodge-shadow-g1,2.5,1988,1994,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
+dodge-shadow-g1,2.2 Turbo,1987,1990,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
+dodge-shadow-g1,3.0 V6,1992,1994,https://en.wikipedia.org/wiki/Dodge_Shadow,fixed,2027-05-05,
+dodge-shadow-g1,2.5 Turbo,1989,1992,https://en.wikipedia.org/wiki/Dodge_Shadow,confirmed,,
 isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
@@ -1275,6 +1363,11 @@ chevrolet-silverado-g1,6.6 Duramax,2001,2006,https://en.wikipedia.org/wiki/Chevr
 chevrolet-silverado-g1,8.1 V8,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,6.0 V8 High Output,2004,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+fiat-regata-g1,1.3,1983,1989,https://de.wikipedia.org/wiki/Fiat_Regata,confirmed,,
+fiat-regata-g1,1.5,1983,1989,https://de.wikipedia.org/wiki/Fiat_Regata,confirmed,,
+fiat-regata-g1,1.6,1983,1990,https://de.wikipedia.org/wiki/Fiat_Regata,confirmed,,
+fiat-regata-g1,1.9 Diesel,1984,1989,https://de.wikipedia.org/wiki/Fiat_Regata,fixed,2027-06-27,
+fiat-regata-g1,1.7 Diesel,1983,1989,https://de.wikipedia.org/wiki/Fiat_Regata,fixed,2027-06-27,
 gmc-sierra-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
@@ -1900,9 +1993,13 @@ chevrolet-suburban-g6,6.6 402 V8,1971,1972,https://en.wikipedia.org/wiki/Chevrol
 chevrolet-tahoe-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
+chevrolet-tahoe-g4,5.3 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,confirmed,,
+chevrolet-tahoe-g4,6.2 V8,2015,2020,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,confirmed,,
 chrysler-300-g1,2.7 V6,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
 chrysler-300-g1,3.5 V6,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
 chrysler-300-g1,5.7 Hemi V8,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
+chrysler-300-g2,3.6 Pentastar V6,2011,2023,https://en.wikipedia.org/wiki/Chrysler_300,confirmed,,
+chrysler-300-g2,5.7 Hemi V8,2011,2023,https://en.wikipedia.org/wiki/Chrysler_300,confirmed,,
 chrysler-300-srt8-g1,6.1 Hemi V8,2005,2010,https://en.wikipedia.org/wiki/Chrysler_300,confirmed,,
 chrysler-300-srt8-g2,6.4 Hemi V8,2011,2021,https://en.wikipedia.org/wiki/Chrysler_300,confirmed,,
 chrysler-cirrus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder returned for 2000; V6 throughout.
@@ -1932,6 +2029,8 @@ chrysler-new-yorker-1969-g8,7.2 440 V8,1969,1973,https://en.wikipedia.org/wiki/C
 chrysler-new-yorker-1974-g9,7.2 440 V8,1974,1978,https://en.wikipedia.org/wiki/Chrysler_New_Yorker,confirmed,,
 chrysler-new-yorker-1974-g9,6.6 400 V8,1974,1978,https://en.wikipedia.org/wiki/Chrysler_New_Yorker,confirmed,,
 chrysler-new-yorker-1974-g9,5.9 360 V8,1978,1978,https://en.wikipedia.org/wiki/Chrysler_New_Yorker,confirmed,,
+chrysler-pacifica-g2,3.6 Pentastar V6,2017,now,https://en.wikipedia.org/wiki/Chrysler_Pacifica_(minivan),confirmed,,
+chrysler-pacifica-g2,3.6 PHEV,2017,2026,https://en.wikipedia.org/wiki/Chrysler_Pacifica_(minivan),confirmed,,
 chrysler-sebring-g4,2.4,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
 chrysler-sebring-g4,2.7 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
 chrysler-sebring-g4,3.5 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
@@ -1963,8 +2062,26 @@ chrysler-town-and-country-wagon-1982-g9,2.2,1982,1988,https://en.wikipedia.org/w
 chrysler-town-and-country-wagon-1982-g9,2.6,1982,1985,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(1941%E2%80%931988),confirmed,,"Where no power is listed, no source gave it for this car."
 chrysler-town-and-country-wagon-1982-g9,2.2 Turbo,1984,1988,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(1941%E2%80%931988),confirmed,,"Where no power is listed, no source gave it for this car."
 chrysler-town-and-country-wagon-1982-g9,2.5,1986,1988,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(1941%E2%80%931988),confirmed,,"Where no power is listed, no source gave it for this car."
+citroen-bx-g1,1.4,1982,1994,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.9 GTi 16V,1987,1992,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.9 Diesel,1983,1992,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.8 Turbo Diesel,1988,1994,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.1,1986,1991,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.6,1982,1994,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.9,1985,1994,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
+citroen-bx-g1,1.8 Diesel,1985,1992,https://de.wikipedia.org/wiki/Citroën_BX,confirmed,,
 citroen-c1-g1,1.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
 citroen-c1-g1,1.4 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
+citroen-c3-aircross-g1,1.2 PureTech,2017,2024,https://de.wikipedia.org/wiki/Citroën_C3_Aircross,confirmed,,
+citroen-c3-aircross-g1,1.5 BlueHDi,2018,2024,https://de.wikipedia.org/wiki/Citroën_C3_Aircross,confirmed,,
+citroen-c3-aircross-g1,1.6 BlueHDi,2017,2018,https://de.wikipedia.org/wiki/Citroën_C3_Aircross,confirmed,,
+citroen-c3-g3,1.2 PureTech,2016,2024,https://en.wikipedia.org/wiki/Citroën_C3,confirmed,,
+citroen-c3-g3,1.2 PureTech Turbo,2016,2024,https://en.wikipedia.org/wiki/Citroën_C3,confirmed,,
+citroen-c3-g3,1.5 BlueHDi,2018,2024,https://en.wikipedia.org/wiki/Citroën_C3,confirmed,,
+citroen-c3-g3,1.6 BlueHDi,2016,2018,https://en.wikipedia.org/wiki/Citroën_C3,confirmed,,
+citroen-c4-cactus-g1,1.2 PureTech,2014,2020,https://de.wikipedia.org/wiki/Citroën_C4_Cactus,confirmed,,
+citroen-c4-cactus-g1,1.6 BlueHDi,2014,2018,https://de.wikipedia.org/wiki/Citroën_C4_Cactus,confirmed,,
+citroen-c4-cactus-g1,1.5 BlueHDi,2018,2020,https://de.wikipedia.org/wiki/Citroën_C4_Cactus,confirmed,,
 citroen-c4-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
 citroen-c4-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
 citroen-c4-g1,2.0 VTS,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
@@ -1975,6 +2092,16 @@ citroen-c4-picasso-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picass
 citroen-c4-picasso-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
 citroen-c4-picasso-g1,1.6 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
 citroen-c4-picasso-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c4-picasso-spacetourer-g2,1.2 PureTech,2015,2022,https://de.wikipedia.org/wiki/Citroën_C4_Picasso,confirmed,,
+citroen-c4-picasso-spacetourer-g2,1.6 THP,2013,2018,https://de.wikipedia.org/wiki/Citroën_C4_Picasso,confirmed,,
+citroen-c4-picasso-spacetourer-g2,1.6 BlueHDi,2013,2018,https://de.wikipedia.org/wiki/Citroën_C4_Picasso,confirmed,,
+citroen-c4-picasso-spacetourer-g2,2.0 BlueHDi,2013,2022,https://de.wikipedia.org/wiki/Citroën_C4_Picasso,confirmed,,
+citroen-c4-picasso-spacetourer-g2,1.5 BlueHDi,2018,2022,https://de.wikipedia.org/wiki/Citroën_C4_Picasso,confirmed,,
+citroen-c5-aircross-g1,1.2 PureTech,2019,2025,https://de.wikipedia.org/wiki/Citroën_C5_Aircross,confirmed,,
+citroen-c5-aircross-g1,1.6 PureTech,2019,2021,https://de.wikipedia.org/wiki/Citroën_C5_Aircross,confirmed,,
+citroen-c5-aircross-g1,1.5 BlueHDi,2019,2024,https://de.wikipedia.org/wiki/Citroën_C5_Aircross,confirmed,,
+citroen-c5-aircross-g1,2.0 BlueHDi,2019,2020,https://de.wikipedia.org/wiki/Citroën_C5_Aircross,confirmed,,
+citroen-c5-aircross-g1,Hybrid 225 PHEV,2019,2024,https://de.wikipedia.org/wiki/Citroën_C5_Aircross,confirmed,,
 citroen-c5-g2,1.6 THP,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
@@ -2002,9 +2129,27 @@ citroen-xsara-picasso-g1,1.6,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_
 citroen-xsara-picasso-g1,1.8,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
 citroen-xsara-picasso-g1,2.0,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
 citroen-xsara-picasso-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
+dacia-dokker-g1,1.6,2012,2019,https://de.wikipedia.org/wiki/Dacia_Dokker,confirmed,,
+dacia-dokker-g1,1.2 TCe,2013,2019,https://de.wikipedia.org/wiki/Dacia_Dokker,confirmed,,
+dacia-dokker-g1,1.5 dCi,2012,2021,https://de.wikipedia.org/wiki/Dacia_Dokker,confirmed,,
+dacia-dokker-g1,1.3 TCe,2019,2021,https://de.wikipedia.org/wiki/Dacia_Dokker,confirmed,,
+dacia-duster-g2,1.0 TCe,2019,2024,https://de.wikipedia.org/wiki/Dacia_Duster,confirmed,,
+dacia-duster-g2,1.3 TCe,2019,2024,https://de.wikipedia.org/wiki/Dacia_Duster,confirmed,,
+dacia-duster-g2,1.5 dCi,2018,2024,https://de.wikipedia.org/wiki/Dacia_Duster,confirmed,,
+dacia-duster-g2,1.6 SCe,2018,2019,https://de.wikipedia.org/wiki/Dacia_Duster,confirmed,,
+dacia-duster-g2,1.2 TCe,2018,2018,https://de.wikipedia.org/wiki/Dacia_Duster,confirmed,,
+dacia-lodgy-g1,1.6,2012,2020,https://de.wikipedia.org/wiki/Dacia_Lodgy,confirmed,,
+dacia-lodgy-g1,1.2 TCe,2012,2018,https://de.wikipedia.org/wiki/Dacia_Lodgy,confirmed,,
+dacia-lodgy-g1,1.5 dCi,2012,2022,https://de.wikipedia.org/wiki/Dacia_Lodgy,confirmed,,
+dacia-lodgy-g1,1.3 TCe,2019,2022,https://de.wikipedia.org/wiki/Dacia_Lodgy,confirmed,,
 dacia-logan-g1,1.4,,,https://auto-data.net/en/dacia-logan-i-facelift-2008-1.6-16v-105hp-43235,no change needed,,105 PS engine from 2006 into 2010; diesel from 2005.
 dacia-logan-g1,1.6,,,https://auto-data.net/en/dacia-logan-i-facelift-2008-1.6-16v-105hp-43235,no change needed,,105 PS engine from 2006 into 2010; diesel from 2005.
 dacia-logan-g1,1.5 dCi,,,https://auto-data.net/en/dacia-logan-i-facelift-2008-1.6-16v-105hp-43235,no change needed,,105 PS engine from 2006 into 2010; diesel from 2005.
+dacia-sandero-g2,0.9 TCe,2012,2020,https://de.wikipedia.org/wiki/Dacia_Sandero,confirmed,,
+dacia-sandero-g2,1.2,2012,2017,https://de.wikipedia.org/wiki/Dacia_Sandero,confirmed,,
+dacia-sandero-g2,1.5 dCi,2012,2020,https://de.wikipedia.org/wiki/Dacia_Sandero,confirmed,,
+dacia-sandero-g2,1.0 SCe,2017,2020,https://de.wikipedia.org/wiki/Dacia_Sandero,confirmed,,
+dacia-sandero-g2,1.0 TCe,2020,2020,https://de.wikipedia.org/wiki/Dacia_Sandero,confirmed,,
 daewoo-gentra-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,no change needed,,One engine.
 daewoo-korando-g1,2.3,,,https://www.auto-data.net/en/daewoo-korando-kj-3.2-209hp-automatic-16352,no change needed,,Petrol and diesel versions listed for 1999–2001.
 daewoo-korando-g1,3.2 I6,,,https://www.auto-data.net/en/daewoo-korando-kj-3.2-209hp-automatic-16352,no change needed,,Petrol and diesel versions listed for 1999–2001.
@@ -2016,6 +2161,12 @@ dodge-avenger-g2,2.4,,,https://en.wikipedia.org/wiki/Dodge_Avenger,no change nee
 dodge-avenger-g2,2.7 V6,,,https://en.wikipedia.org/wiki/Dodge_Avenger,no change needed,,4-cylinder and V6 throughout.
 dodge-avenger-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Dodge_Avenger,no change needed,,4-cylinder and V6 throughout.
 dodge-avenger-g2,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Dodge_Avenger,no change needed,,4-cylinder and V6 throughout.
+dodge-caravan-g1,2.2,1984,1987,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-caravan-g1,2.6,1984,1987,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-caravan-g1,3.0 V6,1987,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-caravan-g1,3.3 V6,1990,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-caravan-g1,2.5,1987,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-caravan-g1,2.5 Turbo,1989,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
 dodge-caravan-g3,2.4,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,4-cylinder and V6s listed 1996–2000.
 dodge-caravan-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,4-cylinder and V6s listed 1996–2000.
 dodge-caravan-g3,3.3 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,4-cylinder and V6s listed 1996–2000.
@@ -2024,6 +2175,9 @@ dodge-challenger-srt-hellcat-g1,6.2 Supercharged V8,2014,2023,https://en.wikiped
 dodge-charger-g6,2.7 V6,,,https://en.wikipedia.org/wiki/Dodge_Charger_(2006),no change needed,,V6 and V8 engines all sold to 2010.
 dodge-charger-g6,3.5 V6,,,https://en.wikipedia.org/wiki/Dodge_Charger_(2006),no change needed,,V6 and V8 engines all sold to 2010.
 dodge-charger-g6,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Charger_(2006),no change needed,,V6 and V8 engines all sold to 2010.
+dodge-charger-g7,3.6 Pentastar V6,2011,2023,https://en.wikipedia.org/wiki/Dodge_Charger_(2005),confirmed,,
+dodge-charger-g7,5.7 Hemi V8,2011,2023,https://en.wikipedia.org/wiki/Dodge_Charger_(2005),confirmed,,
+dodge-charger-g7,6.4 Hemi 392,2012,2023,https://en.wikipedia.org/wiki/Dodge_Charger_(2005),confirmed,,
 dodge-charger-srt-hellcat-g1,6.2 Supercharged V8,2014,2023,https://en.wikipedia.org/wiki/Dodge_Charger_(2005),confirmed,,
 dodge-charger-srt8-g1,6.1 Hemi V8,2005,2010,https://en.wikipedia.org/wiki/Dodge_Charger_(2005),confirmed,,
 dodge-d-series-1961-g1,2.8 Slant-6,1961,1965,https://en.wikipedia.org/wiki/Dodge_D_series,confirmed,,"Where no power is listed, no source gave it for this truck."
@@ -2069,6 +2223,11 @@ dodge-durango-g1,4.7 V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,no change 
 dodge-durango-g1,5.9 V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,no change needed,,"V6 from 1999, V8 throughout."
 dodge-durango-srt-g1,6.4 Hemi V8,2017,2024,https://en.wikipedia.org/wiki/Dodge_Durango,confirmed,,
 dodge-durango-srt-hellcat-g1,6.2 Supercharged V8,2020,now,https://en.wikipedia.org/wiki/Dodge_Durango,confirmed,,
+dodge-dynasty-g1,2.5,1988,1993,https://en.wikipedia.org/wiki/Dodge_Dynasty,confirmed,,
+dodge-dynasty-g1,3.0 V6,1988,1993,https://en.wikipedia.org/wiki/Dodge_Dynasty,confirmed,,
+dodge-dynasty-g1,3.3 V6,1990,1993,https://en.wikipedia.org/wiki/Dodge_Dynasty,confirmed,,
+dodge-grand-caravan-g1,2.5,1987,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g1,3.0 V6,1987,1990,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
 dodge-grand-caravan-g2,2.5 I4,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
 dodge-grand-caravan-g2,3.0 V6,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
 dodge-grand-caravan-g2,3.3 V6,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
@@ -2100,12 +2259,25 @@ dodge-magnum-srt8-g1,6.1 Hemi V8,2005,2008,https://en.wikipedia.org/wiki/Dodge_M
 dodge-nitro-g1,3.7 V6,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
 dodge-nitro-g1,4.0 V6,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
 dodge-nitro-g1,2.8 CRD,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
+dodge-omni-g1,1.7 VW,1978,1983,https://en.wikipedia.org/wiki/Dodge_Omni,confirmed,,
+dodge-omni-g1,2.2,1981,1990,https://en.wikipedia.org/wiki/Dodge_Omni,confirmed,,
+dodge-omni-g1,2.2 Turbo GLHS,1985,1986,https://en.wikipedia.org/wiki/Dodge_Omni,confirmed,,
+dodge-omni-g1,1.6,1983,1986,https://en.wikipedia.org/wiki/Dodge_Omni,confirmed,,
+dodge-ram-g1,3.7 Slant-6,1981,1987,https://en.wikipedia.org/wiki/Dodge_Ram,confirmed,,
+dodge-ram-g1,3.9 V6,1988,1993,https://en.wikipedia.org/wiki/Dodge_Ram,confirmed,,
+dodge-ram-g1,5.2 318 V8,1981,1993,https://en.wikipedia.org/wiki/Dodge_Ram,confirmed,,
+dodge-ram-g1,5.9 360 V8,1981,1993,https://en.wikipedia.org/wiki/Dodge_Ram,confirmed,,
+dodge-ram-g1,5.9 Cummins Diesel,1989,1993,https://en.wikipedia.org/wiki/Dodge_Ram,confirmed,,
 dodge-ram-g2,3.9 V6,,,https://en.wikipedia.org/wiki/Ram_pickup,no change needed,,"V6, V8, V10 and diesel in both decades; the V10 made 310 hp from 1999."
 dodge-ram-g2,5.2 V8,,,https://en.wikipedia.org/wiki/Ram_pickup,no change needed,,"V6, V8, V10 and diesel in both decades; the V10 made 310 hp from 1999."
 dodge-ram-g2,5.9 V8,,,https://en.wikipedia.org/wiki/Ram_pickup,no change needed,,"V6, V8, V10 and diesel in both decades; the V10 made 310 hp from 1999."
 dodge-ram-g2,8.0 V10,,,https://en.wikipedia.org/wiki/Ram_pickup,no change needed,,"V6, V8, V10 and diesel in both decades; the V10 made 310 hp from 1999."
 dodge-ram-g2,5.9 Cummins Diesel,,,https://en.wikipedia.org/wiki/Ram_pickup,no change needed,,"V6, V8, V10 and diesel in both decades; the V10 made 310 hp from 1999."
 dodge-ram-srt-10-g1,8.3 V10,2003,2006,https://en.wikipedia.org/wiki/Dodge_Ram_SRT-10,confirmed,,
+dodge-spirit-g1,2.5,1989,1995,https://en.wikipedia.org/wiki/Dodge_Spirit,confirmed,,
+dodge-spirit-g1,2.5 Turbo,1989,1992,https://en.wikipedia.org/wiki/Dodge_Spirit,confirmed,,
+dodge-spirit-g1,3.0 V6,1989,1995,https://en.wikipedia.org/wiki/Dodge_Spirit,confirmed,,
+dodge-spirit-g1,2.2 Turbo III R/T,1991,1993,https://en.wikipedia.org/wiki/Dodge_Spirit,confirmed,,
 dodge-stratus-g1,2.0,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-stratus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-stratus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
@@ -2113,7 +2285,12 @@ dodge-super-bee-g2,6.1 Hemi V8,2007,2009,https://en.wikipedia.org/wiki/Dodge_Sup
 ds-3-crossback-g2,1.2 PureTech,2018,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
 ds-3-crossback-g2,1.5 BlueHDi,2018,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
 ds-3-crossback-g2,E-Tense,2019,now,https://en.wikipedia.org/wiki/DS_3,confirmed,,
+ferrari-348-g1,3.4 V8,1989,1995,https://en.wikipedia.org/wiki/Ferrari_348,confirmed,,
+ferrari-360-modena-g1,3.6 V8,1999,2004,https://en.wikipedia.org/wiki/Ferrari_360,confirmed,,
 ferrari-365-gt4-2-plus-2-g1,4.4 V12,1972,1976,"https://en.wikipedia.org/wiki/Ferrari_365_GT4_2%2B2,_400_and_412",confirmed,,
+ferrari-812-superfast-g1,6.5 V12,2017,2024,https://en.wikipedia.org/wiki/Ferrari_812_Superfast,confirmed,,
+ferrari-gtc4lusso-g1,6.3 V12,2016,2020,https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso,confirmed,,
+ferrari-gtc4lusso-g1,3.9 Twin-turbo V8 (T),2017,2020,https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso,confirmed,,
 fiat-bravo-brava-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,2.0 20V I5 HGT,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
@@ -2130,6 +2307,11 @@ fiat-doblo-g1,1.4,,,https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2,no change need
 fiat-doblo-g1,1.6,,,https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2,no change needed,,Petrol and diesel 4-cylinders throughout.
 fiat-doblo-g1,1.3 Multijet,,,https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2,no change needed,,Petrol and diesel 4-cylinders throughout.
 fiat-doblo-g1,1.9 JTD,,,https://it.wikipedia.org/wiki/Fiat_Dobl%C3%B2,no change needed,,Petrol and diesel 4-cylinders throughout.
+fiat-doblo-g2,1.4,2010,2020,https://de.wikipedia.org/wiki/Fiat_Doblò,confirmed,,
+fiat-doblo-g2,1.4 T-Jet,2010,2020,https://de.wikipedia.org/wiki/Fiat_Doblò,confirmed,,
+fiat-doblo-g2,1.6 Multijet,2010,2022,https://de.wikipedia.org/wiki/Fiat_Doblò,confirmed,,
+fiat-doblo-g2,2.0 Multijet,2010,2015,https://de.wikipedia.org/wiki/Fiat_Doblò,confirmed,,
+fiat-doblo-g2,1.3 Multijet,2010,2021,https://de.wikipedia.org/wiki/Fiat_Doblò,confirmed,,
 fiat-grande-punto-punto-g3,1.2,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
 fiat-grande-punto-punto-g3,1.4,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
 fiat-grande-punto-punto-g3,1.4 T-Jet,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
@@ -3401,159 +3583,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-chevrolet-tahoe-g4,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
-chevrolet-tahoe-g4,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,to check,2027-01-04,
-chevrolet-traverse-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Traverse,to check,2027-01-04,
-chevrolet-traverse-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Traverse,to check,2027-01-04,
-chrysler-300-g2,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Chrysler_300,to check,2027-01-04,
-chrysler-300-g2,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Chrysler_300,to check,2027-01-04,
-chrysler-lebaron-g3,2.5,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,to check,2027-01-04,
-chrysler-lebaron-g3,2.5 Turbo,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,to check,2027-01-04,
-chrysler-lebaron-g3,2.2 Turbo II,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,to check,2027-01-04,
-chrysler-lebaron-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Chrysler_LeBaron,to check,2027-01-04,
-chrysler-pacifica-g2,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Chrysler_Pacifica,to check,2027-01-04,
-chrysler-pacifica-g2,3.6 PHEV,,,https://en.wikipedia.org/wiki/Chrysler_Pacifica,to check,2027-01-04,
-chrysler-tc-by-maserati-g1,2.2 Turbo,,,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,to check,2027-01-04,
-chrysler-tc-by-maserati-g1,2.2 16V Turbo (Maserati),,,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,to check,2027-01-04,
-chrysler-tc-by-maserati-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chrysler_TC_by_Maserati,to check,2027-01-04,
-citroen-ax-g1,1.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_AX,to check,2027-01-04,
-citroen-ax-g1,1.4 GTi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_AX,to check,2027-01-04,
-citroen-ax-g1,1.5 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_AX,to check,2027-01-04,
-citroen-berlingo-g3,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,to check,2027-01-04,
-citroen-berlingo-g3,1.5 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,to check,2027-01-04,
-citroen-bx-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_BX,to check,2027-01-04,
-citroen-bx-g1,1.9 GTi 16V,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_BX,to check,2027-01-04,
-citroen-bx-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_BX,to check,2027-01-04,
-citroen-bx-g1,1.8 Turbo Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_BX,to check,2027-01-04,
-citroen-c3-aircross-g1,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross,to check,2027-01-04,
-citroen-c3-aircross-g1,1.5 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross,to check,2027-01-04,
-citroen-c3-g3,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C3,to check,2027-01-04,
-citroen-c3-g3,1.2 PureTech Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C3,to check,2027-01-04,
-citroen-c3-g3,1.5 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C3,to check,2027-01-04,
-citroen-c4-cactus-g1,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Cactus,to check,2027-01-04,
-citroen-c4-cactus-g1,1.6 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Cactus,to check,2027-01-04,
-citroen-c4-picasso-spacetourer-g2,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,to check,2027-01-04,
-citroen-c4-picasso-spacetourer-g2,1.6 THP,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,to check,2027-01-04,
-citroen-c4-picasso-spacetourer-g2,1.6 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,to check,2027-01-04,
-citroen-c4-picasso-spacetourer-g2,2.0 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,to check,2027-01-04,
-citroen-c5-aircross-g1,1.2 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross,to check,2027-01-04,
-citroen-c5-aircross-g1,1.6 PureTech,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross,to check,2027-01-04,
-citroen-c5-aircross-g1,1.5 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross,to check,2027-01-04,
-citroen-c5-aircross-g1,2.0 BlueHDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross,to check,2027-01-04,
-citroen-c5-aircross-g1,Hybrid 225 PHEV,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5_Aircross,to check,2027-01-04,
-citroen-cx-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_CX,to check,2027-01-04,
-citroen-cx-g1,2.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_CX,to check,2027-01-04,
-citroen-cx-g1,2.5 GTi Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_CX,to check,2027-01-04,
-citroen-cx-g1,2.5 Turbo Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_CX,to check,2027-01-04,
-dacia-dokker-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Dokker,to check,2027-01-04,
-dacia-dokker-g1,1.2 TCe,,,https://en.wikipedia.org/wiki/Dacia_Dokker,to check,2027-01-04,
-dacia-dokker-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Dokker,to check,2027-01-04,
-dacia-duster-g2,1.0 TCe,,,https://en.wikipedia.org/wiki/Dacia_Duster,to check,2027-01-04,
-dacia-duster-g2,1.3 TCe,,,https://en.wikipedia.org/wiki/Dacia_Duster,to check,2027-01-04,
-dacia-duster-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Duster,to check,2027-01-04,
-dacia-lodgy-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Lodgy,to check,2027-01-04,
-dacia-lodgy-g1,1.2 TCe,,,https://en.wikipedia.org/wiki/Dacia_Lodgy,to check,2027-01-04,
-dacia-lodgy-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Lodgy,to check,2027-01-04,
-dacia-logan-g2,0.9 TCe,,,https://en.wikipedia.org/wiki/Dacia_Logan,to check,2027-01-04,
-dacia-logan-g2,1.2,,,https://en.wikipedia.org/wiki/Dacia_Logan,to check,2027-01-04,
-dacia-logan-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Logan,to check,2027-01-04,
-dacia-sandero-g2,0.9 TCe,,,https://en.wikipedia.org/wiki/Dacia_Sandero,to check,2027-01-04,
-dacia-sandero-g2,1.2,,,https://en.wikipedia.org/wiki/Dacia_Sandero,to check,2027-01-04,
-dacia-sandero-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Sandero,to check,2027-01-04,
-daewoo-lemans-racer-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,to check,2027-01-04,
-daewoo-lemans-racer-g1,1.6,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,to check,2027-01-04,
-daewoo-lemans-racer-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Daewoo_LeMans,to check,2027-01-04,
-daewoo-royale-g1,1.9,,,https://en.wikipedia.org/wiki/Daewoo_Royale,to check,2027-01-04,
-daewoo-royale-g1,2.0,,,https://en.wikipedia.org/wiki/Daewoo_Royale,to check,2027-01-04,
-dodge-caravan-g1,2.2,,,https://en.wikipedia.org/wiki/Dodge_Caravan,to check,2027-01-04,
-dodge-caravan-g1,2.6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,to check,2027-01-04,
-dodge-caravan-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,to check,2027-01-04,
-dodge-caravan-g1,3.3 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,to check,2027-01-04,
-dodge-charger-g7,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Dodge_Charger,to check,2027-01-04,
-dodge-charger-g7,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Charger,to check,2027-01-04,
-dodge-charger-g7,6.4 Hemi 392,,,https://en.wikipedia.org/wiki/Dodge_Charger,to check,2027-01-04,
-dodge-colt-g1,1.4,,,https://en.wikipedia.org/wiki/Dodge_Colt,to check,2027-01-04,
-dodge-colt-g1,1.6,,,https://en.wikipedia.org/wiki/Dodge_Colt,to check,2027-01-04,
-dodge-colt-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Dodge_Colt,to check,2027-01-04,
-dodge-dakota-g1,2.5,,,https://en.wikipedia.org/wiki/Dodge_Dakota,to check,2027-01-04,
-dodge-dakota-g1,3.9 V6,,,https://en.wikipedia.org/wiki/Dodge_Dakota,to check,2027-01-04,
-dodge-dakota-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Dakota,to check,2027-01-04,
-dodge-daytona-g1,2.2,,,https://en.wikipedia.org/wiki/Dodge_Daytona,to check,2027-01-04,
-dodge-daytona-g1,2.5,,,https://en.wikipedia.org/wiki/Dodge_Daytona,to check,2027-01-04,
-dodge-daytona-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Daytona,to check,2027-01-04,
-dodge-durango-g3,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Dodge_Durango,to check,2027-01-04,
-dodge-durango-g3,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,to check,2027-01-04,
-dodge-dynasty-g1,2.5,,,https://en.wikipedia.org/wiki/Dodge_Dynasty,to check,2027-01-04,
-dodge-dynasty-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Dynasty,to check,2027-01-04,
-dodge-dynasty-g1,3.3 V6,,,https://en.wikipedia.org/wiki/Dodge_Dynasty,to check,2027-01-04,
-dodge-grand-caravan-g1,(none listed),,,https://en.wikipedia.org/wiki/Dodge_Caravan,to check,2027-01-04,
-dodge-omni-g1,1.7 VW,,,https://en.wikipedia.org/wiki/Dodge_Omni,to check,2027-01-04,
-dodge-omni-g1,2.2,,,https://en.wikipedia.org/wiki/Dodge_Omni,to check,2027-01-04,
-dodge-omni-g1,2.2 Turbo GLHS,,,https://en.wikipedia.org/wiki/Dodge_Omni,to check,2027-01-04,
-dodge-ram-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-04,
-dodge-ram-g1,3.9 V6,,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-04,
-dodge-ram-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-04,
-dodge-ram-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-04,
-dodge-ram-g1,5.9 Cummins Diesel,,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-04,
-dodge-ramcharger-g1,3.7 Slant-6,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-01-04,
-dodge-ramcharger-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-01-04,
-dodge-ramcharger-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Dodge_Ramcharger,to check,2027-01-04,
-dodge-shadow-g1,2.2,,,https://en.wikipedia.org/wiki/Dodge_Shadow,to check,2027-01-04,
-dodge-shadow-g1,2.5,,,https://en.wikipedia.org/wiki/Dodge_Shadow,to check,2027-01-04,
-dodge-shadow-g1,2.2 Turbo,,,https://en.wikipedia.org/wiki/Dodge_Shadow,to check,2027-01-04,
-dodge-shadow-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Shadow,to check,2027-01-04,
-dodge-spirit-g1,2.5,,,https://en.wikipedia.org/wiki/Dodge_Spirit,to check,2027-01-04,
-dodge-spirit-g1,2.5 Turbo,,,https://en.wikipedia.org/wiki/Dodge_Spirit,to check,2027-01-04,
-dodge-spirit-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Spirit,to check,2027-01-04,
-dodge-spirit-g1,2.2 Turbo III R/T,,,https://en.wikipedia.org/wiki/Dodge_Spirit,to check,2027-01-04,
-ferrari-348-g1,3.4 V8,,,https://en.wikipedia.org/wiki/Ferrari_348,to check,2027-01-04,
-ferrari-360-modena-g1,3.6 V8,,,https://en.wikipedia.org/wiki/Ferrari_360,to check,2027-01-04,
-ferrari-812-superfast-g1,6.5 V12,,,https://en.wikipedia.org/wiki/Ferrari_812_Superfast,to check,2027-01-04,
-ferrari-gtc4lusso-g1,6.3 V12,,,https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso,to check,2027-01-04,
-ferrari-gtc4lusso-g1,3.9 Twin-turbo V8 (T),,,https://en.wikipedia.org/wiki/Ferrari_GTC4Lusso,to check,2027-01-04,
-fiat-500l-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_500L,to check,2027-01-04,
-fiat-500l-g1,1.4 T-Jet,,,https://en.wikipedia.org/wiki/Fiat_500L,to check,2027-01-04,
-fiat-500l-g1,0.9 TwinAir,,,https://en.wikipedia.org/wiki/Fiat_500L,to check,2027-01-04,
-fiat-500l-g1,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_500L,to check,2027-01-04,
-fiat-500l-g1,1.6 Multijet,,,https://en.wikipedia.org/wiki/Fiat_500L,to check,2027-01-04,
-fiat-500x-g1,1.0 FireFly Turbo,,,https://en.wikipedia.org/wiki/Fiat_500X,to check,2027-01-04,
-fiat-500x-g1,1.3 FireFly Turbo,,,https://en.wikipedia.org/wiki/Fiat_500X,to check,2027-01-04,
-fiat-500x-g1,1.4 MultiAir Turbo,,,https://en.wikipedia.org/wiki/Fiat_500X,to check,2027-01-04,
-fiat-500x-g1,2.4 Tigershark,,,https://en.wikipedia.org/wiki/Fiat_500X,to check,2027-01-04,
-fiat-500x-g1,1.6 Multijet,,,https://en.wikipedia.org/wiki/Fiat_500X,to check,2027-01-04,
-fiat-argo-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Argo,to check,2027-01-04,
-fiat-argo-g1,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Argo,to check,2027-01-04,
-fiat-argo-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Argo,to check,2027-01-04,
-fiat-croma-g1,2.0,,,https://en.wikipedia.org/wiki/Fiat_Croma,to check,2027-01-04,
-fiat-croma-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Fiat_Croma,to check,2027-01-04,
-fiat-croma-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Fiat_Croma,to check,2027-01-04,
-fiat-croma-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Fiat_Croma,to check,2027-01-04,
-fiat-cronos-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Cronos,to check,2027-01-04,
-fiat-cronos-g1,1.3 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Cronos,to check,2027-01-04,
-fiat-cronos-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Cronos,to check,2027-01-04,
-fiat-doblo-g2,1.4,,,https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2,to check,2027-01-04,
-fiat-doblo-g2,1.4 T-Jet,,,https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2,to check,2027-01-04,
-fiat-doblo-g2,1.6 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2,to check,2027-01-04,
-fiat-doblo-g2,2.0 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Dobl%C3%B2,to check,2027-01-04,
-fiat-mobi-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Mobi,to check,2027-01-04,
-fiat-mobi-g1,1.0 Firefly,,,https://en.wikipedia.org/wiki/Fiat_Mobi,to check,2027-01-04,
-fiat-panda-g3,1.2,,,https://en.wikipedia.org/wiki/Fiat_Panda,to check,2027-01-04,
-fiat-panda-g3,0.9 TwinAir,,,https://en.wikipedia.org/wiki/Fiat_Panda,to check,2027-01-04,
-fiat-panda-g3,1.0 Mild Hybrid,,,https://en.wikipedia.org/wiki/Fiat_Panda,to check,2027-01-04,
-fiat-panda-g3,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Panda,to check,2027-01-04,
-fiat-regata-g1,1.3,,,https://en.wikipedia.org/wiki/Fiat_Regata,to check,2027-01-04,
-fiat-regata-g1,1.5,,,https://en.wikipedia.org/wiki/Fiat_Regata,to check,2027-01-04,
-fiat-regata-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_Regata,to check,2027-01-04,
-fiat-regata-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Fiat_Regata,to check,2027-01-04,
-fiat-tipo-g1,1.1,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g1,2.0 16V,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g2,1.4,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g2,1.0 FireFly Turbo,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g2,1.5 Hybrid,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g2,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
-fiat-tipo-g2,1.6 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Tipo,to check,2027-01-04,
 fiat-toro-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
 fiat-toro-g1,1.3 Turbo,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
 fiat-toro-g1,2.0 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Toro,to check,2027-01-04,
