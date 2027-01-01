@@ -33,12 +33,82 @@ bmw-z4-g2,2.0,2011,2016,https://en.wikipedia.org/wiki/BMW_Z4_(E89),fixed,2027-01
 bmw-z4-g2,30i 3.0,,,https://en.wikipedia.org/wiki/BMW_Z4_(E89),no change needed,,Six-cylinder only until 2011; nothing under 201 hp before then.
 bmw-z4-g2,35i 3.0,,,https://en.wikipedia.org/wiki/BMW_Z4_(E89),no change needed,,Six-cylinder only until 2011; nothing under 201 hp before then.
 bmw-z4-g2,23i 2.5,2009,2011,https://en.wikipedia.org/wiki/BMW_Z4_(E89),confirmed,,Six-cylinder only until 2011; nothing under 201 hp before then.
+buick-regal-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Buick_Regal,can't confirm,2027-01-02,Source lists the engines without usable years.
+buick-regal-g4,3.8 Supercharged GS,,,https://en.wikipedia.org/wiki/Buick_Regal,can't confirm,2027-01-02,Source lists the engines without usable years.
+cadillac-cts-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,can't confirm,2027-01-02,Source lists the engines without usable years.
+cadillac-cts-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,can't confirm,2027-01-02,Source lists the engines without usable years.
+chevrolet-aveo-g1,1.2,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,can't confirm,2027-01-02,Source lists the engines without usable years.
+chevrolet-aveo-g1,1.4,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,can't confirm,2027-01-02,Source lists the engines without usable years.
+chevrolet-aveo-g1,1.6,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,can't confirm,2027-01-02,Source lists the engines without usable years.
 chevrolet-express-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 chevrolet-express-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 chevrolet-express-g1,6.0 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 chevrolet-express-g1,6.6 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 chevrolet-express-g1,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 chevrolet-express-g1,2.8 Duramax,2017,2022,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
+chevrolet-lumina-g2,3.1 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Lumina,no change needed,,The 210+ hp V6 ended in 1997.
+chevrolet-lumina-g2,3.4 V6,1995,1997,https://en.wikipedia.org/wiki/Chevrolet_Lumina,fixed,2027-01-02,The 210+ hp V6 ended in 1997.
+chevrolet-lumina-g2,3.8 V6,1998,1999,https://en.wikipedia.org/wiki/Chevrolet_Lumina,confirmed,,The 210+ hp V6 ended in 1997.
+chevrolet-malibu-g5,2.4,1997,1999,https://en.wikipedia.org/wiki/Chevrolet_Malibu,fixed,2027-01-02,V6 only after 1999.
+chevrolet-malibu-g5,3.1 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,V6 only after 1999.
+chevrolet-metro-g1,1.0,,,https://en.wikipedia.org/wiki/Geo_Metro,can't confirm,2027-01-04,Source lists the engines without usable years.
+chevrolet-metro-g1,1.3,,,https://en.wikipedia.org/wiki/Geo_Metro,can't confirm,2027-01-02,Source lists the engines without usable years.
+chevrolet-montana-g1,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Montana,can't confirm,2027-01-02,Source lists the engines without usable years.
+chevrolet-montana-g1,1.8,,,https://en.wikipedia.org/wiki/Chevrolet_Montana,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-300-g1,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-300-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-300-g1,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-300-g1,6.1 Hemi SRT8,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-cirrus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-cirrus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,can't confirm,2027-01-04,Source lists the engines without usable years.
+chrysler-sebring-g1,2.0,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-sebring-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-04,Source lists the engines without usable years.
+chrysler-sebring-g2,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-sebring-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-04,Source lists the engines without usable years.
+chrysler-sebring-g4,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-sebring-g4,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-sebring-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-town-and-country-g4,3.3 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-town-and-country-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-town-and-country-g4,4.0 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
+chrysler-town-and-country-g4,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-berlingo-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-berlingo-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-berlingo-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-berlingo-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-c8-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-c8-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-c8-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-c8-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-ds3-g1,1.4,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
+citroen-ds3-g1,1.6 THP,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
+citroen-ds3-g1,1.6 HDi,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
+citroen-ds3-g1,1.6 THP 207,2010,2015,https://en.wikipedia.org/wiki/DS_3,fixed,2027-01-02,THP 207 from 2010.
+citroen-saxo-g1,1.1,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-saxo-g1,1.6 VTS 16V,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-saxo-g1,1.5 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-g1,2.0 16V VTS,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-picasso-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-picasso-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-picasso-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
+citroen-xsara-picasso-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-logan-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-logan-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-logan-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-pick-up-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-pick-up-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-pick-up-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-sandero-g1,1.2,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-sandero-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-sandero-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
+dacia-sandero-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
+daewoo-gentra-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,can't confirm,2027-01-02,Source lists the engines without usable years.
+daewoo-korando-g1,2.3,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
+daewoo-korando-g1,3.2 I6,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
+daewoo-korando-g1,2.9 Diesel I5,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
 gmc-savana-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,6.0 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
@@ -101,6 +171,10 @@ alfa-romeo-mito-g1,1.4,,,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,no change
 alfa-romeo-mito-g1,1.4 MultiAir Turbo,,,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,no change needed,,Source gives the 2011 start; end taken from the car's own production.
 alfa-romeo-mito-g1,0.9 TwinAir,2011,2018,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,fixed,2027-01-09,Source gives the 2011 start; end taken from the car's own production.
 alfa-romeo-mito-g1,1.6 JTDm,,,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,no change needed,,Source gives the 2011 start; end taken from the car's own production.
+citroen-c6-g1,3.0 V6,2005,2009,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,fixed,2027-01-12,Petrol V6 dropped in February 2009; diesel only after that.
+citroen-c6-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
+citroen-c6-g1,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
+citroen-c6-g1,3.0 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
 alfa-romeo-147-g1,1.6 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_147,no change needed,,The V6 was only in the 2002–05 GTA.
 alfa-romeo-147-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_147,no change needed,,The V6 was only in the 2002–05 GTA.
 alfa-romeo-147-g1,3.2 V6 GTA,2002,2005,https://en.wikipedia.org/wiki/Alfa_Romeo_147,fixed,2027-01-17,The V6 was only in the 2002–05 GTA.
@@ -112,12 +186,34 @@ audi-a3-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Th
 audi-a3-g2,3.2 VR6,2003,2009,https://en.wikipedia.org/wiki/Audi_A3,fixed,2027-01-17,The 3.2 ended in 2009; the S3 is a separate version.
 audi-a3-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,The 3.2 ended in 2009; the S3 is a separate version.
 audi-a3-g2,1.6 TDI,2009,2013,https://en.wikipedia.org/wiki/Audi_A3,confirmed,,The 3.2 ended in 2009; the S3 is a separate version.
+buick-lucerne-g1,3.8 V6,2006,2008,https://en.wikipedia.org/wiki/Buick_Lucerne,fixed,2027-01-17,The 197 hp V6 ended in 2008.
+buick-lucerne-g1,3.9 V6,2009,2011,https://en.wikipedia.org/wiki/Buick_Lucerne,confirmed,,The 197 hp V6 ended in 2008.
+buick-lucerne-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Buick_Lucerne,no change needed,,The 197 hp V6 ended in 2008.
+chrysler-pt-cruiser-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,no change needed,,High Output engine dropped for 2008.
+chrysler-pt-cruiser-g1,2.4 Turbo,,,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,no change needed,,High Output engine dropped for 2008.
+chrysler-pt-cruiser-g1,2.4 Turbo High Output,2003,2007,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,fixed,2027-01-17,High Output engine dropped for 2008.
+chevrolet-impala-g9,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
+chevrolet-impala-g9,3.9 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
+chevrolet-impala-g9,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
+chevrolet-impala-g9,5.3 V8 SS,2006,2009,https://en.wikipedia.org/wiki/Chevrolet_Impala,fixed,2027-01-22,The V8 ended in 2009.
+chevrolet-c-k-g4,4.3 V6,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),fixed,2027-02-01,V6 ended in 1998; the 1999–2000 trucks were V8 only.
+chevrolet-c-k-g4,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
+chevrolet-c-k-g4,7.4 454 V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
+chevrolet-c-k-g4,6.5 Turbo Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
+cadillac-eldorado-g10,4.9 V8,1992,1993,https://en.wikipedia.org/wiki/Cadillac_Eldorado,fixed,2027-02-10,The 200 hp engine ended in 1993.
+cadillac-eldorado-g10,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_Eldorado,no change needed,,The 200 hp engine ended in 1993.
 audi-tt-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,VR6 from 2003.
 audi-tt-g1,3.2 VR6,2003,2006,https://en.wikipedia.org/wiki/Audi_TT,fixed,2027-02-11,VR6 from 2003.
+chevrolet-tracker-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),no change needed,,V6 2002–2004; the 2.0 came with the 1999 redesign.
+chevrolet-tracker-g1,2.0,1999,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-03-28,V6 2002–2004; the 2.0 came with the 1999 redesign.
+chevrolet-tracker-g1,2.5 V6,2002,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-02-11,V6 2002–2004; the 2.0 came with the 1999 redesign.
 alfa-romeo-145-146-g1,1.6 Boxer,1994,1997,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,no change needed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 JTD,1999,2000,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,confirmed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 TD,1994,1999,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
+citroen-berlingo-g2,1.6,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
+citroen-berlingo-g2,1.6 HDi,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
+citroen-berlingo-g2,Electric,2013,2018,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,fixed,2027-03-05,Electric version from 2013; end taken from the car's own production.
 bmw-5-series-g4,520i 2.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
 bmw-5-series-g4,528i 2.8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
 bmw-5-series-g4,540i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
@@ -159,10 +255,25 @@ bmw-z3-g1,1.8,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i 
 bmw-z3-g1,1.9,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i came in 2000. The Z3 M has its own entry.
 bmw-z3-g1,2.8,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i came in 2000. The Z3 M has its own entry.
 bmw-z3-g1,3.0,2000,2002,https://en.wikipedia.org/wiki/BMW_Z3,fixed,2027-06-07,The 3.0i came in 2000. The Z3 M has its own entry.
+chevrolet-silverado-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,6.0 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,6.6 Duramax,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2027-06-27,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,8.1 V8,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,6.0 V8 SS,2003,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+chevrolet-silverado-g1,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+citroen-c3-g2,1.0 VTi,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
+citroen-c3-g2,1.2 PureTech,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
+citroen-c3-g2,1.6 VTi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
+citroen-c3-g2,1.6 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
 bmw-x1-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,3.0,2009,2011,https://en.wikipedia.org/wiki/BMW_X1_(E84),confirmed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X1_(E84),no change needed,,The 300 hp xDrive35i came in 2013.
 bmw-x1-g1,35i 3.0,2013,2015,https://en.wikipedia.org/wiki/BMW_X1_(E84),fixed,2027-08-09,The 300 hp xDrive35i came in 2013.
+cadillac-sts-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
+cadillac-sts-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_STS-V,no change needed,,STS-V ended in 2009. It is a performance version without its own entry.
+cadillac-sts-g1,4.4 Supercharged STS-V,2005,2009,https://en.wikipedia.org/wiki/Cadillac_STS-V,fixed,2027-10-20,STS-V ended in 2009. It is a performance version without its own entry.
 audi-q5-g1,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q5,no change needed,,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
 audi-q5-g1,2.0 TFSI Hybrid,2011,2017,https://en.wikipedia.org/wiki/Audi_Q5,fixed,2027-11-02,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
 audi-q5-g1,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_Q5,no change needed,,Hybrid from 2011. Source leaves its end open; end taken from the car's own production.
@@ -264,173 +375,68 @@ bmw-x6-g1,35i 3.0,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 4
 bmw-x6-g1,50i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
 bmw-x6-g1,ActiveHybrid X6,,,https://en.wikipedia.org/wiki/BMW_X6,no change needed,,The 480 hp hybrid was on sale in December 2009.
+chevrolet-camaro-g4,3.4 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
+chevrolet-camaro-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
+chevrolet-camaro-g4,5.7 LT1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
+chevrolet-camaro-g4,5.7 LS1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
+chevrolet-captiva-sport-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
+chevrolet-captiva-sport-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,4 and 6-cylinder engines sold throughout.
+chevrolet-cobalt-g1,2.2 Ecotec,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
+chevrolet-cobalt-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
+chevrolet-cobalt-g1,2.0 Supercharged SS,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
+chevrolet-cobalt-g1,2.0 Turbo SS,,,https://en.wikipedia.org/wiki/Chevrolet_Cobalt,no change needed,,4-cylinder only. The listed SS engines belong to a performance version without its own entry.
+chevrolet-colorado-g1,2.8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-colorado-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-colorado-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-colorado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-colorado-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"4, 5 and 8-cylinder and diesel engines sold in both decades."
+chevrolet-malibu-g7,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
+chevrolet-malibu-g7,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
+chevrolet-malibu-g7,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
+chevrolet-malibu-g7,Hybrid 2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Malibu,no change needed,,"2.4, hybrid and V6 all sold 2008–2010."
+chevrolet-s-10-g2,2.2,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,no change needed,,"4-cylinder to 2003, V6 to 2004."
+chevrolet-s-10-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,no change needed,,"4-cylinder to 2003, V6 to 2004."
+chevrolet-silverado-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-silverado-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-silverado-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-silverado-g2,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-silverado-g2,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-tahoe-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
+chevrolet-tahoe-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
+chevrolet-tahoe-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
+chrysler-concorde-g2,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
+chrysler-concorde-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
+chrysler-concorde-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
+citroen-c1-g1,1.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
+citroen-c1-g1,1.4 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
+citroen-c4-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
+citroen-c4-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
+citroen-c4-g1,2.0 VTS,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
+citroen-c4-g1,1.6 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
+citroen-c4-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
+citroen-c4-picasso-g1,1.6 THP,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c4-picasso-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c4-picasso-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c4-picasso-g1,1.6 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c4-picasso-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4_Picasso,no change needed,,"4-cylinder only, petrol and diesel throughout."
+citroen-c5-g2,1.6 THP,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-c5-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-c5-g2,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-c5-g2,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-c5-g2,3.0 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-xantia-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
+citroen-xantia-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
+citroen-xantia-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
+citroen-xantia-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
+citroen-xantia-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
+citroen-xm-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
+citroen-xm-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
+citroen-xm-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
+citroen-xm-g1,2.1 Turbo Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
 ford-taurus-sho-g2,3.0 Yamaha V6,1992,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 ford-taurus-sho-g2,3.2 Yamaha V6,1993,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 mercedes-benz-190-e-2-3-16-g1,2.3-16,1984,1988,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercedes-benz-190-e-2-3-16-g1,2.5-16,1988,1993,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
-buick-lucerne-g1,3.8 V6,,,,to check,2027-01-02,
-buick-lucerne-g1,3.9 V6,,,,to check,2027-01-02,
-buick-lucerne-g1,4.6 Northstar V8,,,,to check,2027-01-02,
-buick-regal-g4,3.8 V6,,,,to check,2027-01-02,
-buick-regal-g4,3.8 Supercharged GS,,,,to check,2027-01-02,
-cadillac-cts-g2,3.0 V6,,,,to check,2027-01-02,
-cadillac-cts-g2,3.6 V6,,,,to check,2027-01-02,
-cadillac-eldorado-g10,4.9 V8,,,,to check,2027-01-02,
-cadillac-eldorado-g10,4.6 Northstar V8,,,,to check,2027-01-02,
-cadillac-sts-g1,3.6 V6,,,,to check,2027-01-02,
-cadillac-sts-g1,4.6 Northstar V8,,,,to check,2027-01-02,
-cadillac-sts-g1,4.4 Supercharged STS-V,,,,to check,2027-01-02,
-chevrolet-aveo-g1,1.2,,,,to check,2027-01-02,
-chevrolet-aveo-g1,1.4,,,,to check,2027-01-02,
-chevrolet-aveo-g1,1.6,,,,to check,2027-01-02,
-chevrolet-c-k-g4,4.3 V6,,,,to check,2027-01-02,
-chevrolet-c-k-g4,5.7 350 V8,,,,to check,2027-01-02,
-chevrolet-c-k-g4,7.4 454 V8,,,,to check,2027-01-02,
-chevrolet-c-k-g4,6.5 Turbo Diesel V8,,,,to check,2027-01-02,
-chevrolet-camaro-g4,3.4 V6,,,,to check,2027-01-02,
-chevrolet-camaro-g4,3.8 V6,,,,to check,2027-01-02,
-chevrolet-camaro-g4,5.7 LT1,,,,to check,2027-01-02,
-chevrolet-camaro-g4,5.7 LS1,,,,to check,2027-01-02,
-chevrolet-captiva-sport-g1,2.4,,,,to check,2027-01-02,
-chevrolet-captiva-sport-g1,3.0 V6,,,,to check,2027-01-02,
-chevrolet-cobalt-g1,2.2 Ecotec,,,,to check,2027-01-02,
-chevrolet-cobalt-g1,2.4,,,,to check,2027-01-02,
-chevrolet-cobalt-g1,2.0 Supercharged SS,,,,to check,2027-01-02,
-chevrolet-cobalt-g1,2.0 Turbo SS,,,,to check,2027-01-02,
-chevrolet-colorado-g1,2.8,,,,to check,2027-01-02,
-chevrolet-colorado-g1,3.5 I5,,,,to check,2027-01-02,
-chevrolet-colorado-g1,3.7 I5,,,,to check,2027-01-02,
-chevrolet-colorado-g1,5.3 V8,,,,to check,2027-01-02,
-chevrolet-colorado-g1,3.0 Diesel,,,,to check,2027-01-02,
-chevrolet-impala-g9,3.5 V6,,,,to check,2027-01-02,
-chevrolet-impala-g9,3.9 V6,,,,to check,2027-01-02,
-chevrolet-impala-g9,3.6 V6,,,,to check,2027-01-02,
-chevrolet-impala-g9,5.3 V8 SS,,,,to check,2027-01-02,
-chevrolet-lumina-g2,3.1 V6,,,,to check,2027-01-02,
-chevrolet-lumina-g2,3.4 V6,,,,to check,2027-01-02,
-chevrolet-lumina-g2,3.8 V6,,,,to check,2027-01-02,
-chevrolet-malibu-g5,2.4,,,,to check,2027-01-02,
-chevrolet-malibu-g5,3.1 V6,,,,to check,2027-01-04,
-chevrolet-malibu-g7,2.4,,,,to check,2027-01-02,
-chevrolet-malibu-g7,3.5 V6,,,,to check,2027-01-02,
-chevrolet-malibu-g7,3.6 V6,,,,to check,2027-01-02,
-chevrolet-malibu-g7,Hybrid 2.4,,,,to check,2027-01-02,
-chevrolet-metro-g1,1.0,,,,to check,2027-01-04,
-chevrolet-metro-g1,1.3,,,,to check,2027-01-02,
-chevrolet-montana-g1,1.4,,,,to check,2027-01-02,
-chevrolet-montana-g1,1.8,,,,to check,2027-01-02,
-chevrolet-s-10-g2,2.2,,,,to check,2027-01-02,
-chevrolet-s-10-g2,4.3 V6,,,,to check,2027-01-04,
-chevrolet-silverado-g1,4.3 V6,,,,to check,2027-01-02,
-chevrolet-silverado-g1,4.8 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g1,5.3 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g1,6.0 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g1,6.6 Duramax,,,,to check,2027-01-02,
-chevrolet-silverado-g2,4.3 V6,,,,to check,2027-01-02,
-chevrolet-silverado-g2,4.8 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g2,5.3 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g2,6.2 V8,,,,to check,2027-01-02,
-chevrolet-silverado-g2,6.6 Duramax,,,,to check,2027-01-02,
-chevrolet-tahoe-g3,4.8 V8,,,,to check,2027-01-02,
-chevrolet-tahoe-g3,5.3 V8,,,,to check,2027-01-02,
-chevrolet-tahoe-g3,6.0 Hybrid V8,,,,to check,2027-01-02,
-chevrolet-tracker-g1,1.6,,,,to check,2027-01-02,
-chevrolet-tracker-g1,2.0,,,,to check,2027-01-02,
-chevrolet-tracker-g1,2.5 V6,,,,to check,2027-01-04,
-chrysler-300-g1,2.7 V6,,,,to check,2027-01-02,
-chrysler-300-g1,3.5 V6,,,,to check,2027-01-02,
-chrysler-300-g1,5.7 Hemi V8,,,,to check,2027-01-02,
-chrysler-300-g1,6.1 Hemi SRT8,,,,to check,2027-01-02,
-chrysler-cirrus-g1,2.4,,,,to check,2027-01-02,
-chrysler-cirrus-g1,2.5 V6,,,,to check,2027-01-04,
-chrysler-concorde-g2,2.7 V6,,,,to check,2027-01-02,
-chrysler-concorde-g2,3.2 V6,,,,to check,2027-01-02,
-chrysler-concorde-g2,3.5 V6,,,,to check,2027-01-02,
-chrysler-pt-cruiser-g1,2.4,,,,to check,2027-01-02,
-chrysler-pt-cruiser-g1,2.4 Turbo,,,,to check,2027-01-02,
-chrysler-sebring-g1,2.0,,,,to check,2027-01-02,
-chrysler-sebring-g1,2.5 V6,,,,to check,2027-01-04,
-chrysler-sebring-g2,2.4,,,,to check,2027-01-02,
-chrysler-sebring-g2,2.5 V6,,,,to check,2027-01-04,
-chrysler-sebring-g4,2.4,,,,to check,2027-01-02,
-chrysler-sebring-g4,2.7 V6,,,,to check,2027-01-02,
-chrysler-sebring-g4,3.5 V6,,,,to check,2027-01-02,
-chrysler-town-and-country-g4,3.3 V6,,,,to check,2027-01-02,
-chrysler-town-and-country-g4,3.8 V6,,,,to check,2027-01-02,
-chrysler-town-and-country-g4,4.0 V6,,,,to check,2027-01-02,
-chrysler-town-and-country-g4,3.6 Pentastar V6,,,,to check,2027-01-02,
-citroen-berlingo-g1,1.4,,,,to check,2027-01-02,
-citroen-berlingo-g1,1.6,,,,to check,2027-01-02,
-citroen-berlingo-g1,1.9 Diesel,,,,to check,2027-01-02,
-citroen-berlingo-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-berlingo-g2,1.6,,,,to check,2027-01-02,
-citroen-berlingo-g2,1.6 HDi,,,,to check,2027-01-02,
-citroen-c1-g1,1.0,,,,to check,2027-01-05,
-citroen-c1-g1,1.4 HDi,,,,to check,2027-01-02,
-citroen-c3-g2,1.0 VTi,,,,to check,2027-01-05,
-citroen-c3-g2,1.2 PureTech,,,,to check,2027-01-05,
-citroen-c3-g2,1.6 VTi,,,,to check,2027-01-02,
-citroen-c3-g2,1.6 HDi,,,,to check,2027-01-02,
-citroen-c4-g1,1.4,,,,to check,2027-01-02,
-citroen-c4-g1,1.6,,,,to check,2027-01-02,
-citroen-c4-g1,2.0 VTS,,,,to check,2027-01-02,
-citroen-c4-g1,1.6 HDi,,,,to check,2027-01-02,
-citroen-c4-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-c4-picasso-g1,1.6 THP,,,,to check,2027-01-02,
-citroen-c4-picasso-g1,1.8,,,,to check,2027-01-02,
-citroen-c4-picasso-g1,2.0,,,,to check,2027-01-02,
-citroen-c4-picasso-g1,1.6 HDi,,,,to check,2027-01-02,
-citroen-c4-picasso-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-c5-g2,1.6 THP,,,,to check,2027-01-02,
-citroen-c5-g2,3.0 V6,,,,to check,2027-01-02,
-citroen-c5-g2,2.0 HDi,,,,to check,2027-01-02,
-citroen-c5-g2,2.7 HDi V6,,,,to check,2027-01-02,
-citroen-c5-g2,3.0 HDi V6,,,,to check,2027-01-02,
-citroen-c6-g1,3.0 V6,,,,to check,2027-01-02,
-citroen-c6-g1,2.2 HDi,,,,to check,2027-01-02,
-citroen-c6-g1,2.7 HDi V6,,,,to check,2027-01-02,
-citroen-c6-g1,3.0 HDi V6,,,,to check,2027-01-02,
-citroen-c8-g1,2.0,,,,to check,2027-01-02,
-citroen-c8-g1,3.0 V6,,,,to check,2027-01-02,
-citroen-c8-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-c8-g1,2.2 HDi,,,,to check,2027-01-02,
-citroen-ds3-g1,1.4,,,,to check,2027-01-02,
-citroen-ds3-g1,1.6 THP,,,,to check,2027-01-02,
-citroen-ds3-g1,1.6 HDi,,,,to check,2027-01-02,
-citroen-saxo-g1,1.1,,,,to check,2027-01-02,
-citroen-saxo-g1,1.6 VTS 16V,,,,to check,2027-01-02,
-citroen-saxo-g1,1.5 Diesel,,,,to check,2027-01-02,
-citroen-xantia-g1,1.8,,,,to check,2027-01-02,
-citroen-xantia-g1,2.0 Turbo,,,,to check,2027-01-02,
-citroen-xantia-g1,3.0 V6,,,,to check,2027-01-04,
-citroen-xantia-g1,1.9 TD,,,,to check,2027-01-02,
-citroen-xantia-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-xm-g1,2.0,,,,to check,2027-01-02,
-citroen-xm-g1,2.0 Turbo,,,,to check,2027-01-02,
-citroen-xm-g1,3.0 V6,,,,to check,2027-01-04,
-citroen-xm-g1,2.1 Turbo Diesel,,,,to check,2027-01-02,
-citroen-xsara-g1,1.4,,,,to check,2027-01-02,
-citroen-xsara-g1,2.0 16V VTS,,,,to check,2027-01-02,
-citroen-xsara-g1,1.9 Diesel,,,,to check,2027-01-02,
-citroen-xsara-g1,2.0 HDi,,,,to check,2027-01-02,
-citroen-xsara-picasso-g1,1.6,,,,to check,2027-01-02,
-citroen-xsara-picasso-g1,1.8,,,,to check,2027-01-02,
-citroen-xsara-picasso-g1,2.0,,,,to check,2027-01-02,
-citroen-xsara-picasso-g1,2.0 HDi,,,,to check,2027-01-02,
-dacia-logan-g1,1.4,,,,to check,2027-01-02,
-dacia-logan-g1,1.6,,,,to check,2027-01-02,
-dacia-logan-g1,1.5 dCi,,,,to check,2027-01-02,
-dacia-pick-up-g1,1.4,,,,to check,2027-01-02,
-dacia-pick-up-g1,1.6,,,,to check,2027-01-02,
-dacia-pick-up-g1,1.9 Diesel,,,,to check,2027-01-02,
-dacia-sandero-g1,1.2,,,,to check,2027-01-02,
-dacia-sandero-g1,1.4,,,,to check,2027-01-02,
-dacia-sandero-g1,1.6,,,,to check,2027-01-02,
-dacia-sandero-g1,1.5 dCi,,,,to check,2027-01-02,
-daewoo-gentra-g1,1.5,,,,to check,2027-01-02,
-daewoo-korando-g1,2.3,,,,to check,2027-01-02,
-daewoo-korando-g1,3.2 I6,,,,to check,2027-01-02,
-daewoo-korando-g1,2.9 Diesel I5,,,,to check,2027-01-02,
 daewoo-lanos-g1,1.3,,,,to check,2027-01-02,
 daewoo-lanos-g1,1.5,,,,to check,2027-01-02,
 daewoo-lanos-g1,1.6,,,,to check,2027-01-02,

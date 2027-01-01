@@ -29430,19 +29430,35 @@
         "name": "3.8 V6",
         "displacement_cc": 3791,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2008,
+        "hp": [
+          197,
+          197
+        ]
       },
       {
         "name": "3.9 V6",
         "displacement_cc": 3880,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2009,
+        "end": 2011,
+        "hp": [
+          227,
+          227
+        ]
       },
       {
         "name": "4.6 Northstar V8",
         "displacement_cc": 4565,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          275,
+          292
+        ]
       }
     ]
   },
@@ -33164,13 +33180,23 @@
         "name": "4.9 V8",
         "displacement_cc": 4893,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1992,
+        "end": 1993,
+        "hp": [
+          200,
+          200
+        ]
       },
       {
         "name": "4.6 Northstar V8",
         "displacement_cc": 4565,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          270,
+          300
+        ]
       }
     ]
   },
@@ -34767,19 +34793,33 @@
         "name": "3.6 V6",
         "displacement_cc": 3564,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          255,
+          302
+        ]
       },
       {
         "name": "4.6 Northstar V8",
         "displacement_cc": 4565,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          320,
+          320
+        ]
       },
       {
         "name": "4.4 Supercharged STS-V",
         "displacement_cc": 4371,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2005,
+        "end": 2009,
+        "hp": [
+          469,
+          469
+        ]
       }
     ]
   },
@@ -36625,7 +36665,9 @@
         "name": "4.3 V6",
         "displacement_cc": 4293,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1988,
+        "end": 1998
       },
       {
         "name": "5.7 350 V8",
@@ -40553,7 +40595,9 @@
         "name": "5.3 V8 SS",
         "displacement_cc": 5328,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2009
       }
     ]
   },
@@ -40766,19 +40810,35 @@
         "name": "3.1 V6",
         "displacement_cc": 3135,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          160,
+          175
+        ]
       },
       {
         "name": "3.4 V6",
         "displacement_cc": 3350,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1995,
+        "end": 1997,
+        "hp": [
+          210,
+          215
+        ]
       },
       {
         "name": "3.8 V6",
         "displacement_cc": 3791,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1998,
+        "end": 1999,
+        "hp": [
+          200,
+          200
+        ]
       }
     ]
   },
@@ -40947,7 +41007,9 @@
         "name": "2.4",
         "displacement_cc": 2392,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 1999
       },
       {
         "name": "3.1 V6",
@@ -42763,7 +42825,7 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 200,
-    "power_output_hp_max": 345,
+    "power_output_hp_max": 360,
     "power_output_ranges": [
       "101-200",
       "201-300",
@@ -42774,7 +42836,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -42786,31 +42849,97 @@
         "name": "4.3 V6",
         "displacement_cc": 4293,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          200,
+          200
+        ]
       },
       {
         "name": "4.8 V8",
         "displacement_cc": 4806,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          255,
+          285
+        ]
       },
       {
         "name": "5.3 V8",
         "displacement_cc": 5328,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          270,
+          295
+        ]
       },
       {
         "name": "6.0 V8",
         "displacement_cc": 5967,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          300,
+          300
+        ]
       },
       {
         "name": "6.6 Duramax",
         "displacement_cc": 6599,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2001,
+        "end": 2006,
+        "fuel": "Diesel",
+        "hp": [
+          300,
+          360
+        ]
+      },
+      {
+        "name": "8.1 V8",
+        "displacement_cc": 8128,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "start": 2001,
+        "end": 2006,
+        "fuel": "Gasoline",
+        "hp": [
+          330,
+          340
+        ]
+      },
+      {
+        "name": "6.0 V8 SS",
+        "displacement_cc": 5967,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006,
+        "fuel": "Gasoline",
+        "hp": [
+          345,
+          345
+        ]
+      },
+      {
+        "name": "5.3 V8 L33",
+        "displacement_cc": 5328,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2006,
+        "fuel": "Gasoline",
+        "hp": [
+          310,
+          310
+        ]
       }
     ]
   },
@@ -44082,19 +44211,35 @@
         "name": "1.6",
         "displacement_cc": 1590,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          80,
+          97
+        ]
       },
       {
         "name": "2.0",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2004,
+        "hp": [
+          127,
+          130
+        ]
       },
       {
         "name": "2.5 V6",
         "displacement_cc": 2493,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2004,
+        "hp": [
+          155,
+          155
+        ]
       }
     ]
   },
@@ -46883,13 +47028,33 @@
         "name": "2.4",
         "displacement_cc": 2429,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          150,
+          150
+        ]
       },
       {
         "name": "2.4 Turbo",
         "displacement_cc": 2429,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          180,
+          180
+        ]
+      },
+      {
+        "name": "2.4 Turbo High Output",
+        "displacement_cc": 2429,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "start": 2003,
+        "end": 2007,
+        "hp": [
+          215,
+          230
+        ]
       }
     ]
   },
@@ -47949,13 +48114,24 @@
         "name": "1.6",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 HDi",
         "displacement_cc": 1560,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "Electric",
+        "layout": "Electric",
+        "fuel": "Electric",
+        "start": 2013,
+        "end": 2018
       }
     ]
   },
@@ -48491,13 +48667,19 @@
         "name": "1.0 VTi",
         "displacement_cc": 999,
         "cylinders": 3,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2012,
+        "end": 2016,
+        "layout": "Inline-3"
       },
       {
         "name": "1.2 PureTech",
         "displacement_cc": 1199,
         "cylinders": 3,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2012,
+        "end": 2016,
+        "layout": "Inline-3"
       },
       {
         "name": "1.6 VTi",
@@ -49459,25 +49641,31 @@
         "name": "3.0 V6",
         "displacement_cc": 2946,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2009,
+        "fuel": "Gasoline"
       },
       {
         "name": "2.2 HDi",
         "displacement_cc": 2179,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "2.7 HDi V6",
         "displacement_cc": 2720,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       },
       {
         "name": "3.0 HDi V6",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -49745,19 +49933,43 @@
         "name": "1.4",
         "displacement_cc": 1397,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          74,
+          94
+        ]
       },
       {
         "name": "1.6 THP",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          148,
+          154
+        ]
       },
       {
         "name": "1.6 HDi",
         "displacement_cc": 1560,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "hp": [
+          89,
+          113
+        ]
+      },
+      {
+        "name": "1.6 THP 207",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "start": 2010,
+        "end": 2015,
+        "hp": [
+          204,
+          204
+        ]
       }
     ]
   },
