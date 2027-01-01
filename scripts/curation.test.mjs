@@ -846,3 +846,10 @@ test("every car has a row and a source link in the car tracker", () => {
   const wrong = cars.filter((c) => !/^https:\/\//.test(rows.get(c.id)?.["source link"] ?? "")).map((c) => c.id);
   assert.deepEqual(wrong, [], "run node scripts/car-tracker.mjs fetch");
 });
+
+test("a plug-in hybrid engine may not be labelled as plain gasoline", () => {
+  const car = structuredClone(cars.find((c) => c.powertrains?.some((p) => /PHEV/.test(p.name) && p.fuel === "Plug-in Hybrid") && c.fuel_type.includes("Gasoline")));
+  assert.deepEqual(validateCar(car), []);
+  car.powertrains.find((p) => /PHEV/.test(p.name)).fuel = "Gasoline";
+  assert.ok(validateCar(car).some((e) => e.startsWith("plug-in hybrid labelled")));
+});

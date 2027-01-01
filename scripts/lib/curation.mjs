@@ -48,6 +48,7 @@ export function validateCar(car) {
   for (const p of Array.isArray(car.powertrains) ? car.powertrains : []) {
     if (p?.layout !== undefined && !car.engine_layouts?.includes(p.layout)) errors.push(`engine layout not on the car: ${p.name}`);
     if (p?.fuel !== undefined && !car.fuel_type?.includes(p.fuel)) errors.push(`engine fuel not on the car: ${p.name}`);
+    if (p?.fuel !== undefined && /PHEV|plug-?in/i.test(p.name) && p.fuel !== "Plug-in Hybrid") errors.push(`plug-in hybrid labelled ${p.fuel}: ${p.name}`);
     if (Array.isArray(p?.hp) && (p.hp[0] < car.power_output_hp_min || p.hp[1] > car.power_output_hp_max)) errors.push(`engine power outside the car's range: ${p.name}`);
     if (p?.start !== undefined && (p.start < car.production_start || (p.end ?? p.start) > (car.production_end ?? Infinity) || (p.end === null && car.production_end !== null))) errors.push(`engine years outside the car's: ${p.name}`);
   }
