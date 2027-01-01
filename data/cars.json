@@ -61493,6 +61493,65 @@
     ]
   },
   {
+    "id": "ferrari-430-scuderia-g1",
+    "make": "Ferrari",
+    "model": "430 Scuderia",
+    "generation": 1,
+    "brands": [
+      "Ferrari"
+    ],
+    "country_of_origin": "Italian",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Supercar",
+    "power_output_hp_min": 503,
+    "power_output_hp_max": 503,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ferrari-430-scuderia-g1.webp",
+    "aliases": [
+      "F430 Scuderia",
+      "Scuderia Spider 16M",
+      "16M"
+    ],
+    "engine_position": "Mid-engine",
+    "powertrains": [
+      {
+        "name": "4.3 V8",
+        "displacement_cc": 4308,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          503,
+          503
+        ]
+      }
+    ]
+  },
+  {
     "id": "ferrari-f50-g1",
     "make": "Ferrari",
     "model": "F50",
@@ -102135,6 +102194,58 @@
     ]
   },
   {
+    "id": "jaguar-f-pace-svr-g1",
+    "make": "Jaguar",
+    "model": "F-Pace SVR",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2018,
+    "production_end": 2025,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 542,
+    "power_output_hp_max": 567,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-f-pace-svr-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 Supercharged V8",
+        "displacement_cc": 5000,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "hp": [
+          542,
+          567
+        ]
+      }
+    ]
+  },
+  {
     "id": "jaguar-f-type-g1",
     "make": "Jaguar",
     "model": "F-TYPE",
@@ -102201,6 +102312,65 @@
         "cylinders": 4,
         "aspiration": "Turbocharged",
         "displacement_cc": 1997
+      }
+    ]
+  },
+  {
+    "id": "jaguar-f-type-r-g1",
+    "make": "Jaguar",
+    "model": "F-TYPE R",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2014,
+    "production_end": 2024,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 542,
+    "power_output_hp_max": 567,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-f-type-r-g1.webp",
+    "aliases": [
+      "F-TYPE SVR"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 Supercharged V8",
+        "displacement_cc": 5000,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "hp": [
+          542,
+          567
+        ]
       }
     ]
   },
@@ -102586,6 +102756,60 @@
     ]
   },
   {
+    "id": "jaguar-s-type-r-g1",
+    "make": "Jaguar",
+    "model": "S-Type R",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2002,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 400,
+    "power_output_hp_max": 400,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-s-type-r-g1.webp",
+    "aliases": [
+      "STR"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.2 Supercharged V8",
+        "displacement_cc": 4196,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "hp": [
+          400,
+          400
+        ]
+      }
+    ]
+  },
+  {
     "id": "jaguar-ss-100-g1",
     "make": "Jaguar",
     "model": "SS 100",
@@ -102932,6 +103156,65 @@
         "displacement_cc": 2993,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "jaguar-xfr-g1",
+    "make": "Jaguar",
+    "model": "XFR",
+    "generation": 1,
+    "brands": [
+      "Jaguar"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2009,
+    "production_end": 2015,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 503,
+    "power_output_hp_max": 542,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/jaguar-xfr-g1.webp",
+    "aliases": [
+      "XFR-S",
+      "XF R"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 Supercharged V8",
+        "displacement_cc": 5000,
+        "cylinders": 8,
+        "aspiration": "Supercharged",
+        "hp": [
+          503,
+          542
+        ]
       }
     ]
   },

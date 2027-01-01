@@ -40536,6 +40536,16 @@
     "source": "https://commons.wikimedia.org/wiki/File:Dodge_Caliber_SRT4.JPG",
     "verified": true
   },
+  "ferrari-430-scuderia-g1": {
+    "file": "/cars/ferrari-430-scuderia-g1.webp",
+    "article": "Commons file: 2009 red Ferrari 430 Scuderia front.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "BrokenSphere",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_red_Ferrari_430_Scuderia_front.JPG",
+    "verified": true
+  },
   "ford-taurus-sho-g1": {
     "file": "/cars/ford-taurus-sho-g1.webp",
     "article": "Commons file: 1st Ford Taurus SHO -- 10-03-2009.jpg",
@@ -40574,6 +40584,46 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "SsmIntrigue",
     "source": "https://commons.wikimedia.org/wiki/File:2010_Ford_Taurus_SHO,_Front_Left,_10-28-2020.jpg",
+    "verified": true
+  },
+  "jaguar-f-pace-svr-g1": {
+    "file": "/cars/jaguar-f-pace-svr-g1.webp",
+    "article": "Commons file: 2022 Jaguar F-Pace SVR facelift front.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "LuvsMG481",
+    "source": "https://commons.wikimedia.org/wiki/File:2022_Jaguar_F-Pace_SVR_facelift_front.jpg",
+    "verified": true
+  },
+  "jaguar-f-type-r-g1": {
+    "file": "/cars/jaguar-f-type-r-g1.webp",
+    "article": "Commons file: 2014 Jaguar F Type R Auto.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2014_Jaguar_F_Type_R_Auto.jpg",
+    "verified": true
+  },
+  "jaguar-s-type-r-g1": {
+    "file": "/cars/jaguar-s-type-r-g1.webp",
+    "article": "Commons file: 2003 Jaguar S-Type R in Ebony Black, Front Left, 07-05-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2003_Jaguar_S-Type_R_in_Ebony_Black,_Front_Left,_07-05-2022.jpg",
+    "verified": true
+  },
+  "jaguar-xfr-g1": {
+    "file": "/cars/jaguar-xfr-g1.webp",
+    "article": "Commons file: 2012-Jaguar-XFR-front-studio (5639787012) (cropped).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Jaguar MENA",
+    "source": "https://commons.wikimedia.org/wiki/File:2012-Jaguar-XFR-front-studio_(5639787012)_(cropped).jpg",
     "verified": true
   },
   "mercedes-benz-190-e-2-3-16-g1": {
