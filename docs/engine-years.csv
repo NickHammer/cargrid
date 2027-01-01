@@ -128,6 +128,74 @@ honda-civic-g8,1.8 R18,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation
 honda-civic-g8,2.0 K20 Si,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
 honda-civic-g8,1.3 IMA Hybrid,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
 honda-civic-g8,2.2 i-CTDi,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
+honda-crosstour-g1,2.4,2011,2015,https://en.wikipedia.org/wiki/Honda_Crosstour,fixed,2027-01-02,4-cylinder released in late 2011.
+honda-crosstour-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Honda_Crosstour,no change needed,,4-cylinder released in late 2011.
+hsv-clubsport-g2,5.7 LS1 V8,1999,2004,https://en.wikipedia.org/wiki/HSV_Clubsport,confirmed,,195 kW Holden V8 until the LS1 replaced it in 1999.
+hsv-clubsport-g2,6.0 LS2 V8,2004,2006,https://en.wikipedia.org/wiki/HSV_Clubsport,confirmed,,195 kW Holden V8 until the LS1 replaced it in 1999.
+hsv-clubsport-g2,5.0 Holden V8,1997,1999,https://en.wikipedia.org/wiki/HSV_Clubsport,fixed,2027-01-02,195 kW Holden V8 until the LS1 replaced it in 1999.
+hsv-gts-g2,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/HSV_GTS,can't confirm,2027-01-02,"220 kW to 1999, but the LS1's figures are not given."
+hsv-gts-g2,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/HSV_GTS,can't confirm,2027-01-02,"220 kW to 1999, but the LS1's figures are not given."
+hsv-senator-g2,5.7 LS1 V8,1999,2005,https://en.wikipedia.org/wiki/HSV_Senator,confirmed,,"250 kW in 1999, 300 kW from 2000."
+hsv-senator-g2,6.0 LS2 V8,2005,2006,https://en.wikipedia.org/wiki/HSV_Senator,confirmed,,"250 kW in 1999, 300 kW from 2000."
+hsv-senator-g2,5.0 Holden V8,1997,1999,https://en.wikipedia.org/wiki/HSV_Senator,fixed,2027-01-02,"250 kW in 1999, 300 kW from 2000."
+hsv-senator-g2,5.7 Stroker V8,1997,1999,https://en.wikipedia.org/wiki/HSV_Senator,fixed,2027-01-02,"250 kW in 1999, 300 kW from 2000."
+hsv-senator-g2,5.7 LS1 V8 300i,2000,2002,https://en.wikipedia.org/wiki/HSV_Senator,fixed,2027-04-02,"250 kW in 1999, 300 kW from 2000."
+hummer-h1-g1,5.7 V8,,,https://en.wikipedia.org/wiki/Hummer_H1,can't confirm,2027-01-02,Petrol V8 and power by year not given.
+hummer-h1-g1,6.2 Diesel V8,,,https://en.wikipedia.org/wiki/Hummer_H1,can't confirm,2027-01-02,Petrol V8 and power by year not given.
+hummer-h1-g1,6.5 Turbo Diesel V8,,,https://en.wikipedia.org/wiki/Hummer_H1,can't confirm,2027-01-02,Petrol V8 and power by year not given.
+hummer-h1-g1,6.6 Duramax,,,https://en.wikipedia.org/wiki/Hummer_H1,can't confirm,2027-01-02,Petrol V8 and power by year not given.
+hyundai-accent-g3,1.4,,,https://de.wikipedia.org/wiki/Hyundai_Accent,can't confirm,2027-01-02,Europe ended 11/2008; diesel elsewhere after 2009 not dated.
+hyundai-accent-g3,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Accent,can't confirm,2027-01-02,Europe ended 11/2008; diesel elsewhere after 2009 not dated.
+hyundai-accent-g3,1.5 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Accent,can't confirm,2027-01-02,Europe ended 11/2008; diesel elsewhere after 2009 not dated.
+hyundai-dynasty-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,can't confirm,2027-01-02,"3.5 dropped in 1999, but the 3.0's later power is unclear."
+hyundai-dynasty-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,can't confirm,2027-01-02,"3.5 dropped in 1999, but the 3.0's later power is unclear."
+hyundai-dynasty-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,can't confirm,2027-01-02,"3.5 dropped in 1999, but the 3.0's later power is unclear."
+hyundai-elantra-g2,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,can't confirm,2027-01-02,"Our record says diesel, but no source lists one."
+hyundai-elantra-g2,1.8,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,can't confirm,2027-01-02,"Our record says diesel, but no source lists one."
+hyundai-elantra-g2,2.0,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,can't confirm,2027-01-02,"Our record says diesel, but no source lists one."
+hyundai-equus-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Equus,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-equus-g1,4.5 V8,,,https://en.wikipedia.org/wiki/Hyundai_Equus,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-galloper-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Galloper,can't confirm,2027-01-02,V6 added in 1992; no end date.
+hyundai-galloper-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Galloper,can't confirm,2027-01-04,V6 added in 1992; no end date.
+hyundai-getz-g1,1.1,,,https://de.wikipedia.org/wiki/Hyundai_Getz,can't confirm,2027-01-02,3-cylinder diesel 2003–2005 in Europe; later diesels after 2009 not dated.
+hyundai-getz-g1,1.3,,,https://de.wikipedia.org/wiki/Hyundai_Getz,can't confirm,2027-01-02,3-cylinder diesel 2003–2005 in Europe; later diesels after 2009 not dated.
+hyundai-getz-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Getz,can't confirm,2027-01-02,3-cylinder diesel 2003–2005 in Europe; later diesels after 2009 not dated.
+hyundai-getz-g1,1.5 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Getz,can't confirm,2027-01-05,3-cylinder diesel 2003–2005 in Europe; later diesels after 2009 not dated.
+hyundai-grandeur-azera-g4,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-grandeur-azera-g4,2.7 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-grandeur-azera-g4,3.3 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-grandeur-azera-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-i30-g1,1.4,,,https://en.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-i30-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-i30-g1,2.0,,,https://en.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-i30-g1,1.6 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-sonata-g6,2.4 GDI,,,https://www.autoblog.com/2010/10/04/2011-hyundai-sonata-turbo-priced-at-24-145/,no change needed,,Turbo and hybrid reached dealers in late 2010.
+hyundai-sonata-g6,2.0 Turbo,2010,2014,https://www.autoblog.com/2010/10/04/2011-hyundai-sonata-turbo-priced-at-24-145/,fixed,2027-01-02,Turbo and hybrid reached dealers in late 2010.
+hyundai-sonata-g6,2.4 Hybrid,2010,2014,https://www.autoblog.com/2010/10/04/2011-hyundai-sonata-turbo-priced-at-24-145/,confirmed,2027-01-02,Turbo and hybrid reached dealers in late 2010.
+hyundai-starex-h-1-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,can't confirm,2027-01-02,Petrol after 2019 not dated.
+hyundai-starex-h-1-g2,2.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Starex,can't confirm,2027-01-02,Petrol after 2019 not dated.
+hyundai-trajet-g1,2.0,,,https://de.wikipedia.org/wiki/Hyundai_Trajet,can't confirm,2027-01-02,Sources disagree: diesel at launch in 1999 or from 2001.
+hyundai-trajet-g1,2.7 V6,,,https://de.wikipedia.org/wiki/Hyundai_Trajet,can't confirm,2027-01-04,Sources disagree: diesel at launch in 1999 or from 2001.
+hyundai-trajet-g1,2.0 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Trajet,can't confirm,2027-01-02,Sources disagree: diesel at launch in 1999 or from 2001.
+hyundai-veracruz-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Veracruz,can't confirm,2027-01-02,Source lists the engines without years.
+hyundai-veracruz-g1,3.0 CRDi V6,,,https://en.wikipedia.org/wiki/Hyundai_Veracruz,can't confirm,2027-01-02,Source lists the engines without years.
+infiniti-fx-qx70-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_QX70,no change needed,,"Only the diesel, from 2010, is under 300 hp."
+infiniti-fx-qx70-g2,3.7 VQ37 V6,,,https://en.wikipedia.org/wiki/Infiniti_QX70,no change needed,,"Only the diesel, from 2010, is under 300 hp."
+infiniti-fx-qx70-g2,5.0 VK50VE V8,,,https://en.wikipedia.org/wiki/Infiniti_QX70,no change needed,,"Only the diesel, from 2010, is under 300 hp."
+infiniti-fx-qx70-g2,3.0 Diesel V6,2010,2015,https://en.wikipedia.org/wiki/Infiniti_QX70,fixed,2027-01-02,"Only the diesel, from 2010, is under 300 hp."
+infiniti-g35-g37-g2,3.5 VQ35HR V6,,,https://en.wikipedia.org/wiki/Infiniti_G,no change needed,,"Only the G25, from late 2010, is under 300 hp."
+infiniti-g35-g37-g2,3.7 VQ37VHR V6,,,https://en.wikipedia.org/wiki/Infiniti_G,no change needed,,"Only the G25, from late 2010, is under 300 hp."
+infiniti-g35-g37-g2,2.5 VQ25HR V6,2010,2012,https://en.wikipedia.org/wiki/Infiniti_G,fixed,2027-01-02,"Only the G25, from late 2010, is under 300 hp."
+jaguar-xf-g1,3.0 V6,,,https://de.wikipedia.org/wiki/Jaguar_X250,no change needed,,4-cylinders from 2011.
+jaguar-xf-g1,5.0 V8,,,https://de.wikipedia.org/wiki/Jaguar_X250,no change needed,,4-cylinders from 2011.
+jaguar-xf-g1,3.0 TDV6,,,https://de.wikipedia.org/wiki/Jaguar_X250,no change needed,,4-cylinders from 2011.
+jaguar-xf-g1,2.2 Diesel,2011,2015,https://de.wikipedia.org/wiki/Jaguar_X250,fixed,2027-01-02,4-cylinders from 2011.
+jaguar-xf-g1,2.0 Turbo,2012,2015,https://de.wikipedia.org/wiki/Jaguar_X250,fixed,2027-01-02,4-cylinders from 2011.
+jaguar-xj-g8,2.0 Turbo,2012,2018,https://de.wikipedia.org/wiki/Jaguar_X351,fixed,2027-01-02,4-cylinder from 10/2012.
+jaguar-xj-g8,3.0 Supercharged V6,2012,2019,https://de.wikipedia.org/wiki/Jaguar_X351,confirmed,,4-cylinder from 10/2012.
+jaguar-xj-g8,5.0 V8,2009,2012,https://de.wikipedia.org/wiki/Jaguar_X351,confirmed,,4-cylinder from 10/2012.
+jaguar-xj-g8,5.0 Supercharged V8,,,https://de.wikipedia.org/wiki/Jaguar_X351,no change needed,,4-cylinder from 10/2012.
+jaguar-xj-g8,3.0 TDV6,,,https://de.wikipedia.org/wiki/Jaguar_X351,no change needed,,4-cylinder from 10/2012.
 nissan-nv200-g1,1.6 HR16DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,2.0 MR20DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
@@ -175,6 +243,10 @@ lexus-is-g3,2.5 V6,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 
 lexus-is-g3,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,5.0 IS 500 V8,2021,2025,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-22,IS 500 V8 2021–2025.
+isuzu-d-max-g1,2.5 TD,2002,2005,https://en.wikipedia.org/wiki/Isuzu_D-Max,fixed,2027-01-05,"Common-rail engines from late 2004, all over 100 hp."
+isuzu-d-max-g1,3.0 TD,2004,2012,https://en.wikipedia.org/wiki/Isuzu_D-Max,confirmed,,"Common-rail engines from late 2004, all over 100 hp."
+isuzu-d-max-g1,2.5 4JK1-TC,2005,2011,https://en.wikipedia.org/wiki/Isuzu_D-Max,confirmed,,"Common-rail engines from late 2004, all over 100 hp."
+isuzu-d-max-g1,3.0 4JH1-T,2002,2004,https://en.wikipedia.org/wiki/Isuzu_D-Max,confirmed,2027-01-05,"Common-rail engines from late 2004, all over 100 hp."
 audi-a8-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
 audi-a8-g1,3.7 V8,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
 audi-a8-g1,4.2 V8,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
@@ -240,6 +312,8 @@ fiat-ulysse-g1,3.0 V6,2002,2005,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFia
 fiat-ulysse-g1,2.0 JTD,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
 ford-crown-victoria-g2,4.6 Modular V8,2001,2012,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,confirmed,,200 hp version 1998–2000; 220 hp and up after that.
 ford-crown-victoria-g2,4.6 Modular V8 (1998–2000),1998,2000,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,fixed,2027-01-17,200 hp version 1998–2000; 220 hp and up after that.
+jaguar-xk-g2,4.2 V8,2006,2009,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),fixed,2027-01-17,5.0 replaced the 4.2 in 2009.
+jaguar-xk-g2,5.0 V8,2009,2014,https://en.wikipedia.org/wiki/Jaguar_XK_(X150),confirmed,,5.0 replaced the 4.2 in 2009.
 chevrolet-impala-g9,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.9 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
@@ -275,6 +349,9 @@ audi-tt-g1,3.2 VR6,2003,2006,https://en.wikipedia.org/wiki/Audi_TT,fixed,2027-02
 chevrolet-tracker-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),no change needed,,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.0,1999,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-03-28,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.5 V6,2002,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-02-11,V6 2002–2004; the 2.0 came with the 1999 redesign.
+hyundai-starex-h-1-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
+hyundai-starex-h-1-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
+hyundai-starex-h-1-g1,3.0 V6,2000,2007,https://en.wikipedia.org/wiki/Hyundai_Starex,fixed,2027-02-11,V6 added for 2000.
 alfa-romeo-145-146-g1,1.6 Boxer,1994,1997,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,no change needed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 JTD,1999,2000,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,confirmed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
@@ -296,6 +373,10 @@ bmw-x5-g1,4.4 V8 N62,2003,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,
 bmw-x5-g1,4.6is V8,2001,2003,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2028-11-04,Only the 282 hp V8 before 2000.
 daewoo-matiz-g1,0.8,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,no change needed,,4-cylinder introduced in 2002.
 daewoo-matiz-g1,1.0,2002,2005,https://en.wikipedia.org/wiki/Chevrolet_Spark,fixed,2027-03-15,4-cylinder introduced in 2002.
+hyundai-matrix-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
+hyundai-matrix-g1,1.8,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
+hyundai-matrix-g1,1.5 CRDi,2001,2005,https://de.wikipedia.org/wiki/Hyundai_Matrix,fixed,2027-03-16,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
+hyundai-matrix-g1,1.5 CRDi VGT,2005,2010,https://de.wikipedia.org/wiki/Hyundai_Matrix,confirmed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 bmw-x5-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,35i 3.0,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),confirmed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,4.8i V8,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
@@ -313,6 +394,21 @@ holden-commodore-g4,6.2 LS3 V8,2015,2017,https://en.wikipedia.org/wiki/Holden_Co
 holden-ute-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,"The 408 hp LS3 came in 2015, as on the Commodore."
 holden-ute-g2,6.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,"The 408 hp LS3 came in 2015, as on the Commodore."
 holden-ute-g2,6.2 LS3 V8,2015,2017,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),fixed,2027-04-02,"The 408 hp LS3 came in 2015, as on the Commodore."
+hyundai-equus-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Equus,no change needed,,Nothing over 400 hp before 2011.
+hyundai-equus-g2,4.6 V8,,,https://en.wikipedia.org/wiki/Hyundai_Equus,no change needed,,Nothing over 400 hp before 2011.
+hyundai-equus-g2,5.0 V8,2011,2016,https://en.wikipedia.org/wiki/Hyundai_Equus,fixed,2027-04-02,Nothing over 400 hp before 2011.
+hyundai-equus-g2,5.0 MPi V8,2009,2011,https://en.wikipedia.org/wiki/Hyundai_Equus,confirmed,,Nothing over 400 hp before 2011.
+hyundai-genesis-sedan-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,no change needed,,5.0 from 2011.
+hyundai-genesis-sedan-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,no change needed,,5.0 from 2011.
+hyundai-genesis-sedan-g1,5.0 V8,2011,2013,https://en.wikipedia.org/wiki/Hyundai_Genesis,fixed,2027-04-02,5.0 from 2011.
+isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
+isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
+isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
+isuzu-faster-pup-g3,2.8 TD,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
+isuzu-faster-pup-g3,3.1 V6,1991,1994,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
+infiniti-ex35-qx50-g1,3.5 VQ35HR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,no change needed,,Diesel from 2010.
+infiniti-ex35-qx50-g1,3.7 VQ37VHR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,no change needed,,Diesel from 2010.
+infiniti-ex35-qx50-g1,3.0 Diesel V6,2010,2017,https://en.wikipedia.org/wiki/Infiniti_QX50,fixed,2027-05-11,Diesel from 2010.
 audi-a2-g1,1.4,,,https://en.wikipedia.org/wiki/Audi_A2,no change needed,,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.6 FSI,2002,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-05-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.4 TDI,2000,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-06-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
@@ -354,6 +450,12 @@ ford-ranger-g3,2.5,,,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),no cha
 ford-ranger-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),no change needed,,The 207 hp V6 came in 2001.
 ford-ranger-g3,4.0 V6,2001,2012,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),fixed,2027-06-07,The 207 hp V6 came in 2001.
 ford-ranger-g3,4.0 OHV V6,1998,2000,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,The 207 hp V6 came in 2001.
+infiniti-qx4-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,no change needed,,240 hp V6 came in 2000.
+infiniti-qx4-g1,3.5 VQ35DE V6,2000,2002,https://en.wikipedia.org/wiki/Nissan_Pathfinder,fixed,2027-06-07,240 hp V6 came in 2000.
+hyundai-accent-g2,1.3,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
+hyundai-accent-g2,1.5,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
+hyundai-accent-g2,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
+hyundai-accent-g2,1.5 CRDi,2003,2005,https://de.wikipedia.org/wiki/Hyundai_Accent,fixed,2027-06-25,3-cylinder diesel from 2003.
 chevrolet-silverado-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
@@ -370,6 +472,9 @@ gmc-sierra-g2,6.6 Duramax,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silv
 gmc-sierra-g2,8.1 V8,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,6.0 V8 High Output,2004,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 gmc-sierra-g2,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+jaguar-s-type-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),no change needed,,Diesel from 2004.
+jaguar-s-type-g2,4.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),no change needed,,Diesel from 2004.
+jaguar-s-type-g2,2.7 TDV6,2004,2007,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),fixed,2027-06-27,Diesel from 2004.
 citroen-c3-g2,1.0 VTi,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.2 PureTech,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.6 VTi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
@@ -377,6 +482,11 @@ citroen-c3-g2,1.6 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change 
 ford-fiesta-g6,1.25,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,no change needed,,3-cylinder from 09/2012.
 ford-fiesta-g6,1.0 EcoBoost,2012,2017,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,fixed,2027-07-26,3-cylinder from 09/2012.
 ford-fiesta-g6,1.6 TDCi,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,no change needed,,3-cylinder from 09/2012.
+hyundai-i20-g1,1.2,,,https://de.wikipedia.org/wiki/Hyundai_i20,no change needed,,3-cylinder diesel from 07/2012.
+hyundai-i20-g1,1.4,,,https://de.wikipedia.org/wiki/Hyundai_i20,no change needed,,3-cylinder diesel from 07/2012.
+hyundai-i20-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_i20,no change needed,,3-cylinder diesel from 07/2012.
+hyundai-i20-g1,1.4 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_i20,no change needed,,3-cylinder diesel from 07/2012.
+hyundai-i20-g1,1.1 CRDi,2012,2014,https://de.wikipedia.org/wiki/Hyundai_i20,fixed,2027-07-26,3-cylinder diesel from 07/2012.
 dodge-b-series-ram-van-g1,3.7 Slant-6,1971,1987,https://en.wikipedia.org/wiki/Dodge_Ram_Van,fixed,2027-08-02,The V6 replaced the Slant-6 for 1988.
 dodge-b-series-ram-van-g1,3.9 V6,1988,2003,https://en.wikipedia.org/wiki/Dodge_Ram_Van,fixed,,The V6 replaced the Slant-6 for 1988.
 dodge-b-series-ram-van-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Ram_Van,no change needed,,The V6 replaced the Slant-6 for 1988.
@@ -399,6 +509,9 @@ bmw-7-series-g5,750i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(F01),n
 bmw-7-series-g5,760i 6.0 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series_(F01),no change needed,,Hybrid from 2010.
 bmw-7-series-g5,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_7_Series_(F01),no change needed,,Hybrid from 2010.
 bmw-7-series-g5,ActiveHybrid 7,2010,2015,https://en.wikipedia.org/wiki/BMW_7_Series_(F01),fixed,2027-11-02,Hybrid from 2010.
+honda-fit-jazz-g2,1.3,,,https://en.wikipedia.org/wiki/Honda_Fit,no change needed,,Hybrid from October 2010.
+honda-fit-jazz-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_Fit,no change needed,,Hybrid from October 2010.
+honda-fit-jazz-g2,1.3 IMA Hybrid,2010,2014,https://en.wikipedia.org/wiki/Honda_Fit,confirmed,2027-11-02,Hybrid from October 2010.
 alpina-b3-g1,3.3 I6,,,https://en.wikipedia.org/wiki/Alpina_B3,no change needed,,B3 S (224 kW) from 2002.
 alpina-b3-g1,3.2 Supercharged B3 S,2002,2006,https://en.wikipedia.org/wiki/Alpina_B3,fixed,2028-11-04,B3 S (224 kW) from 2002.
 acura-tl-g4,J35Z6,,,https://en.wikipedia.org/wiki/Acura_TL,no change needed,,Both engines were sold from 2009 to the end.
@@ -794,153 +907,51 @@ honda-civic-type-r-g3,2.0 K20A,,,https://en.wikipedia.org/wiki/Honda_Civic_Type_
 honda-cr-v-g3,2.0,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
 honda-cr-v-g3,2.4,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
 honda-cr-v-g3,2.2 i-CTDi,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
+honda-prelude-g5,2.2 H22,,,https://de.wikipedia.org/wiki/Honda_Prelude,no change needed,,One 4-cylinder; both power bands in both decades.
+hummer-h3-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
+hummer-h3-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
+hummer-h3-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
+hummer-h3t-g1,3.7 I5,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
+hummer-h3t-g1,5.3 V8,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
+hyundai-elantra-g4,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
+hyundai-elantra-g4,2.0,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
+hyundai-elantra-g4,1.6 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
+hyundai-genesis-coupe-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,no change needed,,Each power band in both decades.
+hyundai-genesis-coupe-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,no change needed,,Each power band in both decades.
+hyundai-i10-g1,1.1,,,https://de.wikipedia.org/wiki/Hyundai_i10,no change needed,,3-cylinder diesel sold 03/2008–01/2010.
+hyundai-i10-g1,1.2,,,https://de.wikipedia.org/wiki/Hyundai_i10,no change needed,,3-cylinder diesel sold 03/2008–01/2010.
+hyundai-santa-fe-g2,2.4,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
+hyundai-santa-fe-g2,2.7 V6,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
+hyundai-santa-fe-g2,3.5 V6,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
+hyundai-santa-fe-g2,2.2 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
+hyundai-sonata-g4,2.4,,,https://de.wikipedia.org/wiki/Hyundai_Sonata,no change needed,,4-cylinder and V6 throughout.
+hyundai-sonata-g4,2.5 V6,,,https://de.wikipedia.org/wiki/Hyundai_Sonata,no change needed,,4-cylinder and V6 throughout.
+hyundai-sonata-g4,2.7 V6,,,https://de.wikipedia.org/wiki/Hyundai_Sonata,no change needed,,4-cylinder and V6 throughout.
+hyundai-tucson-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
+hyundai-tucson-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
+hyundai-tucson-g2,1.7 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
+hyundai-tucson-g2,2.0 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
+infiniti-m35-m45-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_M,no change needed,,V6 and V8 to 2010.
+infiniti-m35-m45-g2,4.5 VK45DE V8,,,https://en.wikipedia.org/wiki/Infiniti_M,no change needed,,V6 and V8 to 2010.
+isuzu-amigo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
+isuzu-amigo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
+isuzu-hombre-g1,2.2,,,https://consumerguide.com/used/1996-00-isuzu-hombre,no change needed,,"V6 from 1997, still offered for 2000."
+isuzu-hombre-g1,4.3 V6,,,https://consumerguide.com/used/1996-00-isuzu-hombre,no change needed,,"V6 from 1997, still offered for 2000."
+isuzu-rodeo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder dropped for 2004; V6 throughout.
+isuzu-rodeo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder dropped for 2004; V6 throughout.
+isuzu-rodeo-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder dropped for 2004; V6 throughout.
+isuzu-trooper-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
+isuzu-trooper-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
+isuzu-trooper-g2,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
+jaguar-xj-g6,3.2 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
+jaguar-xj-g6,4.0 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
+jaguar-xj-g6,4.0 Supercharged XJR V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
+jaguar-xk-g1,4.0 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
+jaguar-xk-g1,4.0 Supercharged XKR V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
+jaguar-xk-g1,4.2 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
+jaguar-xk-g1,4.2 Supercharged V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
 mercedes-benz-190-e-2-3-16-g1,2.3-16,1984,1988,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercedes-benz-190-e-2-3-16-g1,2.5-16,1988,1993,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
-honda-crosstour-g1,2.4,,,https://en.wikipedia.org/wiki/Honda_Crosstour,to check,2027-01-02,
-honda-crosstour-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Honda_Crosstour,to check,2027-01-02,
-honda-fit-jazz-g2,1.3,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-02,
-honda-fit-jazz-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-02,
-honda-fit-jazz-g2,1.3 IMA Hybrid,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-02,
-honda-prelude-g5,2.2 H22,,,https://en.wikipedia.org/wiki/Honda_Prelude,to check,2027-01-02,
-hsv-clubsport-g2,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/HSV_ClubSport,to check,2027-01-02,
-hsv-clubsport-g2,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/HSV_ClubSport,to check,2027-01-02,
-hsv-gts-g2,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/HSV_GTS,to check,2027-01-02,
-hsv-gts-g2,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/HSV_GTS,to check,2027-01-02,
-hsv-senator-g2,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/HSV_Senator,to check,2027-01-02,
-hsv-senator-g2,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/HSV_Senator,to check,2027-01-02,
-hummer-h1-g1,5.7 V8,,,https://en.wikipedia.org/wiki/Hummer_H1,to check,2027-01-02,
-hummer-h1-g1,6.2 Diesel V8,,,https://en.wikipedia.org/wiki/Hummer_H1,to check,2027-01-02,
-hummer-h1-g1,6.5 Turbo Diesel V8,,,https://en.wikipedia.org/wiki/Hummer_H1,to check,2027-01-02,
-hummer-h1-g1,6.6 Duramax,,,https://en.wikipedia.org/wiki/Hummer_H1,to check,2027-01-02,
-hummer-h3-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,to check,2027-01-02,
-hummer-h3-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,to check,2027-01-02,
-hummer-h3-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,to check,2027-01-02,
-hummer-h3t-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,to check,2027-01-02,
-hummer-h3t-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,to check,2027-01-02,
-hyundai-accent-g2,1.3,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-accent-g2,1.5,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-accent-g2,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-accent-g2,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-04,
-hyundai-accent-g3,1.4,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-accent-g3,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-accent-g3,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-02,
-hyundai-dynasty-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,to check,2027-01-02,
-hyundai-dynasty-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,to check,2027-01-02,
-hyundai-dynasty-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Dynasty,to check,2027-01-02,
-hyundai-elantra-g2,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-elantra-g2,1.8,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-elantra-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-elantra-g4,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-elantra-g4,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-elantra-g4,1.6 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-02,
-hyundai-equus-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Equus,to check,2027-01-02,
-hyundai-equus-g1,4.5 V8,,,https://en.wikipedia.org/wiki/Hyundai_Equus,to check,2027-01-02,
-hyundai-equus-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Equus,to check,2027-01-02,
-hyundai-equus-g2,4.6 V8,,,https://en.wikipedia.org/wiki/Hyundai_Equus,to check,2027-01-02,
-hyundai-equus-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Hyundai_Equus,to check,2027-01-02,
-hyundai-galloper-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Galloper,to check,2027-01-02,
-hyundai-galloper-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Galloper,to check,2027-01-04,
-hyundai-genesis-coupe-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,to check,2027-01-02,
-hyundai-genesis-coupe-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,to check,2027-01-02,
-hyundai-genesis-sedan-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,to check,2027-01-02,
-hyundai-genesis-sedan-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,to check,2027-01-02,
-hyundai-genesis-sedan-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,to check,2027-01-02,
-hyundai-getz-g1,1.1,,,https://en.wikipedia.org/wiki/Hyundai_Getz,to check,2027-01-02,
-hyundai-getz-g1,1.3,,,https://en.wikipedia.org/wiki/Hyundai_Getz,to check,2027-01-02,
-hyundai-getz-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Getz,to check,2027-01-02,
-hyundai-getz-g1,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Getz,to check,2027-01-05,
-hyundai-grandeur-azera-g4,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-02,
-hyundai-grandeur-azera-g4,2.7 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-02,
-hyundai-grandeur-azera-g4,3.3 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-02,
-hyundai-grandeur-azera-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-02,
-hyundai-i10-g1,1.1,,,https://en.wikipedia.org/wiki/Hyundai_i10,to check,2027-01-02,
-hyundai-i10-g1,1.2,,,https://en.wikipedia.org/wiki/Hyundai_i10,to check,2027-01-02,
-hyundai-i20-g1,1.2,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-02,
-hyundai-i20-g1,1.4,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-02,
-hyundai-i20-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-02,
-hyundai-i20-g1,1.4 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-02,
-hyundai-i30-g1,1.4,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-02,
-hyundai-i30-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-02,
-hyundai-i30-g1,2.0,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-02,
-hyundai-i30-g1,1.6 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-02,
-hyundai-matrix-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Lavita,to check,2027-01-02,
-hyundai-matrix-g1,1.8,,,https://en.wikipedia.org/wiki/Hyundai_Lavita,to check,2027-01-02,
-hyundai-matrix-g1,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Lavita,to check,2027-01-05,
-hyundai-santa-fe-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-02,
-hyundai-santa-fe-g2,2.7 V6,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-02,
-hyundai-santa-fe-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-02,
-hyundai-santa-fe-g2,2.2 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-02,
-hyundai-sonata-g4,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-02,
-hyundai-sonata-g4,2.5 V6,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g4,2.7 V6,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g6,2.4 GDI,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-02,
-hyundai-sonata-g6,2.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-02,
-hyundai-sonata-g6,2.4 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-02,
-hyundai-starex-h-1-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,to check,2027-01-02,
-hyundai-starex-h-1-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Starex,to check,2027-01-02,
-hyundai-starex-h-1-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Starex,to check,2027-01-04,
-hyundai-starex-h-1-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,to check,2027-01-02,
-hyundai-starex-h-1-g2,2.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Starex,to check,2027-01-02,
-hyundai-trajet-g1,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Trajet,to check,2027-01-02,
-hyundai-trajet-g1,2.7 V6,,,https://en.wikipedia.org/wiki/Hyundai_Trajet,to check,2027-01-04,
-hyundai-trajet-g1,2.0 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Trajet,to check,2027-01-02,
-hyundai-tucson-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-02,
-hyundai-tucson-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-02,
-hyundai-tucson-g2,1.7 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-02,
-hyundai-tucson-g2,2.0 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-02,
-hyundai-veracruz-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Veracruz,to check,2027-01-02,
-hyundai-veracruz-g1,3.0 CRDi V6,,,https://en.wikipedia.org/wiki/Hyundai_Veracruz,to check,2027-01-02,
-infiniti-ex35-qx50-g1,3.5 VQ35HR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,to check,2027-01-02,
-infiniti-ex35-qx50-g1,3.7 VQ37VHR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,to check,2027-01-02,
-infiniti-ex35-qx50-g1,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,to check,2027-01-02,
-infiniti-fx-qx70-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_QX70,to check,2027-01-02,
-infiniti-fx-qx70-g2,3.7 VQ37 V6,,,https://en.wikipedia.org/wiki/Infiniti_QX70,to check,2027-01-02,
-infiniti-fx-qx70-g2,5.0 VK50VE V8,,,https://en.wikipedia.org/wiki/Infiniti_QX70,to check,2027-01-02,
-infiniti-fx-qx70-g2,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Infiniti_QX70,to check,2027-01-02,
-infiniti-g35-g37-g2,3.5 VQ35HR V6,,,https://en.wikipedia.org/wiki/Infiniti_G_Line,to check,2027-01-02,
-infiniti-g35-g37-g2,3.7 VQ37VHR V6,,,https://en.wikipedia.org/wiki/Infiniti_G_Line,to check,2027-01-02,
-infiniti-m35-m45-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_M,to check,2027-01-02,
-infiniti-m35-m45-g2,4.5 VK45DE V8,,,https://en.wikipedia.org/wiki/Infiniti_M,to check,2027-01-02,
-infiniti-qx4-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
-infiniti-qx4-g1,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
-isuzu-amigo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,to check,2027-01-02,
-isuzu-amigo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,to check,2027-01-02,
-isuzu-d-max-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Isuzu_D-Max,to check,2027-01-02,
-isuzu-d-max-g1,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_D-Max,to check,2027-01-02,
-isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,to check,2027-01-02,
-isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,to check,2027-01-02,
-isuzu-faster-pup-g3,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,to check,2027-01-04,
-isuzu-faster-pup-g3,2.8 TD,,,https://en.wikipedia.org/wiki/Isuzu_Faster,to check,2027-01-02,
-isuzu-hombre-g1,2.2,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-02,
-isuzu-hombre-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_S-10,to check,2027-01-04,
-isuzu-rodeo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_Rodeo,to check,2027-01-02,
-isuzu-rodeo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Rodeo,to check,2027-01-02,
-isuzu-rodeo-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Rodeo,to check,2027-01-02,
-isuzu-trooper-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-02,
-isuzu-trooper-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-02,
-isuzu-trooper-g2,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-02,
-jaguar-s-type-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Jaguar_S-Type,to check,2027-01-02,
-jaguar-s-type-g2,4.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_S-Type,to check,2027-01-02,
-jaguar-s-type-g2,2.7 TDV6,,,https://en.wikipedia.org/wiki/Jaguar_S-Type,to check,2027-01-02,
-jaguar-xf-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-02,
-jaguar-xf-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-02,
-jaguar-xf-g1,3.0 TDV6,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-02,
-jaguar-xf-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-02,
-jaguar-xf-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-02,
-jaguar-xj-g6,3.2 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g6,4.0 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g6,4.0 Supercharged XJR V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g8,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g8,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g8,5.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g8,5.0 Supercharged V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xj-g8,3.0 TDV6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-02,
-jaguar-xk-g1,4.0 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
-jaguar-xk-g1,4.0 Supercharged XKR V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
-jaguar-xk-g1,4.2 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
-jaguar-xk-g1,4.2 Supercharged V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
-jaguar-xk-g2,4.2 V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
-jaguar-xk-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_XK,to check,2027-01-02,
 jeep-cherokee-g2,2.5 AMC I4,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-02,
 jeep-cherokee-g2,2.8 V6,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
 jeep-cherokee-g2,4.0 I6,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
