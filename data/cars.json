@@ -7631,13 +7631,77 @@
         "name": "1.1",
         "displacement_cc": 1108,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1964,
+        "end": 1969,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 1600S",
         "displacement_cc": 1605,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1969,
+        "end": 1977,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.0",
+        "displacement_cc": 956,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          54,
+          54
+        ],
+        "start": 1963,
+        "end": 1965
+      },
+      {
+        "name": "1.3 Gordini",
+        "displacement_cc": 1255,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          104,
+          113
+        ],
+        "start": 1966,
+        "end": 1971
+      },
+      {
+        "name": "1.5",
+        "displacement_cc": 1470,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          81,
+          81
+        ],
+        "start": 1967,
+        "end": 1968
+      },
+      {
+        "name": "1.3",
+        "displacement_cc": 1289,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          67,
+          67
+        ],
+        "start": 1970,
+        "end": 1976
       }
     ]
   },
@@ -10118,13 +10182,31 @@
         "name": "1.8",
         "displacement_cc": 1760,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1976,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.9",
         "displacement_cc": 1871,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1970,
+        "end": 1976,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.6",
+        "displacement_cc": 1588,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "start": 1974,
+        "end": 1976
       }
     ]
   },
@@ -21289,19 +21371,59 @@
         "name": "1.6",
         "displacement_cc": 1573,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1966,
+        "end": 1977,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 tii",
         "displacement_cc": 1990,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1971,
+        "end": 1975,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2002 Turbo",
         "displacement_cc": 1990,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1973,
+        "end": 1974,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1990,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          99,
+          118
+        ],
+        "start": 1968,
+        "end": 1975
+      },
+      {
+        "name": "1.8",
+        "displacement_cc": 1766,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          89,
+          89
+        ],
+        "start": 1971,
+        "end": 1975
       }
     ]
   },
@@ -25979,19 +26101,55 @@
         "name": "1.5",
         "displacement_cc": 1499,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1962,
+        "end": 1964,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.8",
         "displacement_cc": 1773,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1963,
+        "end": 1972,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 tii",
         "displacement_cc": 1990,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "1.6",
+        "displacement_cc": 1573,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          82,
+          82
+        ],
+        "start": 1964,
+        "end": 1966
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1990,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          99,
+          118
+        ],
+        "start": 1965,
+        "end": 1972
       }
     ]
   },
@@ -33258,7 +33416,8 @@
     ],
     "engine_layouts": [
       "V6",
-      "V8"
+      "V8",
+      "Inline-6"
     ],
     "body_style": "Coupe",
     "also_body_styles": [
@@ -33293,19 +33452,45 @@
         "name": "3.7 V6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1964,
+        "end": 1967,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.9 V8",
         "displacement_cc": 4917,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1964,
+        "end": 1967,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.7 V8",
         "displacement_cc": 5737,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1972,
+        "layout": "V8",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4097,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          155,
+          155
+        ],
+        "start": 1968,
+        "end": 1972
       }
     ]
   },
@@ -53581,19 +53766,75 @@
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1979,
+        "end": 1981,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.3 V8",
         "displacement_cc": 6276,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1971,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.6 V8",
         "displacement_cc": 6555,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1972,
+        "end": 1978,
+        "layout": "V8",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "5.9 361 V8",
+        "displacement_cc": 5916,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          265,
+          265
+        ],
+        "start": 1961,
+        "end": 1964
+      },
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1966,
+        "end": 1978
+      },
+      {
+        "name": "5.9 360 V8",
+        "displacement_cc": 5898,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1974,
+        "end": 1981
+      },
+      {
+        "name": "5.2 318 V8",
+        "displacement_cc": 5211,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1979,
+        "end": 1981
       }
     ]
   },
@@ -55264,13 +55505,21 @@
         "name": "0.6 Flat-2",
         "displacement_cc": 602,
         "cylinders": 2,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1978,
+        "layout": "Flat-2",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.0 Flat-4 Super",
         "displacement_cc": 1015,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1973,
+        "end": 1976,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -73458,25 +73707,55 @@
         "name": "1.4 Twin Cam",
         "displacement_cc": 1438,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1966,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Twin Cam",
         "displacement_cc": 1608,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1970,
+        "end": 1973,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Twin Cam",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1979,
+        "end": 1985,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Volumex",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 1984,
+        "end": 1984,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.8 Twin Cam",
+        "displacement_cc": 1756,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          116,
+          116
+        ],
+        "start": 1974,
+        "end": 1978
       }
     ]
   },
@@ -79532,13 +79811,21 @@
         "name": "1.3 Kent",
         "displacement_cc": 1298,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1966,
+        "end": 1970,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Kent",
         "displacement_cc": 1599,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1970,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Lotus Twin Cam",
@@ -88173,7 +88460,9 @@
     ],
     "engine_layouts": [
       "Inline-6",
-      "V8"
+      "V8",
+      "Inline-4",
+      "V6"
     ],
     "body_style": "Sedan",
     "also_body_styles": [
@@ -88209,7 +88498,11 @@
         "name": "3.3 I6",
         "displacement_cc": 3277,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1983,
+        "end": 1983,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.0 302 V8",
@@ -88227,7 +88520,31 @@
         "name": "7.0 428 V8",
         "displacement_cc": 7014,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1966,
+        "end": 1968,
+        "layout": "V8",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "2.3 I4",
+        "displacement_cc": 2300,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "start": 1983,
+        "end": 1986
+      },
+      {
+        "name": "3.8 V6",
+        "displacement_cc": 3797,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "start": 1983,
+        "end": 1986
       }
     ]
   },
@@ -93561,7 +93878,11 @@
         "name": "2.0 Essex V4",
         "displacement_cc": 1996,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1965,
+        "end": 1978,
+        "layout": "V4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4 Diesel",
@@ -104120,7 +104441,11 @@
         "name": "JNC1 Twin-turbo Hybrid V6",
         "displacement_cc": 3493,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2022,
+        "layout": "V6",
+        "fuel": "Hybrid"
       }
     ]
   },
@@ -116256,13 +116581,21 @@
         "name": "1.6 GT-R DOHC",
         "displacement_cc": 1584,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1969,
+        "end": 1973,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.8 Diesel",
         "displacement_cc": 1817,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1963,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -116739,13 +117072,21 @@
         "name": "1.8",
         "displacement_cc": 1817,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1970,
+        "end": 1983,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1951,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1977,
+        "end": 1983,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -122619,7 +122960,8 @@
     "engine_layouts": [
       "Inline-4",
       "V6",
-      "V8"
+      "V8",
+      "Inline-6"
     ],
     "body_style": "SUV",
     "also_body_styles": [
@@ -122652,19 +122994,51 @@
         "name": "2.2 Hurricane I4",
         "displacement_cc": 2199,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.7 Dauntless V6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1971,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.0 304 V8",
         "displacement_cc": 4980,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1972,
+        "end": 1973,
+        "layout": "V8",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "3.8 AMC I6",
+        "displacement_cc": 3802,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1972,
+        "end": 1973
+      },
+      {
+        "name": "4.2 AMC I6",
+        "displacement_cc": 4229,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1972,
+        "end": 1973
       }
     ]
   },
@@ -132150,13 +132524,21 @@
         "name": "2.5 V6",
         "displacement_cc": 2458,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1957,
+        "end": 1963,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.8 V6",
         "displacement_cc": 2775,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1962,
+        "end": 1970,
+        "layout": "V6",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -132209,19 +132591,31 @@
         "name": "1.5 Flat-4",
         "displacement_cc": 1500,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1970,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.8 Flat-4",
         "displacement_cc": 1800,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1963,
+        "end": 1970,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Flat-4",
         "displacement_cc": 1991,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1969,
+        "end": 1970,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -132327,7 +132721,11 @@
         "name": "1.3 V4",
         "displacement_cc": 1298,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1976,
+        "layout": "V4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 HF V4",
@@ -135805,19 +136203,31 @@
         "name": "2.25",
         "displacement_cc": 2286,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.6 I6",
         "displacement_cc": 2625,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1971,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.25 Diesel",
         "displacement_cc": 2286,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -142362,13 +142772,21 @@
         "name": "1.5 Renault",
         "displacement_cc": 1470,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1966,
+        "end": 1971,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Lotus Twin Cam",
         "displacement_cc": 1558,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1971,
+        "end": 1975,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -154283,31 +154701,135 @@
         "name": "2.0",
         "displacement_cc": 1988,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1976,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.3 I6",
         "displacement_cc": 2292,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1976,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.5 I6",
         "displacement_cc": 2496,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1972,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.8 I6",
         "displacement_cc": 2746,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1972,
+        "end": 1976,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1988,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1976,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "2.2",
+        "displacement_cc": 2197,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          104,
+          104
+        ],
+        "start": 1968,
+        "end": 1973
+      },
+      {
+        "name": "2.3",
+        "displacement_cc": 2307,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          108,
+          108
+        ],
+        "start": 1973,
+        "end": 1976
+      },
+      {
+        "name": "2.8 M130 I6",
+        "displacement_cc": 2778,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          128,
+          128
+        ],
+        "start": 1969,
+        "end": 1976
+      },
+      {
+        "name": "2.2 Diesel",
+        "displacement_cc": 2197,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          59,
+          59
+        ],
+        "start": 1968,
+        "end": 1976
+      },
+      {
+        "name": "2.4 Diesel",
+        "displacement_cc": 2404,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          64,
+          64
+        ],
+        "start": 1973,
+        "end": 1976
+      },
+      {
+        "name": "3.0 Diesel",
+        "displacement_cc": 3005,
+        "cylinders": 5,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-5",
+        "fuel": "Diesel",
+        "hp": [
+          79,
+          79
+        ],
+        "start": 1974,
+        "end": 1976
       }
     ]
   },
@@ -163060,13 +163582,21 @@
         "name": "2.4 I6",
         "displacement_cc": 2365,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1960,
+        "end": 1963,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.8 I6",
         "displacement_cc": 2785,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1965,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.3 V8",
@@ -163085,6 +163615,44 @@
         "displacement_cc": 6390,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "3.3 I6",
+        "displacement_cc": 3277,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1964,
+        "end": 1968
+      },
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4097,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          155,
+          155
+        ],
+        "start": 1969,
+        "end": 1977
+      },
+      {
+        "name": "5.0 302 V8",
+        "displacement_cc": 4942,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          210,
+          220
+        ],
+        "start": 1968,
+        "end": 1977
       }
     ]
   },
@@ -164418,19 +164986,31 @@
         "name": "2.3",
         "displacement_cc": 2300,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1983,
+        "end": 1986,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.8 V6",
         "displacement_cc": 3797,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1983,
+        "end": 1986,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.0 V8",
         "displacement_cc": 4942,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1979,
+        "end": 1985,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.4 390 V8",
@@ -164443,6 +165023,16 @@
         "displacement_cc": 7536,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "3.3 I6",
+        "displacement_cc": 3277,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1983,
+        "end": 1983
       }
     ]
   },
@@ -198755,19 +199345,31 @@
         "name": "1.3",
         "displacement_cc": 1290,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1960,
+        "end": 1966,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5",
         "displacement_cc": 1468,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1955,
+        "end": 1966,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.8 Diesel",
         "displacement_cc": 1816,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1958,
+        "end": 1966,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -201088,13 +201690,21 @@
         "name": "3.6 Flathead I6",
         "displacement_cc": 3567,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1954,
+        "end": 1959,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1960,
+        "end": 1970,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.2 318 V8",
@@ -201112,7 +201722,11 @@
         "name": "7.0 426 Hemi V8",
         "displacement_cc": 6981,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1964,
+        "end": 1970,
+        "layout": "V8",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -201373,19 +201987,31 @@
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1960,
+        "end": 1978,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.0 303 V8",
         "displacement_cc": 4965,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1956,
+        "end": 1956,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.2 318 V8",
         "displacement_cc": 5208,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1957,
+        "end": 1978,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.3 383 V8",
@@ -201968,13 +202594,21 @@
         "name": "3.6 Flathead I6",
         "displacement_cc": 3567,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1951,
+        "end": 1959,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1960,
+        "end": 1964,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.2 318 V8",
@@ -207777,13 +208411,21 @@
         "name": "1.1 Flat-4",
         "displacement_cc": 1086,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1948,
+        "end": 1953,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 Flat-4",
         "displacement_cc": 1488,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1951,
+        "end": 1955,
+        "layout": "Flat-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Flat-4",
@@ -219661,13 +220303,21 @@
         "name": "4.9 I6",
         "displacement_cc": 4887,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1955,
+        "end": 1958,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.2 V8",
         "displacement_cc": 6230,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1959,
+        "end": 1966,
+        "layout": "V8",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -221718,13 +222368,21 @@
         "name": "0.84 2-stroke",
         "displacement_cc": 841,
         "cylinders": 3,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1959,
+        "end": 1967,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 Ford V4",
         "displacement_cc": 1498,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1967,
+        "end": 1978,
+        "layout": "V4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -261938,19 +262596,31 @@
         "name": "1.6 B16",
         "displacement_cc": 1583,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1956,
+        "end": 1961,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.8 B18",
         "displacement_cc": 1778,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1961,
+        "end": 1968,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 B20",
         "displacement_cc": 1986,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1968,
+        "end": 1970,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
