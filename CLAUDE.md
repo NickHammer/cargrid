@@ -290,6 +290,13 @@ node scripts/derive-fields.mjs
 4. Run `derive-fields.mjs` to recompute `decades` and `power_output_ranges`
 
 ### Curation Rules
+- **Performance versions get their own entry. Never add their engines, power or
+  layouts to the regular car.** AMG, SVR, GXP, SS, SRT, JCW, OPC and the like are
+  separate cars. The full test is under "Parameter Design Rules". Before widening
+  any car's power or engines: search `docs/IMPORT-REVIEW.md` for its id and
+  follow what is written there; if the missing engine belongs to a performance
+  version, add that version as its own car, with its own production years. This
+  was missed on 2027-01-01 and 15 cars had to be reversed.
 - HP figures pre-1972 are gross ratings (engine on stand); post-1972 are net (SAE). Use whichever figure is commonly cited in enthusiast references for consistency.
 - `body_style` is a single value — pick the primary/most iconic body for that model (e.g., Mustang → Coupe, not Fastback or Convertible)
 - `also_body_styles` lists other bodies **that same generation** was sold in, and counts as a correct answer. Filled in 2026-12-30: Convertible (515 records), Wagon (551), Coupe (397), Hatchback (267), Sedan (225). `ALSO_BODY_STYLES` in `scripts/lib/curation.mjs` rejects any other style until the whole catalog has been checked for it, because a half-filled style accepts some cars and refuses others for no reason a player can see. Set it on every new record. Coupe means a two-door coupe or hardtop, not a two-door sedan, a "coupe utility" pickup or a folding hardtop. Hatchback includes sports coupes known for a rear hatch (Supra, 350Z, Fox Mustang, Corvette C4–C7). Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck are also *classes*, and boards show both under the same label, so a car with one of those bodies answers the class too: a Mustang answers a Coupe class square, a Wrangler an SUV one. `car_class` itself stays strict. Leave it off when the open version is its own entry (Cayman/Boxster, Mini Cooper/Convertible, GranTurismo/GranCabrio), when it was a targa, a prototype or a one-off, and when a Wikipedia fact box lists it for the nameplate but not that generation (Mustang II, 1970–81 Camaro).
