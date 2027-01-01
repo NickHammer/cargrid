@@ -11,7 +11,9 @@ import {
   hasDistinctSolution,
   countNameplates,
   matchRank,
+  foldText,
 } from "./grid-params.mjs";
+import { canonicalMakeName } from "./make-names.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
@@ -562,7 +564,7 @@ test("category support counts nameplates, not records", () => {
  * the 2020 one — the fix is to rename one, not to merge them.
  */
 test("one car is one nameplate: no make has two names for the same model", () => {
-  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const norm = (s) => foldText(s).replace(/[^a-z0-9]/g, "");
   // The slash is part of the name here: a DB2/4 is a different car from a DB2.
   const ONE_NAME = new Set(["DB2/4"]);
   // Here the dash is the name: the 1955 Saab 93 and the 1998 9-3 are different
@@ -697,4 +699,32 @@ test("broad clues accept the narrower kind, never the reverse", () => {
   assert.ok(MATCH.transmission(car, "Automatic") && MATCH.fuel_type(car, "Hybrid") && MATCH.car_class(car, "Supercar"));
   assert.ok(!MATCH.transmission({ transmission: ["Automatic"] }, "CVT") && !MATCH.fuel_type({ fuel_type: ["Hybrid"] }, "Plug-in Hybrid"));
   assert.ok(!MATCH.car_class({ car_class: "Supercar", body_style: "Coupe" }, "Hypercar") && !MATCH.drivetrain({ drivetrain: ["RWD"] }, "AWD"));
+});
+
+test("search ignores accents", () => {
+  assert.equal(searchNameplates("citroen c3")[0]?.key, "Citroën C3");
+  assert.ok(searchNameplates("megane rs").some((np) => np.key === "Renault Mégane RS"));
+});
+
+// "GMC Sierra" stayed in the dropdown after its 2007-on trucks were merged into
+// the Silverado, so it was refused for the 2010s and 2020s.
+test("a name merged into its twin is merged completely or not at all", () => {
+  const read = (f) => fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8");
+  const source = new Map(JSON.parse(read("incoming/cargrid-cars.json")).map((c) => [c.id, c]));
+  const merged = [...read("curation/rebadge-merges.txt").matchAll(/^\S+ <= (.+?) {2}\[/gm)].flatMap((m) => m[1].split(", "));
+  const plates = groupByNameplate(cars);
+  const partial = merged.filter((id) => {
+    const from = source.get(id);
+    const live = plates.get(nameplateKey({ ...from, make: canonicalMakeName(from.make) }));
+    return live && !live.some((c) => c.production_start <= from.production_start + 1 && (c.production_end ?? 9999) >= (from.production_end ?? 9999) - 1);
+  });
+  assert.deepEqual(partial, [], "restore these, or remove the rest of the name");
+});
+
+test("the 1971 Demon and the modern one are both offered, and each answers its own years", () => {
+  const found = searchNameplates("dodge demon");
+  assert.deepEqual(found.map((np) => np.key).sort(), ["Dodge Challenger SRT Demon", "Dodge Demon"]);
+  const modern = found.find((np) => np.key === "Dodge Challenger SRT Demon");
+  const years = new Set(modern.cars.flatMap((c) => c.decades));
+  assert.deepEqual([...years].sort(), ["2010s", "2020s"]);
 });

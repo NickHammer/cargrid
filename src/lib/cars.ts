@@ -1,5 +1,5 @@
 import type { Car, Nameplate } from "./types";
-import { groupByNameplate, matchRank } from "./nameplates.mjs";
+import { foldText, groupByNameplate, matchRank } from "./nameplates.mjs";
 // The import attribute is required by Node, which the Next build also accepts.
 // Without it this module can only be loaded by the bundler, and the search the
 // whole dropdown depends on cannot be exercised by a test.
@@ -28,7 +28,7 @@ export const allNameplates: Nameplate[] = [...groupByNameplate(allCars)].map(
  */
 function searchText(np: Nameplate): string {
   const names = [np.key, ...np.cars.flatMap((car) => car.aliases ?? [])];
-  return [...names, ...names.map((n) => n.replace(/\s+/g, ""))].join(" ").toLowerCase();
+  return foldText([...names, ...names.map((n) => n.replace(/\s+/g, ""))].join(" "));
 }
 
 /**
@@ -40,14 +40,14 @@ function searchText(np: Nameplate): string {
 function badgeNames(np: Nameplate): string[] {
   const models = new Set([np.model, ...np.cars.flatMap((car) => car.aliases ?? [])]);
   const badges = new Set(np.cars.flatMap((car) => car.brands).filter((b) => b !== np.make));
-  return [...badges].flatMap((b) => [...models].map((m) => `${b} ${m}`.toLowerCase()));
+  return [...badges].flatMap((b) => [...models].map((m) => foldText(`${b} ${m}`)));
 }
 
 const searchIndex = allNameplates.map((np) => ({
   np,
   text: searchText(np),
   badges: badgeNames(np),
-  otherBrands: [...new Set(np.cars.flatMap((car) => car.brands))].map((b) => `${b.toLowerCase()} `),
+  otherBrands: [...new Set(np.cars.flatMap((car) => car.brands))].map((b) => `${foldText(b)} `),
 }));
 
 const MAX_RESULTS = 10;
@@ -75,7 +75,7 @@ const MAX_RESULTS = 10;
  * make the ten at all.
  */
 export function searchNameplates(query: string, exclude?: ReadonlySet<string>): Nameplate[] {
-  const q = query.toLowerCase().trim();
+  const q = foldText(query).trim();
   if (q.length < 2) return [];
   const hits: { np: Nameplate; rank: number; order: number }[] = [];
   searchIndex.forEach((entry, order) => {

@@ -16368,14 +16368,31 @@
       "date": "2027-11-25",
       "rows": [
         {
-          "type": "decade",
-          "value": "2020s",
-          "label": "2020s"
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
         },
         {
-          "type": "brand",
-          "value": "Nissan",
-          "label": "Nissan"
+          "type": "drivetrain",
+          "value": "AWD",
+          "label": "AWD"
+        },
+        {
+          "type": "fuel_type",
+          "value": "Gasoline",
+          "label": "Gasoline"
+        }
+      ],
+      "columns": [
+        {
+          "type": "region",
+          "value": "Oceanian",
+          "label": "Oceanian"
+        },
+        {
+          "type": "country_of_origin",
+          "value": "French",
+          "label": "French"
         },
         {
           "type": "region",
@@ -16383,26 +16400,9 @@
           "label": "European"
         }
       ],
-      "columns": [
-        {
-          "type": "car_class",
-          "value": "Van",
-          "label": "Van"
-        },
-        {
-          "type": "engine_layout",
-          "value": "Inline-4",
-          "label": "Inline-4"
-        },
-        {
-          "type": "transmission",
-          "value": "Automatic",
-          "label": "Automatic"
-        }
-      ],
-      "featured": "Van",
-      "minCandidates": 3,
-      "avgCandidates": 301.2
+      "featured": "Oceanian",
+      "minCandidates": 7,
+      "avgCandidates": 252.1
     },
     {
       "id": "grid-2027-11-26",
@@ -27742,24 +27742,24 @@
       ],
       "columns": [
         {
-          "type": "decade",
-          "value": "2010s",
-          "label": "2010s"
+          "type": "country_of_origin",
+          "value": "American",
+          "label": "American"
         },
         {
           "type": "region",
-          "value": "European",
-          "label": "European"
+          "value": "Asian",
+          "label": "Asian"
         },
         {
           "type": "decade",
-          "value": "2000s",
-          "label": "2000s"
+          "value": "2010s",
+          "label": "2010s"
         }
       ],
       "featured": "Sports Car",
-      "minCandidates": 3,
-      "avgCandidates": 225.9
+      "minCandidates": 6,
+      "avgCandidates": 149
     },
     {
       "id": "grid-2028-08-29",

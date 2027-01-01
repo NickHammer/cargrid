@@ -40290,9 +40290,7 @@
       "501-600",
       "601-700",
       "701-800",
-      "801-900",
-      "901-1000",
-      "1000+"
+      "801-900"
     ],
     "image_url": "/cars/dodge-challenger-g3.webp",
     "id": "dodge-challenger-g3",
@@ -40315,7 +40313,7 @@
     ],
     "car_class": "Muscle Car",
     "power_output_hp_min": 250,
-    "power_output_hp_max": 1025,
+    "power_output_hp_max": 807,
     "transmission": [
       "Manual",
       "Automatic"
@@ -51897,7 +51895,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/ford-f-series-g7.webp"
+    "image_url": "/cars/ford-f-series-g7.webp",
+    "nameplate": "Ford F-150",
+    "aliases": [
+      "F-Series"
+    ]
   },
   {
     "id": "ford-f-series-g8",
@@ -51941,7 +51943,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/ford-f-series-g8.webp"
+    "image_url": "/cars/ford-f-series-g8.webp",
+    "nameplate": "Ford F-150",
+    "aliases": [
+      "F-Series"
+    ]
   },
   {
     "id": "ford-f-series-g9",
@@ -51984,7 +51990,11 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/ford-f-series-g9.webp"
+    "image_url": "/cars/ford-f-series-g9.webp",
+    "nameplate": "Ford F-150",
+    "aliases": [
+      "F-Series"
+    ]
   },
   {
     "id": "ford-fairlane-g1",
@@ -90895,8 +90905,10 @@
     "manufacturer_still_active": true,
     "image_url": "/cars/mazda-3-g4.webp",
     "aliases": [
-      "Mazda3"
-    ]
+      "Mazda3",
+      "Mazda 3"
+    ],
+    "nameplate": "Mazda Mazda3"
   },
   {
     "id": "mazda-323-familia-g4",
@@ -93268,7 +93280,8 @@
       "Miata",
       "Mazda Miata",
       "MX5"
-    ]
+    ],
+    "nameplate": "Mazda MX-5 Miata"
   },
   {
     "id": "mazda-mx-5-miata-g2",
@@ -133419,7 +133432,7 @@
   {
     "id": "renault-megane-rs-g3",
     "make": "Renault",
-    "model": "Megane RS",
+    "model": "Mégane RS",
     "generation": 3,
     "brands": [
       "Renault"
@@ -151268,7 +151281,12 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/toyota-mr2-spyder-mr-s-g3.webp"
+    "image_url": "/cars/toyota-mr2-spyder-mr-s-g3.webp",
+    "nameplate": "Toyota MR2",
+    "aliases": [
+      "MR2 Spyder",
+      "MR-S"
+    ]
   },
   {
     "id": "toyota-paseo-g1",
@@ -159706,7 +159724,13 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/volkswagen-type-2-transporter-g1.webp"
+    "image_url": "/cars/volkswagen-type-2-transporter-g1.webp",
+    "nameplate": "Volkswagen Transporter",
+    "aliases": [
+      "Type 2",
+      "Bus",
+      "Microbus"
+    ]
   },
   {
     "id": "volkswagen-type-2-transporter-g2",
@@ -159746,7 +159770,13 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/volkswagen-type-2-transporter-g2.webp"
+    "image_url": "/cars/volkswagen-type-2-transporter-g2.webp",
+    "nameplate": "Volkswagen Transporter",
+    "aliases": [
+      "Type 2",
+      "Bus",
+      "Microbus"
+    ]
   },
   {
     "id": "volkswagen-type-2-vanagon-g3",
@@ -159793,8 +159823,10 @@
     "manufacturer_still_active": true,
     "image_url": "/cars/volkswagen-type-2-vanagon-g3.webp",
     "aliases": [
-      "Vanagon"
-    ]
+      "Vanagon",
+      "Type 2"
+    ],
+    "nameplate": "Volkswagen Transporter"
   },
   {
     "id": "volkswagen-type-3-g1",
@@ -162073,5 +162105,1403 @@
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
     "image_url": "/cars/zenvo-tsr-s-g1.webp"
+  },
+  {
+    "id": "reliant-robin-g1",
+    "make": "Reliant",
+    "model": "Robin",
+    "generation": 1,
+    "brands": [
+      "Reliant"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1973,
+    "production_end": 1982,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 32,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/reliant-robin-g1.webp",
+    "aliases": [
+      "Robin Reliant"
+    ]
+  },
+  {
+    "id": "reliant-robin-g2",
+    "make": "Reliant",
+    "model": "Robin",
+    "generation": 2,
+    "brands": [
+      "Reliant"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1989,
+    "production_end": 1999,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 40,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/reliant-robin-g2.webp"
+  },
+  {
+    "id": "reliant-robin-g3",
+    "make": "Reliant",
+    "model": "Robin",
+    "generation": 3,
+    "brands": [
+      "Reliant"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1999,
+    "production_end": 2002,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 40,
+    "power_output_hp_max": 40,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/reliant-robin-g3.webp"
+  },
+  {
+    "id": "peel-p50-g1",
+    "make": "Peel",
+    "model": "P50",
+    "generation": 1,
+    "brands": [
+      "Peel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1962,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Single-cylinder"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Coupe",
+    "power_output_hp_min": 4,
+    "power_output_hp_max": 4,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/peel-p50-g1.webp",
+    "aliases": [
+      "Peel P.50"
+    ]
+  },
+  {
+    "id": "gmc-sierra-g3",
+    "make": "GMC",
+    "model": "Sierra",
+    "generation": 3,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2013,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 195,
+    "power_output_hp_max": 403,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-g3.webp"
+  },
+  {
+    "id": "gmc-sierra-g4",
+    "make": "GMC",
+    "model": "Sierra",
+    "generation": 4,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2014,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 285,
+    "power_output_hp_max": 445,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-g4.webp"
+  },
+  {
+    "id": "gmc-sierra-g5",
+    "make": "GMC",
+    "model": "Sierra",
+    "generation": 5,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2019,
+    "production_end": null,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V8",
+      "Inline-6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 277,
+    "power_output_hp_max": 470,
+    "power_output_ranges": [
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-sierra-g5.webp"
+  },
+  {
+    "id": "gmc-canyon-g2",
+    "make": "GMC",
+    "model": "Canyon",
+    "generation": 2,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2022,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 181,
+    "power_output_hp_max": 308,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-canyon-g2.webp"
+  },
+  {
+    "id": "gmc-yukon-g4",
+    "make": "GMC",
+    "model": "Yukon",
+    "generation": 4,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-g4.webp"
+  },
+  {
+    "id": "gmc-yukon-xl-g1",
+    "make": "GMC",
+    "model": "Yukon XL",
+    "generation": 1,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2000,
+    "production_end": 2006,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 285,
+    "power_output_hp_max": 340,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-xl-g1.webp"
+  },
+  {
+    "id": "gmc-yukon-xl-g3",
+    "make": "GMC",
+    "model": "Yukon XL",
+    "generation": 3,
+    "brands": [
+      "GMC",
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2015,
+    "production_end": 2020,
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 420,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/gmc-yukon-xl-g3.webp"
+  },
+  {
+    "id": "chevrolet-volt-g1",
+    "make": "Chevrolet",
+    "model": "Volt",
+    "generation": 1,
+    "brands": [
+      "Chevrolet",
+      "Opel",
+      "Vauxhall",
+      "Holden"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2011,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 149,
+    "power_output_hp_max": 149,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Plug-in Hybrid"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-volt-g1.webp"
+  },
+  {
+    "id": "plymouth-voyager-g1",
+    "make": "Plymouth",
+    "model": "Voyager",
+    "generation": 1,
+    "brands": [
+      "Plymouth",
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1984,
+    "production_end": 1990,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 150,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-voyager-g1.webp"
+  },
+  {
+    "id": "plymouth-voyager-g2",
+    "make": "Plymouth",
+    "model": "Voyager",
+    "generation": 2,
+    "brands": [
+      "Plymouth",
+      "Dodge",
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Minivan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Minivan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 162,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-voyager-g2.webp"
+  },
+  {
+    "id": "mercury-grand-marquis-g2",
+    "make": "Mercury",
+    "model": "Grand Marquis",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1983,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-grand-marquis-g2.webp"
+  },
+  {
+    "id": "mercury-grand-marquis-g3",
+    "make": "Mercury",
+    "model": "Grand Marquis",
+    "generation": 3,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1992,
+    "production_end": 1997,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 210,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-grand-marquis-g3.webp"
+  },
+  {
+    "id": "mercury-mountaineer-g2",
+    "make": "Mercury",
+    "model": "Mountaineer",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2002,
+    "production_end": 2005,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 239,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-mountaineer-g2.webp"
+  },
+  {
+    "id": "mercury-mountaineer-g3",
+    "make": "Mercury",
+    "model": "Mountaineer",
+    "generation": 3,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V6",
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 292,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-mountaineer-g3.webp"
+  },
+  {
+    "id": "mercury-montego-g2",
+    "make": "Mercury",
+    "model": "Montego",
+    "generation": 2,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2005,
+    "production_end": 2007,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 203,
+    "power_output_hp_max": 203,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic",
+      "CVT"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-montego-g2.webp"
+  },
+  {
+    "id": "mercury-sable-g5",
+    "make": "Mercury",
+    "model": "Sable",
+    "generation": 5,
+    "brands": [
+      "Mercury",
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2008,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 263,
+    "power_output_hp_max": 263,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/mercury-sable-g5.webp"
+  },
+  {
+    "id": "acura-rl-g1",
+    "make": "Acura",
+    "model": "RL",
+    "generation": 1,
+    "brands": [
+      "Acura",
+      "Honda"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1996,
+    "production_end": 2004,
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 210,
+    "power_output_hp_max": 225,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/acura-rl-g1.webp"
+  },
+  {
+    "id": "vauxhall-cavalier-g2",
+    "make": "Vauxhall",
+    "model": "Cavalier",
+    "generation": 2,
+    "brands": [
+      "Vauxhall",
+      "Opel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1981,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 53,
+    "power_output_hp_max": 128,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vauxhall-cavalier-g2.webp",
+    "also_body_styles": [
+      "Hatchback"
+    ]
+  },
+  {
+    "id": "vauxhall-cavalier-g3",
+    "make": "Vauxhall",
+    "model": "Cavalier",
+    "generation": 3,
+    "brands": [
+      "Vauxhall",
+      "Opel"
+    ],
+    "country_of_origin": "British",
+    "production_start": 1988,
+    "production_end": 1995,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 56,
+    "power_output_hp_max": 201,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vauxhall-cavalier-g3.webp",
+    "also_body_styles": [
+      "Hatchback"
+    ]
+  },
+  {
+    "id": "vauxhall-viva-g4",
+    "make": "Vauxhall",
+    "model": "Viva",
+    "generation": 4,
+    "brands": [
+      "Vauxhall",
+      "Opel",
+      "Chevrolet"
+    ],
+    "country_of_origin": "British",
+    "production_start": 2015,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 74,
+    "power_output_hp_max": 74,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/vauxhall-viva-g4.webp"
+  },
+  {
+    "id": "citroen-c1-g1",
+    "make": "Citroën",
+    "model": "C1",
+    "generation": 1,
+    "brands": [
+      "Citroën",
+      "Peugeot",
+      "Toyota"
+    ],
+    "country_of_origin": "French",
+    "production_start": 2005,
+    "production_end": 2014,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-3",
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hatchback",
+    "power_output_hp_min": 54,
+    "power_output_hp_max": 67,
+    "power_output_ranges": [
+      "0-100"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/citroen-c1-g1.webp"
+  },
+  {
+    "id": "volkswagen-golf-gti-g3",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 3,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1992,
+    "production_end": 1998,
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 115,
+    "power_output_hp_max": 172,
+    "image_url": "/cars/volkswagen-golf-gti-g3.webp",
+    "decades": [
+      "1990s"
+    ],
+    "power_output_ranges": [
+      "101-200"
+    ]
+  },
+  {
+    "id": "volkswagen-golf-gti-g4",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 4,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1998,
+    "production_end": 2005,
+    "engine_layouts": [
+      "Inline-4",
+      "V6"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 113,
+    "power_output_hp_max": 200,
+    "image_url": "/cars/volkswagen-golf-gti-g4.webp",
+    "decades": [
+      "1990s",
+      "2000s"
+    ],
+    "power_output_ranges": [
+      "101-200"
+    ]
+  },
+  {
+    "id": "volkswagen-golf-gti-g5",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 5,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2009,
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 227,
+    "image_url": "/cars/volkswagen-golf-gti-g5.webp",
+    "decades": [
+      "2000s"
+    ],
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ]
+  },
+  {
+    "id": "volkswagen-golf-gti-g6",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 6,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2009,
+    "production_end": 2013,
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 207,
+    "power_output_hp_max": 232,
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "image_url": "/cars/volkswagen-golf-gti-g6.webp",
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "power_output_ranges": [
+      "201-300"
+    ]
+  },
+  {
+    "id": "volkswagen-golf-gti-g7",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 7,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2013,
+    "production_end": 2020,
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 217,
+    "power_output_hp_max": 306,
+    "image_url": "/cars/volkswagen-golf-gti-g7.webp",
+    "decades": [
+      "2010s",
+      "2020s"
+    ],
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ]
+  },
+  {
+    "id": "volkswagen-golf-gti-g8",
+    "make": "Volkswagen",
+    "model": "Golf GTI",
+    "generation": 8,
+    "brands": [
+      "Volkswagen"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": null,
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 242,
+    "power_output_hp_max": 321,
+    "image_url": "/cars/volkswagen-golf-gti-g8.webp",
+    "decades": [
+      "2020s"
+    ],
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ]
+  },
+  {
+    "id": "dodge-challenger-srt-demon-g1",
+    "make": "Dodge",
+    "model": "Challenger SRT Demon",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2017,
+    "production_end": 2018,
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 808,
+    "power_output_hp_max": 840,
+    "aliases": [
+      "Dodge Demon",
+      "SRT Demon"
+    ],
+    "image_url": "/cars/dodge-challenger-srt-demon-g1.webp",
+    "decades": [
+      "2010s"
+    ],
+    "power_output_ranges": [
+      "801-900"
+    ]
+  },
+  {
+    "id": "dodge-challenger-srt-demon-g2",
+    "make": "Dodge",
+    "model": "Challenger SRT Demon",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2023,
+    "production_end": 2023,
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Coupe",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Muscle Car",
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "power_output_hp_min": 900,
+    "power_output_hp_max": 1025,
+    "aliases": [
+      "Demon 170",
+      "SRT Demon 170"
+    ],
+    "image_url": "/cars/dodge-challenger-srt-demon-g2.webp",
+    "decades": [
+      "2020s"
+    ],
+    "power_output_ranges": [
+      "801-900",
+      "901-1000",
+      "1000+"
+    ]
   }
 ]
