@@ -775,7 +775,7 @@ catalog already does for Jackaroo/Trooper: C-Zero, iOn, Jackaroo g2, Tracker, Ro
 - `chevrolet-bel-air-g1`: Sedan -> Coupe (1950-52 was a two-door hardtop only)
 - `ford-mustang-g7`: top figure 815 -> 500 hp; 815 is the GTD, a separate machine
 - `isuzu-i-series-g1`: V8 removed, top figure 300 -> 242 hp
-- `chrysler-town-and-country-wagon-g1`: 1980s front-drive four-cylinder added,
+- `chrysler-town-and-country-wagon-1951-g3`: 1980s front-drive four-cylinder added,
   floor 115 -> 84 hp
 - `renault-megane-rs-g3` (already live) was a copy of g4, with g4's photo. Now the
   2009-2016 car, 247-271 hp per the staged import record, with its own photo
@@ -1101,7 +1101,7 @@ joining generations whose badge changed: Integra g5, and AMG GT g1.
 - `gmc-hummer-ev-suv-g1`: Name contains the body style, see the pickup. 570 hp minimum not confirmed.
 - `mercury-comet-g1`: A few 1966-67 Comets had a 427 of 410/425 hp; left out as very limited.
 - `plymouth-plaza-g1`: 230 hp maximum not confirmed.
-- `plymouth-voyager-g3`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
+- `plymouth-voyager-1996-g4`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
 
 **`dodge-coronet-super-bee-g1` removed** as a second copy of `dodge-super-bee-g1`.
 

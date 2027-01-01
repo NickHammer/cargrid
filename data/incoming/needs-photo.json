@@ -196,6 +196,95 @@
     "image_url": ""
   },
   {
+    "id": "chevrolet-biscayne-1971-g5",
+    "make": "Chevrolet",
+    "model": "Biscayne",
+    "generation": 5,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1975,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4093,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1975
+      },
+      {
+        "name": "5.7 350 V8",
+        "displacement_cc": 5733,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1975
+      },
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1975
+      },
+      {
+        "name": "7.4 454 V8",
+        "displacement_cc": 7443,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1975
+      }
+    ]
+  },
+  {
     "id": "chevrolet-camaro-z-28-g5",
     "make": "Chevrolet",
     "model": "Camaro Z/28",
@@ -304,6 +393,139 @@
         ],
         "start": 2006,
         "end": 2013
+      }
+    ]
+  },
+  {
+    "id": "chrysler-imperial-1940-g5",
+    "make": "Chrysler",
+    "model": "Imperial",
+    "generation": 5,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1940,
+    "production_end": 1948,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 132,
+    "power_output_hp_max": 143,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          132,
+          143
+        ],
+        "start": 1940,
+        "end": 1948
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1978-g8",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 8,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1978,
+    "production_end": 1981,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 100,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.7 Slant-6",
+        "displacement_cc": 3687,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1978,
+        "end": 1981
+      },
+      {
+        "name": "5.2 318 V8",
+        "displacement_cc": 5211,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1978,
+        "end": 1981
+      },
+      {
+        "name": "5.9 360 V8",
+        "displacement_cc": 5898,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1978,
+        "end": 1981
       }
     ]
   },

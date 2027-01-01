@@ -36858,7 +36858,7 @@
     ]
   },
   {
-    "id": "chevrolet-biscayne-g1",
+    "id": "chevrolet-biscayne-1958-g1",
     "make": "Chevrolet",
     "model": "Biscayne",
     "generation": 1,
@@ -36867,11 +36867,184 @@
     ],
     "country_of_origin": "American",
     "production_start": 1958,
-    "production_end": 1972,
+    "production_end": 1958,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 145,
+    "power_output_hp_max": 315,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-biscayne-1958-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.9 I6",
+        "displacement_cc": 3859,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          145,
+          145
+        ],
+        "start": 1958,
+        "end": 1958
+      },
+      {
+        "name": "4.6 283 V8",
+        "displacement_cc": 4638,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          185,
+          290
+        ],
+        "start": 1958,
+        "end": 1958
+      },
+      {
+        "name": "5.7 348 V8",
+        "displacement_cc": 5702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          250,
+          315
+        ],
+        "start": 1958,
+        "end": 1958
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-biscayne-1959-g2",
+    "make": "Chevrolet",
+    "model": "Biscayne",
+    "generation": 2,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1959,
+    "production_end": 1960,
     "decades": [
       "1950s",
-      "1960s",
-      "1970s"
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 335,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-biscayne-1959-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.9 I6",
+        "displacement_cc": 3859,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1959,
+        "end": 1960
+      },
+      {
+        "name": "4.6 283 V8",
+        "displacement_cc": 4638,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          170,
+          290
+        ],
+        "start": 1959,
+        "end": 1960
+      },
+      {
+        "name": "5.7 348 V8",
+        "displacement_cc": 5702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          250,
+          335
+        ],
+        "start": 1959,
+        "end": 1960
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-biscayne-1961-g3",
+    "make": "Chevrolet",
+    "model": "Biscayne",
+    "generation": 3,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1961,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
     ],
     "engine_layouts": [
       "Inline-6",
@@ -36903,26 +37076,234 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chevrolet-biscayne-g1.webp",
+    "image_url": "/cars/chevrolet-biscayne-1961-g3.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
         "name": "3.9 I6",
         "displacement_cc": 3859,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1961,
+        "end": 1962
       },
       {
-        "name": "5.7 350 V8",
-        "displacement_cc": 5733,
+        "name": "3.8 I6",
+        "displacement_cc": 3769,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1963,
+        "end": 1964
+      },
+      {
+        "name": "4.6 283 V8",
+        "displacement_cc": 4638,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1961,
+        "end": 1964
+      },
+      {
+        "name": "5.4 327 V8",
+        "displacement_cc": 5354,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1962,
+        "end": 1964
+      },
+      {
+        "name": "5.7 348 V8",
+        "displacement_cc": 5702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          250,
+          350
+        ],
+        "start": 1961,
+        "end": 1961
       },
       {
         "name": "6.7 409 V8",
         "displacement_cc": 6702,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          360,
+          425
+        ],
+        "start": 1961,
+        "end": 1964
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-biscayne-1965-g4",
+    "make": "Chevrolet",
+    "model": "Biscayne",
+    "generation": 4,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1970,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 140,
+    "power_output_hp_max": 425,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-biscayne-1965-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.8 I6",
+        "displacement_cc": 3769,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1966
+      },
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4093,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1970
+      },
+      {
+        "name": "4.6 283 V8",
+        "displacement_cc": 4638,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1967
+      },
+      {
+        "name": "5.0 307 V8",
+        "displacement_cc": 5025,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1968,
+        "end": 1968
+      },
+      {
+        "name": "5.4 327 V8",
+        "displacement_cc": 5354,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1969
+      },
+      {
+        "name": "5.7 350 V8",
+        "displacement_cc": 5733,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1969,
+        "end": 1970
+      },
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1970,
+        "end": 1970
+      },
+      {
+        "name": "6.7 409 V8",
+        "displacement_cc": 6702,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1966
+      },
+      {
+        "name": "6.5 396 V8",
+        "displacement_cc": 6489,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1965,
+        "end": 1969
+      },
+      {
+        "name": "7.0 427 V8",
+        "displacement_cc": 6997,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          425,
+          425
+        ],
+        "start": 1966,
+        "end": 1969
       }
     ]
   },
@@ -49785,7 +50166,7 @@
     ]
   },
   {
-    "id": "chrysler-new-yorker-g1",
+    "id": "chrysler-new-yorker-1940-g1",
     "make": "Chrysler",
     "model": "New Yorker",
     "generation": 1,
@@ -49794,12 +50175,128 @@
     ],
     "country_of_origin": "American",
     "production_start": 1940,
-    "production_end": 1978,
+    "production_end": 1942,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 143,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1940-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          143
+        ],
+        "start": 1940,
+        "end": 1942
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1946-g2",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 2,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1946,
+    "production_end": 1948,
+    "decades": [
+      "1940s"
+    ],
+    "engine_layouts": [
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1946-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1946,
+        "end": 1948
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1949-g3",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 3,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1949,
+    "production_end": 1954,
     "decades": [
       "1940s",
-      "1950s",
-      "1960s",
-      "1970s"
+      "1950s"
     ],
     "engine_layouts": [
       "Inline-8",
@@ -49807,20 +50304,19 @@
     ],
     "body_style": "Sedan",
     "also_body_styles": [
+      "Coupe",
       "Convertible",
-      "Wagon",
-      "Coupe"
+      "Wagon"
     ],
     "drivetrain": [
       "RWD"
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 135,
-    "power_output_hp_max": 375,
+    "power_output_hp_max": 235,
     "power_output_ranges": [
       "101-200",
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -49832,40 +50328,466 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-new-yorker-g1.webp",
+    "image_url": "/cars/chrysler-new-yorker-1949-g3.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
         "name": "5.3 Straight-8",
         "displacement_cc": 5302,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1949,
+        "end": 1950
       },
       {
-        "name": "5.4 FirePower Hemi V8",
+        "name": "5.4 331 Hemi V8",
         "displacement_cc": 5426,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.8 V8",
-        "displacement_cc": 6768,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "7.2 V8",
-        "displacement_cc": 7206,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          180,
+          235
+        ],
+        "start": 1951,
+        "end": 1954
       }
     ]
   },
   {
-    "id": "chrysler-new-yorker-g2",
+    "id": "chrysler-new-yorker-1955-g4",
     "make": "Chrysler",
     "model": "New Yorker",
-    "generation": 2,
+    "generation": 4,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1955,
+    "production_end": 1956,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible",
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 250,
+    "power_output_hp_max": 280,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1955-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.4 331 Hemi V8",
+        "displacement_cc": 5426,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          250,
+          250
+        ],
+        "start": 1955,
+        "end": 1955
+      },
+      {
+        "name": "5.8 354 Hemi V8",
+        "displacement_cc": 5801,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          280,
+          280
+        ],
+        "start": 1956,
+        "end": 1956
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1957-g5",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 5,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1957,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible",
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 325,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1957-g5.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.4 392 Hemi V8",
+        "displacement_cc": 6424,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          325,
+          345
+        ],
+        "start": 1957,
+        "end": 1958
+      },
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          350,
+          350
+        ],
+        "start": 1959,
+        "end": 1959
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1960-g6",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 6,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible",
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1960-g6.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          340,
+          350
+        ],
+        "start": 1960,
+        "end": 1964
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1965-g7",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 7,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1968,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 340,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1965-g7.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          340,
+          360
+        ],
+        "start": 1965,
+        "end": 1965
+      },
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          350,
+          375
+        ],
+        "start": 1966,
+        "end": 1968
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1969-g8",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 8,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1969-g8.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          220,
+          350
+        ],
+        "start": 1969,
+        "end": 1973
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1974-g9",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 9,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1978,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-new-yorker-1974-g9.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          195,
+          195
+        ],
+        "start": 1974,
+        "end": 1978
+      },
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          175,
+          175
+        ],
+        "start": 1974,
+        "end": 1978
+      },
+      {
+        "name": "5.9 360 V8",
+        "displacement_cc": 5898,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1978,
+        "end": 1978
+      }
+    ]
+  },
+  {
+    "id": "chrysler-new-yorker-1979-g10",
+    "make": "Chrysler",
+    "model": "New Yorker",
+    "generation": 10,
     "brands": [
       "Chrysler"
     ],
@@ -49898,7 +50820,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-new-yorker-g2.webp",
+    "image_url": "/cars/chrysler-new-yorker-1979-g10.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -49916,10 +50838,10 @@
     ]
   },
   {
-    "id": "chrysler-new-yorker-g3",
+    "id": "chrysler-new-yorker-1983-g12",
     "make": "Chrysler",
     "model": "New Yorker",
-    "generation": 3,
+    "generation": 12,
     "brands": [
       "Chrysler"
     ],
@@ -49953,7 +50875,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-new-yorker-g3.webp",
+    "image_url": "/cars/chrysler-new-yorker-1983-g12.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -49983,10 +50905,10 @@
     ]
   },
   {
-    "id": "chrysler-new-yorker-g4",
+    "id": "chrysler-new-yorker-1988-g13",
     "make": "Chrysler",
     "model": "New Yorker",
-    "generation": 4,
+    "generation": 13,
     "brands": [
       "Chrysler"
     ],
@@ -50019,7 +50941,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-new-yorker-g4.webp",
+    "image_url": "/cars/chrysler-new-yorker-1988-g13.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -50043,10 +50965,10 @@
     ]
   },
   {
-    "id": "chrysler-new-yorker-g5",
+    "id": "chrysler-new-yorker-1994-g14",
     "make": "Chrysler",
     "model": "New Yorker",
-    "generation": 5,
+    "generation": 14,
     "brands": [
       "Chrysler"
     ],
@@ -50078,7 +51000,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-new-yorker-g5.webp",
+    "image_url": "/cars/chrysler-new-yorker-1994-g14.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -50940,7 +51862,7 @@
     ]
   },
   {
-    "id": "chrysler-town-and-country-wagon-g1",
+    "id": "chrysler-town-and-country-wagon-1941-g1",
     "make": "Chrysler",
     "model": "Town & Country (wagon)",
     "generation": 1,
@@ -50949,30 +51871,434 @@
     ],
     "country_of_origin": "American",
     "production_start": 1941,
-    "production_end": 1988,
+    "production_end": 1942,
     "decades": [
-      "1940s",
-      "1950s",
-      "1960s",
-      "1970s",
-      "1980s"
+      "1940s"
     ],
     "engine_layouts": [
-      "Inline-4",
       "Inline-6",
-      "Inline-8",
+      "Inline-8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 137,
+    "power_output_hp_max": 143,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1941-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.0 I6",
+        "displacement_cc": 3957,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1941,
+        "end": 1942
+      },
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          137,
+          143
+        ],
+        "start": 1941,
+        "end": 1942
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1946-g2",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 2,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1946,
+    "production_end": 1950,
+    "decades": [
+      "1940s",
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "Inline-8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Coupe",
+      "Convertible"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 135,
+    "power_output_hp_max": 135,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1946-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4107,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1946,
+        "end": 1950
+      },
+      {
+        "name": "5.3 Straight-8",
+        "displacement_cc": 5302,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          135
+        ],
+        "start": 1946,
+        "end": 1950
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1951-g3",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 3,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1951,
+    "production_end": 1959,
+    "decades": [
+      "1950s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
       "V8"
     ],
     "body_style": "Wagon",
     "drivetrain": [
-      "RWD",
-      "FWD"
+      "RWD"
     ],
     "car_class": "Wagon",
-    "power_output_hp_min": 84,
-    "power_output_hp_max": 375,
+    "power_output_hp_min": 180,
+    "power_output_hp_max": 350,
     "power_output_ranges": [
-      "0-100",
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1951-g3.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "4.1 I6",
+        "displacement_cc": 4107,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1951,
+        "end": 1951
+      },
+      {
+        "name": "4.3 I6",
+        "displacement_cc": 4334,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1952,
+        "end": 1954
+      },
+      {
+        "name": "5.4 331 V8",
+        "displacement_cc": 5426,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          180,
+          250
+        ],
+        "start": 1951,
+        "end": 1955
+      },
+      {
+        "name": "5.8 354 V8",
+        "displacement_cc": 5801,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          280,
+          280
+        ],
+        "start": 1956,
+        "end": 1957
+      },
+      {
+        "name": "6.4 392 V8",
+        "displacement_cc": 6424,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          325,
+          345
+        ],
+        "start": 1957,
+        "end": 1958
+      },
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          350,
+          350
+        ],
+        "start": 1959,
+        "end": 1959
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1960-g4",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 4,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1960,
+    "production_end": 1964,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 265,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1960-g4.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.9 361 V8",
+        "displacement_cc": 5916,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          265,
+          265
+        ],
+        "start": 1960,
+        "end": 1964
+      },
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          340,
+          350
+        ],
+        "start": 1960,
+        "end": 1964
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1965-g5",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 5,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1968,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 270,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1965-g5.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.3 383 V8",
+        "displacement_cc": 6276,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          270,
+          305
+        ],
+        "start": 1965,
+        "end": 1968
+      },
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          340,
+          340
+        ],
+        "start": 1965,
+        "end": 1965
+      },
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          350,
+          350
+        ],
+        "start": 1966,
+        "end": 1968
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1969-g6",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 6,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1969,
+    "production_end": 1973,
+    "decades": [
+      "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 190,
+    "power_output_hp_max": 350,
+    "power_output_ranges": [
       "101-200",
       "201-300",
       "301-400"
@@ -50986,32 +52312,216 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/chrysler-town-and-country-wagon-g1.webp",
+    "image_url": "/cars/chrysler-town-and-country-wagon-1969-g6.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
-        "name": "4.1 I6",
-        "displacement_cc": 4107,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.3 Straight-8",
-        "displacement_cc": 5302,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.3 V8",
+        "name": "6.3 383 V8",
         "displacement_cc": 6276,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          190,
+          300
+        ],
+        "start": 1969,
+        "end": 1971
       },
       {
-        "name": "7.2 V8",
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1972,
+        "end": 1973
+      },
+      {
+        "name": "7.2 440 V8",
         "displacement_cc": 7206,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          220,
+          350
+        ],
+        "start": 1969,
+        "end": 1973
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1974-g7",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 7,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1977,
+    "decades": [
+      "1970s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 175,
+    "power_output_hp_max": 195,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1974-g7.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          175,
+          175
+        ],
+        "start": 1974,
+        "end": 1977
+      },
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          195,
+          195
+        ],
+        "start": 1974,
+        "end": 1977
+      }
+    ]
+  },
+  {
+    "id": "chrysler-town-and-country-wagon-1982-g9",
+    "make": "Chrysler",
+    "model": "Town & Country (wagon)",
+    "generation": 9,
+    "brands": [
+      "Chrysler"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1982,
+    "production_end": 1988,
+    "decades": [
+      "1980s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "also_body_styles": [
+      "Convertible"
+    ],
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 84,
+    "power_output_hp_max": 146,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chrysler-town-and-country-wagon-1982-g9.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.2",
+        "displacement_cc": 2213,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          84,
+          97
+        ],
+        "start": 1982,
+        "end": 1988
+      },
+      {
+        "name": "2.6",
+        "displacement_cc": 2555,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          92,
+          104
+        ],
+        "start": 1982,
+        "end": 1985
+      },
+      {
+        "name": "2.2 Turbo",
+        "displacement_cc": 2213,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          146,
+          146
+        ],
+        "start": 1984,
+        "end": 1988
+      },
+      {
+        "name": "2.5",
+        "displacement_cc": 2501,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          100,
+          100
+        ],
+        "start": 1986,
+        "end": 1988
       }
     ]
   },
@@ -61076,7 +62586,7 @@
     ]
   },
   {
-    "id": "dodge-d-series-g1",
+    "id": "dodge-d-series-1961-g1",
     "make": "Dodge",
     "model": "D-Series",
     "generation": 1,
@@ -61085,9 +62595,262 @@
     ],
     "country_of_origin": "American",
     "production_start": 1961,
-    "production_end": 1980,
+    "production_end": 1965,
+    "decades": [
+      "1960s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 105,
+    "power_output_hp_max": 365,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-d-series-1961-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.8 Slant-6",
+        "displacement_cc": 2786,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          105,
+          105
+        ],
+        "start": 1961,
+        "end": 1965
+      },
+      {
+        "name": "3.7 Slant-6",
+        "displacement_cc": 3687,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          145,
+          145
+        ],
+        "start": 1961,
+        "end": 1965
+      },
+      {
+        "name": "5.2 318 V8",
+        "displacement_cc": 5211,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1961,
+        "end": 1965
+      },
+      {
+        "name": "6.8 413 V8",
+        "displacement_cc": 6768,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          340,
+          360
+        ],
+        "start": 1961,
+        "end": 1965
+      },
+      {
+        "name": "7.0 426 V8",
+        "displacement_cc": 6981,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          365,
+          365
+        ],
+        "start": 1964,
+        "end": 1965
+      },
+      {
+        "name": "5.8 Diesel",
+        "displacement_cc": 5801,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Diesel",
+        "start": 1961,
+        "end": 1965
+      }
+    ]
+  },
+  {
+    "id": "dodge-d-series-1965-g2",
+    "make": "Dodge",
+    "model": "D-Series",
+    "generation": 2,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1965,
+    "production_end": 1971,
     "decades": [
       "1960s",
+      "1970s"
+    ],
+    "engine_layouts": [
+      "Inline-6",
+      "V8"
+    ],
+    "body_style": "Pickup Truck",
+    "drivetrain": [
+      "RWD",
+      "4WD"
+    ],
+    "car_class": "Pickup Truck",
+    "power_output_hp_min": 127,
+    "power_output_hp_max": 375,
+    "power_output_ranges": [
+      "101-200",
+      "201-300",
+      "301-400"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-d-series-1965-g2.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.7 Slant-6",
+        "displacement_cc": 3687,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "hp": [
+          127,
+          145
+        ],
+        "start": 1965,
+        "end": 1971
+      },
+      {
+        "name": "5.2 318 V8",
+        "displacement_cc": 5211,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          210,
+          230
+        ],
+        "start": 1965,
+        "end": 1971
+      },
+      {
+        "name": "5.9 361 V8",
+        "displacement_cc": 5916,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          295,
+          295
+        ],
+        "start": 1965,
+        "end": 1970
+      },
+      {
+        "name": "6.3 383 V8",
+        "displacement_cc": 6276,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          330,
+          330
+        ],
+        "start": 1965,
+        "end": 1971
+      },
+      {
+        "name": "7.0 426 V8",
+        "displacement_cc": 6981,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          365,
+          365
+        ],
+        "start": 1965,
+        "end": 1966
+      },
+      {
+        "name": "7.2 440 V8",
+        "displacement_cc": 7206,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          375,
+          375
+        ],
+        "start": 1965,
+        "end": 1971
+      }
+    ]
+  },
+  {
+    "id": "dodge-d-series-1971-g3",
+    "make": "Dodge",
+    "model": "D-Series",
+    "generation": 3,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1971,
+    "production_end": 1980,
+    "decades": [
       "1970s",
       "1980s"
     ],
@@ -61112,31 +62875,86 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": true,
-    "image_url": "/cars/dodge-d-series-g1.webp",
+    "image_url": "/cars/dodge-d-series-1971-g3.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
         "name": "3.7 Slant-6",
         "displacement_cc": 3687,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1980
       },
       {
         "name": "5.2 318 V8",
         "displacement_cc": 5211,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          135,
+          150
+        ],
+        "start": 1971,
+        "end": 1980
+      },
+      {
+        "name": "5.9 360 V8",
+        "displacement_cc": 5898,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1971,
+        "end": 1980
+      },
+      {
+        "name": "6.6 400 V8",
+        "displacement_cc": 6555,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1972,
+        "end": 1978
       },
       {
         "name": "7.2 440 V8",
         "displacement_cc": 7206,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          225,
+          225
+        ],
+        "start": 1972,
+        "end": 1978
+      },
+      {
+        "name": "4.0 Diesel",
+        "displacement_cc": 3982,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Diesel",
+        "hp": [
+          105,
+          105
+        ],
+        "start": 1978,
+        "end": 1980
       }
     ]
   },
@@ -113626,25 +115444,46 @@
         "name": "2.5 AMC I4",
         "displacement_cc": 2464,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1984,
+        "end": 2001
       },
       {
         "name": "2.8 V6",
         "displacement_cc": 2837,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1984,
+        "end": 1986
       },
       {
         "name": "4.0 I6",
         "displacement_cc": 3964,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1987,
+        "end": 2001
       },
       {
         "name": "2.1 Renault TD",
         "displacement_cc": 2068,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1985,
+        "end": 1994
+      },
+      {
+        "name": "2.5 VM TD",
+        "displacement_cc": 2499,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          114,
+          114
+        ],
+        "start": 1994,
+        "end": 2001
       }
     ]
   },
@@ -114313,25 +116152,33 @@
         "name": "3.7 V6",
         "displacement_cc": 3701,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2010
       },
       {
         "name": "4.7 V8",
         "displacement_cc": 4701,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2009
       },
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2010
       },
       {
         "name": "3.0 CRD V6",
         "displacement_cc": 2987,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2006,
+        "end": 2010
       }
     ]
   },
@@ -114443,19 +116290,25 @@
         "name": "2.4",
         "displacement_cc": 2360,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2017
       },
       {
         "name": "2.0 CRD",
         "displacement_cc": 1968,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2007,
+        "end": 2010
       },
       {
         "name": "2.2 CRD",
         "displacement_cc": 2143,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2016
       }
     ]
   },
@@ -114900,25 +116753,33 @@
         "name": "4.0 I6",
         "displacement_cc": 3964,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2004
       },
       {
         "name": "4.7 V8",
         "displacement_cc": 4701,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2004
       },
       {
         "name": "3.1 TD I5",
         "displacement_cc": 3125,
         "cylinders": 5,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1999,
+        "end": 2001
       },
       {
         "name": "2.7 CRD I5",
         "displacement_cc": 2685,
         "cylinders": 5,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2002,
+        "end": 2004
       }
     ]
   },
@@ -114970,25 +116831,33 @@
         "name": "3.7 V6",
         "displacement_cc": 3701,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2010
       },
       {
         "name": "4.7 V8",
         "displacement_cc": 4701,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2009
       },
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2010
       },
       {
         "name": "3.0 CRD V6",
         "displacement_cc": 2987,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2005,
+        "end": 2010
       }
     ]
   },
@@ -115686,13 +117555,17 @@
         "name": "3.7 V6",
         "displacement_cc": 3701,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2008,
+        "end": 2012
       },
       {
         "name": "2.8 CRD",
         "displacement_cc": 2776,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2008,
+        "end": 2012
       }
     ]
   },
@@ -115743,19 +117616,38 @@
         "name": "2.0",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2017
       },
       {
         "name": "2.4",
         "displacement_cc": 2360,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2017
       },
       {
         "name": "2.0 CRD",
         "displacement_cc": 1968,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2007,
+        "end": 2010
+      },
+      {
+        "name": "2.2 CRD",
+        "displacement_cc": 2143,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          161,
+          161
+        ],
+        "start": 2010,
+        "end": 2016
       }
     ]
   },
@@ -116205,19 +118097,25 @@
         "name": "2.4 I4",
         "displacement_cc": 2429,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006
       },
       {
         "name": "2.5 I4",
         "displacement_cc": 2464,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2002
       },
       {
         "name": "4.0 I6",
         "displacement_cc": 3964,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2006
       }
     ]
   },
@@ -116272,19 +118170,25 @@
         "name": "3.8 V6",
         "displacement_cc": 3778,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2011
       },
       {
         "name": "3.6 Pentastar V6",
         "displacement_cc": 3604,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2012,
+        "end": 2018
       },
       {
         "name": "2.8 CRD",
         "displacement_cc": 2776,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2007,
+        "end": 2018
       }
     ]
   },
@@ -116447,13 +118351,17 @@
         "name": "3.5 V6",
         "displacement_cc": 3497,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2006
       },
       {
         "name": "3.8 V6",
         "displacement_cc": 3778,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2011
       }
     ]
   },
@@ -116581,7 +118489,9 @@
         "name": "3.3 V6",
         "displacement_cc": 3342,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2016
       },
       {
         "name": "3.5 V6",
@@ -116593,7 +118503,9 @@
         "name": "2.4 Hybrid",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2013,
+        "end": 2016
       }
     ]
   },
@@ -118993,7 +120905,9 @@
         "name": "2.5 V6",
         "displacement_cc": 2497,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1998,
+        "end": 2005
       },
       {
         "name": "3.5 V6",
@@ -119722,19 +121636,25 @@
         "name": "1.6",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2008,
+        "end": 2013
       },
       {
         "name": "2.0",
         "displacement_cc": 1998,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2008,
+        "end": 2013
       },
       {
         "name": "1.6 CRDi",
         "displacement_cc": 1582,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2008,
+        "end": 2013
       }
     ]
   },
@@ -122218,7 +124138,9 @@
         "name": "1.6",
         "displacement_cc": 1596,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2018
       }
     ]
   },
@@ -124326,7 +126248,9 @@
         "name": "1.4 T-Jet",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2008,
+        "end": 2014
       },
       {
         "name": "1.8 Di Turbo",
@@ -124338,7 +126262,9 @@
         "name": "1.6 Multijet",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2008,
+        "end": 2014
       },
       {
         "name": "1.9 Twin-turbo Multijet",
@@ -124885,31 +126811,41 @@
         "name": "1.6",
         "displacement_cc": 1596,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2003
       },
       {
         "name": "1.8",
         "displacement_cc": 1747,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2004
       },
       {
         "name": "2.0 I5",
         "displacement_cc": 1998,
         "cylinders": 5,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1999,
+        "end": 2004
       },
       {
         "name": "1.9 JTD",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1999,
+        "end": 2005
       },
       {
         "name": "2.4 JTD I5",
         "displacement_cc": 2387,
         "cylinders": 5,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1999,
+        "end": 2004
       }
     ]
   },
@@ -124961,19 +126897,25 @@
         "name": "1.4",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2004,
+        "end": 2012
       },
       {
         "name": "1.3 Multijet",
         "displacement_cc": 1248,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2004,
+        "end": 2012
       },
       {
         "name": "1.9 Multijet",
         "displacement_cc": 1910,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2004,
+        "end": 2008
       }
     ]
   },
@@ -125028,25 +126970,33 @@
         "name": "2.0",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2008
       },
       {
         "name": "3.0 V6",
         "displacement_cc": 2946,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2008
       },
       {
         "name": "2.0 JTD",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2002,
+        "end": 2010
       },
       {
         "name": "2.2 JTD",
         "displacement_cc": 2179,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2002,
+        "end": 2010
       }
     ]
   },
@@ -125713,19 +127663,25 @@
         "name": "1.2",
         "displacement_cc": 1242,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2011
       },
       {
         "name": "1.4",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2011
       },
       {
         "name": "1.3 Multijet",
         "displacement_cc": 1248,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2003,
+        "end": 2011
       }
     ]
   },
@@ -126152,7 +128108,9 @@
         "name": "3.0 TDV6",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2009,
+        "end": 2016
       }
     ]
   },
@@ -126267,19 +128225,25 @@
         "name": "4.0 V8",
         "displacement_cc": 3946,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1998,
+        "end": 2004
       },
       {
         "name": "4.6 V8",
         "displacement_cc": 4554,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2003,
+        "end": 2004
       },
       {
         "name": "2.5 Td5",
         "displacement_cc": 2498,
         "cylinders": 5,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1998,
+        "end": 2004
       }
     ]
   },
@@ -126486,19 +128450,25 @@
         "name": "3.2 I6",
         "displacement_cc": 3192,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2012
       },
       {
         "name": "2.0 Si4 Turbo",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2012,
+        "end": 2014
       },
       {
         "name": "2.2 TD4",
         "displacement_cc": 2179,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2006,
+        "end": 2014
       }
     ]
   },
@@ -126553,7 +128523,9 @@
         "name": "1.8 K-Series",
         "displacement_cc": 1796,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2006
       },
       {
         "name": "2.5 KV6",
@@ -126565,7 +128537,22 @@
         "name": "2.0 Td4",
         "displacement_cc": 1951,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2000,
+        "end": 2006
+      },
+      {
+        "name": "2.0 Di",
+        "displacement_cc": 1994,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          97,
+          97
+        ],
+        "start": 1997,
+        "end": 2000
       }
     ]
   },
@@ -126826,19 +128813,25 @@
         "name": "4.0 V8",
         "displacement_cc": 3946,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1994,
+        "end": 2001
       },
       {
         "name": "4.6 V8",
         "displacement_cc": 4554,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1994,
+        "end": 2001
       },
       {
         "name": "2.5 BMW TD I6",
         "displacement_cc": 2497,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1994,
+        "end": 2001
       }
     ]
   },
@@ -126892,31 +128885,80 @@
         "name": "4.4 BMW V8",
         "displacement_cc": 4398,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2002,
+        "end": 2005
       },
       {
         "name": "4.2 Supercharged V8",
         "displacement_cc": 4196,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2005,
+        "end": 2009
       },
       {
         "name": "5.0 Supercharged V8",
         "displacement_cc": 5000,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2009,
+        "end": 2012
       },
       {
         "name": "3.0 Td6 BMW",
         "displacement_cc": 2926,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2002,
+        "end": 2006
       },
       {
         "name": "4.4 TDV8",
         "displacement_cc": 4367,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2010,
+        "end": 2012
+      },
+      {
+        "name": "4.4 Jaguar V8",
+        "displacement_cc": 4394,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          301,
+          301
+        ],
+        "start": 2005,
+        "end": 2009
+      },
+      {
+        "name": "5.0 V8",
+        "displacement_cc": 4999,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          370,
+          370
+        ],
+        "start": 2009,
+        "end": 2012
+      },
+      {
+        "name": "3.6 TDV8",
+        "displacement_cc": 3630,
+        "cylinders": 8,
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          268,
+          268
+        ],
+        "start": 2006,
+        "end": 2010
       }
     ]
   },
@@ -127122,31 +129164,67 @@
         "name": "4.4 V8",
         "displacement_cc": 4394,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2009
       },
       {
         "name": "4.2 Supercharged V8",
         "displacement_cc": 4196,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2005,
+        "end": 2009
       },
       {
         "name": "5.0 Supercharged V8",
         "displacement_cc": 5000,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2009,
+        "end": 2013
       },
       {
         "name": "2.7 TDV6",
         "displacement_cc": 2720,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2005,
+        "end": 2009
       },
       {
         "name": "3.0 TDV6",
         "displacement_cc": 2993,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2009,
+        "end": 2013
+      },
+      {
+        "name": "5.0 V8",
+        "displacement_cc": 4999,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          370,
+          370
+        ],
+        "start": 2009,
+        "end": 2013
+      },
+      {
+        "name": "3.6 TDV8",
+        "displacement_cc": 3630,
+        "cylinders": 8,
+        "aspiration": "Turbocharged",
+        "fuel": "Diesel",
+        "hp": [
+          268,
+          268
+        ],
+        "start": 2006,
+        "end": 2013
       }
     ]
   },
@@ -127907,7 +129985,9 @@
         "name": "3.0 1MZ-FE V6",
         "displacement_cc": 2995,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1996,
+        "end": 2001
       }
     ]
   },
@@ -128286,19 +130366,38 @@
         "name": "3.0 2JZ-GE I6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1997,
+        "end": 2005
       },
       {
         "name": "3.0 2JZ-GTE Twin-turbo I6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1997,
+        "end": 2005
       },
       {
         "name": "4.3 3UZ-FE V8",
         "displacement_cc": 4293,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2000,
+        "end": 2005
+      },
+      {
+        "name": "4.0 1UZ-FE V8",
+        "displacement_cc": 3969,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          300,
+          300
+        ],
+        "start": 1997,
+        "end": 2000
       }
     ]
   },
@@ -128356,19 +130455,38 @@
         "name": "3.5 V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2011
       },
       {
         "name": "4.6 V8",
         "displacement_cc": 4608,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2011
       },
       {
         "name": "3.5 Hybrid V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2011
+      },
+      {
+        "name": "4.3 V8",
+        "displacement_cc": 4293,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "fuel": "Gasoline",
+        "hp": [
+          300,
+          300
+        ],
+        "start": 2005,
+        "end": 2007
       }
     ]
   },
@@ -128735,13 +130853,17 @@
         "name": "2.0 1G-FE I6",
         "displacement_cc": 1988,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1998,
+        "end": 2005
       },
       {
         "name": "3.0 2JZ-GE I6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2000,
+        "end": 2005
       }
     ]
   },
@@ -128798,19 +130920,25 @@
         "name": "2.5 V6",
         "displacement_cc": 2499,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2013
       },
       {
         "name": "3.5 V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2005,
+        "end": 2013
       },
       {
         "name": "2.2 D-4D",
         "displacement_cc": 2231,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2005,
+        "end": 2012
       }
     ]
   },
@@ -130059,19 +132187,25 @@
         "name": "2.7",
         "displacement_cc": 2672,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2010,
+        "end": 2015
       },
       {
         "name": "3.5 V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2009,
+        "end": 2015
       },
       {
         "name": "3.5 Hybrid V6",
         "displacement_cc": 3456,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2009,
+        "end": 2015
       }
     ]
   },
@@ -130295,13 +132429,17 @@
         "name": "3.0 2JZ-GE I6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1992,
+        "end": 2000
       },
       {
         "name": "4.0 1UZ-FE V8",
         "displacement_cc": 3969,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1991,
+        "end": 2000
       }
     ]
   },
@@ -131876,13 +134014,17 @@
         "name": "3.7 V6",
         "displacement_cc": 3726,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2009,
+        "end": 2016
       },
       {
         "name": "3.5 EcoBoost V6",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2010,
+        "end": 2016
       }
     ]
   },
@@ -131994,13 +134136,17 @@
         "name": "3.5 V6",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2010
       },
       {
         "name": "3.7 V6",
         "displacement_cc": 3726,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2015
       }
     ]
   },
@@ -132108,19 +134254,25 @@
         "name": "3.0 V6",
         "displacement_cc": 2967,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2006,
+        "end": 2006
       },
       {
         "name": "3.5 V6",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2012
       },
       {
         "name": "2.5 Hybrid",
         "displacement_cc": 2488,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2012
       }
     ]
   },
@@ -132457,13 +134609,17 @@
         "name": "5.4 V8",
         "displacement_cc": 5408,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2007,
+        "end": 2014
       },
       {
         "name": "3.5 EcoBoost V6",
         "displacement_cc": 3496,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2014,
+        "end": 2017
       }
     ]
   },
@@ -188173,10 +190329,76 @@
     ]
   },
   {
-    "id": "plymouth-voyager-g1",
+    "id": "plymouth-voyager-1974-g1",
     "make": "Plymouth",
     "model": "Voyager",
     "generation": 1,
+    "brands": [
+      "Plymouth"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1974,
+    "production_end": 1983,
+    "decades": [
+      "1970s",
+      "1980s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Van",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Van",
+    "power_output_hp_min": 150,
+    "power_output_hp_max": 180,
+    "power_output_ranges": [
+      "101-200"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/plymouth-voyager-1974-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.2 318 V8",
+        "displacement_cc": 5211,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          150,
+          150
+        ],
+        "start": 1974,
+        "end": 1983
+      },
+      {
+        "name": "5.9 360 V8",
+        "displacement_cc": 5898,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "start": 1974,
+        "end": 1983
+      }
+    ]
+  },
+  {
+    "id": "plymouth-voyager-1984-g2",
+    "make": "Plymouth",
+    "model": "Voyager",
+    "generation": 2,
     "brands": [
       "Plymouth",
       "Dodge"
@@ -188213,7 +190435,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
-    "image_url": "/cars/plymouth-voyager-g1.webp",
+    "image_url": "/cars/plymouth-voyager-1984-g2.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -188249,10 +190471,10 @@
     ]
   },
   {
-    "id": "plymouth-voyager-g2",
+    "id": "plymouth-voyager-1991-g3",
     "make": "Plymouth",
     "model": "Voyager",
-    "generation": 2,
+    "generation": 3,
     "brands": [
       "Plymouth",
       "Dodge",
@@ -188290,7 +190512,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
-    "image_url": "/cars/plymouth-voyager-g2.webp",
+    "image_url": "/cars/plymouth-voyager-1991-g3.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -188320,10 +190542,10 @@
     ]
   },
   {
-    "id": "plymouth-voyager-g3",
+    "id": "plymouth-voyager-1996-g4",
     "make": "Plymouth",
     "model": "Voyager",
-    "generation": 3,
+    "generation": 4,
     "brands": [
       "Plymouth",
       "Dodge",
@@ -188360,7 +190582,7 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
-    "image_url": "/cars/plymouth-voyager-g3.webp",
+    "image_url": "/cars/plymouth-voyager-1996-g4.webp",
     "engine_position": "Front-engine",
     "powertrains": [
       {
@@ -230721,6 +232943,96 @@
         "displacement_cc": 2487,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "toyota-vista-g4",
+    "make": "Toyota",
+    "model": "Vista",
+    "generation": 4,
+    "brands": [
+      "Toyota"
+    ],
+    "country_of_origin": "Japanese",
+    "production_start": 1994,
+    "production_end": 1998,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD",
+      "4WD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 90,
+    "power_output_hp_max": 138,
+    "power_output_ranges": [
+      "0-100",
+      "101-200"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline",
+      "Diesel"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/toyota-vista-g4.webp",
+    "aliases": [
+      "Camry V40"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "1.8 4S-FE",
+        "displacement_cc": 1838,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          123,
+          123
+        ],
+        "start": 1994,
+        "end": 1998
+      },
+      {
+        "name": "2.0 3S-FE",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          133,
+          138
+        ],
+        "start": 1994,
+        "end": 1998
+      },
+      {
+        "name": "2.2 3C-T Diesel",
+        "displacement_cc": 2184,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          90,
+          90
+        ],
+        "start": 1994,
+        "end": 1998
       }
     ]
   },

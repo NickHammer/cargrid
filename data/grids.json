@@ -30021,14 +30021,31 @@
       "date": "2028-10-23",
       "rows": [
         {
-          "type": "decade",
-          "value": "1940s",
-          "label": "1940s"
+          "type": "power_output",
+          "value": "101-200",
+          "label": "101–200 hp"
+        },
+        {
+          "type": "transmission",
+          "value": "Automatic",
+          "label": "Automatic"
+        },
+        {
+          "type": "cylinder_count",
+          "value": "4",
+          "label": "4 cylinders"
+        }
+      ],
+      "columns": [
+        {
+          "type": "brand",
+          "value": "Datsun",
+          "label": "Datsun"
         },
         {
           "type": "brand",
-          "value": "TVR",
-          "label": "TVR"
+          "value": "Ford",
+          "label": "Ford"
         },
         {
           "type": "decade",
@@ -30036,26 +30053,9 @@
           "label": "2010s"
         }
       ],
-      "columns": [
-        {
-          "type": "power_output",
-          "value": "301-400",
-          "label": "301–400 hp"
-        },
-        {
-          "type": "cylinder_count",
-          "value": "8",
-          "label": "8 cylinders"
-        },
-        {
-          "type": "manufacturer_still_active",
-          "value": "true",
-          "label": "Brand still active"
-        }
-      ],
-      "featured": "1940s",
-      "minCandidates": 4,
-      "avgCandidates": 152.6
+      "featured": "Datsun",
+      "minCandidates": 15,
+      "avgCandidates": 245.8
     },
     {
       "id": "grid-2028-10-24",
