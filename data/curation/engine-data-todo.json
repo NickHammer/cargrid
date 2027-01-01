@@ -230,7 +230,5 @@
   "pontiac-ventura-g1 missing 4-cyl",
   "tvr-tasmin-280i-g1 missing 4-cyl"
  ],
- "engineNotInLayouts": [
-  "jaguar-xj-g8: 2.0 Turbo"
- ]
+ "engineNotInLayouts": []
 }

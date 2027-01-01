@@ -103046,7 +103046,8 @@
     ],
     "engine_layouts": [
       "V6",
-      "V8"
+      "V8",
+      "Inline-4"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -103054,7 +103055,7 @@
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 271,
+    "power_output_hp_min": 237,
     "power_output_hp_max": 567,
     "power_output_ranges": [
       "201-300",
@@ -103075,6 +103076,12 @@
     "image_url": "/cars/jaguar-xj-g8.webp",
     "engine_position": "Front-engine",
     "powertrains": [
+      {
+        "name": "2.0 Turbo",
+        "displacement_cc": 1999,
+        "cylinders": 4,
+        "aspiration": "Turbocharged"
+      },
       {
         "name": "3.0 Supercharged V6",
         "displacement_cc": 2995,
