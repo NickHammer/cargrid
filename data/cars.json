@@ -42916,11 +42916,11 @@
         ]
       },
       {
-        "name": "6.0 V8 SS",
+        "name": "6.0 V8 High Output",
         "displacement_cc": 5967,
         "cylinders": 8,
         "aspiration": "Naturally aspirated",
-        "start": 2003,
+        "start": 2004,
         "end": 2006,
         "fuel": "Gasoline",
         "hp": [
