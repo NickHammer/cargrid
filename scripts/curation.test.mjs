@@ -624,6 +624,15 @@ test("generations are unique within a nameplate", () => {
   assert.deepEqual(dupes, []);
 });
 
+test("a renamed car's old id still finds it, and is never used again", () => {
+  const renamed = JSON.parse(fs.readFileSync("data/renamed-ids.json", "utf8"));
+  const ids = new Set(cars.map((c) => c.id));
+  for (const [old, current] of Object.entries(renamed)) {
+    assert.ok(ids.has(current), `${old} points at ${current}, which does not exist`);
+    assert.ok(!ids.has(old), `${old} was renamed; saved boards would show the wrong car`);
+  }
+});
+
 /**
  * The autocomplete caps its list, so an exact name has to outrank an
  * incidental substring or the cap hides the car the player asked for.

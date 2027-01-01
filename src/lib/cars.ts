@@ -4,6 +4,7 @@ import { foldText, groupByNameplate, matchRank } from "./nameplates.mjs";
 // Without it this module can only be loaded by the bundler, and the search the
 // whole dropdown depends on cannot be exercised by a test.
 import carsData from "../../data/cars.json" with { type: "json" };
+import renamedIds from "../../data/renamed-ids.json" with { type: "json" };
 
 export const allCars: Car[] = carsData as Car[];
 
@@ -99,8 +100,10 @@ export function searchNameplates(query: string, exclude?: ReadonlySet<string>): 
   return hits.slice(0, MAX_RESULTS).map((hit) => hit.np);
 }
 
+/** Saved boards keep the id a car had that day, so an old id still finds it. */
 export function getCarById(id: string): Car | undefined {
-  return allCars.find((car) => car.id === id);
+  const current = (renamedIds as Record<string, string>)[id] ?? id;
+  return allCars.find((car) => car.id === current);
 }
 
 /**

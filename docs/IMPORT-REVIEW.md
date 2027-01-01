@@ -846,7 +846,7 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 **Still unsure**
 
 - `audi-e-tron-gt-g1`: The 2024 facelift (S e-tron GT, stronger base car) is not in the Wikipedia article, so the true ceiling of the non-RS car may be above 523 hp.
-- `audi-s4-g1`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
+- `audi-s4-b5-g2`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
 - `audi-rs-5-g2`: Ends 2025 while a5-g2 and s5-g2 end 2024; not confirmed.
 - `audi-80-g3`: Inline-5 kept: the European table lists only four-cylinder 80s; five-cylinder 80s are believed North American only.
 

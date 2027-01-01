@@ -273,6 +273,9 @@ ford-econoline-e-series-g4,7.3 Godzilla V8,2021,now,https://en.wikipedia.org/wik
 ford-econoline-e-series-g4,7.3 Power Stroke,1995,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,7.3 IDI Diesel V8,1992,1994,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,6.0 Power Stroke,2004,2010,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
+kia-carens-g3,1.6 GDI,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g3,2.0 GDI,2013,2022,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g3,1.7 CRDi,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-01-11,
 citroen-c6-g1,3.0 V6,2005,2009,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,fixed,2027-01-12,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
@@ -377,6 +380,10 @@ hyundai-matrix-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change n
 hyundai-matrix-g1,1.8,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.5 CRDi,2001,2005,https://de.wikipedia.org/wiki/Hyundai_Matrix,fixed,2027-03-16,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.5 CRDi VGT,2005,2010,https://de.wikipedia.org/wiki/Hyundai_Matrix,confirmed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
+opel-rekord-g6,1.5 CIH,1966,1970,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
+opel-rekord-g6,1.7 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
+opel-rekord-g6,1.9 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
+opel-rekord-g6,2.2 CIH I6,1966,1968,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,2027-03-26,
 bmw-x5-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,35i 3.0,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),confirmed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,4.8i V8,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
@@ -401,6 +408,11 @@ hyundai-equus-g2,5.0 MPi V8,2009,2011,https://en.wikipedia.org/wiki/Hyundai_Equu
 hyundai-genesis-sedan-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,no change needed,,5.0 from 2011.
 hyundai-genesis-sedan-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Hyundai_Genesis,no change needed,,5.0 from 2011.
 hyundai-genesis-sedan-g1,5.0 V8,2011,2013,https://en.wikipedia.org/wiki/Hyundai_Genesis,fixed,2027-04-02,5.0 from 2011.
+mercedes-benz-w108-g1,2.5 I6,1965,1969,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,,
+mercedes-benz-w108-g1,2.8 I6,1967,1972,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,,
+mercedes-benz-w108-g1,3.0 I6,1965,1967,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,,
+mercedes-benz-w108-g1,3.5 V8,1970,1972,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,2027-04-07,
+mercedes-benz-w108-g1,4.5 V8,1971,1972,https://de.wikipedia.org/wiki/Mercedes-Benz_W_108,confirmed,2027-04-07,
 isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
@@ -452,6 +464,8 @@ ford-ranger-g3,4.0 V6,2001,2012,https://en.wikipedia.org/wiki/Ford_Ranger_(Ameri
 ford-ranger-g3,4.0 OHV V6,1998,2000,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,The 207 hp V6 came in 2001.
 infiniti-qx4-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,no change needed,,240 hp V6 came in 2000.
 infiniti-qx4-g1,3.5 VQ35DE V6,2000,2002,https://en.wikipedia.org/wiki/Nissan_Pathfinder,fixed,2027-06-07,240 hp V6 came in 2000.
+chevrolet-suburban-g3,3.5 216 I6,1947,1953,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,,
+chevrolet-suburban-g3,3.9 235 I6,1954,1955,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,2027-06-18,
 hyundai-accent-g2,1.3,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.5,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
@@ -475,6 +489,10 @@ gmc-sierra-g2,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silve
 jaguar-s-type-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),no change needed,,Diesel from 2004.
 jaguar-s-type-g2,4.0 V8,,,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),no change needed,,Diesel from 2004.
 jaguar-s-type-g2,2.7 TDV6,2004,2007,https://en.wikipedia.org/wiki/Jaguar_S-Type_(1999),fixed,2027-06-27,Diesel from 2004.
+kia-carens-g1,1.6,2002,2006,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g1,1.8,1999,2006,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g1,2.0,2004,2006,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g1,2.0 CRDi,2002,2006,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-06-27,
 citroen-c3-g2,1.0 VTi,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.2 PureTech,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.6 VTi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
@@ -527,6 +545,7 @@ alfa-romeo-166-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_166,
 alfa-romeo-166-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_166,no change needed,,"The launch range already had the 4, 5 and 6-cylinder engines and 226 PS."
 alfa-romeo-166-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_166,no change needed,,"The launch range already had the 4, 5 and 6-cylinder engines and 226 PS."
 alfa-romeo-166-g1,2.4 JTD,,,https://en.wikipedia.org/wiki/Alfa_Romeo_166,no change needed,,"The launch range already had the 4, 5 and 6-cylinder engines and 226 PS."
+alfa-romeo-33-stradale-1967-g1,2.0 V8,1967,1969,https://en.wikipedia.org/wiki/Alfa_Romeo_33_Stradale,confirmed,,
 alfa-romeo-brera-g1,1.75 TBi,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
 alfa-romeo-brera-g1,2.2 JTS,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
 alfa-romeo-brera-g1,3.2 JTS V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
@@ -580,6 +599,8 @@ audi-q7-g1,4.2 FSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6
 audi-q7-g1,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,6.0 V12 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
+audi-s4-c4-g1,2.2 Turbo I5,1991,1994,https://de.wikipedia.org/wiki/Audi_S4,confirmed,,
+audi-s4-c4-g1,4.2 V8,1992,1994,https://de.wikipedia.org/wiki/Audi_S4,confirmed,,
 audi-tt-g2,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 audi-tt-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 audi-tt-g2,3.2 VR6,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
@@ -628,6 +649,10 @@ buick-regal-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Buick_Regal,no change need
 buick-regal-g4,3.8 Supercharged GS,,,https://en.wikipedia.org/wiki/Buick_Regal,no change needed,,Both V6s sold 1997–2004.
 cadillac-cts-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
 cadillac-cts-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Cadillac_CTS,no change needed,,V6 only.
+chevrolet-bel-air-g9,4.1 250 I6,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
+chevrolet-bel-air-g9,3.8 229 V6,1980,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
+chevrolet-bel-air-g9,5.0 305 V8,1977,1981,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
+chevrolet-bel-air-g9,5.7 350 V8,1977,1979,https://en.wikipedia.org/wiki/Chevrolet_Bel_Air,confirmed,,
 chevrolet-camaro-g4,3.4 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
 chevrolet-camaro-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
 chevrolet-camaro-g4,5.7 LT1,,,https://en.wikipedia.org/wiki/Chevrolet_Camaro_(fourth_generation),no change needed,,V6 and V8 to the end; the 200 hp V6 came in 1995.
@@ -656,6 +681,19 @@ chevrolet-silverado-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverad
 chevrolet-silverado-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 chevrolet-silverado-g2,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
 chevrolet-silverado-g2,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+chevrolet-suburban-g2,3.5 216 I6,1941,1946,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,,
+chevrolet-suburban-g4,3.9 235 I6,1955,1959,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g4,4.3 265 V8,1955,1957,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g4,4.6 283 V8,1957,1959,https://en.wikipedia.org/wiki/Chevrolet_Suburban,confirmed,,
+chevrolet-suburban-g6,4.1 250 I6,1967,1972,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,4.8 292 I6,1967,1972,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,4.6 283 V8,1967,1967,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,5.0 305 GMC V6,1967,1969,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,5.0 307 V8,1968,1972,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,5.4 327 V8,1967,1968,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,5.7 350 V8,1969,1972,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,6.5 396 V8,1968,1970,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
+chevrolet-suburban-g6,6.6 402 V8,1971,1972,https://en.wikipedia.org/wiki/Chevrolet_C/K_(second_generation),confirmed,,
 chevrolet-tahoe-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
@@ -740,9 +778,33 @@ dodge-dakota-g2,4.7 V8,,,https://en.wikipedia.org/wiki/Dodge_Dakota,no change ne
 dodge-dakota-g2,5.9 V8 R/T,,,https://en.wikipedia.org/wiki/Dodge_Dakota,no change needed,,"4-cylinder to 2002, V6 and V8 throughout."
 dodge-dakota-g3,3.7 V6,,,https://www.kbb.com/ram/dakota/2011/specs,no change needed,,210 hp V6 and 302 hp V8 still offered in 2011.
 dodge-dakota-g3,4.7 V8,,,https://www.kbb.com/ram/dakota/2011/specs,no change needed,,210 hp V6 and 302 hp V8 still offered in 2011.
+dodge-dart-g1,3.7 225 Slant-6,1960,1961,https://over-drive-magazine.com/2025/07/24/1961-dodge-fact-sheet/,confirmed,,
+dodge-dart-g1,5.2 318 V8,1960,1961,https://over-drive-magazine.com/2025/07/24/1961-dodge-fact-sheet/,confirmed,,
+dodge-dart-g1,5.9 361 V8,1960,1961,https://over-drive-magazine.com/2025/07/24/1961-dodge-fact-sheet/,confirmed,,
+dodge-dart-g1,6.3 383 V8,1960,1961,https://over-drive-magazine.com/2025/07/24/1961-dodge-fact-sheet/,confirmed,,
+dodge-dart-g1,6.8 413 V8,1961,1961,https://over-drive-magazine.com/2025/07/24/1961-dodge-fact-sheet/,confirmed,,
+dodge-dart-g2,3.7 225 Slant-6,1962,1962,https://over-drive-magazine.com/2023/10/11/1962-dodge-mid-size-cars-fact-sheet/,confirmed,,
+dodge-dart-g2,5.2 318 V8,1962,1962,https://over-drive-magazine.com/2023/10/11/1962-dodge-mid-size-cars-fact-sheet/,confirmed,,
+dodge-dart-g2,5.9 361 V8,1962,1962,https://over-drive-magazine.com/2023/10/11/1962-dodge-mid-size-cars-fact-sheet/,confirmed,,
+dodge-dart-g2,6.3 383 V8,1962,1962,https://over-drive-magazine.com/2023/10/11/1962-dodge-mid-size-cars-fact-sheet/,confirmed,,
+dodge-dart-g2,6.8 413 V8,1962,1962,https://over-drive-magazine.com/2023/10/11/1962-dodge-mid-size-cars-fact-sheet/,confirmed,,
+dodge-dart-g3,2.8 170 Slant-6,1963,1966,https://en.wikipedia.org/wiki/Dodge_Dart,confirmed,,
+dodge-dart-g3,3.7 225 Slant-6,1963,1966,https://en.wikipedia.org/wiki/Dodge_Dart,confirmed,,
+dodge-dart-g3,4.5 273 V8,1964,1966,https://en.wikipedia.org/wiki/Dodge_Dart,confirmed,,
 dodge-durango-g1,3.9 V6,,,https://en.wikipedia.org/wiki/Dodge_Durango,no change needed,,"V6 from 1999, V8 throughout."
 dodge-durango-g1,4.7 V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,no change needed,,"V6 from 1999, V8 throughout."
 dodge-durango-g1,5.9 V8,,,https://en.wikipedia.org/wiki/Dodge_Durango,no change needed,,"V6 from 1999, V8 throughout."
+dodge-grand-caravan-g2,2.5 I4,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g2,3.0 V6,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g2,3.3 V6,1991,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g2,3.8 V6,1994,1995,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g3,2.4 I4,1996,2000,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g3,3.0 V6,1996,2000,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g3,3.3 V6,1996,2000,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g3,3.8 V6,1996,2000,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g4,2.4 I4,2001,2007,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g4,3.3 V6,2001,2007,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
+dodge-grand-caravan-g4,3.8 V6,2001,2007,https://en.wikipedia.org/wiki/Dodge_Caravan,confirmed,,
 dodge-grand-caravan-g5,3.3 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,V6 only; the 175 and 197 hp engines were sold to 2010.
 dodge-grand-caravan-g5,3.8 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,V6 only; the 175 and 197 hp engines were sold to 2010.
 dodge-grand-caravan-g5,4.0 V6,,,https://en.wikipedia.org/wiki/Dodge_Caravan,no change needed,,V6 only; the 175 and 197 hp engines were sold to 2010.
@@ -754,6 +816,11 @@ dodge-journey-g1,2.4,,,https://en.wikipedia.org/wiki/Dodge_Journey,no change nee
 dodge-journey-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Dodge_Journey,no change needed,,4-cylinder and V6 throughout.
 dodge-journey-g1,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Dodge_Journey,no change needed,,4-cylinder and V6 throughout.
 dodge-journey-g1,2.0 CRD,,,https://en.wikipedia.org/wiki/Dodge_Journey,no change needed,,4-cylinder and V6 throughout.
+dodge-lancer-1961-g1,2.8 170 Slant-6,1960,1962,https://en.wikipedia.org/wiki/Dodge_Lancer,confirmed,,
+dodge-lancer-1961-g1,3.7 225 Slant-6,1960,1962,https://en.wikipedia.org/wiki/Dodge_Lancer,confirmed,,
+dodge-magnum-1978-g1,5.2 318 V8,1978,1979,https://en.wikipedia.org/wiki/Dodge_Magnum,confirmed,,
+dodge-magnum-1978-g1,5.9 360 V8,1978,1979,https://en.wikipedia.org/wiki/Dodge_Magnum,confirmed,,
+dodge-magnum-1978-g1,6.6 400 V8,1978,1978,https://en.wikipedia.org/wiki/Dodge_Magnum,confirmed,,
 dodge-nitro-g1,3.7 V6,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
 dodge-nitro-g1,4.0 V6,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
 dodge-nitro-g1,2.8 CRD,,,https://www.autobild.de/marken-modelle/dodge/nitro/,no change needed,,Diesels listed into 2010; V6 to 2011.
@@ -765,6 +832,7 @@ dodge-ram-g2,5.9 Cummins Diesel,,,https://en.wikipedia.org/wiki/Ram_pickup,no ch
 dodge-stratus-g1,2.0,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-stratus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
 dodge-stratus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,no change needed,,4-cylinder and V6 both sold to 2000.
+dodge-super-bee-g2,6.1 Hemi V8,2007,2009,https://en.wikipedia.org/wiki/Dodge_Super_Bee,confirmed,,
 fiat-bravo-brava-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
 fiat-bravo-brava-g1,2.0 20V I5 HGT,,,https://en.wikipedia.org/wiki/Fiat_Bravo_and_Brava,no change needed,,4 and 5-cylinder engines in both decades.
@@ -815,6 +883,8 @@ ford-c-max-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change need
 ford-contour-g1,2.0 Zetec,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
 ford-contour-g1,2.5 Duratec V6,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
 ford-contour-g1,2.5 SVT V6,,,https://en.wikipedia.org/wiki/Ford_Contour,no change needed,,4-cylinder and V6 both sold to 2000.
+ford-edge-g3,2.0 EcoBoost,2023,now,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
+ford-edge-g3,2.0 EcoBoost Hybrid,2023,now,https://en.wikipedia.org/wiki/Ford_Edge,confirmed,,
 ford-escape-g2,2.5,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
 ford-escape-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
 ford-escape-g2,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Escape,no change needed,,"4-cylinder, V6 and hybrid in both decades."
@@ -828,6 +898,28 @@ ford-explorer-sport-trac-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Explorer
 ford-f-150-g10,4.2 V6,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
 ford-f-150-g10,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
 ford-f-150-g10,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
+ford-f-series-g2,3.5 215 I6,1953,1953,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g2,3.9 239 Flathead V8,1953,1953,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g2,3.7 223 I6,1954,1956,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g2,3.9 239 Y-block V8,1954,1955,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g2,4.2 256 Y-block V8,1955,1955,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g2,4.5 272 Y-block V8,1956,1956,https://en.wikipedia.org/wiki/Ford_F-Series_(second_generation),confirmed,,
+ford-f-series-g6,3.9 240 I6,1973,1976,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,4.1 250 I6,1974,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,4.9 300 I6,1973,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,4.9 302 V8,1973,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,5.9 360 V8,1973,1976,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,6.4 390 V8,1973,1976,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,5.8 351M V8,1977,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,6.6 400 V8,1977,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-f-series-g6,7.5 460 V8,1973,1979,https://en.wikipedia.org/wiki/Ford_F-Series_(sixth_generation),confirmed,,
+ford-fiesta-g5,1.25,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g5,1.4,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g5,1.4 TDCi,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g5,1.6 TDCi,2005,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g5,1.3,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-g5,1.6,2002,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,fixed,,ST engine moved to the Fiesta ST.
+ford-fiesta-st-g1,2.0 Duratec,2005,2008,https://de.wikipedia.org/wiki/Ford_Fiesta_’02,confirmed,,
 ford-focus-g1,1.4,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
 ford-focus-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
 ford-focus-g1,2.0 Zetec,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
@@ -856,6 +948,9 @@ ford-mondeo-g4,2.0,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,
 ford-mondeo-g4,2.0 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
 ford-mondeo-g4,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
 ford-mondeo-g4,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mondeo-g6,1.5 EcoBoost,2022,now,https://en.wikipedia.org/wiki/Ford_Mondeo_(fifth_generation),confirmed,,
+ford-mondeo-g6,2.0 EcoBoost,2022,now,https://en.wikipedia.org/wiki/Ford_Mondeo_(fifth_generation),confirmed,,
+ford-mondeo-g6,1.5 EcoBoost Hybrid,2023,now,https://en.wikipedia.org/wiki/Ford_Mondeo_(fifth_generation),confirmed,,
 ford-mustang-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
 ford-mustang-g4,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
 ford-mustang-g4,4.6 Supercharged Cobra,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
@@ -869,6 +964,10 @@ ford-super-duty-g1,7.3 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_D
 ford-super-duty-g1,6.0 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-taurus-sho-g2,3.0 Yamaha V6,1992,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 ford-taurus-sho-g2,3.2 Yamaha V6,1993,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
+geo-prizm-g1,1.6 4A-FE,1989,1992,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
+geo-prizm-g1,1.6 4A-GE GSi,1990,1992,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
+geo-prizm-g2,1.6 4A-FE,1992,1997,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
+geo-prizm-g2,1.8 7A-FE,1993,1997,https://en.wikipedia.org/wiki/Chevrolet_Prizm,confirmed,,
 gmc-canyon-g1,2.8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
 gmc-canyon-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
 gmc-canyon-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
@@ -913,6 +1012,8 @@ hummer-h3-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,
 hummer-h3-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
 hummer-h3t-g1,3.7 I5,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
 hummer-h3t-g1,5.3 V8,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
+hyundai-accent-g6,1.5,2023,now,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
+hyundai-accent-g6,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
 hyundai-elantra-g4,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
 hyundai-elantra-g4,2.0,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
 hyundai-elantra-g4,1.6 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
@@ -950,8 +1051,110 @@ jaguar-xk-g1,4.0 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change nee
 jaguar-xk-g1,4.0 Supercharged XKR V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
 jaguar-xk-g1,4.2 AJ-V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
 jaguar-xk-g1,4.2 Supercharged V8,,,https://de.wikipedia.org/wiki/Jaguar_X100,no change needed,,Each power band in both decades.
+kia-carens-g4,1.5,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g4,1.4 T-GDi,2021,2023,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g4,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g4,1.5 CRDi,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-carens-g4,Carens EV,2025,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 mercedes-benz-190-e-2-3-16-g1,2.3-16,1984,1988,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercedes-benz-190-e-2-3-16-g1,2.5-16,1988,1993,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
+mercury-capri-mk1-g1,1.6 Kent,1970,1972,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mercury-capri-mk1-g1,2.0 OHC,1971,1974,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mercury-capri-mk1-g1,2.3 OHC,1976,1978,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mercury-capri-mk1-g1,2.6 V6,1972,1973,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mercury-capri-mk1-g1,2.8 V6,1974,1978,https://en.wikipedia.org/wiki/Mercury_Capri,confirmed,,
+mitsubishi-mirage-g2,1.2,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.3,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.5,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.6,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.6 Turbo,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.8,1985,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-mirage-g2,1.8 Diesel,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+nissan-almera-n17-g3,1.2 HR12DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-almera-n17-g3,1.5 HR15DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-silvia-g1,1.6 R16,1965,1968,https://en.wikipedia.org/wiki/Nissan_Silvia,confirmed,,
+opel-diplomat-g2,2.8 I6,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
+opel-diplomat-g2,5.4 V8,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
+opel-kapitan-g2,2.5 I6,1948,1951,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g3,2.5 I6,1951,1953,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g4,2.5 I6,1953,1958,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g5,2.5 I6,1958,1959,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g6,2.6 I6,1959,1963,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g7,2.6 I6,1964,1965,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g7,2.8 I6,1965,1968,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g7,4.6 V8,1965,1968,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-kapitan-g8,2.8 I6,1969,1970,https://de.wikipedia.org/wiki/Opel_Kapitän,confirmed,,
+opel-rekord-g2,1.2,1958,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
+opel-rekord-g2,1.5,1957,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
+opel-rekord-g2,1.7,1959,1960,https://en.wikipedia.org/wiki/Opel_Rekord_P1,confirmed,,
+opel-rekord-g3,1.5,1960,1963,https://en.wikipedia.org/wiki/Opel_Rekord_P2,confirmed,,
+opel-rekord-g3,1.7,1960,1963,https://en.wikipedia.org/wiki/Opel_Rekord_P2,confirmed,,
+opel-rekord-g4,1.5,1963,1965,https://en.wikipedia.org/wiki/Opel_Rekord_Series_A,confirmed,,
+opel-rekord-g4,1.7,1963,1965,https://en.wikipedia.org/wiki/Opel_Rekord_Series_A,confirmed,,
+opel-rekord-g4,2.6 I6,1964,1965,https://en.wikipedia.org/wiki/Opel_Rekord_Series_A,confirmed,,
+opel-rekord-g5,1.5 CIH,1965,1966,https://en.wikipedia.org/wiki/Opel_Rekord_Series_B,confirmed,,
+opel-rekord-g5,1.7 CIH,1965,1966,https://en.wikipedia.org/wiki/Opel_Rekord_Series_B,confirmed,,
+opel-rekord-g5,1.9 CIH,1965,1966,https://en.wikipedia.org/wiki/Opel_Rekord_Series_B,confirmed,,
+opel-rekord-g5,2.6 I6,1965,1966,https://en.wikipedia.org/wiki/Opel_Rekord_Series_B,confirmed,,
+opel-rekord-g7,1.7 CIH,1972,1977,https://en.wikipedia.org/wiki/Opel_Rekord_Series_D,confirmed,,
+opel-rekord-g7,1.9 CIH,1972,1977,https://en.wikipedia.org/wiki/Opel_Rekord_Series_D,confirmed,,
+opel-rekord-g7,2.0 CIH,1975,1977,https://en.wikipedia.org/wiki/Opel_Rekord_Series_D,confirmed,,
+opel-rekord-g7,2.1 Diesel,1972,1977,https://en.wikipedia.org/wiki/Opel_Rekord_Series_D,confirmed,,
+opel-rekord-g7,2.0 Diesel,1974,1977,https://en.wikipedia.org/wiki/Opel_Rekord_Series_D,confirmed,,
+opel-rekord-g8,1.7 CIH,1977,1980,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,1.8 OHC,1982,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,1.9 CIH,1977,1982,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.0 CIH,1977,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.2 CIH,1984,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.1 Diesel,1977,1978,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.0 Diesel,1977,1982,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.3 Diesel,1978,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+opel-rekord-g8,2.3 Turbodiesel,1984,1986,https://en.wikipedia.org/wiki/Opel_Rekord_Series_E,confirmed,,
+toyota-chaser-x30-g1,1.8 3T-U / 13T-U,1977,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x30-g1,2.0 18R-U,1977,1978,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x30-g1,2.0 21R-U,1978,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x30-g1,2.0 M-U / M-EU I6,1977,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,1.8 13T-U,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,1.8 1S-U,1982,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.0 21R-U,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.0 18R-GEU,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.0 1G-EU I6,1980,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.0 1G-GEU I6,1982,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.0 M-TEU Turbo I6,1981,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.8 5M-EU I6,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.2 L Diesel,1980,1982,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x60-g2,2.4 2L-TE Turbodiesel,1982,1984,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
+toyota-chaser-x80-g4,1.8 4S-Fi / 4S-FE,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.0 1G-FE I6,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.0 1G-GE I6,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.0 1G-GZE Supercharged I6,1988,1990,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.0 1G-GTE Turbo I6,1988,1990,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.5 1JZ-GE I6,1990,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.5 1JZ-GTE Turbo I6,1990,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,3.0 7M-GE I6,1989,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-chaser-x80-g4,2.4 2L-T Turbodiesel,1988,1992,https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60010983/index.html,confirmed,,
+toyota-previa-g2,2.4 2AZ-FE,2000,2005,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g2,2.4 Hybrid,2001,2005,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g2,3.0 1MZ-FE V6,2000,2005,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g2,2.0 D-4D,2001,2005,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g3,2.4 2AZ-FE,2006,2019,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g3,2.4 Hybrid,2006,2019,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+toyota-previa-g3,3.5 2GR-FE V6,2006,2019,https://de.wikipedia.org/wiki/Toyota_Previa,confirmed,,
+vauxhall-cresta-g2,2.3 I6,1957,1960,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-cresta-g2,2.7 I6,1960,1962,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-cresta-g3,2.7 I6,1962,1964,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-cresta-g3,3.3 I6,1964,1965,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-cresta-g4,2.7 I6,1965,1968,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-cresta-g4,3.3 I6,1965,1972,https://en.wikipedia.org/wiki/Vauxhall_Cresta,confirmed,,
+vauxhall-victor-g2,1.5,1961,1963,https://en.wikipedia.org/wiki/Vauxhall_Victor,confirmed,,
+vauxhall-victor-g2,1.6,1963,1964,https://en.wikipedia.org/wiki/Vauxhall_Victor,confirmed,,
+vauxhall-victor-g3,1.6,1964,1967,https://en.wikipedia.org/wiki/Vauxhall_Victor,confirmed,,
+vauxhall-victor-g4,1.6 Slant-4,1967,1972,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
+vauxhall-victor-g4,2.0 Slant-4,1967,1972,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
+vauxhall-victor-g4,3.3 I6,1968,1972,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
+vauxhall-victor-g5,1.8 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
+vauxhall-victor-g5,2.3 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
+vauxhall-victor-g5,3.3 I6,1972,1976,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
 jeep-cherokee-g2,2.5 AMC I4,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-02,
 jeep-cherokee-g2,2.8 V6,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
 jeep-cherokee-g2,4.0 I6,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
@@ -1936,11 +2139,11 @@ toyota-camry-g6,2.4,,,https://en.wikipedia.org/wiki/Toyota_Camry,to check,2027-0
 toyota-camry-g6,2.5,,,https://en.wikipedia.org/wiki/Toyota_Camry,to check,2027-01-02,
 toyota-camry-g6,3.5 V6,,,https://en.wikipedia.org/wiki/Toyota_Camry,to check,2027-01-02,
 toyota-camry-g6,2.4 Hybrid,,,https://en.wikipedia.org/wiki/Toyota_Camry,to check,2027-01-02,
-toyota-chaser-g2,2.0 1G-FE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
-toyota-chaser-g2,2.5 1JZ-GE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
-toyota-chaser-g2,2.5 1JZ-GTE Turbo I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
-toyota-chaser-g2,3.0 2JZ-GE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
-toyota-chaser-g2,2.4 Turbodiesel,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
+toyota-chaser-x100-g6,2.0 1G-FE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
+toyota-chaser-x100-g6,2.5 1JZ-GE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
+toyota-chaser-x100-g6,2.5 1JZ-GTE Turbo I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
+toyota-chaser-x100-g6,3.0 2JZ-GE I6,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
+toyota-chaser-x100-g6,2.4 Turbodiesel,,,https://en.wikipedia.org/wiki/Toyota_Chaser,to check,2027-01-02,
 toyota-corolla-g10,1.3,,,https://en.wikipedia.org/wiki/Toyota_Corolla,to check,2027-01-02,
 toyota-corolla-g10,1.6,,,https://en.wikipedia.org/wiki/Toyota_Corolla,to check,2027-01-02,
 toyota-corolla-g10,1.8,,,https://en.wikipedia.org/wiki/Toyota_Corolla,to check,2027-01-02,
@@ -2358,8 +2561,8 @@ audi-rs-6-g4,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_RS_6,to check,2027-01
 audi-rs-7-g2,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
 audi-rs-q8-g1,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
 audi-s3-g3,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S3,to check,2027-01-04,
-audi-s4-g5,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
-audi-s4-g5,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
+audi-s4-b9-g6,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
+audi-s4-b9-g6,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
 audi-s5-g2,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S5,to check,2027-01-04,
 audi-s5-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S5,to check,2027-01-04,
 audi-s6-g5,2.9 TFSI,,,https://en.wikipedia.org/wiki/Audi_S6,to check,2027-01-04,
@@ -4836,11 +5039,11 @@ mercedes-benz-sl-g3,3.8 V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Clas
 mercedes-benz-sl-g3,4.5 V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class,to check,2027-02-24,
 mercedes-benz-sl-g3,5.0 V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class,to check,2027-02-24,
 mercedes-benz-sl-g3,5.6 V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class,to check,2027-02-24,
-mercury-capri-g1,2.3,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
-mercury-capri-g1,2.3 Turbo,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
-mercury-capri-g1,3.3 I6,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
-mercury-capri-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
-mercury-capri-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-02-24,
+mercury-capri-fox-g2,2.3,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
+mercury-capri-fox-g2,2.3 Turbo,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
+mercury-capri-fox-g2,3.3 I6,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
+mercury-capri-fox-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-03-26,
+mercury-capri-fox-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Mercury_Capri,to check,2027-02-24,
 mercury-cougar-g1,4.7 289 V8,,,https://en.wikipedia.org/wiki/Mercury_Cougar,to check,2027-02-24,
 mercury-cougar-g1,5.0 Boss 302 Eliminator,,,https://en.wikipedia.org/wiki/Mercury_Cougar,to check,2027-02-24,
 mercury-cougar-g1,6.4 390 V8,,,https://en.wikipedia.org/wiki/Mercury_Cougar,to check,2027-02-24,
