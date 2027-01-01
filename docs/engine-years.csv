@@ -688,6 +688,19 @@ ariel-nomad-g1,Honda K24,,,https://en.wikipedia.org/wiki/Ariel_Nomad,can't confi
 ariel-nomad-g1,Honda K24 Supercharged Nomad R,,,https://en.wikipedia.org/wiki/Ariel_Nomad,can't confirm,2027-01-04,The article lists these engines without years for each.
 aston-martin-db7-g1,3.2 Supercharged I6,,,https://en.wikipedia.org/wiki/Aston_Martin_DB7,can't confirm,2027-01-04,The six-cylinder's end year is not given.
 aston-martin-db7-g1,5.9 V12,1999,2004,https://en.wikipedia.org/wiki/Aston_Martin_DB7,confirmed,,The six-cylinder's end year is not given.
+audi-a6-allroad-g4,2.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C8,can't confirm,2027-01-04,The article does not separate the allroad's engines.
+audi-a6-allroad-g4,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C8,can't confirm,2027-01-04,The article does not separate the allroad's engines.
+audi-a6-allroad-g4,3.0 TDI,,,https://de.wikipedia.org/wiki/Audi_A6_C8,can't confirm,2027-01-04,The article does not separate the allroad's engines.
+audi-a8-g4,3.0 TFSI,2017,2026,https://de.wikipedia.org/wiki/Audi_A8_D5,confirmed,,The W12 is not in the article's table.
+audi-a8-g4,4.0 TFSI,2019,2026,https://de.wikipedia.org/wiki/Audi_A8_D5,confirmed,,The W12 is not in the article's table.
+audi-a8-g4,6.0 W12,,,https://de.wikipedia.org/wiki/Audi_A8_D5,can't confirm,2027-01-04,The W12 is not in the article's table.
+audi-a8-g4,3.0 TDI,2017,2026,https://de.wikipedia.org/wiki/Audi_A8_D5,confirmed,,The W12 is not in the article's table.
+audi-a8-g4,60 TFSI e PHEV,2019,2026,https://de.wikipedia.org/wiki/Audi_A8_D5,confirmed,,The W12 is not in the article's table.
+audi-a8-g4,4.0 TDI,2019,2020,https://de.wikipedia.org/wiki/Audi_A8_D5,confirmed,,The W12 is not in the article's table.
+audi-s4-b9-g6,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A4_B9,can't confirm,2027-01-04,The petrol V6's end year is for Germany only.
+audi-s4-b9-g6,3.0 TDI,2019,2023,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,The petrol V6's end year is for Germany only.
+bentley-continental-g1,6.75 V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,can't confirm,2027-01-04,The article lists these engines without years for each.
+bentley-continental-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,can't confirm,2027-01-04,The article lists these engines without years for each.
 dodge-challenger-g3,3.5 V6,2008,2010,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-02-13,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,3.6 Pentastar V6,2011,2023,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,,Hellcat from 2015; the 250 hp V6 ended in 2010.
 dodge-challenger-g3,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Dodge_Challenger_(2008),fixed,2027-01-04,Hellcat from 2015; the 250 hp V6 ended in 2010.
@@ -759,6 +772,13 @@ fiat-panda-g1,0.65 I2,1980,1986,https://en.wikipedia.org/wiki/Fiat_Panda,fixed,2
 fiat-panda-g1,0.9,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
 fiat-panda-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
 fiat-panda-g1,1.3 Diesel,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change needed,,Replaced by a 4-cylinder in the January 1986 facelift.
+audi-tt-g3,1.8 TFSI,2015,2018,https://de.wikipedia.org/wiki/Audi_TT_8S,confirmed,,
+audi-tt-g3,2.0 TFSI,2014,2023,https://de.wikipedia.org/wiki/Audi_TT_8S,confirmed,,
+audi-tt-g3,2.0 TDI,2014,2018,https://de.wikipedia.org/wiki/Audi_TT_8S,fixed,2027-01-11,
+bentley-bentayga-g1,4.0 V8 Twin-turbo,2018,now,https://de.wikipedia.org/wiki/Bentley_Bentayga,confirmed,,
+bentley-bentayga-g1,6.0 W12 Twin-turbo,2016,2023,https://de.wikipedia.org/wiki/Bentley_Bentayga,confirmed,,
+bentley-bentayga-g1,3.0 V6 PHEV,2019,now,https://de.wikipedia.org/wiki/Bentley_Bentayga,confirmed,,
+bentley-bentayga-g1,4.0 V8 Diesel,2017,2019,https://de.wikipedia.org/wiki/Bentley_Bentayga,fixed,2027-01-11,
 chevrolet-montana-g2,1.4 EconoFlex,2010,2021,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,,No output found for the South African 1.3 diesel.
 chevrolet-montana-g2,1.3 Multijet,2012,2017,https://en.wikipedia.org/wiki/Chevrolet_Agile,confirmed,2027-01-11,No output found for the South African 1.3 diesel.
 ford-econoline-e-series-g4,4.9 I6,1992,1996,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
@@ -782,6 +802,10 @@ suzuki-jimny-g3,1.3,1998,2018,https://en.wikipedia.org/wiki/Suzuki_Jimny,confirm
 suzuki-jimny-g3,1.5 DDiS,2004,2009,https://en.wikipedia.org/wiki/Suzuki_Jimny,fixed,2027-01-11,
 toyota-aygo-g1,1.0,2005,2014,https://de.wikipedia.org/wiki/Toyota_Aygo,confirmed,,
 toyota-aygo-g1,1.4 D-4D,2005,2007,https://de.wikipedia.org/wiki/Toyota_Aygo,fixed,2027-01-11,
+audi-sq7-g1,4.0 TDI,2016,2020,https://de.wikipedia.org/wiki/Audi_Q7_4M,confirmed,,
+audi-sq7-g1,4.0 TFSI,2020,2026,https://de.wikipedia.org/wiki/Audi_Q7_4M,fixed,2027-01-12,
+audi-sq8-g1,4.0 TDI,2019,2020,https://de.wikipedia.org/wiki/Audi_Q8,confirmed,,
+audi-sq8-g1,4.0 TFSI,2020,now,https://de.wikipedia.org/wiki/Audi_Q8,fixed,2027-01-12,
 citroen-c6-g1,3.0 V6,2005,2009,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,fixed,2027-01-12,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
@@ -845,6 +869,10 @@ mercedes-benz-m-class-g1,4.0 CDI V8,2001,2005,https://de.wikipedia.org/wiki/Merc
 chevrolet-monza-2019-g2,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.3 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.5,2021,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,2027-01-21,
+bentley-flying-spur-g3,4.0 V8 Twin-turbo,2020,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,fixed,2027-01-22,
+bentley-flying-spur-g3,6.0 W12 Twin-turbo,2019,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,confirmed,,
+bentley-flying-spur-g3,2.9 V6 PHEV,2021,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,fixed,2027-01-22,
+bentley-flying-spur-g3,4.0 V8 PHEV,2024,now,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,fixed,2027-01-22,
 chevrolet-impala-g9,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.9 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
 chevrolet-impala-g9,3.6 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
@@ -966,6 +994,11 @@ volkswagen-phaeton-g1,5.0 V10 TDI,2002,2006,https://de.wikipedia.org/wiki/VW_Pha
 citroen-berlingo-g2,1.6,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
 citroen-berlingo-g2,1.6 HDi,,,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,Electric version from 2013; end taken from the car's own production.
 citroen-berlingo-g2,Electric,2013,2018,https://fr.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,fixed,2027-03-05,Electric version from 2013; end taken from the car's own production.
+audi-90-g2,2.0 20V,1988,1991,https://en.wikipedia.org/wiki/Audi_80,confirmed,,
+audi-90-g2,2.3 20V,1989,1991,https://en.wikipedia.org/wiki/Audi_80,confirmed,,
+audi-90-g2,2.0 E,1987,1991,https://en.wikipedia.org/wiki/Audi_80,confirmed,,
+audi-90-g2,2.3 E,1987,1991,https://en.wikipedia.org/wiki/Audi_80,confirmed,,
+audi-90-g2,1.6 TD,,,https://en.wikipedia.org/wiki/Audi_80,can't confirm,2027-03-15,
 bmw-5-series-g4,520i 2.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
 bmw-5-series-g4,528i 2.8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
 bmw-5-series-g4,540i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E39),no change needed,,"The 520d, missing from our list, was the only 4-cylinder and came in 2000."
@@ -992,6 +1025,12 @@ datsun-bluebird-810-g5,1.6 L16,1976,1980,https://en.wikipedia.org/wiki/Nissan_Bl
 datsun-bluebird-810-g5,1.8 L18,1976,1980,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,,
 datsun-bluebird-810-g5,2.0 L20B,1977,1980,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,,
 datsun-bluebird-810-g5,2.0 L20 Inline-6,1976,1979,https://en.wikipedia.org/wiki/Nissan_Bluebird,confirmed,2027-03-28,
+bmw-4-series-g1,2.0,2013,2020,https://de.wikipedia.org/wiki/BMW_F32,confirmed,,
+bmw-4-series-g1,440i 3.0,2016,2020,https://de.wikipedia.org/wiki/BMW_F32,confirmed,,
+bmw-4-series-g1,2.0 Diesel,2013,2020,https://de.wikipedia.org/wiki/BMW_F32,confirmed,,
+bmw-4-series-g1,3.0 Diesel,2013,2020,https://de.wikipedia.org/wiki/BMW_F32,confirmed,,
+bmw-4-series-g1,435i 3.0,2013,2016,https://de.wikipedia.org/wiki/BMW_F32,confirmed,,
+bmw-4-series-g1,418i 1.5,2016,2019,https://de.wikipedia.org/wiki/BMW_F32,fixed,2027-03-31,
 bmw-x5-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,35i 3.0,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),confirmed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,4.8i V8,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
@@ -1034,6 +1073,21 @@ toyota-innova-g1,2.5 D-4D,2004,2016,https://en.wikipedia.org/wiki/Toyota_Innova,
 toyota-innova-g1,2.4 GD,2015,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.0 Hybrid (Zenix),2022,now,https://en.wikipedia.org/wiki/Toyota_Innova,fixed,2027-04-21,
 toyota-innova-g1,2.8 GD,2016,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
+bmw-5-series-g3,1.8,1989,1996,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,525i 2.5,1988,1996,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,535i 3.5,1988,1992,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,540i 4.0 V8,1992,1996,https://de.wikipedia.org/wiki/BMW_E34,fixed,2027-04-30,
+bmw-5-series-g3,2.5 TDS,1991,1996,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,520i 2.0,1988,1996,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,530i 3.0,1988,1990,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+bmw-5-series-g3,530i 3.0 V8,1992,1996,https://de.wikipedia.org/wiki/BMW_E34,fixed,2027-04-30,
+bmw-5-series-g3,2.4 TD,1988,1991,https://de.wikipedia.org/wiki/BMW_E34,confirmed,,
+audi-coupe-g2,2.0,1989,1991,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
+audi-coupe-g2,2.3 20V,1988,1992,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
+audi-coupe-g2,2.8 V6,1990,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
+audi-coupe-g2,2.0 E,1989,1996,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
+audi-coupe-g2,2.3 E,1988,1994,https://de.wikipedia.org/wiki/Audi_Coupé_B3,confirmed,,
+audi-coupe-g2,2.6 V6,1992,1995,https://de.wikipedia.org/wiki/Audi_Coupé_B3,fixed,2027-05-05,
 isuzu-faster-pup-g3,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Faster,no change needed,,First V6 in 1991.
 isuzu-faster-pup-g3,3.2 V6,1998,2002,https://en.wikipedia.org/wiki/Isuzu_Faster,fixed,2027-05-05,First V6 in 1991.
@@ -1348,9 +1402,21 @@ audi-80-g3,1.9,1986,1988,https://de.wikipedia.org/wiki/Audi_80_B3,confirmed,,
 audi-80-g3,2.0,1988,1991,https://de.wikipedia.org/wiki/Audi_80_B3,confirmed,,
 audi-80-g3,1.6 Diesel,1986,1991,https://de.wikipedia.org/wiki/Audi_80_B3,confirmed,,
 audi-80-g3,1.9 Diesel,1989,1991,https://de.wikipedia.org/wiki/Audi_80_B3,confirmed,,
+audi-a1-g2,1.0 TFSI,2018,2026,https://de.wikipedia.org/wiki/Audi_A1_GB,confirmed,,
+audi-a1-g2,1.5 TFSI,2018,2026,https://de.wikipedia.org/wiki/Audi_A1_GB,confirmed,,
+audi-a1-g2,2.0 TFSI,2018,2026,https://de.wikipedia.org/wiki/Audi_A1_GB,confirmed,,
 audi-a3-g1,1.6,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
 audi-a3-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
 audi-a3-g1,1.9 TDI,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
+audi-a3-g3,1.0 TFSI,2016,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,1.4 TFSI,2012,2018,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,2.0 TFSI,2016,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,2.0 TDI,2012,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,e-tron 1.4 TFSI PHEV,2014,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,1.2 TFSI,2013,2016,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,1.5 TFSI,2017,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,1.8 TFSI,2012,2016,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
+audi-a3-g3,1.6 TDI,2012,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
 audi-a4-g1,1.8,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
 audi-a4-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
 audi-a4-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
@@ -1361,10 +1427,17 @@ audi-a4-g4,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Ea
 audi-a4-g4,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
 audi-a4-g4,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
 audi-a4-g4,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A4,no change needed,,Each engine type and power band was sold in both decades.
+audi-a4-g5,1.4 TFSI,2015,2018,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,
+audi-a4-g5,2.0 TFSI,2015,2024,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,
+audi-a4-g5,2.0 TDI,2015,2024,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,
+audi-a4-g5,3.0 TDI,2015,2023,https://de.wikipedia.org/wiki/Audi_A4_B9,confirmed,,
 audi-a5-g1,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
 audi-a5-g1,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
 audi-a5-g1,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
 audi-a5-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
+audi-a5-g2,2.0 TFSI,2016,2024,https://de.wikipedia.org/wiki/Audi_A5_F5,confirmed,,
+audi-a5-g2,2.0 TDI,2016,2024,https://de.wikipedia.org/wiki/Audi_A5_F5,confirmed,,
+audi-a5-g2,3.0 TDI,2016,2023,https://de.wikipedia.org/wiki/Audi_A5_F5,confirmed,,
 audi-a6-allroad-g2,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
 audi-a6-allroad-g2,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
 audi-a6-allroad-g2,4.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
@@ -1379,22 +1452,82 @@ audi-a6-g3,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,
 audi-a6-g3,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
 audi-a6-g3,4.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
 audi-a6-g3,2.7 TDI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a6-g5,2.0 TFSI,2018,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-a6-g5,3.0 TFSI,2019,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-a6-g5,2.0 TDI,2018,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-a6-g5,3.0 TDI,2018,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-a6-g5,55 TFSI e PHEV,2019,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-a7-g2,2.0 TFSI,2018,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-a7-g2,3.0 TFSI,2018,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-a7-g2,3.0 TDI,2018,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-a7-g2,55 TFSI e PHEV,2019,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-a7-g2,2.0 TDI,2018,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
 audi-a8-g2,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
 audi-a8-g2,4.2 V8,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
 audi-a8-g2,6.0 W12,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
 audi-a8-g2,3.0 TDI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
 audi-a8-g2,4.2 TDI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
+audi-q2-g1,1.0 TFSI,2017,2026,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q2-g1,1.5 TFSI,2018,2026,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q2-g1,2.0 TFSI,2017,2026,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q2-g1,2.0 TDI,2016,2026,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q2-g1,1.4 TFSI,2016,2018,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q2-g1,1.6 TDI,2016,2020,https://de.wikipedia.org/wiki/Audi_Q2,confirmed,,
+audi-q3-g2,1.5 TFSI,2018,2025,https://de.wikipedia.org/wiki/Audi_Q3_F3,confirmed,,
+audi-q3-g2,2.0 TFSI,2018,2025,https://de.wikipedia.org/wiki/Audi_Q3_F3,confirmed,,
+audi-q3-g2,2.0 TDI,2018,2025,https://de.wikipedia.org/wiki/Audi_Q3_F3,confirmed,,
+audi-q3-g2,45 TFSI e PHEV,2021,2023,https://de.wikipedia.org/wiki/Audi_Q3_F3,confirmed,,
+audi-q5-g2,2.0 TFSI,2017,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
+audi-q5-g2,2.0 TDI,2017,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
+audi-q5-g2,3.0 TDI,2017,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
+audi-q5-g2,55 TFSI e PHEV,2019,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
 audi-q7-g1,3.6 FSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,4.2 FSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,6.0 V12 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
+audi-q7-g2,2.0 TFSI,2015,2026,https://de.wikipedia.org/wiki/Audi_Q7_4M,confirmed,,
+audi-q7-g2,3.0 TFSI,2015,2026,https://de.wikipedia.org/wiki/Audi_Q7_4M,confirmed,,
+audi-q7-g2,3.0 TDI,2015,2026,https://de.wikipedia.org/wiki/Audi_Q7_4M,confirmed,,
+audi-q7-g2,60 TFSI e PHEV,2019,2026,https://de.wikipedia.org/wiki/Audi_Q7_4M,confirmed,,
+audi-q8-g1,3.0 TFSI,2019,now,https://de.wikipedia.org/wiki/Audi_Q8,confirmed,,
+audi-q8-g1,3.0 TDI,2018,now,https://de.wikipedia.org/wiki/Audi_Q8,confirmed,,
+audi-q8-g1,60 TFSI e PHEV,2020,now,https://de.wikipedia.org/wiki/Audi_Q8,confirmed,,
+audi-quattro-g1,WR 2.1 Turbo,1980,1987,https://de.wikipedia.org/wiki/Audi_quattro,confirmed,,
+audi-quattro-g1,RR 2.2 20V Turbo,1989,1991,https://de.wikipedia.org/wiki/Audi_quattro,confirmed,,
+audi-quattro-g1,MB 2.2 Turbo,1987,1989,https://de.wikipedia.org/wiki/Audi_quattro,confirmed,,
+audi-r8-g2,5.2 FSI V10,2015,2024,https://en.wikipedia.org/wiki/Audi_R8_(Type_4S),confirmed,,
+audi-rs-6-g4,4.0 TFSI,2019,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-rs-7-g2,4.0 TFSI,2019,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-rs-q8-g1,4.0 TFSI,2019,now,https://de.wikipedia.org/wiki/Audi_Q8,confirmed,,
+audi-s3-g3,2.0 TFSI,2013,2020,https://de.wikipedia.org/wiki/Audi_A3_8V,confirmed,,
 audi-s4-c4-g1,2.2 Turbo I5,1991,1994,https://de.wikipedia.org/wiki/Audi_S4,confirmed,,
 audi-s4-c4-g1,4.2 V8,1992,1994,https://de.wikipedia.org/wiki/Audi_S4,confirmed,,
+audi-s5-g2,3.0 TFSI,2017,2024,https://de.wikipedia.org/wiki/Audi_A5_F5,confirmed,,
+audi-s5-g2,3.0 TDI,2019,2023,https://de.wikipedia.org/wiki/Audi_A5_F5,confirmed,,
+audi-s6-g5,2.9 TFSI,2019,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-s6-g5,3.0 TDI,2019,2025,https://de.wikipedia.org/wiki/Audi_A6_C8,confirmed,,
+audi-s7-g2,2.9 TFSI,2019,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-s7-g2,3.0 TDI,2019,2025,https://de.wikipedia.org/wiki/Audi_A7_C8,confirmed,,
+audi-sq5-g2,3.0 TFSI,2017,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
+audi-sq5-g2,3.0 TDI,2019,2024,https://de.wikipedia.org/wiki/Audi_Q5_FY,confirmed,,
 audi-tt-g2,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 audi-tt-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 audi-tt-g2,3.2 VR6,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 audi-tt-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
+audi-tts-g2,2.0 TFSI,2015,2023,https://de.wikipedia.org/wiki/Audi_TT_8S,confirmed,,
+bac-mono-g1,Cosworth 2.3,2011,2015,https://de.wikipedia.org/wiki/BAC_Mono,confirmed,,
+bac-mono-g1,2.5,2015,2020,https://de.wikipedia.org/wiki/BAC_Mono,confirmed,,
+bentley-arnage-g1,4.4 Twin-turbo V8 (BMW),1998,2001,https://en.wikipedia.org/wiki/Bentley_Arnage,confirmed,,
+bentley-arnage-g1,6.75 Turbo V8,1999,2009,https://en.wikipedia.org/wiki/Bentley_Arnage,confirmed,,
+bentley-continental-gt-g3,4.0 V8 Twin-turbo,2019,2024,https://de.wikipedia.org/wiki/Bentley_Continental_GT,confirmed,,
+bentley-continental-gt-g3,6.0 W12 Twin-turbo,2018,2024,https://de.wikipedia.org/wiki/Bentley_Continental_GT,confirmed,,
+bentley-continental-r-g1,6.75 Turbo V8,1991,2003,https://en.wikipedia.org/wiki/Bentley_Continental_R,confirmed,,
+bentley-continental-t-g1,6.75 Turbo V8,1996,2002,https://en.wikipedia.org/wiki/Bentley_Continental,confirmed,,
+bentley-eight-g1,6.75 V8,1984,1992,https://en.wikipedia.org/wiki/Bentley_Eight,confirmed,,
+bentley-mulsanne-g1,6.75 V8,1980,1992,https://en.wikipedia.org/wiki/Bentley_Mulsanne_(1980–1992),confirmed,,
+bentley-mulsanne-g1,6.75 Turbo V8,1982,1985,https://en.wikipedia.org/wiki/Bentley_Mulsanne_(1980–1992),confirmed,,
+bentley-turbo-r-g1,6.75 Turbo V8,1985,1997,https://en.wikipedia.org/wiki/Bentley_Turbo_R,confirmed,,
 bmw-1-series-coupe-convertible-g1,128i 3.0,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-coupe-convertible-g1,135i N54,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-coupe-convertible-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
@@ -1402,6 +1535,29 @@ bmw-1-series-g1,1.6,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change
 bmw-1-series-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-g1,130i 3.0,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
+bmw-1-series-g3,1.5,2019,2024,https://de.wikipedia.org/wiki/BMW_F40,confirmed,,
+bmw-1-series-g3,2.0,2020,2024,https://de.wikipedia.org/wiki/BMW_F40,confirmed,,
+bmw-1-series-g3,M135i,2019,2024,https://de.wikipedia.org/wiki/BMW_F40,confirmed,,
+bmw-1-series-g3,2.0 Diesel,2019,2024,https://de.wikipedia.org/wiki/BMW_F40,confirmed,,
+bmw-1-series-g3,1.5 Diesel,2019,2024,https://de.wikipedia.org/wiki/BMW_F40,confirmed,,
+bmw-2-series-active-tourer-g1,1.5,2014,2021,https://de.wikipedia.org/wiki/BMW_F45,confirmed,,
+bmw-2-series-active-tourer-g1,2.0,2014,2021,https://de.wikipedia.org/wiki/BMW_F45,confirmed,,
+bmw-2-series-active-tourer-g1,2.0 Diesel,2014,2021,https://de.wikipedia.org/wiki/BMW_F45,confirmed,,
+bmw-2-series-active-tourer-g1,225xe PHEV,2016,2021,https://de.wikipedia.org/wiki/BMW_F45,confirmed,,
+bmw-2-series-active-tourer-g1,1.5 Diesel,2014,2021,https://de.wikipedia.org/wiki/BMW_F45,confirmed,,
+bmw-2-series-coupe-convertible-g1,2.0,2014,2021,https://de.wikipedia.org/wiki/BMW_F22,confirmed,,
+bmw-2-series-coupe-convertible-g1,M240i 3.0,2016,2021,https://de.wikipedia.org/wiki/BMW_F22,confirmed,,
+bmw-2-series-coupe-convertible-g1,2.0 Diesel,2014,2020,https://de.wikipedia.org/wiki/BMW_F22,confirmed,,
+bmw-2-series-coupe-convertible-g1,1.5,2015,2020,https://de.wikipedia.org/wiki/BMW_F22,confirmed,,
+bmw-2-series-coupe-convertible-g1,M235i 3.0,2014,2016,https://de.wikipedia.org/wiki/BMW_F22,confirmed,,
+bmw-3-series-g2,1.8,1982,1994,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,325i 2.5,1985,1992,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,2.4 TD,1987,1991,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,1.6,1988,1994,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,2.0,1982,1992,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,2.3,1983,1985,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,325e 2.7,1985,1987,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
+bmw-3-series-g2,2.4 Diesel,1985,1991,https://de.wikipedia.org/wiki/BMW_E30,confirmed,,
 bmw-3-series-g3,1.6,,,https://en.wikipedia.org/wiki/BMW_3_Series_Compact,no change needed,,The Compact kept a 6-cylinder 323ti until 2000.
 bmw-3-series-g3,1.8,,,https://en.wikipedia.org/wiki/BMW_3_Series_Compact,no change needed,,The Compact kept a 6-cylinder 323ti until 2000.
 bmw-3-series-g3,328i 2.8,,,https://en.wikipedia.org/wiki/BMW_3_Series_Compact,no change needed,,The Compact kept a 6-cylinder 323ti until 2000.
@@ -1411,15 +1567,30 @@ bmw-3-series-g5,3.0 N52,,,https://en.wikipedia.org/wiki/BMW_3_Series_(E90),no ch
 bmw-3-series-g5,335i 3.0,,,https://en.wikipedia.org/wiki/BMW_3_Series_(E90),no change needed,,Each engine type and power band was sold in both decades.
 bmw-3-series-g5,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_3_Series_(E90),no change needed,,Each engine type and power band was sold in both decades.
 bmw-3-series-g5,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_3_Series_(E90),no change needed,,Each engine type and power band was sold in both decades.
+bmw-3-series-g7,2.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
+bmw-3-series-g7,M340i 3.0,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
+bmw-3-series-g7,2.0 Diesel,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
+bmw-3-series-g7,3.0 Diesel,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
+bmw-3-series-g7,330e PHEV,2019,2026,https://de.wikipedia.org/wiki/BMW_G20,confirmed,,
 bmw-5-series-g5,2.5,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,535i 3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,550i 4.8 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
 bmw-5-series-g5,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_5_Series_(E60),no change needed,,Every type of engine ran to 2010.
+bmw-5-series-g7,2.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-5-series-g7,540i 3.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-5-series-g7,M550i 4.4 V8,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-5-series-g7,2.0 Diesel,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-5-series-g7,3.0 Diesel,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
+bmw-5-series-g7,530e PHEV,2017,2023,https://de.wikipedia.org/wiki/BMW_G30,confirmed,,
 bmw-6-series-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_6_Series_(E63),no change needed,,Every type of engine ran to 2010.
 bmw-6-series-g2,650i 4.8 V8,,,https://en.wikipedia.org/wiki/BMW_6_Series_(E63),no change needed,,Every type of engine ran to 2010.
 bmw-6-series-g2,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_6_Series_(E63),no change needed,,Every type of engine ran to 2010.
+bmw-6-series-gran-turismo-g1,2.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
+bmw-6-series-gran-turismo-g1,3.0,2017,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
+bmw-6-series-gran-turismo-g1,3.0 Diesel,2017,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
+bmw-6-series-gran-turismo-g1,2.0 Diesel,2018,2023,https://de.wikipedia.org/wiki/BMW_G32,confirmed,,
 bmw-7-series-g3,728i 2.8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,740i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
 bmw-7-series-g3,750i 5.4 V12,,,https://en.wikipedia.org/wiki/BMW_7_Series_(E38),no change needed,,"6, 8 and 12-cylinder engines sold in both decades."
@@ -3051,146 +3222,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-audi-90-g2,2.0 20V,,,https://en.wikipedia.org/wiki/Audi_80,to check,2027-01-04,
-audi-90-g2,2.3 20V,,,https://en.wikipedia.org/wiki/Audi_80,to check,2027-01-04,
-audi-a1-g2,1.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A1,to check,2027-01-04,
-audi-a1-g2,1.5 TFSI,,,https://en.wikipedia.org/wiki/Audi_A1,to check,2027-01-04,
-audi-a1-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A1,to check,2027-01-04,
-audi-a3-g3,1.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A3,to check,2027-01-04,
-audi-a3-g3,1.4 TFSI,,,https://en.wikipedia.org/wiki/Audi_A3,to check,2027-01-04,
-audi-a3-g3,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A3,to check,2027-01-04,
-audi-a3-g3,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A3,to check,2027-01-04,
-audi-a3-g3,e-tron 1.4 TFSI PHEV,,,https://en.wikipedia.org/wiki/Audi_A3,to check,2027-01-04,
-audi-a4-g5,1.4 TFSI,,,https://en.wikipedia.org/wiki/Audi_A4,to check,2027-01-04,
-audi-a4-g5,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A4,to check,2027-01-04,
-audi-a4-g5,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A4,to check,2027-01-04,
-audi-a4-g5,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A4,to check,2027-01-04,
-audi-a5-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A5,to check,2027-01-04,
-audi-a5-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A5,to check,2027-01-04,
-audi-a5-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A5,to check,2027-01-04,
-audi-a6-allroad-g4,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-allroad-g4,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-allroad-g4,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-g5,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-g5,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-g5,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-g5,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a6-g5,55 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_A6,to check,2027-01-04,
-audi-a7-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-a7-g2,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-a7-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-a7-g2,55 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-a8-g4,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A8,to check,2027-01-04,
-audi-a8-g4,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A8,to check,2027-01-04,
-audi-a8-g4,6.0 W12,,,https://en.wikipedia.org/wiki/Audi_A8,to check,2027-01-04,
-audi-a8-g4,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A8,to check,2027-01-04,
-audi-a8-g4,60 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_A8,to check,2027-01-04,
-audi-coupe-g2,2.0,,,https://en.wikipedia.org/wiki/Audi_Coup%C3%A9,to check,2027-01-04,
-audi-coupe-g2,2.3 20V,,,https://en.wikipedia.org/wiki/Audi_Coup%C3%A9,to check,2027-01-04,
-audi-coupe-g2,2.8 V6,,,https://en.wikipedia.org/wiki/Audi_Coup%C3%A9,to check,2027-01-04,
-audi-q2-g1,1.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q2,to check,2027-01-04,
-audi-q2-g1,1.5 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q2,to check,2027-01-04,
-audi-q2-g1,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q2,to check,2027-01-04,
-audi-q2-g1,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q2,to check,2027-01-04,
-audi-q3-g2,1.5 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q3,to check,2027-01-04,
-audi-q3-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q3,to check,2027-01-04,
-audi-q3-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q3,to check,2027-01-04,
-audi-q3-g2,45 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_Q3,to check,2027-01-04,
-audi-q5-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-q5-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-q5-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-q5-g2,55 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-q7-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-q7-g2,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-q7-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-q7-g2,60 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-q8-g1,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-q8-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-q8-g1,60 TFSI e PHEV,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-quattro-g1,WR 2.1 Turbo,,,https://en.wikipedia.org/wiki/Audi_Quattro,to check,2027-01-04,
-audi-quattro-g1,RR 2.2 20V Turbo,,,https://en.wikipedia.org/wiki/Audi_Quattro,to check,2027-01-04,
-audi-r8-g2,5.2 FSI V10,,,https://en.wikipedia.org/wiki/Audi_R8,to check,2027-01-04,
-audi-rs-6-g4,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_RS_6,to check,2027-01-04,
-audi-rs-7-g2,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-rs-q8-g1,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-s3-g3,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S3,to check,2027-01-04,
-audi-s4-b9-g6,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
-audi-s4-b9-g6,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S4,to check,2027-01-04,
-audi-s5-g2,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_S5,to check,2027-01-04,
-audi-s5-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S5,to check,2027-01-04,
-audi-s6-g5,2.9 TFSI,,,https://en.wikipedia.org/wiki/Audi_S6,to check,2027-01-04,
-audi-s6-g5,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_S6,to check,2027-01-04,
-audi-s7-g2,2.9 TFSI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-s7-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A7,to check,2027-01-04,
-audi-sq5-g2,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-sq5-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q5,to check,2027-01-04,
-audi-sq7-g1,4.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-sq7-g1,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,to check,2027-01-04,
-audi-sq8-g1,4.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-sq8-g1,4.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q8,to check,2027-01-04,
-audi-tt-g3,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,to check,2027-01-04,
-audi-tt-g3,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,to check,2027-01-04,
-audi-tt-g3,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_TT,to check,2027-01-04,
-audi-tts-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,to check,2027-01-04,
-bac-mono-g1,Cosworth 2.3,,,https://en.wikipedia.org/wiki/Briggs_Automotive_Company,to check,2027-01-04,
-bac-mono-g1,2.5,,,https://en.wikipedia.org/wiki/Briggs_Automotive_Company,to check,2027-01-04,
-bentley-arnage-g1,4.4 Twin-turbo V8 (BMW),,,https://en.wikipedia.org/wiki/Bentley_Arnage,to check,2027-01-04,
-bentley-arnage-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Arnage,to check,2027-01-04,
-bentley-bentayga-g1,4.0 V8 Twin-turbo,,,https://en.wikipedia.org/wiki/Bentley_Bentayga,to check,2027-01-04,
-bentley-bentayga-g1,6.0 W12 Twin-turbo,,,https://en.wikipedia.org/wiki/Bentley_Bentayga,to check,2027-01-04,
-bentley-bentayga-g1,3.0 V6 PHEV,,,https://en.wikipedia.org/wiki/Bentley_Bentayga,to check,2027-01-04,
-bentley-bentayga-g1,4.0 V8 Diesel,,,https://en.wikipedia.org/wiki/Bentley_Bentayga,to check,2027-01-04,
-bentley-continental-g1,6.75 V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,to check,2027-01-04,
-bentley-continental-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Continental,to check,2027-01-04,
-bentley-continental-gt-g3,4.0 V8 Twin-turbo,,,https://en.wikipedia.org/wiki/Bentley_Continental_GT,to check,2027-01-04,
-bentley-continental-gt-g3,6.0 W12 Twin-turbo,,,https://en.wikipedia.org/wiki/Bentley_Continental_GT,to check,2027-01-04,
-bentley-continental-r-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Continental_R,to check,2027-01-04,
-bentley-continental-t-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Continental_R,to check,2027-01-04,
-bentley-eight-g1,6.75 V8,,,https://en.wikipedia.org/wiki/Bentley_Eight,to check,2027-01-04,
-bentley-flying-spur-g3,4.0 V8 Twin-turbo,,,https://en.wikipedia.org/wiki/Flying_Spur,to check,2027-01-04,
-bentley-flying-spur-g3,6.0 W12 Twin-turbo,,,https://en.wikipedia.org/wiki/Flying_Spur,to check,2027-01-04,
-bentley-flying-spur-g3,2.9 V6 PHEV,,,https://en.wikipedia.org/wiki/Flying_Spur,to check,2027-01-04,
-bentley-flying-spur-g3,4.0 V8 PHEV,,,https://en.wikipedia.org/wiki/Flying_Spur,to check,2027-01-04,
-bentley-mulsanne-g1,6.75 V8,,,https://en.wikipedia.org/wiki/Bentley_Mulsanne,to check,2027-01-04,
-bentley-mulsanne-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Mulsanne,to check,2027-01-04,
-bentley-turbo-r-g1,6.75 Turbo V8,,,https://en.wikipedia.org/wiki/Bentley_Turbo_R,to check,2027-01-04,
-bmw-1-series-g3,1.5,,,https://en.wikipedia.org/wiki/BMW_1_Series,to check,2027-01-04,
-bmw-1-series-g3,2.0,,,https://en.wikipedia.org/wiki/BMW_1_Series,to check,2027-01-04,
-bmw-1-series-g3,M135i,,,https://en.wikipedia.org/wiki/BMW_1_Series,to check,2027-01-04,
-bmw-1-series-g3,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_1_Series,to check,2027-01-04,
-bmw-2-series-active-tourer-g1,1.5,,,https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer,to check,2027-01-04,
-bmw-2-series-active-tourer-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer,to check,2027-01-04,
-bmw-2-series-active-tourer-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer,to check,2027-01-04,
-bmw-2-series-active-tourer-g1,225xe PHEV,,,https://en.wikipedia.org/wiki/BMW_2_Series_Active_Tourer,to check,2027-01-04,
-bmw-2-series-coupe-convertible-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_2_Series,to check,2027-01-04,
-bmw-2-series-coupe-convertible-g1,M240i 3.0,,,https://en.wikipedia.org/wiki/BMW_2_Series,to check,2027-01-04,
-bmw-2-series-coupe-convertible-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_2_Series,to check,2027-01-04,
-bmw-3-series-g2,1.8,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g2,325i 2.5,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g2,2.4 TD,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g7,2.0,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g7,M340i 3.0,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g7,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g7,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-3-series-g7,330e PHEV,,,https://en.wikipedia.org/wiki/BMW_3_Series,to check,2027-01-04,
-bmw-4-series-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_4_Series,to check,2027-01-04,
-bmw-4-series-g1,440i 3.0,,,https://en.wikipedia.org/wiki/BMW_4_Series,to check,2027-01-04,
-bmw-4-series-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_4_Series,to check,2027-01-04,
-bmw-4-series-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_4_Series,to check,2027-01-04,
-bmw-5-series-g3,1.8,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g3,525i 2.5,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g3,535i 3.5,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g3,540i 4.0 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g3,2.5 TDS,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,2.0,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,540i 3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,M550i 4.4 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-5-series-g7,530e PHEV,,,https://en.wikipedia.org/wiki/BMW_5_Series,to check,2027-01-04,
-bmw-6-series-gran-turismo-g1,2.0,,,https://en.wikipedia.org/wiki/BMW_6_Series_(G32),to check,2027-01-04,
-bmw-6-series-gran-turismo-g1,3.0,,,https://en.wikipedia.org/wiki/BMW_6_Series_(G32),to check,2027-01-04,
-bmw-6-series-gran-turismo-g1,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_6_Series_(G32),to check,2027-01-04,
 bmw-7-series-g2,730i 3.0,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
 bmw-7-series-g2,735i 3.5,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
 bmw-7-series-g2,740i 4.0 V8,,,https://en.wikipedia.org/wiki/BMW_7_Series,to check,2027-01-04,
