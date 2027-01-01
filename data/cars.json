@@ -100915,7 +100915,11 @@
         "name": "1.6 B16A VTEC",
         "displacement_cc": 1595,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1989,
+        "end": 1991,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -101912,19 +101916,31 @@
         "name": "2.4",
         "displacement_cc": 2356,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 Turbo",
         "displacement_cc": 1498,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Hybrid",
         "displacement_cc": 1993,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
       },
       {
         "name": "1.6 i-DTEC",
@@ -102166,13 +102182,21 @@
         "name": "1.6 D16",
         "displacement_cc": 1590,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1987,
+        "end": 1991,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 B16A VTEC",
         "displacement_cc": 1595,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1989,
+        "end": 1991,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -102814,13 +102838,21 @@
         "name": "1.5 Turbo",
         "displacement_cc": 1498,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2019,
+        "end": 2021,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 i-DTEC",
         "displacement_cc": 1597,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2018,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -107505,13 +107537,35 @@
         "name": "1.4",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.0 Turbo",
+        "displacement_cc": 998,
+        "cylinders": 3,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-3",
+        "fuel": "Gasoline",
+        "hp": [
+          118,
+          118
+        ],
+        "start": 2017,
+        "end": 2022
       }
     ]
   },
@@ -107866,19 +107920,59 @@
         "name": "1.6",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2014,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.4 CRDi",
         "displacement_cc": 1396,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "1.6 CRDi",
         "displacement_cc": 1582,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1999,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          147,
+          158
+        ],
+        "start": 2014,
+        "end": 2020
+      },
+      {
+        "name": "1.4 Turbo",
+        "displacement_cc": 1353,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          138,
+          138
+        ],
+        "start": 2017,
+        "end": 2018
       }
     ]
   },
@@ -107933,25 +108027,83 @@
         "name": "1.5",
         "displacement_cc": 1497,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.4 Turbo",
         "displacement_cc": 1353,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 Turbo",
         "displacement_cc": 1482,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2024,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 CRDi",
         "displacement_cc": 1493,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "1.0 Turbo",
+        "displacement_cc": 998,
+        "cylinders": 3,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-3",
+        "fuel": "Gasoline",
+        "hp": [
+          113,
+          118
+        ],
+        "start": 2021,
+        "end": null
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1999,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          148,
+          165
+        ],
+        "start": 2021,
+        "end": 2024
+      },
+      {
+        "name": "1.6 Turbo",
+        "displacement_cc": 1591,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          174,
+          190
+        ],
+        "start": 2024,
+        "end": null
       }
     ]
   },
@@ -108378,25 +108530,55 @@
         "name": "1.4 Turbo",
         "displacement_cc": 1353,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo Sport",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.6 CRDi",
+        "displacement_cc": 1582,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          134,
+          134
+        ],
+        "start": 2015,
+        "end": 2020
       }
     ]
   },
@@ -109506,25 +109688,83 @@
         "name": "2.4",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2019,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 V6",
         "displacement_cc": 2999,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2022,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.3 V6",
         "displacement_cc": 3342,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2022,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4 Hybrid",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
+      },
+      {
+        "name": "2.5",
+        "displacement_cc": 2497,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          195,
+          195
+        ],
+        "start": 2019,
+        "end": 2022
+      },
+      {
+        "name": "3.5 V6",
+        "displacement_cc": 3470,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          286,
+          286
+        ],
+        "start": 2017,
+        "end": 2022
+      },
+      {
+        "name": "2.2 CRDi",
+        "displacement_cc": 2199,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          199,
+          199
+        ],
+        "start": 2016,
+        "end": 2018
       }
     ]
   },
@@ -109760,19 +110000,31 @@
         "name": "1.0",
         "displacement_cc": 998,
         "cylinders": 3,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.0 Turbo",
         "displacement_cc": 998,
         "cylinders": 3,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": null,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.2",
         "displacement_cc": 1197,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -109912,13 +110164,21 @@
         "name": "1.2",
         "displacement_cc": 1248,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2014,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.0 Turbo",
         "displacement_cc": 998,
         "cylinders": 3,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2020,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.4",
@@ -110652,19 +110912,59 @@
         "name": "2.0",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2017,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2017,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Hybrid",
         "displacement_cc": 1580,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
+      },
+      {
+        "name": "1.0 Turbo",
+        "displacement_cc": 998,
+        "cylinders": 3,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-3",
+        "fuel": "Gasoline",
+        "hp": [
+          118,
+          118
+        ],
+        "start": 2017,
+        "end": 2023
+      },
+      {
+        "name": "1.6 CRDi",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          113,
+          134
+        ],
+        "start": 2017,
+        "end": 2023
       }
     ]
   },
@@ -110998,13 +111298,35 @@
         "name": "3.8 V6",
         "displacement_cc": 3778,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2018,
+        "end": 2025,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.2 CRDi",
         "displacement_cc": 2199,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2025,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "3.5 V6",
+        "displacement_cc": 3470,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          246,
+          273
+        ],
+        "start": 2018,
+        "end": 2025
       }
     ]
   },
@@ -111493,31 +111815,93 @@
         "name": "2.4",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2018,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.5 Turbo",
         "displacement_cc": 2497,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.2 CRDi",
         "displacement_cc": 2199,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "1.6 Turbo Hybrid",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
       },
       {
         "name": "1.6 Turbo PHEV",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "3.5 V6",
+        "displacement_cc": 3470,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          268,
+          276
+        ],
+        "start": 2018,
+        "end": 2023
+      },
+      {
+        "name": "2.5",
+        "displacement_cc": 2497,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          178,
+          191
+        ],
+        "start": 2020,
+        "end": 2023
+      },
+      {
+        "name": "2.0 Turbo",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          227,
+          232
+        ],
+        "start": 2018,
+        "end": 2023
       }
     ]
   },
@@ -112131,25 +112515,65 @@
         "name": "2.5",
         "displacement_cc": 2497,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.5 Turbo N Line",
         "displacement_cc": 2497,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Hybrid",
         "displacement_cc": 1999,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1999,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          150,
+          150
+        ],
+        "start": 2019,
+        "end": null
+      },
+      {
+        "name": "2.0 Turbo",
+        "displacement_cc": 1975,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          237,
+          237
+        ],
+        "start": 2020,
+        "end": null
       }
     ]
   },
@@ -112819,31 +113243,79 @@
         "name": "2.0",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.7 CRDi",
         "displacement_cc": 1685,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2018,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "2.0 CRDi",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "1.6",
+        "displacement_cc": 1591,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          130,
+          130
+        ],
+        "start": 2015,
+        "end": 2020
+      },
+      {
+        "name": "1.6 CRDi",
+        "displacement_cc": 1598,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          114,
+          134
+        ],
+        "start": 2018,
+        "end": 2020
       }
     ]
   },
@@ -113031,13 +113503,21 @@
         "name": "2.0",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2018,
+        "end": 2021,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2021,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -113142,19 +113622,31 @@
         "name": "1.2",
         "displacement_cc": 1197,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6",
         "displacement_cc": 1591,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.0 Turbo",
         "displacement_cc": 998,
         "cylinders": 3,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2019,
+        "end": null,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.5 CRDi",
@@ -113973,13 +114465,21 @@
         "name": "3.5 VQ35DE V6",
         "displacement_cc": 3498,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2012,
+        "end": 2020,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.5 Supercharged Hybrid",
         "displacement_cc": 2488,
         "cylinders": 4,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2013,
+        "end": 2017,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
       }
     ]
   },
@@ -114544,25 +115044,55 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1991,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2014,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 VR30 Twin-turbo V6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2024,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.5 Hybrid V6",
         "displacement_cc": 3498,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2013,
+        "end": 2020,
+        "layout": "V6",
+        "fuel": "Hybrid"
       },
       {
         "name": "2.2 Diesel",
         "displacement_cc": 2143,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2013,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "3.7 V6",
+        "displacement_cc": 3696,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          328,
+          328
+        ],
+        "start": 2014,
+        "end": 2015
       }
     ]
   },
@@ -114665,13 +115195,21 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1991,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 VR30 Twin-turbo V6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2016,
+        "end": 2022,
+        "layout": "V6",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -117038,7 +117576,11 @@
         "name": "2.8 V6",
         "displacement_cc": 2837,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1989,
+        "end": 1991,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.2 Diesel",
@@ -117264,19 +117806,31 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Diesel",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "1.5 P300e PHEV",
         "cylinders": 3,
         "aspiration": "Turbocharged",
-        "displacement_cc": 1497
+        "displacement_cc": 1497,
+        "start": 2020,
+        "end": 2024,
+        "layout": "Inline-3",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -117641,13 +118195,21 @@
         "name": "5.0 Supercharged V8",
         "displacement_cc": 5000,
         "cylinders": 8,
-        "aspiration": "Supercharged"
+        "aspiration": "Supercharged",
+        "start": 2013,
+        "end": 2024,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Turbo",
         "cylinders": 4,
         "aspiration": "Turbocharged",
-        "displacement_cc": 1997
+        "displacement_cc": 1997,
+        "start": 2017,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -118332,7 +118894,11 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1997,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 Supercharged V6",
@@ -118344,7 +118910,11 @@
         "name": "2.0 Diesel",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2024,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -118819,25 +119389,51 @@
         "name": "2.9 AJ6",
         "displacement_cc": 2919,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1986,
+        "end": 1990,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.6 AJ6",
         "displacement_cc": 3590,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1986,
+        "end": 1989,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.0 AJ6",
         "displacement_cc": 3980,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1990,
+        "end": 1994,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.0 V12",
         "displacement_cc": 5994,
         "cylinders": 12,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1993,
+        "end": 1994,
+        "layout": "V12",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "3.2 AJ6",
+        "displacement_cc": 3239,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-6",
+        "fuel": "Gasoline",
+        "start": 1991,
+        "end": 1994
       }
     ]
   },
@@ -119230,25 +119826,41 @@
         "name": "3.6 AJ6",
         "displacement_cc": 3590,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1983,
+        "end": 1991,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.0 AJ16",
         "displacement_cc": 3980,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1991,
+        "end": 1996,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.3 V12",
         "displacement_cc": 5343,
         "cylinders": 12,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1975,
+        "end": 1992,
+        "layout": "V12",
+        "fuel": "Gasoline"
       },
       {
         "name": "6.0 V12",
         "displacement_cc": 5994,
         "cylinders": 12,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1992,
+        "end": 1996,
+        "layout": "V12",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -119869,19 +120481,31 @@
         "name": "2.4 Tigershark",
         "displacement_cc": 2360,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2014,
+        "end": 2021,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.2 Pentastar V6",
         "displacement_cc": 3239,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2014,
+        "end": 2023,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.0 Turbo",
         "displacement_cc": 1995,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2019,
+        "end": 2023,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.2 Multijet",
@@ -120416,25 +121040,41 @@
         "name": "2.5 AMC I4",
         "displacement_cc": 2464,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1986,
+        "end": 1992,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.8 V6",
         "displacement_cc": 2837,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1986,
+        "end": 1986,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.0 I6",
         "displacement_cc": 3964,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1987,
+        "end": 1992,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.1 Renault Turbodiesel",
         "displacement_cc": 2068,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 1986,
+        "end": 1987,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -120695,7 +121335,11 @@
         "name": "1.4 MultiAir",
         "displacement_cc": 1368,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2017,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4 Tigershark",
@@ -120713,13 +121357,49 @@
         "name": "1.6 Multijet",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2017,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "4xe PHEV",
         "displacement_cc": 1332,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2025,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "1.3 Turbo",
+        "displacement_cc": 1332,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          128,
+          178
+        ],
+        "start": 2020,
+        "end": null
+      },
+      {
+        "name": "2.0 Multijet",
+        "displacement_cc": 1956,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          138,
+          168
+        ],
+        "start": 2017,
+        "end": 2025
       }
     ]
   },
@@ -121243,19 +121923,31 @@
         "name": "3.6 Pentastar V6",
         "displacement_cc": 3604,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2021,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "5.7 Hemi V8",
         "displacement_cc": 5654,
         "cylinders": 8,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2011,
+        "end": 2021,
+        "layout": "V8",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.0 EcoDiesel V6",
         "displacement_cc": 2987,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2011,
+        "end": 2020,
+        "layout": "V6",
+        "fuel": "Diesel"
       }
     ]
   },
@@ -122078,7 +122770,11 @@
         "name": "1.3 Turbo",
         "displacement_cc": 1332,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": null,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4 Tigershark",
@@ -122090,13 +122786,31 @@
         "name": "1.6 Multijet",
         "displacement_cc": 1598,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2022,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
       },
       {
         "name": "4xe PHEV",
         "displacement_cc": 1332,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2020,
+        "end": 2025,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "2.0 Multijet",
+        "displacement_cc": 1956,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "start": 2015,
+        "end": 2022
       }
     ]
   },
@@ -122366,19 +123080,31 @@
         "name": "2.5 I4",
         "displacement_cc": 2464,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1987,
+        "end": 1995,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.2 I6",
         "displacement_cc": 4229,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1987,
+        "end": 1990,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       },
       {
         "name": "4.0 I6",
         "displacement_cc": 3964,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1991,
+        "end": 1995,
+        "layout": "Inline-6",
+        "fuel": "Gasoline"
       }
     ]
   },
@@ -122878,7 +123604,8 @@
     ],
     "fuel_type": [
       "Gasoline",
-      "Hybrid"
+      "Hybrid",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -122893,19 +123620,73 @@
         "name": "2.4",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2019,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.3 V6",
         "displacement_cc": 3342,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2021,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "2.4 Hybrid",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2021,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
+      },
+      {
+        "name": "2.5",
+        "displacement_cc": 2497,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          195,
+          195
+        ],
+        "start": 2019,
+        "end": 2021
+      },
+      {
+        "name": "3.0 V6",
+        "displacement_cc": 2999,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "layout": "V6",
+        "fuel": "Gasoline",
+        "hp": [
+          262,
+          262
+        ],
+        "start": 2018,
+        "end": 2021
+      },
+      {
+        "name": "2.2 CRDi",
+        "displacement_cc": 2199,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "layout": "Inline-4",
+        "fuel": "Diesel",
+        "hp": [
+          199,
+          199
+        ],
+        "start": 2016,
+        "end": 2020
       }
     ]
   },
@@ -124236,13 +125017,35 @@
         "name": "3.3 Twin-turbo V6",
         "displacement_cc": 3342,
         "cylinders": 6,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2018,
+        "end": 2026,
+        "layout": "V6",
+        "fuel": "Gasoline"
       },
       {
         "name": "3.8 V6",
         "displacement_cc": 3778,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2018,
+        "end": 2026,
+        "layout": "V6",
+        "fuel": "Gasoline"
+      },
+      {
+        "name": "5.0 V8",
+        "displacement_cc": 5038,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "layout": "V8",
+        "fuel": "Gasoline",
+        "hp": [
+          419,
+          419
+        ],
+        "start": 2018,
+        "end": 2021
       }
     ]
   },
@@ -124484,7 +125287,11 @@
         "name": "2.4",
         "displacement_cc": 2359,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2015,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Gasoline"
       },
       {
         "name": "1.6 Turbo",
@@ -124502,13 +125309,35 @@
         "name": "2.0 Hybrid",
         "displacement_cc": 1999,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 2016,
+        "end": 2020,
+        "layout": "Inline-4",
+        "fuel": "Hybrid"
       },
       {
         "name": "1.7 CRDi",
         "displacement_cc": 1685,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
+        "aspiration": "Turbocharged",
+        "start": 2015,
+        "end": 2018,
+        "layout": "Inline-4",
+        "fuel": "Diesel"
+      },
+      {
+        "name": "2.0",
+        "displacement_cc": 1999,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "layout": "Inline-4",
+        "fuel": "Gasoline",
+        "hp": [
+          161,
+          161
+        ],
+        "start": 2015,
+        "end": 2020
       }
     ]
   },

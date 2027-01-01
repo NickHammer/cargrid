@@ -849,16 +849,121 @@ holden-commodore-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VN)
 holden-jackaroo-g1,2.0,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
 holden-jackaroo-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
 holden-jackaroo-g1,2.8 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-accord-g10,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-accord-g10,2.0 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-accord-g10,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Honda_Accord,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-civic-g10,2.0,,,https://en.wikipedia.org/wiki/Honda_Civic,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-civic-g10,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_Civic,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-civic-g10,1.6 i-DTEC,,,https://en.wikipedia.org/wiki/Honda_Civic,can't confirm,2027-01-04,The article lists these engines without years for each.
+honda-civic-g4,1.5,,,https://en.wikipedia.org/wiki/Honda_Civic_(fourth_generation),can't confirm,2027-01-04,The other engines' years are not all given.
+honda-civic-g4,1.6 D16,,,https://en.wikipedia.org/wiki/Honda_Civic_(fourth_generation),can't confirm,2027-01-04,The other engines' years are not all given.
+honda-civic-g4,1.6 B16A VTEC,1989,1991,https://en.wikipedia.org/wiki/Honda_Civic_(fourth_generation),confirmed,,The other engines' years are not all given.
+honda-cr-v-g5,2.4,2016,2022,https://de.wikipedia.org/wiki/Honda_CR-V,confirmed,,The diesel is not in the article's table.
+honda-cr-v-g5,1.5 Turbo,2016,2022,https://de.wikipedia.org/wiki/Honda_CR-V,confirmed,,The diesel is not in the article's table.
+honda-cr-v-g5,2.0 Hybrid,2017,2023,https://de.wikipedia.org/wiki/Honda_CR-V,confirmed,,The diesel is not in the article's table.
+honda-cr-v-g5,1.6 i-DTEC,,,https://de.wikipedia.org/wiki/Honda_CR-V,can't confirm,2027-01-04,The diesel is not in the article's table.
+honda-cr-x-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_CR-X,can't confirm,2027-01-04,
+honda-cr-x-g2,1.6 D16,1987,1991,https://en.wikipedia.org/wiki/Honda_CR-X,confirmed,,
+honda-cr-x-g2,1.6 B16A VTEC,1989,1991,https://en.wikipedia.org/wiki/Honda_CR-X,confirmed,,
+honda-fit-jazz-g3,1.3,,,https://de.wikipedia.org/wiki/Honda_Jazz,can't confirm,2027-01-04,"The article covers Europe only, from 2015."
+honda-fit-jazz-g3,1.5,,,https://de.wikipedia.org/wiki/Honda_Jazz,can't confirm,2027-01-04,"The article covers Europe only, from 2015."
+honda-fit-jazz-g3,1.5 i-DCD Hybrid,,,https://de.wikipedia.org/wiki/Honda_Jazz,can't confirm,2027-01-04,"The article covers Europe only, from 2015."
+honda-hr-v-g2,1.5,,,https://de.wikipedia.org/wiki/Honda_HR-V,can't confirm,2027-01-04,The petrol engines' years are for Europe only.
+honda-hr-v-g2,1.8,,,https://de.wikipedia.org/wiki/Honda_HR-V,can't confirm,2027-01-04,The petrol engines' years are for Europe only.
+honda-hr-v-g2,1.5 Turbo,2019,2021,https://de.wikipedia.org/wiki/Honda_HR-V,confirmed,,The petrol engines' years are for Europe only.
+honda-hr-v-g2,1.6 i-DTEC,2015,2018,https://de.wikipedia.org/wiki/Honda_HR-V,confirmed,,The petrol engines' years are for Europe only.
+hyundai-grandeur-azera-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-grandeur-azera-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-i20-g2,1.2,2014,2020,https://de.wikipedia.org/wiki/Hyundai_i20,confirmed,,The 1.4 engines' years are for Germany only.
+hyundai-i20-g2,1.0 Turbo,2016,2020,https://de.wikipedia.org/wiki/Hyundai_i20,confirmed,,The 1.4 engines' years are for Germany only.
+hyundai-i20-g2,1.4,,,https://de.wikipedia.org/wiki/Hyundai_i20,can't confirm,2027-01-04,The 1.4 engines' years are for Germany only.
+hyundai-i20-g2,1.4 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_i20,can't confirm,2027-01-04,The 1.4 engines' years are for Germany only.
+hyundai-i30-g3,1.0 Turbo,,,https://de.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-i30-g3,1.4 Turbo,,,https://de.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-i30-g3,1.5 Turbo,,,https://de.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-i30-g3,1.6 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_i30,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-sonata-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-sonata-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-sonata-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,can't confirm,2027-01-04,The article lists these engines without years for each.
+hyundai-sonata-g8,2.5,2019,now,https://en.wikipedia.org/wiki/Hyundai_Sonata,confirmed,,The hybrid's start year needs a second source.
+hyundai-sonata-g8,1.6 Turbo,2019,now,https://en.wikipedia.org/wiki/Hyundai_Sonata,confirmed,,The hybrid's start year needs a second source.
+hyundai-sonata-g8,2.5 Turbo N Line,2020,now,https://en.wikipedia.org/wiki/Hyundai_Sonata,confirmed,,The hybrid's start year needs a second source.
+hyundai-sonata-g8,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,can't confirm,2027-01-04,The hybrid's start year needs a second source.
+hyundai-sonata-g8,2.0,2019,now,https://en.wikipedia.org/wiki/Hyundai_Sonata,confirmed,,The hybrid's start year needs a second source.
+hyundai-sonata-g8,2.0 Turbo,2020,now,https://en.wikipedia.org/wiki/Hyundai_Sonata,confirmed,,The hybrid's start year needs a second source.
+hyundai-venue-g1,1.2,2019,now,https://de.wikipedia.org/wiki/Hyundai_Venue,confirmed,,The diesel's start year needs a second source.
+hyundai-venue-g1,1.6,2019,now,https://de.wikipedia.org/wiki/Hyundai_Venue,confirmed,,The diesel's start year needs a second source.
+hyundai-venue-g1,1.0 Turbo,2019,now,https://de.wikipedia.org/wiki/Hyundai_Venue,confirmed,,The diesel's start year needs a second source.
+hyundai-venue-g1,1.5 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Venue,can't confirm,2027-01-04,The diesel's start year needs a second source.
+isuzu-amigo-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Amigo,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-amigo-g1,2.6,,,https://en.wikipedia.org/wiki/Isuzu_Amigo,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-gemini-g2,1.5,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-gemini-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-gemini-g2,1.5 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-impulse-g1,1.9,,,https://en.wikipedia.org/wiki/Isuzu_Impulse,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-impulse-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Isuzu_Impulse,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-impulse-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Impulse,can't confirm,2027-01-04,The article lists these engines without years for each.
+isuzu-trooper-g1,1.9,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The four-cylinders' end years are not given.
+isuzu-trooper-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The four-cylinders' end years are not given.
+isuzu-trooper-g1,2.8 V6,1989,1991,https://en.wikipedia.org/wiki/Isuzu_Trooper,confirmed,,The four-cylinders' end years are not given.
+isuzu-trooper-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,can't confirm,2027-01-04,The four-cylinders' end years are not given.
 jaguar-f-pace-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-04,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-04,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-01-07,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,P400e PHEV,2020,2025,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-04-16,Plug-in and 6-cylinder mild hybrid from 09/2020.
 jaguar-f-pace-g1,3.0 Ingenium I6 MHEV,2020,2025,https://en.wikipedia.org/wiki/Jaguar_F-Pace,fixed,2027-04-16,Plug-in and 6-cylinder mild hybrid from 09/2020.
+jaguar-f-type-g1,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Jaguar_F-Type,can't confirm,2027-01-04,The V6's end year is for Germany only.
+jaguar-f-type-g1,5.0 Supercharged V8,2013,2024,https://de.wikipedia.org/wiki/Jaguar_F-Type,confirmed,,The V6's end year is for Germany only.
+jaguar-f-type-g1,2.0 Turbo,2017,2024,https://de.wikipedia.org/wiki/Jaguar_F-Type,confirmed,,The V6's end year is for Germany only.
+jaguar-xe-g1,2.0 Turbo,2015,2024,https://de.wikipedia.org/wiki/Jaguar_XE,confirmed,,The V6's end year is for Germany only.
+jaguar-xe-g1,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Jaguar_XE,can't confirm,2027-01-04,The V6's end year is for Germany only.
+jaguar-xe-g1,2.0 Diesel,2015,2024,https://de.wikipedia.org/wiki/Jaguar_XE,confirmed,,The V6's end year is for Germany only.
+jaguar-xf-g2,2.0 Turbo,,,https://de.wikipedia.org/wiki/Jaguar_XF,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xf-g2,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Jaguar_XF,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xf-g2,2.0 Diesel,,,https://de.wikipedia.org/wiki/Jaguar_XF,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xf-g2,3.0 TDV6,,,https://de.wikipedia.org/wiki/Jaguar_XF,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xj-g3,3.4 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xj-g3,4.2 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,can't confirm,2027-01-04,The article lists these engines without years for each.
+jaguar-xj-g3,5.3 V12 HE,,,https://en.wikipedia.org/wiki/Jaguar_XJ,can't confirm,2027-01-04,The article lists these engines without years for each.
+jeep-cherokee-g5,2.4 Tigershark,2014,2021,https://en.wikipedia.org/wiki/Jeep_Cherokee_(KL),confirmed,,The diesel's years are not given.
+jeep-cherokee-g5,3.2 Pentastar V6,2014,2023,https://en.wikipedia.org/wiki/Jeep_Cherokee_(KL),confirmed,,The diesel's years are not given.
+jeep-cherokee-g5,2.0 Turbo,2019,2023,https://en.wikipedia.org/wiki/Jeep_Cherokee_(KL),confirmed,,The diesel's years are not given.
+jeep-cherokee-g5,2.2 Multijet,,,https://en.wikipedia.org/wiki/Jeep_Cherokee_(KL),can't confirm,2027-01-04,The diesel's years are not given.
+jeep-compass-g2,1.4 MultiAir,2017,2020,https://de.wikipedia.org/wiki/Jeep_Compass,confirmed,,The American engines are not in the article's table.
+jeep-compass-g2,2.4 Tigershark,,,https://de.wikipedia.org/wiki/Jeep_Compass,can't confirm,2027-01-04,The American engines are not in the article's table.
+jeep-compass-g2,2.0 Turbo,,,https://de.wikipedia.org/wiki/Jeep_Compass,can't confirm,2027-01-04,The American engines are not in the article's table.
+jeep-compass-g2,1.6 Multijet,2017,2022,https://de.wikipedia.org/wiki/Jeep_Compass,confirmed,,The American engines are not in the article's table.
+jeep-compass-g2,4xe PHEV,2020,2025,https://de.wikipedia.org/wiki/Jeep_Compass,confirmed,,The American engines are not in the article's table.
+jeep-compass-g2,1.3 Turbo,2020,now,https://de.wikipedia.org/wiki/Jeep_Compass,confirmed,,The American engines are not in the article's table.
+jeep-compass-g2,2.0 Multijet,2017,2025,https://de.wikipedia.org/wiki/Jeep_Compass,confirmed,,The American engines are not in the article's table.
+jeep-renegade-g1,1.4 MultiAir,,,https://de.wikipedia.org/wiki/Jeep_Renegade,can't confirm,2027-01-04,The American engines' end years are not given.
+jeep-renegade-g1,1.3 Turbo,2018,now,https://de.wikipedia.org/wiki/Jeep_Renegade,confirmed,,The American engines' end years are not given.
+jeep-renegade-g1,2.4 Tigershark,,,https://de.wikipedia.org/wiki/Jeep_Renegade,can't confirm,2027-01-04,The American engines' end years are not given.
+jeep-renegade-g1,1.6 Multijet,2015,2022,https://de.wikipedia.org/wiki/Jeep_Renegade,confirmed,,The American engines' end years are not given.
+jeep-renegade-g1,4xe PHEV,2020,2025,https://de.wikipedia.org/wiki/Jeep_Renegade,confirmed,,The American engines' end years are not given.
+jeep-renegade-g1,2.0 Multijet,2015,2022,https://de.wikipedia.org/wiki/Jeep_Renegade,confirmed,,The American engines' end years are not given.
+jeep-wagoneer-g1,3.8 Tornado I6,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer_(SJ),can't confirm,2027-01-04,The article lists these engines without years for each.
+jeep-wagoneer-g1,4.2 I6,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer_(SJ),can't confirm,2027-01-04,The article lists these engines without years for each.
+jeep-wagoneer-g1,5.4 327 V8,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer_(SJ),can't confirm,2027-01-04,The article lists these engines without years for each.
+jeep-wagoneer-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer_(SJ),can't confirm,2027-01-04,The article lists these engines without years for each.
 jeep-wrangler-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL),fixed,2027-01-04,392 V8 from 2021; 4xe 2021–2025.
 jeep-wrangler-g4,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL),fixed,2027-01-04,392 V8 from 2021; 4xe 2021–2025.
 jeep-wrangler-g4,3.0 EcoDiesel V6,,,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL),fixed,2027-01-11,392 V8 from 2021; 4xe 2021–2025.
 jeep-wrangler-g4,6.4 Hemi 392 V8,2021,now,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL),fixed,2027-01-22,392 V8 from 2021; 4xe 2021–2025.
 jeep-wrangler-g4,4xe PHEV,2021,2025,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL),fixed,2027-04-16,392 V8 from 2021; 4xe 2021–2025.
+kia-ceed-g3,1.0 Turbo,,,https://de.wikipedia.org/wiki/Kia_Ceed,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-ceed-g3,1.5 Turbo,,,https://de.wikipedia.org/wiki/Kia_Ceed,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-ceed-g3,1.6 CRDi,,,https://de.wikipedia.org/wiki/Kia_Ceed,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-ceed-g3,1.6 PHEV,,,https://de.wikipedia.org/wiki/Kia_Ceed,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-optima-k5-g4,2.4,2015,2020,https://de.wikipedia.org/wiki/Kia_Optima,confirmed,,The turbo engines' years are for Germany only.
+kia-optima-k5-g4,1.6 Turbo,,,https://de.wikipedia.org/wiki/Kia_Optima,can't confirm,2027-01-04,The turbo engines' years are for Germany only.
+kia-optima-k5-g4,2.0 Turbo,,,https://de.wikipedia.org/wiki/Kia_Optima,can't confirm,2027-01-04,The turbo engines' years are for Germany only.
+kia-optima-k5-g4,2.0 Hybrid,2016,2020,https://de.wikipedia.org/wiki/Kia_Optima,confirmed,,The turbo engines' years are for Germany only.
+kia-optima-k5-g4,1.7 CRDi,2015,2018,https://de.wikipedia.org/wiki/Kia_Optima,confirmed,,The turbo engines' years are for Germany only.
+kia-optima-k5-g4,2.0,2015,2020,https://de.wikipedia.org/wiki/Kia_Optima,confirmed,,The turbo engines' years are for Germany only.
+kia-picanto-g3,1.0,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-picanto-g3,1.0 Turbo,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-picanto-g3,1.25,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
 land-rover-freelander-g1,1.8 K-Series,1997,2006,https://de.wikipedia.org/wiki/Land_Rover_Freelander,confirmed,,
 land-rover-freelander-g1,2.5 KV6,,,https://de.wikipedia.org/wiki/Land_Rover_Freelander,can't confirm,2027-01-04,
 land-rover-freelander-g1,2.0 Td4,2000,2006,https://de.wikipedia.org/wiki/Land_Rover_Freelander,confirmed,,
@@ -897,6 +1002,8 @@ audi-a8-g1,6.0 W12,2001,2002,https://en.wikipedia.org/wiki/Audi_A8,fixed,2027-01
 audi-a8-g1,2.5 TDI,,,https://en.wikipedia.org/wiki/Audi_A8,no change needed,,W12 only from 2001.
 chevrolet-traverse-g2,2.0 Turbo,2018,2019,https://en.wikipedia.org/wiki/Chevrolet_Traverse,fixed,2027-01-07,
 chevrolet-traverse-g2,3.6 V6,2018,2023,https://en.wikipedia.org/wiki/Chevrolet_Traverse,confirmed,,
+infiniti-jx35-qx60-g1,3.5 VQ35DE V6,2012,2020,https://en.wikipedia.org/wiki/Infiniti_QX60,confirmed,,
+infiniti-jx35-qx60-g1,2.5 Supercharged Hybrid,2013,2017,https://en.wikipedia.org/wiki/Infiniti_QX60,fixed,2027-01-07,
 toyota-4runner-g5,2.7 2TR-FE,2009,2010,https://en.wikipedia.org/wiki/Toyota_TR_engine,fixed,2027-01-07,
 toyota-4runner-g5,4.0 1GR-FE V6,2009,2024,https://en.wikipedia.org/wiki/Toyota_TR_engine,confirmed,,
 alfa-romeo-mito-g1,1.4,,,https://en.wikipedia.org/wiki/Alfa_Romeo_MiTo,no change needed,,Source gives the 2011 start; end taken from the car's own production.
@@ -957,6 +1064,20 @@ gmc-sierra-g5,6.6 V8,2020,2026,https://en.wikipedia.org/wiki/Chevrolet_Silverado
 gmc-terrain-g2,1.5 Turbo,2018,2024,https://en.wikipedia.org/wiki/GMC_Terrain,confirmed,,
 gmc-terrain-g2,2.0 Turbo,2018,2020,https://en.wikipedia.org/wiki/GMC_Terrain,confirmed,,
 gmc-terrain-g2,1.6 Diesel,2018,2019,https://en.wikipedia.org/wiki/GMC_Terrain,fixed,2027-01-11,
+hyundai-creta-g2,1.5,2019,now,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g2,1.4 Turbo,2020,2024,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g2,1.5 Turbo,2024,now,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g2,1.5 CRDi,2020,now,https://de.wikipedia.org/wiki/Hyundai_Creta,fixed,2027-01-11,
+hyundai-creta-g2,1.0 Turbo,2021,now,https://de.wikipedia.org/wiki/Hyundai_Creta,fixed,2027-03-16,
+hyundai-creta-g2,2.0,2021,2024,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g2,1.6 Turbo,2024,now,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-grandeur-g6,2.4,2016,2019,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,3.0 V6,2016,2022,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,3.3 V6,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,2.4 Hybrid,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,2.5,2019,2022,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,3.5 V6,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Grandeur,confirmed,,
+hyundai-grandeur-g6,2.2 CRDi,2016,2018,https://en.wikipedia.org/wiki/Hyundai_Grandeur,fixed,2027-01-11,
 kia-carens-g3,1.6 GDI,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,2.0 GDI,2013,2022,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,1.7 CRDi,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-01-11,
@@ -1140,6 +1261,10 @@ ford-mustang-g3,3.8 V6,1983,1986,https://en.wikipedia.org/wiki/Ford_Mustang_(thi
 hyundai-starex-h-1-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
 hyundai-starex-h-1-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Hyundai_Starex,no change needed,,V6 added for 2000.
 hyundai-starex-h-1-g1,3.0 V6,2000,2007,https://en.wikipedia.org/wiki/Hyundai_Starex,fixed,2027-02-11,V6 added for 2000.
+jeep-comanche-g1,2.5 AMC I4,1986,1992,https://en.wikipedia.org/wiki/Jeep_Comanche,confirmed,,
+jeep-comanche-g1,2.8 V6,1986,1986,https://en.wikipedia.org/wiki/Jeep_Comanche,fixed,2027-02-11,
+jeep-comanche-g1,4.0 I6,1987,1992,https://en.wikipedia.org/wiki/Jeep_Comanche,confirmed,,
+jeep-comanche-g1,2.1 Renault Turbodiesel,1986,1987,https://en.wikipedia.org/wiki/Jeep_Comanche,fixed,2027-06-27,
 mercedes-benz-slk-g1,2.0,1996,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_R_170,confirmed,,
 mercedes-benz-slk-g1,2.0 Kompressor,1996,2004,https://de.wikipedia.org/wiki/Mercedes-Benz_R_170,confirmed,,
 mercedes-benz-slk-g1,2.3 Kompressor,1996,2004,https://de.wikipedia.org/wiki/Mercedes-Benz_R_170,confirmed,,
@@ -1240,6 +1365,13 @@ hyundai-matrix-g1,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change n
 hyundai-matrix-g1,1.8,,,https://de.wikipedia.org/wiki/Hyundai_Matrix,no change needed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.5 CRDi,2001,2005,https://de.wikipedia.org/wiki/Hyundai_Matrix,fixed,2027-03-16,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
 hyundai-matrix-g1,1.5 CRDi VGT,2005,2010,https://de.wikipedia.org/wiki/Hyundai_Matrix,confirmed,,3-cylinder diesel replaced by the 4-cylinder VGT in 2005.
+jaguar-e-pace-g1,2.0 Turbo,2018,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,confirmed,,
+jaguar-e-pace-g1,2.0 Diesel,2018,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,confirmed,,
+jaguar-e-pace-g1,1.5 P300e PHEV,2020,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,fixed,2027-03-16,
+jaguar-xjs-g1,3.6 AJ6,1983,1991,https://en.wikipedia.org/wiki/Jaguar_XJS,fixed,2027-03-26,
+jaguar-xjs-g1,4.0 AJ16,1991,1996,https://en.wikipedia.org/wiki/Jaguar_XJS,fixed,2027-03-26,
+jaguar-xjs-g1,5.3 V12,1975,1992,https://en.wikipedia.org/wiki/Jaguar_XJS,confirmed,,
+jaguar-xjs-g1,6.0 V12,1992,1996,https://en.wikipedia.org/wiki/Jaguar_XJS,confirmed,,
 opel-rekord-g6,1.5 CIH,1966,1970,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,1.7 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,1.9 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
@@ -1305,6 +1437,14 @@ ford-s-max-g2,2.0 EcoBoost,2015,2018,https://de.wikipedia.org/wiki/Ford_S-Max,co
 ford-s-max-g2,2.0 EcoBlue,2018,2021,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
 ford-s-max-g2,2.5 Hybrid,2021,2023,https://de.wikipedia.org/wiki/Ford_S-Max,fixed,2027-04-21,
 ford-s-max-g2,2.0 TDCi,2015,2018,https://de.wikipedia.org/wiki/Ford_S-Max,confirmed,,
+hyundai-santa-fe-g4,2.4,2018,2020,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,2.5 Turbo,2020,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,2.2 CRDi,2018,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,1.6 Turbo Hybrid,2020,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,fixed,2027-04-21,
+hyundai-santa-fe-g4,1.6 Turbo PHEV,2020,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,3.5 V6,2018,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,2.5,2020,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
+hyundai-santa-fe-g4,2.0 Turbo,2018,2023,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,confirmed,,
 toyota-innova-g1,2.0 1TR,2004,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.7 2TR,2005,now,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
 toyota-innova-g1,2.5 D-4D,2004,2016,https://en.wikipedia.org/wiki/Toyota_Innova,confirmed,,
@@ -2720,15 +2860,39 @@ hummer-h3-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,
 hummer-h3-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Hummer_H3,no change needed,,V8 2008–2010; 5-cylinder throughout.
 hummer-h3t-g1,3.7 I5,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
 hummer-h3t-g1,5.3 V8,,,https://de.wikipedia.org/wiki/Hummer_H3,no change needed,,Both engines sold 2009–2010.
+hyundai-accent-g5,1.4,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
+hyundai-accent-g5,1.6,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
+hyundai-accent-g5,1.0 Turbo,2017,2022,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
 hyundai-accent-g6,1.5,2023,now,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
 hyundai-accent-g6,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Hyundai_Accent,confirmed,,
+hyundai-creta-g1,1.6,2014,2020,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g1,1.4 CRDi,2015,2020,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g1,1.6 CRDi,2015,2020,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g1,2.0,2014,2020,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
+hyundai-creta-g1,1.4 Turbo,2017,2018,https://de.wikipedia.org/wiki/Hyundai_Creta,confirmed,,
 hyundai-elantra-g4,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
 hyundai-elantra-g4,2.0,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
 hyundai-elantra-g4,1.6 CRDi,,,https://de.wikipedia.org/wiki/Hyundai_Elantra,no change needed,,"Petrol, diesel and the 2009 hybrid in both decades."
+hyundai-elantra-g6,1.4 Turbo,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Elantra,confirmed,,
+hyundai-elantra-g6,1.6,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Elantra,confirmed,,
+hyundai-elantra-g6,2.0,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Elantra,confirmed,,
+hyundai-elantra-g6,1.6 Turbo Sport,2016,2020,https://en.wikipedia.org/wiki/Hyundai_Elantra,confirmed,,
+hyundai-elantra-g6,1.6 CRDi,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Elantra,confirmed,,
 hyundai-genesis-coupe-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,no change needed,,Each power band in both decades.
 hyundai-genesis-coupe-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Genesis_Coupe,no change needed,,Each power band in both decades.
 hyundai-i10-g1,1.1,,,https://de.wikipedia.org/wiki/Hyundai_i10,no change needed,,3-cylinder diesel sold 03/2008–01/2010.
 hyundai-i10-g1,1.2,,,https://de.wikipedia.org/wiki/Hyundai_i10,no change needed,,3-cylinder diesel sold 03/2008–01/2010.
+hyundai-i10-g3,1.0,2019,now,https://de.wikipedia.org/wiki/Hyundai_i10,confirmed,,
+hyundai-i10-g3,1.0 Turbo,2020,now,https://de.wikipedia.org/wiki/Hyundai_i10,confirmed,,
+hyundai-i10-g3,1.2,2019,now,https://de.wikipedia.org/wiki/Hyundai_i10,confirmed,,
+hyundai-kona-g1,2.0,2017,2023,https://en.wikipedia.org/wiki/Hyundai_Kona,confirmed,,
+hyundai-kona-g1,1.6 Turbo,2017,2023,https://en.wikipedia.org/wiki/Hyundai_Kona,confirmed,,
+hyundai-kona-g1,1.6 Hybrid,2019,2023,https://en.wikipedia.org/wiki/Hyundai_Kona,confirmed,,
+hyundai-kona-g1,1.0 Turbo,2017,2023,https://en.wikipedia.org/wiki/Hyundai_Kona,confirmed,,
+hyundai-kona-g1,1.6 CRDi,2017,2023,https://en.wikipedia.org/wiki/Hyundai_Kona,confirmed,,
+hyundai-palisade-g1,3.8 V6,2018,2025,https://en.wikipedia.org/wiki/Hyundai_Palisade,confirmed,,
+hyundai-palisade-g1,2.2 CRDi,2018,2025,https://en.wikipedia.org/wiki/Hyundai_Palisade,confirmed,,
+hyundai-palisade-g1,3.5 V6,2018,2025,https://en.wikipedia.org/wiki/Hyundai_Palisade,confirmed,,
 hyundai-santa-fe-g2,2.4,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
 hyundai-santa-fe-g2,2.7 V6,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
 hyundai-santa-fe-g2,3.5 V6,,,https://de.wikipedia.org/wiki/Hyundai_Santa_Fe,no change needed,,4-cylinder and V6 in both decades.
@@ -2740,8 +2904,24 @@ hyundai-tucson-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change n
 hyundai-tucson-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
 hyundai-tucson-g2,1.7 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
 hyundai-tucson-g2,2.0 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,no change needed,,All listed 2009–2015.
+hyundai-tucson-g3,2.0,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,1.6 Turbo,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,2.4,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,1.7 CRDi,2015,2018,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,2.0 CRDi,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,1.6,2015,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-tucson-g3,1.6 CRDi,2018,2020,https://en.wikipedia.org/wiki/Hyundai_Tucson,confirmed,,
+hyundai-veloster-g2,2.0,2018,2021,https://de.wikipedia.org/wiki/Hyundai_Veloster,confirmed,,
+hyundai-veloster-g2,1.6 Turbo,2018,2021,https://de.wikipedia.org/wiki/Hyundai_Veloster,confirmed,,
 infiniti-m35-m45-g2,3.5 VQ35 V6,,,https://en.wikipedia.org/wiki/Infiniti_M,no change needed,,V6 and V8 to 2010.
 infiniti-m35-m45-g2,4.5 VK45DE V8,,,https://en.wikipedia.org/wiki/Infiniti_M,no change needed,,V6 and V8 to 2010.
+infiniti-q50-g1,2.0 Turbo,2014,2024,https://de.wikipedia.org/wiki/Infiniti_Q50,confirmed,,
+infiniti-q50-g1,3.0 VR30 Twin-turbo V6,2016,2024,https://de.wikipedia.org/wiki/Infiniti_Q50,confirmed,,
+infiniti-q50-g1,3.5 Hybrid V6,2013,2020,https://de.wikipedia.org/wiki/Infiniti_Q50,confirmed,,
+infiniti-q50-g1,2.2 Diesel,2013,2020,https://de.wikipedia.org/wiki/Infiniti_Q50,confirmed,,
+infiniti-q50-g1,3.7 V6,2014,2015,https://de.wikipedia.org/wiki/Infiniti_Q50,confirmed,,
+infiniti-q60-g2,2.0 Turbo,2016,2022,https://de.wikipedia.org/wiki/Infiniti_Q60,confirmed,,
+infiniti-q60-g2,3.0 VR30 Twin-turbo V6,2016,2022,https://de.wikipedia.org/wiki/Infiniti_Q60,confirmed,,
 isuzu-amigo-g2,2.2,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
 isuzu-amigo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,,4-cylinder and V6 from 1998.
 isuzu-gemini-g4,1.5 D15B,1993,1997,https://en.wikipedia.org/wiki/Isuzu_Gemini,confirmed,,
@@ -2756,6 +2936,11 @@ isuzu-rodeo-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_MU,no change needed,
 isuzu-trooper-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
 isuzu-trooper-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
 isuzu-trooper-g2,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,215 hp V6 and 3.0 diesel from 1998.
+jaguar-xj-g4,2.9 AJ6,1986,1990,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
+jaguar-xj-g4,3.6 AJ6,1986,1989,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
+jaguar-xj-g4,4.0 AJ6,1990,1994,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
+jaguar-xj-g4,6.0 V12,1993,1994,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),fixed,,
+jaguar-xj-g4,3.2 AJ6,1991,1994,https://en.wikipedia.org/wiki/Jaguar_XJ_(XJ40),confirmed,,
 jaguar-xj-g6,3.2 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
 jaguar-xj-g6,4.0 AJ-V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
 jaguar-xj-g6,4.0 Supercharged XJR V8,,,https://en.wikipedia.org/wiki/Jaguar_XJ_(X308),no change needed,,V8 only.
@@ -2780,6 +2965,9 @@ jeep-grand-cherokee-g3,3.7 V6,2005,2010,https://en.wikipedia.org/wiki/Jeep_Grand
 jeep-grand-cherokee-g3,4.7 V8,2005,2009,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
 jeep-grand-cherokee-g3,5.7 Hemi V8,2005,2010,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
 jeep-grand-cherokee-g3,3.0 CRD V6,2005,2010,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
+jeep-grand-cherokee-g4,3.6 Pentastar V6,2011,2021,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK2),confirmed,,
+jeep-grand-cherokee-g4,5.7 Hemi V8,2011,2021,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK2),confirmed,,
+jeep-grand-cherokee-g4,3.0 EcoDiesel V6,2011,2020,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WK2),confirmed,,
 jeep-grand-cherokee-srt8-g1,6.1 Hemi V8,2006,2010,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
 jeep-grand-cherokee-srt8-g2,6.4 Hemi V8,2011,2021,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
 jeep-grand-cherokee-trackhawk-g1,6.2 Supercharged V8,2017,2021,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,confirmed,,
@@ -2789,6 +2977,9 @@ jeep-patriot-g1,2.0,2007,2017,https://de.wikipedia.org/wiki/Jeep_Patriot,confirm
 jeep-patriot-g1,2.4,2007,2017,https://de.wikipedia.org/wiki/Jeep_Patriot,confirmed,,
 jeep-patriot-g1,2.0 CRD,2007,2010,https://de.wikipedia.org/wiki/Jeep_Patriot,confirmed,,
 jeep-patriot-g1,2.2 CRD,2010,2016,https://de.wikipedia.org/wiki/Jeep_Patriot,confirmed,,
+jeep-wrangler-g1,2.5 I4,1987,1995,https://en.wikipedia.org/wiki/Jeep_Wrangler_(YJ),confirmed,,
+jeep-wrangler-g1,4.2 I6,1987,1990,https://en.wikipedia.org/wiki/Jeep_Wrangler_(YJ),confirmed,,
+jeep-wrangler-g1,4.0 I6,1991,1995,https://en.wikipedia.org/wiki/Jeep_Wrangler_(YJ),confirmed,,
 jeep-wrangler-g2,2.4 I4,2003,2006,https://en.wikipedia.org/wiki/Jeep_Wrangler_(TJ),confirmed,,
 jeep-wrangler-g2,2.5 I4,1997,2002,https://en.wikipedia.org/wiki/Jeep_Wrangler_(TJ),confirmed,,
 jeep-wrangler-g2,4.0 I6,1997,2006,https://en.wikipedia.org/wiki/Jeep_Wrangler_(TJ),confirmed,,
@@ -2797,11 +2988,20 @@ jeep-wrangler-g3,3.6 Pentastar V6,2012,2018,https://en.wikipedia.org/wiki/Jeep_W
 jeep-wrangler-g3,2.8 CRD,2007,2018,https://en.wikipedia.org/wiki/Jeep_Wrangler_(JK),confirmed,,
 kia-amanti-opirus-g1,3.5 V6,2003,2006,https://de.wikipedia.org/wiki/Kia_Opirus,confirmed,,
 kia-amanti-opirus-g1,3.8 V6,2006,2011,https://de.wikipedia.org/wiki/Kia_Opirus,confirmed,,
+kia-cadenza-k7-g2,2.4,2016,2019,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
+kia-cadenza-k7-g2,3.3 V6,2016,2021,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
+kia-cadenza-k7-g2,2.4 Hybrid,2016,2021,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
+kia-cadenza-k7-g2,2.5,2019,2021,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
+kia-cadenza-k7-g2,3.0 V6,2018,2021,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
+kia-cadenza-k7-g2,2.2 CRDi,2016,2020,https://en.wikipedia.org/wiki/Kia_K7,confirmed,,
 kia-carens-g4,1.5,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,1.4 T-GDi,2021,2023,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,1.5 T-GDi,2023,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,1.5 CRDi,2021,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g4,Carens EV,2025,now,https://en.wikipedia.org/wiki/Kia_Carens,confirmed,,
+kia-k900-k9-g2,3.3 Twin-turbo V6,2018,2026,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
+kia-k900-k9-g2,3.8 V6,2018,2026,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
+kia-k900-k9-g2,5.0 V8,2018,2021,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
 kia-sephia-1997-g2,1.5,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
 kia-sephia-1997-g2,1.6,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
 kia-sephia-1997-g2,1.8,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
@@ -3808,176 +4008,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-honda-accord-g10,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
-honda-accord-g10,2.0 Turbo,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
-honda-accord-g10,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Honda_Accord,to check,2027-01-04,
-honda-civic-g10,2.0,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-civic-g10,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-civic-g10,1.6 i-DTEC,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-civic-g4,1.5,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-civic-g4,1.6 D16,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-civic-g4,1.6 B16A VTEC,,,https://en.wikipedia.org/wiki/Honda_Civic,to check,2027-01-04,
-honda-cr-v-g5,2.4,,,https://en.wikipedia.org/wiki/Honda_CR-V,to check,2027-01-04,
-honda-cr-v-g5,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_CR-V,to check,2027-01-04,
-honda-cr-v-g5,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Honda_CR-V,to check,2027-01-04,
-honda-cr-v-g5,1.6 i-DTEC,,,https://en.wikipedia.org/wiki/Honda_CR-V,to check,2027-01-04,
-honda-cr-x-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_CR-X,to check,2027-01-04,
-honda-cr-x-g2,1.6 D16,,,https://en.wikipedia.org/wiki/Honda_CR-X,to check,2027-01-04,
-honda-cr-x-g2,1.6 B16A VTEC,,,https://en.wikipedia.org/wiki/Honda_CR-X,to check,2027-01-04,
-honda-fit-jazz-g3,1.3,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-04,
-honda-fit-jazz-g3,1.5,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-04,
-honda-fit-jazz-g3,1.5 i-DCD Hybrid,,,https://en.wikipedia.org/wiki/Honda_Fit,to check,2027-01-04,
-honda-hr-v-g2,1.5,,,https://en.wikipedia.org/wiki/Honda_HR-V,to check,2027-01-04,
-honda-hr-v-g2,1.8,,,https://en.wikipedia.org/wiki/Honda_HR-V,to check,2027-01-04,
-honda-hr-v-g2,1.5 Turbo,,,https://en.wikipedia.org/wiki/Honda_HR-V,to check,2027-01-04,
-honda-hr-v-g2,1.6 i-DTEC,,,https://en.wikipedia.org/wiki/Honda_HR-V,to check,2027-01-04,
-hyundai-accent-g5,1.4,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-04,
-hyundai-accent-g5,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Accent,to check,2027-01-04,
-hyundai-creta-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g1,1.4 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g1,1.6 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g2,1.5,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g2,1.4 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g2,1.5 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-creta-g2,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Creta,to check,2027-01-04,
-hyundai-elantra-g6,1.4 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-04,
-hyundai-elantra-g6,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-04,
-hyundai-elantra-g6,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-04,
-hyundai-elantra-g6,1.6 Turbo Sport,,,https://en.wikipedia.org/wiki/Hyundai_Elantra,to check,2027-01-04,
-hyundai-grandeur-azera-g1,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-grandeur-azera-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-grandeur-g6,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-grandeur-g6,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-grandeur-g6,3.3 V6,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-grandeur-g6,2.4 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Grandeur,to check,2027-01-04,
-hyundai-i10-g3,1.0,,,https://en.wikipedia.org/wiki/Hyundai_i10,to check,2027-01-04,
-hyundai-i10-g3,1.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_i10,to check,2027-01-04,
-hyundai-i10-g3,1.2,,,https://en.wikipedia.org/wiki/Hyundai_i10,to check,2027-01-04,
-hyundai-i20-g2,1.2,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-04,
-hyundai-i20-g2,1.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-04,
-hyundai-i20-g2,1.4,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-04,
-hyundai-i20-g2,1.4 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_i20,to check,2027-01-04,
-hyundai-i30-g3,1.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-04,
-hyundai-i30-g3,1.4 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-04,
-hyundai-i30-g3,1.5 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-04,
-hyundai-i30-g3,1.6 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_i30,to check,2027-01-04,
-hyundai-kona-g1,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Kona,to check,2027-01-04,
-hyundai-kona-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Kona,to check,2027-01-04,
-hyundai-kona-g1,1.6 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Kona,to check,2027-01-04,
-hyundai-palisade-g1,3.8 V6,,,https://en.wikipedia.org/wiki/Hyundai_Palisade,to check,2027-01-04,
-hyundai-palisade-g1,2.2 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Palisade,to check,2027-01-04,
-hyundai-santa-fe-g4,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-04,
-hyundai-santa-fe-g4,2.5 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-04,
-hyundai-santa-fe-g4,2.2 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-04,
-hyundai-santa-fe-g4,1.6 Turbo Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-04,
-hyundai-santa-fe-g4,1.6 Turbo PHEV,,,https://en.wikipedia.org/wiki/Hyundai_Santa_Fe,to check,2027-01-04,
-hyundai-sonata-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g2,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g8,2.5,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g8,1.6 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g8,2.5 Turbo N Line,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-sonata-g8,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Hyundai_Sonata,to check,2027-01-04,
-hyundai-tucson-g3,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-04,
-hyundai-tucson-g3,1.6 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-04,
-hyundai-tucson-g3,2.4,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-04,
-hyundai-tucson-g3,1.7 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-04,
-hyundai-tucson-g3,2.0 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Tucson,to check,2027-01-04,
-hyundai-veloster-g2,2.0,,,https://en.wikipedia.org/wiki/Hyundai_Veloster,to check,2027-01-04,
-hyundai-veloster-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Veloster,to check,2027-01-04,
-hyundai-venue-g1,1.2,,,https://en.wikipedia.org/wiki/Hyundai_Venue,to check,2027-01-04,
-hyundai-venue-g1,1.6,,,https://en.wikipedia.org/wiki/Hyundai_Venue,to check,2027-01-04,
-hyundai-venue-g1,1.0 Turbo,,,https://en.wikipedia.org/wiki/Hyundai_Venue,to check,2027-01-04,
-hyundai-venue-g1,1.5 CRDi,,,https://en.wikipedia.org/wiki/Hyundai_Venue,to check,2027-01-04,
-infiniti-jx35-qx60-g1,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Infiniti_QX60,to check,2027-01-04,
-infiniti-jx35-qx60-g1,2.5 Supercharged Hybrid,,,https://en.wikipedia.org/wiki/Infiniti_QX60,to check,2027-01-04,
-infiniti-q50-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Infiniti_Q50,to check,2027-01-04,
-infiniti-q50-g1,3.0 VR30 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Infiniti_Q50,to check,2027-01-04,
-infiniti-q50-g1,3.5 Hybrid V6,,,https://en.wikipedia.org/wiki/Infiniti_Q50,to check,2027-01-04,
-infiniti-q50-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Infiniti_Q50,to check,2027-01-04,
-infiniti-q60-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Infiniti_Q60,to check,2027-01-04,
-infiniti-q60-g2,3.0 VR30 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Infiniti_Q60,to check,2027-01-04,
-isuzu-amigo-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_MU,to check,2027-01-04,
-isuzu-amigo-g1,2.6,,,https://en.wikipedia.org/wiki/Isuzu_MU,to check,2027-01-04,
-isuzu-gemini-g2,1.5,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,to check,2027-01-04,
-isuzu-gemini-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,to check,2027-01-04,
-isuzu-gemini-g2,1.5 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Gemini,to check,2027-01-04,
-isuzu-impulse-g1,1.9,,,https://en.wikipedia.org/wiki/Isuzu_Piazza,to check,2027-01-04,
-isuzu-impulse-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Isuzu_Piazza,to check,2027-01-04,
-isuzu-impulse-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Piazza,to check,2027-01-04,
-isuzu-trooper-g1,1.9,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-isuzu-trooper-g1,2.3,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-isuzu-trooper-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-isuzu-trooper-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,to check,2027-01-04,
-jaguar-e-pace-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_E-Pace,to check,2027-01-04,
-jaguar-e-pace-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_E-Pace,to check,2027-01-04,
-jaguar-e-pace-g1,1.5 P300e PHEV,,,https://en.wikipedia.org/wiki/Jaguar_E-Pace,to check,2027-01-04,
-jaguar-f-type-g1,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_F-Type,to check,2027-01-04,
-jaguar-f-type-g1,5.0 Supercharged V8,,,https://en.wikipedia.org/wiki/Jaguar_F-Type,to check,2027-01-04,
-jaguar-f-type-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_F-Type,to check,2027-01-04,
-jaguar-xe-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_XE,to check,2027-01-04,
-jaguar-xe-g1,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_XE,to check,2027-01-04,
-jaguar-xe-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_XE,to check,2027-01-04,
-jaguar-xf-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-04,
-jaguar-xf-g2,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-04,
-jaguar-xf-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-04,
-jaguar-xf-g2,3.0 TDV6,,,https://en.wikipedia.org/wiki/Jaguar_XF,to check,2027-01-04,
-jaguar-xj-g3,3.4 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g3,4.2 XK I6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g3,5.3 V12 HE,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g4,2.9 AJ6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g4,3.6 AJ6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g4,4.0 AJ6,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xj-g4,6.0 V12,,,https://en.wikipedia.org/wiki/Jaguar_XJ,to check,2027-01-04,
-jaguar-xjs-g1,3.6 AJ6,,,https://en.wikipedia.org/wiki/Jaguar_XJS,to check,2027-01-04,
-jaguar-xjs-g1,4.0 AJ16,,,https://en.wikipedia.org/wiki/Jaguar_XJS,to check,2027-01-04,
-jaguar-xjs-g1,5.3 V12,,,https://en.wikipedia.org/wiki/Jaguar_XJS,to check,2027-01-04,
-jaguar-xjs-g1,6.0 V12,,,https://en.wikipedia.org/wiki/Jaguar_XJS,to check,2027-01-04,
-jeep-cherokee-g5,2.4 Tigershark,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
-jeep-cherokee-g5,3.2 Pentastar V6,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
-jeep-cherokee-g5,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
-jeep-cherokee-g5,2.2 Multijet,,,https://en.wikipedia.org/wiki/Jeep_Cherokee,to check,2027-01-04,
-jeep-comanche-g1,2.5 AMC I4,,,https://en.wikipedia.org/wiki/Jeep_Comanche,to check,2027-01-04,
-jeep-comanche-g1,2.8 V6,,,https://en.wikipedia.org/wiki/Jeep_Comanche,to check,2027-01-04,
-jeep-comanche-g1,4.0 I6,,,https://en.wikipedia.org/wiki/Jeep_Comanche,to check,2027-01-04,
-jeep-comanche-g1,2.1 Renault Turbodiesel,,,https://en.wikipedia.org/wiki/Jeep_Comanche,to check,2027-01-04,
-jeep-compass-g2,1.4 MultiAir,,,https://en.wikipedia.org/wiki/Jeep_Compass,to check,2027-01-04,
-jeep-compass-g2,2.4 Tigershark,,,https://en.wikipedia.org/wiki/Jeep_Compass,to check,2027-01-04,
-jeep-compass-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Jeep_Compass,to check,2027-01-04,
-jeep-compass-g2,1.6 Multijet,,,https://en.wikipedia.org/wiki/Jeep_Compass,to check,2027-01-04,
-jeep-compass-g2,4xe PHEV,,,https://en.wikipedia.org/wiki/Jeep_Compass,to check,2027-01-04,
-jeep-grand-cherokee-g4,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,to check,2027-01-04,
-jeep-grand-cherokee-g4,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,to check,2027-01-04,
-jeep-grand-cherokee-g4,3.0 EcoDiesel V6,,,https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee,to check,2027-01-04,
-jeep-renegade-g1,1.4 MultiAir,,,https://en.wikipedia.org/wiki/Jeep_Renegade,to check,2027-01-04,
-jeep-renegade-g1,1.3 Turbo,,,https://en.wikipedia.org/wiki/Jeep_Renegade,to check,2027-01-04,
-jeep-renegade-g1,2.4 Tigershark,,,https://en.wikipedia.org/wiki/Jeep_Renegade,to check,2027-01-04,
-jeep-renegade-g1,1.6 Multijet,,,https://en.wikipedia.org/wiki/Jeep_Renegade,to check,2027-01-04,
-jeep-renegade-g1,4xe PHEV,,,https://en.wikipedia.org/wiki/Jeep_Renegade,to check,2027-01-04,
-jeep-wagoneer-g1,3.8 Tornado I6,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer,to check,2027-01-04,
-jeep-wagoneer-g1,4.2 I6,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer,to check,2027-01-04,
-jeep-wagoneer-g1,5.4 327 V8,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer,to check,2027-01-04,
-jeep-wagoneer-g1,5.9 360 V8,,,https://en.wikipedia.org/wiki/Jeep_Wagoneer,to check,2027-01-04,
-jeep-wrangler-g1,2.5 I4,,,https://en.wikipedia.org/wiki/Jeep_Wrangler,to check,2027-01-04,
-jeep-wrangler-g1,4.2 I6,,,https://en.wikipedia.org/wiki/Jeep_Wrangler,to check,2027-01-04,
-jeep-wrangler-g1,4.0 I6,,,https://en.wikipedia.org/wiki/Jeep_Wrangler,to check,2027-01-04,
-kia-cadenza-k7-g2,2.4,,,https://en.wikipedia.org/wiki/Kia_Cadenza,to check,2027-01-04,
-kia-cadenza-k7-g2,3.3 V6,,,https://en.wikipedia.org/wiki/Kia_Cadenza,to check,2027-01-04,
-kia-cadenza-k7-g2,2.4 Hybrid,,,https://en.wikipedia.org/wiki/Kia_Cadenza,to check,2027-01-04,
-kia-ceed-g3,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-ceed-g3,1.5 Turbo,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-ceed-g3,1.6 CRDi,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-ceed-g3,1.6 PHEV,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-k900-k9-g2,3.3 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Kia_K9,to check,2027-01-04,
-kia-k900-k9-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Kia_K9,to check,2027-01-04,
-kia-optima-k5-g4,2.4,,,https://en.wikipedia.org/wiki/Kia_K5,to check,2027-01-04,
-kia-optima-k5-g4,1.6 Turbo,,,https://en.wikipedia.org/wiki/Kia_K5,to check,2027-01-04,
-kia-optima-k5-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_K5,to check,2027-01-04,
-kia-optima-k5-g4,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Kia_K5,to check,2027-01-04,
-kia-optima-k5-g4,1.7 CRDi,,,https://en.wikipedia.org/wiki/Kia_K5,to check,2027-01-04,
-kia-picanto-g3,1.0,,,https://en.wikipedia.org/wiki/Kia_Picanto,to check,2027-01-04,
-kia-picanto-g3,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Picanto,to check,2027-01-04,
-kia-picanto-g3,1.25,,,https://en.wikipedia.org/wiki/Kia_Picanto,to check,2027-01-04,
 kia-rio-g4,1.2,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
 kia-rio-g4,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
 kia-rio-g4,1.6,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,

@@ -61,7 +61,7 @@ kept. If the wrong article is used, correct it in `data/curation/wiki-titles.jso
 | drivetrain | 1956 | 93 | 1982 |
 | engine position | 1847 | 4 | 2180 |
 | engine layouts | 2612 | 245 | 1174 |
-| fuel | 1016 | 524 | 2491 |
+| fuel | 1017 | 523 | 2491 |
 | transmission | 2542 | 210 | 1279 |
 | power | 60 | 30 | 3941 |
 <!-- /progress -->
