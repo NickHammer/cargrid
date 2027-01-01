@@ -17,7 +17,7 @@ import {
 import { canonicalMakeName } from "./make-names.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
-import { parseCsv } from "./engine-years.mjs";
+import { parseCsv } from "./lib/csv.mjs";
 import { versionClash, versionPairs } from "./lib/versions.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";

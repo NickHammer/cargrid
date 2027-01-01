@@ -1,30 +1,6 @@
 car,engine,start year,end year,source link,status,next board date affected,notes
 acura-tsx-g2,K24Z3,,,https://en.wikipedia.org/wiki/Acura_TSX,can't confirm,2027-01-02,Source gives the V6 as 2010 model year; not clear if it was sold in 2009.
 acura-tsx-g2,J35Z6 V6,,,https://en.wikipedia.org/wiki/Acura_TSX,can't confirm,2027-01-02,Source gives the V6 as 2010 model year; not clear if it was sold in 2009.
-alfa-romeo-gt-g1,1.8 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_GT,can't confirm,2027-01-02,No years for the V6 in the source.
-alfa-romeo-gt-g1,2.0 JTS,,,https://en.wikipedia.org/wiki/Alfa_Romeo_GT,can't confirm,2027-01-02,No years for the V6 in the source.
-alfa-romeo-gt-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_GT,can't confirm,2027-01-02,No years for the V6 in the source.
-alfa-romeo-gt-g1,1.9 JTDm,,,https://en.wikipedia.org/wiki/Alfa_Romeo_GT,can't confirm,2027-01-02,No years for the V6 in the source.
-ariel-atom-g3,(none listed),,,,can't confirm,2027-01-02,No engines listed for this car.
-audi-a6-allroad-g2,3.2 FSI,,,,can't confirm,2027-01-02,No engine years found.
-audi-a6-allroad-g2,3.0 TFSI,,,,can't confirm,2027-01-02,No engine years found.
-audi-a6-allroad-g2,4.2 FSI,,,,can't confirm,2027-01-02,No engine years found.
-audi-a6-allroad-g2,2.7 TDI,,,,can't confirm,2027-01-02,No engine years found.
-audi-a6-allroad-g2,3.0 TDI,,,,can't confirm,2027-01-02,No engine years found.
-audi-a6-g3,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,can't confirm,2027-01-02,No end years for the V8 in the source.
-audi-a6-g3,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A6,can't confirm,2027-01-02,No end years for the V8 in the source.
-audi-a6-g3,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A6,can't confirm,2027-01-02,No end years for the V8 in the source.
-audi-a6-g3,4.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A6,can't confirm,2027-01-02,No end years for the V8 in the source.
-audi-a6-g3,2.7 TDI,,,https://en.wikipedia.org/wiki/Audi_A6,can't confirm,2027-01-02,No end years for the V8 in the source.
-audi-a8-g2,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A8,can't confirm,2027-01-02,No end years for the V8 and W12 in the source.
-audi-a8-g2,4.2 V8,,,https://en.wikipedia.org/wiki/Audi_A8,can't confirm,2027-01-02,No end years for the V8 and W12 in the source.
-audi-a8-g2,6.0 W12,,,https://en.wikipedia.org/wiki/Audi_A8,can't confirm,2027-01-02,No end years for the V8 and W12 in the source.
-audi-a8-g2,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A8,can't confirm,2027-01-02,No end years for the V8 and W12 in the source.
-audi-a8-g2,4.2 TDI,,,https://en.wikipedia.org/wiki/Audi_A8,can't confirm,2027-01-02,No end years for the V8 and W12 in the source.
-audi-tt-g2,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,can't confirm,2027-01-02,No years for the 1.8 TFSI or the end of the V6.
-audi-tt-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,can't confirm,2027-01-02,No years for the 1.8 TFSI or the end of the V6.
-audi-tt-g2,3.2 VR6,,,https://en.wikipedia.org/wiki/Audi_TT,can't confirm,2027-01-02,No years for the 1.8 TFSI or the end of the V6.
-audi-tt-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_TT,can't confirm,2027-01-02,No years for the 1.8 TFSI or the end of the V6.
 bmw-5-series-gran-turismo-g1,3.0,,,https://en.wikipedia.org/wiki/BMW_5_Series_(F10),no change needed,,No 4-cylinder before 2010.
 bmw-5-series-gran-turismo-g1,4.4 V8,,,https://en.wikipedia.org/wiki/BMW_5_Series_(F10),no change needed,,No 4-cylinder before 2010.
 bmw-5-series-gran-turismo-g1,2.0 Diesel,2010,2017,https://en.wikipedia.org/wiki/BMW_5_Series_(F10),fixed,2027-01-02,No 4-cylinder before 2010.
@@ -55,65 +31,28 @@ chevrolet-metro-g1,1.0,,,https://en.wikipedia.org/wiki/Geo_Metro,can't confirm,2
 chevrolet-metro-g1,1.3,,,https://en.wikipedia.org/wiki/Geo_Metro,can't confirm,2027-01-02,Source lists the engines without usable years.
 chevrolet-montana-g1,1.4,,,https://en.wikipedia.org/wiki/Chevrolet_Montana,can't confirm,2027-01-02,Source lists the engines without usable years.
 chevrolet-montana-g1,1.8,,,https://en.wikipedia.org/wiki/Chevrolet_Montana,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-300-g1,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-300-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-300-g1,5.7 Hemi V8,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-300-g1,6.1 Hemi SRT8,,,https://en.wikipedia.org/wiki/Chrysler_300,can't confirm,2027-01-02,Source lists the engines without usable years.
 chrysler-cirrus-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,can't confirm,2027-01-02,Source lists the engines without usable years.
 chrysler-cirrus-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Cirrus,can't confirm,2027-01-04,Source lists the engines without usable years.
 chrysler-sebring-g1,2.0,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
 chrysler-sebring-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-04,Source lists the engines without usable years.
 chrysler-sebring-g2,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
 chrysler-sebring-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-04,Source lists the engines without usable years.
-chrysler-sebring-g4,2.4,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-sebring-g4,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-sebring-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Sebring,can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-town-and-country-g4,3.3 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-town-and-country-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-town-and-country-g4,4.0 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
-chrysler-town-and-country-g4,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-berlingo-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-berlingo-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-berlingo-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-berlingo-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-c8-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-c8-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-c8-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-c8-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C8,can't confirm,2027-01-02,Source lists the engines without usable years.
 citroen-ds3-g1,1.4,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
 citroen-ds3-g1,1.6 THP,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
 citroen-ds3-g1,1.6 HDi,,,https://en.wikipedia.org/wiki/DS_3,no change needed,,THP 207 from 2010.
 citroen-ds3-g1,1.6 THP 207,2010,2015,https://en.wikipedia.org/wiki/DS_3,fixed,2027-01-02,THP 207 from 2010.
-citroen-saxo-g1,1.1,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-saxo-g1,1.6 VTS 16V,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-saxo-g1,1.5 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Saxo,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-g1,2.0 16V VTS,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-picasso-g1,1.6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-picasso-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-picasso-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
-citroen-xsara-picasso-g1,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-logan-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-logan-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-logan-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Logan,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-pick-up-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-pick-up-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
 dacia-pick-up-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Dacia_1300,can't confirm,2027-01-02,Source lists the engines without usable years.
-dacia-sandero-g1,1.2,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
-dacia-sandero-g1,1.4,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
-dacia-sandero-g1,1.6,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
-dacia-sandero-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Dacia_Sandero,can't confirm,2027-01-02,Source lists the engines without usable years.
-daewoo-gentra-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-korando-g1,2.3,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-korando-g1,3.2 I6,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-korando-g1,2.9 Diesel I5,,,https://en.wikipedia.org/wiki/SsangYong_Korando,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-lanos-g1,1.3,,,,can't confirm,2027-01-02,No source found with engine years.
 daewoo-lanos-g1,1.5,,,,can't confirm,2027-01-02,No source found with engine years.
 daewoo-lanos-g1,1.6,,,,can't confirm,2027-01-02,No source found with engine years.
-daewoo-matiz-g1,0.8,,,https://de.wikipedia.org/wiki/Daewoo_Matiz,can't confirm,2027-01-04,Source lists the engines without usable years.
-daewoo-matiz-g1,1.0,,,https://de.wikipedia.org/wiki/Daewoo_Matiz,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-musso-g1,2.3,,,https://de.wikipedia.org/wiki/SsangYong_Musso,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-musso-g1,3.2 I6,,,https://de.wikipedia.org/wiki/SsangYong_Musso,can't confirm,2027-01-02,Source lists the engines without usable years.
 daewoo-musso-g1,2.9 Diesel I5,,,https://de.wikipedia.org/wiki/SsangYong_Musso,can't confirm,2027-01-02,Source lists the engines without usable years.
@@ -156,10 +95,6 @@ fiat-idea-g1,1.2,,,https://en.wikipedia.org/wiki/Fiat_Idea,can't confirm,2027-01
 fiat-idea-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Idea,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-idea-g1,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Idea,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-idea-g1,1.9 JTD,,,https://en.wikipedia.org/wiki/Fiat_Idea,can't confirm,2027-01-02,Source lists the engines without usable years.
-fiat-linea-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Linea,can't confirm,2027-01-02,Source lists the engines without usable years.
-fiat-linea-g1,1.4 T-Jet,,,https://en.wikipedia.org/wiki/Fiat_Linea,can't confirm,2027-01-02,Source lists the engines without usable years.
-fiat-linea-g1,1.8 E.torQ,,,https://en.wikipedia.org/wiki/Fiat_Linea,can't confirm,2027-01-02,Source lists the engines without usable years.
-fiat-linea-g1,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Linea,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-multipla-g1,1.6,,,https://en.wikipedia.org/wiki/Fiat_Multipla,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-multipla-g1,1.9 JTD,,,https://en.wikipedia.org/wiki/Fiat_Multipla,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-palio-g1,1.0 FIRE,,,https://en.wikipedia.org/wiki/Fiat_Palio,can't confirm,2027-01-02,Source lists the engines without usable years.
@@ -169,11 +104,6 @@ fiat-palio-g1,1.8,,,https://en.wikipedia.org/wiki/Fiat_Palio,can't confirm,2027-
 fiat-strada-g1,1.4,,,https://en.wikipedia.org/wiki/Fiat_Strada,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-strada-g1,1.8,,,https://en.wikipedia.org/wiki/Fiat_Strada,can't confirm,2027-01-02,Source lists the engines without usable years.
 fiat-strada-g1,1.7 TD,,,https://en.wikipedia.org/wiki/Fiat_Strada,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-c-max-g1,1.6,,,https://en.wikipedia.org/wiki/Ford_C-Max,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-c-max-g1,1.8,,,https://en.wikipedia.org/wiki/Ford_C-Max,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-c-max-g1,2.0,,,https://en.wikipedia.org/wiki/Ford_C-Max,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-c-max-g1,1.6 TDCi,,,https://en.wikipedia.org/wiki/Ford_C-Max,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-c-max-g1,2.0 TDCi,,,https://en.wikipedia.org/wiki/Ford_C-Max,can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-contour-g1,2.0 Zetec,,,https://en.wikipedia.org/wiki/Ford_Contour,can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-contour-g1,2.5 Duratec V6,,,https://en.wikipedia.org/wiki/Ford_Contour,can't confirm,2027-01-04,Source lists the engines without usable years.
 ford-contour-g1,2.5 SVT V6,,,https://en.wikipedia.org/wiki/Ford_Contour,can't confirm,2027-01-04,Source lists the engines without usable years.
@@ -185,18 +115,69 @@ ford-edge-g1,2.0 EcoBoost,2011,2014,https://en.wikipedia.org/wiki/Ford_Edge,fixe
 ford-escape-g2,2.5,,,https://en.wikipedia.org/wiki/Ford_Escape,can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-escape-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Escape,can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-escape-g2,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Escape,can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-escort-europe-g6,1.3,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-escort-europe-g6,1.6 Zetec,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-escort-europe-g6,1.8 Zetec,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-02,Source lists the engines without usable years.
-ford-escort-europe-g6,1.8 TD,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-explorer-g4,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Ford_Explorer,can't confirm,2027-01-02,Source lists the engines without usable years.
 ford-explorer-g4,4.6 3V V8,,,https://en.wikipedia.org/wiki/Ford_Explorer,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g7,4.0 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g7,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g7,5.6 V8 Tickford,,,https://en.wikipedia.org/wiki/Ford_Falcon_(AU),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g9,4.0 I6,,,https://en.wikipedia.org/wiki/Ford_Falcon_(FG),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g9,4.0 Turbo XR6T,,,https://en.wikipedia.org/wiki/Ford_Falcon_(FG),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-falcon-au-g9,5.0 Supercharged V8,,,https://en.wikipedia.org/wiki/Ford_Falcon_(FG),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-flex-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Ford_Flex,can't confirm,2027-01-02,EcoBoost is a 2010 model; not clear if it was sold in 2009.
+ford-flex-g1,3.5 EcoBoost,,,https://en.wikipedia.org/wiki/Ford_Flex,can't confirm,2027-01-02,EcoBoost is a 2010 model; not clear if it was sold in 2009.
+ford-galaxy-g2,2.0,,,https://de.wikipedia.org/wiki/Ford_Galaxy,can't confirm,2027-01-02,The source does not list the 5-cylinder.
+ford-galaxy-g2,2.0 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_Galaxy,can't confirm,2027-01-02,The source does not list the 5-cylinder.
+ford-galaxy-g2,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_Galaxy,can't confirm,2027-01-02,The source does not list the 5-cylinder.
+ford-galaxy-g2,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Galaxy,can't confirm,2027-01-02,The source does not list the 5-cylinder.
+ford-mustang-g5,4.0 V6,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation),no change needed,,Regular engines dated. The GT500 needs its own entry before its power can be checked.
+ford-mustang-g5,3.7 V6,2011,2014,https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation),confirmed,,Regular engines dated. The GT500 needs its own entry before its power can be checked.
+ford-mustang-g5,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation),no change needed,,Regular engines dated. The GT500 needs its own entry before its power can be checked.
+ford-mustang-g5,5.0 Coyote,2011,2014,https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation),confirmed,,Regular engines dated. The GT500 needs its own entry before its power can be checked.
+ford-mustang-g5,5.8 Supercharged Shelby GT500,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fifth_generation),can't confirm,2027-01-02,Regular engines dated. The GT500 needs its own entry before its power can be checked.
+ford-puma-g1,1.4 Zetec,,,https://en.wikipedia.org/wiki/Ford_Puma_(sport_compact),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-puma-g1,1.7 Zetec,,,https://en.wikipedia.org/wiki/Ford_Puma_(sport_compact),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-puma-g1,1.7 Racing Puma,,,https://en.wikipedia.org/wiki/Ford_Puma_(sport_compact),can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-connect-g1,1.8 TDCi,,,https://en.wikipedia.org/wiki/Ford_Transit_Connect,can't confirm,2027-01-02,Our record covers two generations (2002–2013 and 2012 on); split it first.
+ford-transit-connect-g1,2.0,,,https://en.wikipedia.org/wiki/Ford_Transit_Connect,can't confirm,2027-01-02,Our record covers two generations (2002–2013 and 2012 on); split it first.
+ford-transit-connect-g1,2.5,,,https://en.wikipedia.org/wiki/Ford_Transit_Connect,can't confirm,2027-01-02,Our record covers two generations (2002–2013 and 2012 on); split it first.
+ford-transit-connect-g1,1.5 EcoBlue,,,https://en.wikipedia.org/wiki/Ford_Transit_Connect,can't confirm,2027-01-02,Our record covers two generations (2002–2013 and 2012 on); split it first.
+ford-transit-g3,2.0,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g3,2.9 V6,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-04,Source lists the engines without usable years.
+ford-transit-g3,2.5 Diesel,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g3,2.5 Turbo Diesel,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g6,2.3,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g6,2.0 TDCi,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g6,2.4 TDCi,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-02,Source lists the engines without usable years.
+ford-transit-g6,3.2 TDCi,,,https://en.wikipedia.org/wiki/Ford_Transit,can't confirm,2027-01-05,Source lists the engines without usable years.
+gmc-safari-g1,2.5 I4,1985,1990,https://en.wikipedia.org/wiki/Chevrolet_Astro,fixed,2027-01-02,4-cylinder dropped after 1990. Same van as the Astro.
+gmc-safari-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Astro,no change needed,,4-cylinder dropped after 1990. Same van as the Astro.
 gmc-savana-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,6.0 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,6.6 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,2.8 Duramax,2017,2022,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
 gmc-savana-g1,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Express,fixed,2027-01-02,2.8 Duramax sold 2017–2022 only.
+holden-barina-g1,1.0 Suzuki I3,,,https://en.wikipedia.org/wiki/Holden_Barina,can't confirm,2027-01-04,Our record covers several generations (1985–2018); split it first.
+holden-barina-g1,1.4,,,https://en.wikipedia.org/wiki/Holden_Barina,can't confirm,2027-01-02,Our record covers several generations (1985–2018); split it first.
+holden-barina-g1,1.6,,,https://en.wikipedia.org/wiki/Holden_Barina,can't confirm,2027-01-02,Our record covers several generations (1985–2018); split it first.
+holden-colorado-g1,3.0 TD,,,https://en.wikipedia.org/wiki/Holden_Colorado,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-colorado-g1,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Colorado,can't confirm,2027-01-08,Source lists the engines without usable years.
+holden-commodore-g3,3.8 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VT),can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-commodore-g3,3.8 Supercharged V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VT),can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-commodore-g3,3.6 Alloytec V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VT),can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-commodore-g3,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VT),can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-commodore-g3,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VT),can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-rodeo-g1,2.6,,,https://en.wikipedia.org/wiki/Holden_Rodeo,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-rodeo-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Holden_Rodeo,can't confirm,2027-01-04,Source lists the engines without usable years.
+holden-rodeo-g1,2.8 TD,,,https://en.wikipedia.org/wiki/Holden_Rodeo,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-statesman-caprice-g2,3.8 V6,,,https://en.wikipedia.org/wiki/Holden_Caprice,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-statesman-caprice-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Caprice,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-statesman-caprice-g2,5.7 LS1 V8,,,https://en.wikipedia.org/wiki/Holden_Caprice,can't confirm,2027-01-02,Source lists the engines without usable years.
+holden-statesman-caprice-g2,6.0 LS2 V8,,,https://en.wikipedia.org/wiki/Holden_Caprice,can't confirm,2027-01-02,Source lists the engines without usable years.
+honda-civic-g8,1.8 R18,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
+honda-civic-g8,2.0 K20 Si,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
+honda-civic-g8,1.3 IMA Hybrid,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
+honda-civic-g8,2.2 i-CTDi,,,https://de.wikipedia.org/wiki/Honda_Civic_8._Generation,can't confirm,2027-01-02,Source lists the engines without usable years.
 nissan-nv200-g1,1.6 HR16DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,2.0 MR20DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
@@ -265,7 +246,7 @@ fiat-panda-g1,1.3 Diesel,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change ne
 ford-econoline-e-series-g4,4.9 I6,1992,1996,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,4.2 V6,1997,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-22,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_E-Series,no change needed,,"6-cylinders ended in 2003, diesels in 2010."
-ford-econoline-e-series-g4,6.8 V10,1997,2019,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-09-23,"6-cylinders ended in 2003, diesels in 2010."
+ford-econoline-e-series-g4,6.8 V10,1997,2019,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,7.3 Godzilla V8,2021,now,https://en.wikipedia.org/wiki/Ford_E-Series,confirmed,,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,7.3 Power Stroke,1995,2003,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
 ford-econoline-e-series-g4,7.3 IDI Diesel V8,1992,1994,https://en.wikipedia.org/wiki/Ford_E-Series,fixed,2027-01-11,"6-cylinders ended in 2003, diesels in 2010."
@@ -278,6 +259,10 @@ alfa-romeo-147-g1,1.6 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_147,
 alfa-romeo-147-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_147,no change needed,,The V6 was only in the 2002–05 GTA.
 alfa-romeo-147-g1,3.2 V6 GTA,2002,2005,https://en.wikipedia.org/wiki/Alfa_Romeo_147,fixed,2027-01-17,The V6 was only in the 2002–05 GTA.
 alfa-romeo-147-g1,1.9 JTD,,,https://en.wikipedia.org/wiki/Alfa_Romeo_147,no change needed,,The V6 was only in the 2002–05 GTA.
+alfa-romeo-gt-g1,1.8 Twin Spark,,,https://de.wikipedia.org/wiki/Alfa_Romeo_GT,no change needed,,V6 ended 06/2007.
+alfa-romeo-gt-g1,2.0 JTS,,,https://de.wikipedia.org/wiki/Alfa_Romeo_GT,no change needed,,V6 ended 06/2007.
+alfa-romeo-gt-g1,3.2 V6,2003,2007,https://de.wikipedia.org/wiki/Alfa_Romeo_GT,fixed,2027-01-17,V6 ended 06/2007.
+alfa-romeo-gt-g1,1.9 JTDm,,,https://de.wikipedia.org/wiki/Alfa_Romeo_GT,no change needed,,V6 ended 06/2007.
 alpina-d3-g1,2.0 Bi-Turbo Diesel,2008,2013,https://en.wikipedia.org/wiki/Alpina,confirmed,,The 147 kW D3 ended in 2008.
 alpina-d3-g1,2.0 D3 Diesel,2005,2008,https://en.wikipedia.org/wiki/Alpina,fixed,2027-01-17,The 147 kW D3 ended in 2008.
 audi-a3-g2,1.6,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,The 3.2 ended in 2009; the S3 is a separate version.
@@ -291,11 +276,18 @@ buick-lucerne-g1,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Buick_Lucerne,
 chrysler-pt-cruiser-g1,2.4,,,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,no change needed,,High Output engine dropped for 2008.
 chrysler-pt-cruiser-g1,2.4 Turbo,,,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,no change needed,,High Output engine dropped for 2008.
 chrysler-pt-cruiser-g1,2.4 Turbo High Output,2003,2007,https://en.wikipedia.org/wiki/Chrysler_PT_Cruiser,fixed,2027-01-17,High Output engine dropped for 2008.
+citroen-c8-g1,2.0,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
+citroen-c8-g1,3.0 V6,2002,2005,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),fixed,2027-01-17,V6 sold 2002–2005.
+citroen-c8-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
+citroen-c8-g1,2.2 HDi,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
 fiat-punto-g2,1.2,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,1.8 HGT ended 01/2006.
 fiat-punto-g2,1.8 HGT,1999,2006,https://en.wikipedia.org/wiki/Fiat_Punto,fixed,2027-01-17,1.8 HGT ended 01/2006.
 fiat-punto-g2,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,1.8 HGT ended 01/2006.
 fiat-punto-g2,1.9 JTD,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,1.8 HGT ended 01/2006.
 fiat-punto-g2,1.4 16V,2003,2006,https://en.wikipedia.org/wiki/Fiat_Punto,confirmed,,1.8 HGT ended 01/2006.
+fiat-ulysse-g1,2.0,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
+fiat-ulysse-g1,3.0 V6,2002,2005,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),fixed,2027-01-17,V6 sold 2002–2005.
+fiat-ulysse-g1,2.0 JTD,,,https://de.wikipedia.org/wiki/Eurovan_(PSA%2FFiat),no change needed,,V6 sold 2002–2005.
 ford-crown-victoria-g2,4.6 Modular V8,2001,2012,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,confirmed,,200 hp version 1998–2000; 220 hp and up after that.
 ford-crown-victoria-g2,4.6 Modular V8 (1998–2000),1998,2000,https://en.wikipedia.org/wiki/Ford_Crown_Victoria,fixed,2027-01-17,200 hp version 1998–2000; 220 hp and up after that.
 chevrolet-impala-g9,3.5 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Impala,no change needed,,The V8 ended in 2009.
@@ -308,16 +300,31 @@ chevrolet-c-k-g4,7.4 454 V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fou
 chevrolet-c-k-g4,6.5 Turbo Diesel V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
 ford-expedition-g3,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_Expedition,no change needed,,V8 only until the 2015 EcoBoost.
 ford-expedition-g3,3.5 EcoBoost,2015,2017,https://en.wikipedia.org/wiki/Ford_Expedition,fixed,2027-02-01,V8 only until the 2015 EcoBoost.
+ford-f-150-g12,3.7 V6,2011,2014,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),fixed,2027-02-01,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-f-150-g12,3.5 EcoBoost,2011,2014,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),fixed,2027-02-01,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-f-150-g12,5.0 Coyote,2011,2014,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),confirmed,,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-f-150-g12,6.2 V8,2010,2014,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),fixed,2027-04-02,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-f-150-g12,5.4 V8,2009,2010,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),confirmed,,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-f-150-g12,4.6 V8,2009,2010,https://en.wikipedia.org/wiki/Ford_F-Series_(twelfth_generation),confirmed,,V8 only until the 2011 V6s; 6.2 from 2010.
+ford-territory-g1,4.0 I6,,,https://en.wikipedia.org/wiki/Ford_Territory_(Australia),no change needed,,Diesel V6 came with the 2011 SZ model.
+ford-territory-g1,4.0 Turbo,,,https://en.wikipedia.org/wiki/Ford_Territory_(Australia),no change needed,,Diesel V6 came with the 2011 SZ model.
+ford-territory-g1,2.7 V6 Diesel,2011,2016,https://en.wikipedia.org/wiki/Ford_Territory_(Australia),fixed,2027-02-01,Diesel V6 came with the 2011 SZ model.
 cadillac-eldorado-g10,4.9 V8,1992,1993,https://en.wikipedia.org/wiki/Cadillac_Eldorado,fixed,2027-02-10,The 200 hp engine ended in 1993.
 cadillac-eldorado-g10,4.6 Northstar V8,,,https://en.wikipedia.org/wiki/Cadillac_Eldorado,no change needed,,The 200 hp engine ended in 1993.
+dacia-sandero-g1,1.2,,,https://de.wikipedia.org/wiki/Dacia_Sandero,no change needed,,The only engine over 100 hp came in 2012.
+dacia-sandero-g1,1.4,,,https://de.wikipedia.org/wiki/Dacia_Sandero,no change needed,,The only engine over 100 hp came in 2012.
+dacia-sandero-g1,1.6,,,https://de.wikipedia.org/wiki/Dacia_Sandero,no change needed,,The only engine over 100 hp came in 2012.
+dacia-sandero-g1,1.5 dCi,,,https://de.wikipedia.org/wiki/Dacia_Sandero,no change needed,,The only engine over 100 hp came in 2012.
+dacia-sandero-g1,1.6 16V,2012,2012,https://de.wikipedia.org/wiki/Dacia_Sandero,fixed,2027-02-10,The only engine over 100 hp came in 2012.
+ford-escort-europe-g6,1.3,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),no change needed,,Nothing over 100 hp after 1998.
+ford-escort-europe-g6,1.6 Zetec,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),no change needed,,Nothing over 100 hp after 1998.
+ford-escort-europe-g6,1.8 Zetec,1996,1998,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),fixed,2027-02-10,Nothing over 100 hp after 1998.
+ford-escort-europe-g6,1.8 TD,,,https://en.wikipedia.org/wiki/Ford_Escort_(Europe),no change needed,,Nothing over 100 hp after 1998.
 audi-tt-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,VR6 from 2003.
 audi-tt-g1,3.2 VR6,2003,2006,https://en.wikipedia.org/wiki/Audi_TT,fixed,2027-02-11,VR6 from 2003.
 chevrolet-tracker-g1,1.6,,,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),no change needed,,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.0,1999,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-03-28,V6 2002–2004; the 2.0 came with the 1999 redesign.
 chevrolet-tracker-g1,2.5 V6,2002,2004,https://en.wikipedia.org/wiki/Chevrolet_Tracker_(Americas),fixed,2027-02-11,V6 2002–2004; the 2.0 came with the 1999 redesign.
-fiat-ulysse-g1,2.0,,,https://en.wikipedia.org/wiki/Eurovans,no change needed,,V6 added in 2003; end year taken from the car's own production.
-fiat-ulysse-g1,3.0 V6,2003,2010,https://en.wikipedia.org/wiki/Eurovans,fixed,2027-02-11,V6 added in 2003; end year taken from the car's own production.
-fiat-ulysse-g1,2.0 JTD,,,https://en.wikipedia.org/wiki/Eurovans,no change needed,,V6 added in 2003; end year taken from the car's own production.
 alfa-romeo-145-146-g1,1.6 Boxer,1994,1997,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,fixed,2027-02-15,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,2.0 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,no change needed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
 alfa-romeo-145-146-g1,1.9 JTD,1999,2000,https://en.wikipedia.org/wiki/Alfa_Romeo_145_and_146,confirmed,,Boxers ended in 1997; the last engine under 100 hp in 1999.
@@ -337,14 +344,35 @@ bmw-x5-g1,4.8is V8,2004,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,20
 bmw-x5-g1,3.0 Diesel,2001,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2027-03-15,Only the 282 hp V8 before 2000.
 bmw-x5-g1,4.4 V8 N62,2003,2006,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2028-11-04,Only the 282 hp V8 before 2000.
 bmw-x5-g1,4.6is V8,2001,2003,https://en.wikipedia.org/wiki/BMW_X5_(E53),fixed,2028-11-04,Only the 282 hp V8 before 2000.
+daewoo-matiz-g1,0.8,,,https://en.wikipedia.org/wiki/Chevrolet_Spark,no change needed,,4-cylinder introduced in 2002.
+daewoo-matiz-g1,1.0,2002,2005,https://en.wikipedia.org/wiki/Chevrolet_Spark,fixed,2027-03-15,4-cylinder introduced in 2002.
 bmw-x5-g2,3.0,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,35i 3.0,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),confirmed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,4.8i V8,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,50i 4.4 V8,2011,2013,https://en.wikipedia.org/wiki/BMW_X5_(E70),fixed,2027-04-02,Nothing over 400 hp before the xDrive50i.
 bmw-x5-g2,3.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_X5_(E70),no change needed,,Nothing over 400 hp before the xDrive50i.
+ford-super-duty-g2,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,Nothing over 400 hp before the 6.7 diesel.
+ford-super-duty-g2,6.2 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,Nothing over 400 hp before the 6.7 diesel.
+ford-super-duty-g2,6.8 V10,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,Nothing over 400 hp before the 6.7 diesel.
+ford-super-duty-g2,6.4 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,Nothing over 400 hp before the 6.7 diesel.
+ford-super-duty-g2,6.7 Power Stroke,2011,2016,https://en.wikipedia.org/wiki/Ford_Super_Duty,fixed,2027-04-02,Nothing over 400 hp before the 6.7 diesel.
+holden-commodore-g4,3.0 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,The 408 hp LS3 came in 2015.
+holden-commodore-g4,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,The 408 hp LS3 came in 2015.
+holden-commodore-g4,6.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,The 408 hp LS3 came in 2015.
+holden-commodore-g4,6.2 LS3 V8,2015,2017,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),fixed,2027-04-02,The 408 hp LS3 came in 2015.
+holden-ute-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,"The 408 hp LS3 came in 2015, as on the Commodore."
+holden-ute-g2,6.0 V8,,,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),no change needed,,"The 408 hp LS3 came in 2015, as on the Commodore."
+holden-ute-g2,6.2 LS3 V8,2015,2017,https://en.wikipedia.org/wiki/Holden_Commodore_(VF),fixed,2027-04-02,"The 408 hp LS3 came in 2015, as on the Commodore."
 audi-a2-g1,1.4,,,https://en.wikipedia.org/wiki/Audi_A2,no change needed,,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.6 FSI,2002,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-05-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.4 TDI,2000,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-06-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
+citroen-berlingo-g1,1.4,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,The only engine over 100 hp came in 2001.
+citroen-berlingo-g1,1.6,2001,2008,https://de.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,fixed,2027-05-25,The only engine over 100 hp came in 2001.
+citroen-berlingo-g1,1.9 Diesel,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,The only engine over 100 hp came in 2001.
+citroen-berlingo-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Berlingo,no change needed,,The only engine over 100 hp came in 2001.
+ford-fiesta-g4,1.25 Zetec-SE,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,no change needed,,The only engine over 100 hp came in 2000.
+ford-fiesta-g4,1.6 Zetec,2000,2001,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,fixed,2027-05-25,The only engine over 100 hp came in 2000.
+ford-fiesta-g4,1.8 Diesel,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9996,no change needed,,The only engine over 100 hp came in 2000.
 alfa-romeo-156-g1,1.8 Twin Spark,,,https://en.wikipedia.org/wiki/Alfa_Romeo_156,no change needed,,Nothing over 192 PS before the 2002 GTA.
 alfa-romeo-156-g1,2.0 JTS,,,https://en.wikipedia.org/wiki/Alfa_Romeo_156,no change needed,,Nothing over 192 PS before the 2002 GTA.
 alfa-romeo-156-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_156,no change needed,,Nothing over 192 PS before the 2002 GTA.
@@ -366,6 +394,16 @@ bmw-z3-g1,1.8,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i 
 bmw-z3-g1,1.9,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i came in 2000. The Z3 M has its own entry.
 bmw-z3-g1,2.8,,,https://en.wikipedia.org/wiki/BMW_Z3,no change needed,,The 3.0i came in 2000. The Z3 M has its own entry.
 bmw-z3-g1,3.0,2000,2002,https://en.wikipedia.org/wiki/BMW_Z3,fixed,2027-06-07,The 3.0i came in 2000. The Z3 M has its own entry.
+ford-galaxy-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_Galaxy,no change needed,,The 204 PS V6 came in 2000.
+ford-galaxy-g1,2.3,,,https://de.wikipedia.org/wiki/Ford_Galaxy,no change needed,,The 204 PS V6 came in 2000.
+ford-galaxy-g1,2.8 VR6,1995,2000,https://de.wikipedia.org/wiki/Ford_Galaxy,confirmed,,The 204 PS V6 came in 2000.
+ford-galaxy-g1,1.9 TDI,,,https://de.wikipedia.org/wiki/Ford_Galaxy,no change needed,,The 204 PS V6 came in 2000.
+ford-galaxy-g1,2.8 VR6 24V,2000,2006,https://de.wikipedia.org/wiki/Ford_Galaxy,fixed,2027-06-07,The 204 PS V6 came in 2000.
+ford-ranger-g3,2.3 Duratec,,,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),no change needed,,The 207 hp V6 came in 2001.
+ford-ranger-g3,2.5,,,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),no change needed,,The 207 hp V6 came in 2001.
+ford-ranger-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),no change needed,,The 207 hp V6 came in 2001.
+ford-ranger-g3,4.0 V6,2001,2012,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),fixed,2027-06-07,The 207 hp V6 came in 2001.
+ford-ranger-g3,4.0 OHV V6,1998,2000,https://en.wikipedia.org/wiki/Ford_Ranger_(Americas),confirmed,,The 207 hp V6 came in 2001.
 chevrolet-silverado-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
@@ -374,10 +412,21 @@ chevrolet-silverado-g1,6.6 Duramax,2001,2006,https://en.wikipedia.org/wiki/Chevr
 chevrolet-silverado-g1,8.1 V8,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,6.0 V8 High Output,2004,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
+gmc-sierra-g2,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,6.0 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,6.6 Duramax,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2027-06-27,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,8.1 V8,2001,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,6.0 V8 High Output,2004,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
+gmc-sierra-g2,5.3 V8 L33,2005,2006,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),fixed,2028-11-04,Same truck as the Silverado: nothing over 300 hp and no diesel before 2001.
 citroen-c3-g2,1.0 VTi,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.2 PureTech,2012,2016,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,fixed,2027-07-26,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.6 VTi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
 citroen-c3-g2,1.6 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_C3,no change needed,,3-cylinder engines from 11/2012.
+ford-fiesta-g6,1.25,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,no change needed,,3-cylinder from 09/2012.
+ford-fiesta-g6,1.0 EcoBoost,2012,2017,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,fixed,2027-07-26,3-cylinder from 09/2012.
+ford-fiesta-g6,1.6 TDCi,,,https://de.wikipedia.org/wiki/Ford_Fiesta_%E2%80%9909,no change needed,,3-cylinder from 09/2012.
 dodge-b-series-ram-van-g1,3.7 Slant-6,1971,1987,https://en.wikipedia.org/wiki/Dodge_Ram_Van,fixed,2027-08-02,The V6 replaced the Slant-6 for 1988.
 dodge-b-series-ram-van-g1,3.9 V6,1988,2003,https://en.wikipedia.org/wiki/Dodge_Ram_Van,fixed,,The V6 replaced the Slant-6 for 1988.
 dodge-b-series-ram-van-g1,5.2 318 V8,,,https://en.wikipedia.org/wiki/Dodge_Ram_Van,no change needed,,The V6 replaced the Slant-6 for 1988.
@@ -424,6 +473,7 @@ alfa-romeo-spider-g3,1.75 TBi,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_a
 alfa-romeo-spider-g3,2.2 JTS,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
 alfa-romeo-spider-g3,3.2 JTS V6,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
 alfa-romeo-spider-g3,2.4 JTDm,,,https://en.wikipedia.org/wiki/Alfa_Romeo_Brera_and_Spider,no change needed,,Every type of engine ran to 2010.
+ariel-atom-g3,(none listed),,,https://de.wikipedia.org/wiki/Ariel_Atom,no change needed,,4-cylinder throughout; the V8 Atom 500 is a separate car.
 audi-a3-g1,1.6,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
 audi-a3-g1,1.8T,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
 audi-a3-g1,1.9 TDI,,,https://en.wikipedia.org/wiki/Audi_A3,no change needed,,Each power band and fuel was sold in both decades.
@@ -441,15 +491,34 @@ audi-a5-g1,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Ea
 audi-a5-g1,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
 audi-a5-g1,3.2 FSI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
 audi-a5-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_A5,no change needed,,Each engine type and power band was sold in both decades.
+audi-a6-allroad-g2,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
+audi-a6-allroad-g2,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
+audi-a6-allroad-g2,4.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
+audi-a6-allroad-g2,2.7 TDI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
+audi-a6-allroad-g2,3.0 TDI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"Uses the A6's engines: V6 to 2011, V8 to 11/2010."
 audi-a6-g2,1.8T,,,https://en.wikipedia.org/wiki/Audi_A6,no change needed,,V8 and 230 PS 2.7 T both from 1999.
 audi-a6-g2,2.7 Biturbo,,,https://en.wikipedia.org/wiki/Audi_A6,no change needed,,V8 and 230 PS 2.7 T both from 1999.
 audi-a6-g2,4.2 V8,,,https://en.wikipedia.org/wiki/Audi_A6,no change needed,,V8 and 230 PS 2.7 T both from 1999.
 audi-a6-g2,2.5 TDI,,,https://en.wikipedia.org/wiki/Audi_A6,no change needed,,V8 and 230 PS 2.7 T both from 1999.
+audi-a6-g3,2.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a6-g3,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a6-g3,3.0 TFSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a6-g3,4.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a6-g3,2.7 TDI,,,https://de.wikipedia.org/wiki/Audi_A6_C6,no change needed,,"4-cylinder and V6 to 2011, V8 to 11/2010."
+audi-a8-g2,3.2 FSI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
+audi-a8-g2,4.2 V8,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
+audi-a8-g2,6.0 W12,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
+audi-a8-g2,3.0 TDI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
+audi-a8-g2,4.2 TDI,,,https://de.wikipedia.org/wiki/Audi_A8_D3,no change needed,,"V6, V8 and W12 all sold to 07/2010."
 audi-q7-g1,3.6 FSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,4.2 FSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,3.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,3.0 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
 audi-q7-g1,6.0 V12 TDI,,,https://en.wikipedia.org/wiki/Audi_Q7,no change needed,,"V6, V8 and V12 all sold in both decades."
+audi-tt-g2,1.8 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
+audi-tt-g2,2.0 TFSI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
+audi-tt-g2,3.2 VR6,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
+audi-tt-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/Audi_TT,no change needed,,"V6 2006–2010; 1.8 from 2007, diesel from 2008."
 bmw-1-series-coupe-convertible-g1,128i 3.0,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-coupe-convertible-g1,135i N54,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
 bmw-1-series-coupe-convertible-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/BMW_1_Series_(E87),no change needed,,4 and 6-cylinder engines sold in both decades.
@@ -519,9 +588,20 @@ chevrolet-silverado-g2,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Sil
 chevrolet-tahoe-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
 chevrolet-tahoe-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,V8 only; hybrid 2008–2013.
+chrysler-300-g1,2.7 V6,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
+chrysler-300-g1,3.5 V6,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
+chrysler-300-g1,5.7 Hemi V8,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
+chrysler-300-g1,6.1 Hemi SRT8,,,https://de.wikipedia.org/wiki/Chrysler_300_(2004),no change needed,,V8s sold 2004–2010.
 chrysler-concorde-g2,2.7 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
 chrysler-concorde-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
 chrysler-concorde-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Chrysler_Concorde,no change needed,,The 200 and 225 hp engines were both there in 1998.
+chrysler-sebring-g4,2.4,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
+chrysler-sebring-g4,2.7 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
+chrysler-sebring-g4,3.5 V6,,,https://de.wikipedia.org/wiki/Chrysler_Sebring,no change needed,,"2.4, 2.7 V6 and 3.5 V6 all sold to 2010."
+chrysler-town-and-country-g4,3.3 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),no change needed,,The 175 and 197 hp V6s were sold to 2010.
+chrysler-town-and-country-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),no change needed,,The 175 and 197 hp V6s were sold to 2010.
+chrysler-town-and-country-g4,4.0 V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),no change needed,,The 175 and 197 hp V6s were sold to 2010.
+chrysler-town-and-country-g4,3.6 Pentastar V6,,,https://en.wikipedia.org/wiki/Chrysler_Town_%26_Country_(minivan),no change needed,,The 175 and 197 hp V6s were sold to 2010.
 citroen-c1-g1,1.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
 citroen-c1-g1,1.4 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C1,no change needed,,"Diesel sold 2005–2010, petrol throughout."
 citroen-c4-g1,1.4,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C4,no change needed,,Petrol and diesel 4-cylinders in both decades.
@@ -539,6 +619,9 @@ citroen-c5-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change n
 citroen-c5-g2,2.0 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
 citroen-c5-g2,3.0 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C5,no change needed,,"V6 and over 200 hp in both decades (3.0 to 2009, 3.0 HDi from 2009)."
+citroen-saxo-g1,1.1,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
+citroen-saxo-g1,1.6 VTS 16V,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
+citroen-saxo-g1,1.5 Diesel,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Saxo,no change needed,,Every engine range sold to 2003.
 citroen-xantia-g1,1.8,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
 citroen-xantia-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
 citroen-xantia-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_Xantia,no change needed,,"4-cylinder, V6, petrol and diesel sold in both decades."
@@ -548,6 +631,15 @@ citroen-xm-g1,2.0,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change need
 citroen-xm-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
 citroen-xm-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
 citroen-xm-g1,2.1 Turbo Diesel,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_XM,no change needed,,"4-cylinder, V6, petrol and diesel sold in all three decades."
+citroen-xsara-g1,1.4,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara,no change needed,,"Petrol, diesel and 101+ hp engines in both decades."
+citroen-xsara-g1,2.0 16V VTS,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara,no change needed,,"Petrol, diesel and 101+ hp engines in both decades."
+citroen-xsara-g1,1.9 Diesel,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara,no change needed,,"Petrol, diesel and 101+ hp engines in both decades."
+citroen-xsara-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara,no change needed,,"Petrol, diesel and 101+ hp engines in both decades."
+citroen-xsara-picasso-g1,1.6,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
+citroen-xsara-picasso-g1,1.8,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
+citroen-xsara-picasso-g1,2.0,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
+citroen-xsara-picasso-g1,2.0 HDi,,,https://de.wikipedia.org/wiki/Citro%C3%ABn_Xsara_Picasso,no change needed,,Petrol and diesel 4-cylinders throughout.
+daewoo-gentra-g1,1.5,,,https://en.wikipedia.org/wiki/Daewoo_Kalos,no change needed,,One engine.
 daewoo-winstorm-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"Same car as the Captiva; 4-cylinder, V6 and diesel all to 2011."
 daewoo-winstorm-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"Same car as the Captiva; 4-cylinder, V6 and diesel all to 2011."
 daewoo-winstorm-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"Same car as the Captiva; 4-cylinder, V6 and diesel all to 2011."
@@ -595,6 +687,10 @@ fiat-grande-punto-punto-g3,1.4,,,https://en.wikipedia.org/wiki/Fiat_Punto,no cha
 fiat-grande-punto-punto-g3,1.4 T-Jet,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
 fiat-grande-punto-punto-g3,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
 fiat-grande-punto-punto-g3,1.9 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Punto,no change needed,,Petrol and diesel 4-cylinders in both decades.
+fiat-linea-g1,1.4,,,https://de.wikipedia.org/wiki/Fiat_Linea,no change needed,,"1.4, T-Jet and diesel all sold from 2007."
+fiat-linea-g1,1.4 T-Jet,,,https://de.wikipedia.org/wiki/Fiat_Linea,no change needed,,"1.4, T-Jet and diesel all sold from 2007."
+fiat-linea-g1,1.8 E.torQ,,,https://de.wikipedia.org/wiki/Fiat_Linea,no change needed,,"1.4, T-Jet and diesel all sold from 2007."
+fiat-linea-g1,1.3 Multijet,,,https://de.wikipedia.org/wiki/Fiat_Linea,no change needed,,"1.4, T-Jet and diesel all sold from 2007."
 fiat-marea-g1,1.6,,,https://de.wikipedia.org/wiki/Fiat_Marea,no change needed,,"4 and 5-cylinders, petrol and diesel, to late 2000 or later."
 fiat-marea-g1,2.0 20V I5,,,https://de.wikipedia.org/wiki/Fiat_Marea,no change needed,,"4 and 5-cylinders, petrol and diesel, to late 2000 or later."
 fiat-marea-g1,2.4 TD I5,,,https://de.wikipedia.org/wiki/Fiat_Marea,no change needed,,"4 and 5-cylinders, petrol and diesel, to late 2000 or later."
@@ -606,189 +702,100 @@ fiat-panda-g2,1.3 Multijet,,,https://en.wikipedia.org/wiki/Fiat_Panda,no change 
 fiat-sedici-g1,1.6,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,1.9 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
 fiat-sedici-g1,2.0 Multijet,,,https://en.wikipedia.org/wiki/Suzuki_SX4,no change needed,,Same car as the SX4; petrol and diesel in both decades.
+ford-c-max-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
+ford-c-max-g1,1.8,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
+ford-c-max-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
+ford-c-max-g1,1.6 TDCi,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
+ford-c-max-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_C-MAX,no change needed,,Petrol and diesel 4-cylinders to 09/2010.
 ford-explorer-g2,4.0 OHV V6,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
 ford-explorer-g2,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
 ford-explorer-g2,5.0 V8,,,https://en.wikipedia.org/wiki/Ford_Explorer,no change needed,,"V6 and V8, both over 200 hp, in both decades."
+ford-explorer-sport-trac-g1,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Ford_Explorer_Sport_Trac,no change needed,,V6 and V8 both sold 2007–2010.
+ford-explorer-sport-trac-g1,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Explorer_Sport_Trac,no change needed,,V6 and V8 both sold 2007–2010.
+ford-f-150-g10,4.2 V6,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
+ford-f-150-g10,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
+ford-f-150-g10,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_F-Series_(tenth_generation),no change needed,,Every engine range sold in both decades.
+ford-focus-g1,1.4,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
+ford-focus-g1,1.6,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
+ford-focus-g1,2.0 Zetec,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
+ford-focus-g1,1.8 TDCi,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,All engines sold to 08/2004. Diesel added to the car's fuels: sold from 1999.
+ford-focus-g2,1.4,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g2,1.6,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g2,2.0,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g2,2.5 Turbo ST,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g2,1.6 TDCi,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-focus-g2,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Focus,no change needed,,"All engines, the 5-cylinder ST included, sold to 11/2010."
+ford-fusion-g1,2.3,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
+ford-fusion-g1,2.5,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
+ford-fusion-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
+ford-fusion-g1,3.5 V6 Sport,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
+ford-fusion-g1,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Ford_Fusion_(Americas),no change needed,,Hybrid and 3.5 V6 went on sale in 2009.
+ford-ka-g2,1.2 Fire,,,https://de.wikipedia.org/wiki/Ford_Ka,no change needed,,4-cylinders under 100 hp only.
+ford-ka-g2,1.3 TDCi,,,https://de.wikipedia.org/wiki/Ford_Ka,no change needed,,4-cylinders under 100 hp only.
+ford-kuga-g1,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_Kuga,no change needed,,Both engines sold 2008–2012.
+ford-kuga-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Kuga,no change needed,,Both engines sold 2008–2012.
+ford-mondeo-g2,1.8,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,Every engine sold to 10/2000.
+ford-mondeo-g2,2.0,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,Every engine sold to 10/2000.
+ford-mondeo-g2,2.5 ST200 V6,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,Every engine sold to 10/2000.
+ford-mondeo-g2,1.8 TD,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,Every engine sold to 10/2000.
+ford-mondeo-g4,1.6,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mondeo-g4,2.0,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mondeo-g4,2.0 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mondeo-g4,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mondeo-g4,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_Mondeo,no change needed,,5-cylinder to 11/2010.
+ford-mustang-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
+ford-mustang-g4,4.6 V8,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
+ford-mustang-g4,4.6 Supercharged Cobra,,,https://en.wikipedia.org/wiki/Ford_Mustang_(fourth_generation),no change needed,,Each power band was sold in both decades.
+ford-s-max-g1,2.0,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
+ford-s-max-g1,2.0 EcoBoost,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
+ford-s-max-g1,2.5 Turbo I5,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
+ford-s-max-g1,2.0 TDCi,,,https://de.wikipedia.org/wiki/Ford_S-MAX,no change needed,,5-cylinder 05/2006–04/2010; 240 PS 4-cylinder after that.
+ford-super-duty-g1,5.4 V8,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
+ford-super-duty-g1,6.8 V10,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
+ford-super-duty-g1,7.3 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
+ford-super-duty-g1,6.0 Power Stroke,,,https://en.wikipedia.org/wiki/Ford_Super_Duty,no change needed,,"V8, V10 and diesel from 1999."
 ford-taurus-sho-g2,3.0 Yamaha V6,1992,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
 ford-taurus-sho-g2,3.2 Yamaha V6,1993,1995,https://en.wikipedia.org/wiki/Ford_SHO_V6_engine,confirmed,,3.2 sold 1993–1995 with the automatic.
+gmc-canyon-g1,2.8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
+gmc-canyon-g1,3.5 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
+gmc-canyon-g1,3.7 I5,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
+gmc-canyon-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Colorado,no change needed,,"Same truck as the Colorado; 4, 5 and 8-cylinder engines in both decades."
+gmc-sierra-g3,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+gmc-sierra-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+gmc-sierra-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+gmc-sierra-g3,6.2 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+gmc-sierra-g3,6.6 Duramax,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(second_generation),no change needed,,Every power band and fuel sold in both decades.
+gmc-yukon-g3,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
+gmc-yukon-g3,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
+gmc-yukon-g3,6.2 Denali V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
+gmc-yukon-g3,6.0 Hybrid V8,,,https://en.wikipedia.org/wiki/Chevrolet_Tahoe,no change needed,,"405 hp from 2009, hybrid from 2008."
+holden-captiva-g1,2.4,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
+holden-captiva-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
+holden-captiva-g1,3.2 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
+holden-captiva-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Captiva,no change needed,,"4-cylinder, V6 and diesel in both decades."
+holden-cruze-g1,1.8,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
+holden-cruze-g1,1.4 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
+holden-cruze-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
+holden-cruze-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Chevrolet_Cruze,no change needed,,Petrol and diesel 4-cylinders throughout.
+holden-jackaroo-g2,3.2 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,Petrol V6 and diesel 4-cylinder in both decades.
+holden-jackaroo-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,Petrol V6 and diesel 4-cylinder in both decades.
+holden-jackaroo-g2,3.0 TD,,,https://en.wikipedia.org/wiki/Isuzu_Trooper,no change needed,,Petrol V6 and diesel 4-cylinder in both decades.
+holden-statesman-caprice-g3,3.6 V6,,,https://en.wikipedia.org/wiki/Holden_Caprice_(WM),no change needed,,V6 and V8 in both decades.
+holden-statesman-caprice-g3,6.0 V8,,,https://en.wikipedia.org/wiki/Holden_Caprice_(WM),no change needed,,V6 and V8 in both decades.
+honda-accord-g6,2.3 F23,,,https://de.wikipedia.org/wiki/Honda_Accord_6._Generation,no change needed,,All engines sold 1998–2002.
+honda-accord-g6,3.0 J30 V6,,,https://de.wikipedia.org/wiki/Honda_Accord_6._Generation,no change needed,,All engines sold 1998–2002.
+honda-accord-g8,2.4 K24,,,https://de.wikipedia.org/wiki/Honda_Accord_8._Generation,no change needed,,Petrol and diesel both to 2015.
+honda-accord-g8,3.5 J35 V6,,,https://de.wikipedia.org/wiki/Honda_Accord_8._Generation,no change needed,,Petrol and diesel both to 2015.
+honda-accord-g8,2.2 i-DTEC,,,https://de.wikipedia.org/wiki/Honda_Accord_8._Generation,no change needed,,Petrol and diesel both to 2015.
+honda-civic-g6,1.6 D16,,,https://de.wikipedia.org/wiki/Honda_Civic_6._Generation,no change needed,,All engines sold to 12/2000.
+honda-civic-g6,1.6 B16A VTEC,,,https://de.wikipedia.org/wiki/Honda_Civic_6._Generation,no change needed,,All engines sold to 12/2000.
+honda-civic-g6,1.8 B18,,,https://de.wikipedia.org/wiki/Honda_Civic_6._Generation,no change needed,,All engines sold to 12/2000.
+honda-civic-type-r-g3,2.0 K20A,,,https://en.wikipedia.org/wiki/Honda_Civic_Type_R,no change needed,,One engine.
+honda-cr-v-g3,2.0,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
+honda-cr-v-g3,2.4,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
+honda-cr-v-g3,2.2 i-CTDi,,,https://de.wikipedia.org/wiki/Honda_CR-V,no change needed,,Petrol and diesel 4-cylinders in both decades.
 mercedes-benz-190-e-2-3-16-g1,2.3-16,1984,1988,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
 mercedes-benz-190-e-2-3-16-g1,2.5-16,1988,1993,https://en.wikipedia.org/wiki/Mercedes-Benz_W201,confirmed,,2.3-16 09/1984–06/1988; 2.5-16 07/1988–08/1993.
-ford-explorer-sport-trac-g1,4.0 SOHC V6,,,,to check,2027-01-02,
-ford-explorer-sport-trac-g1,4.6 V8,,,,to check,2027-01-02,
-ford-f-150-g10,4.2 V6,,,,to check,2027-01-02,
-ford-f-150-g10,4.6 V8,,,,to check,2027-01-02,
-ford-f-150-g10,5.4 V8,,,,to check,2027-01-02,
-ford-f-150-g12,3.7 V6,,,,to check,2027-01-02,
-ford-f-150-g12,3.5 EcoBoost,,,,to check,2027-01-02,
-ford-f-150-g12,5.0 Coyote,,,,to check,2027-01-02,
-ford-f-150-g12,6.2 V8,,,,to check,2027-01-02,
-ford-f-150-g12,5.4 V8,,,,to check,2027-01-02,
-ford-falcon-au-g7,4.0 I6,,,,to check,2027-01-02,
-ford-falcon-au-g7,5.0 V8,,,,to check,2027-01-02,
-ford-falcon-au-g7,5.6 V8 Tickford,,,,to check,2027-01-02,
-ford-falcon-au-g9,4.0 I6,,,,to check,2027-01-02,
-ford-falcon-au-g9,4.0 Turbo XR6T,,,,to check,2027-01-02,
-ford-falcon-au-g9,5.0 Supercharged V8,,,,to check,2027-01-02,
-ford-fiesta-g4,1.25 Zetec-SE,,,,to check,2027-01-02,
-ford-fiesta-g4,1.6 Zetec,,,,to check,2027-01-02,
-ford-fiesta-g4,1.8 Diesel,,,,to check,2027-01-02,
-ford-fiesta-g6,1.25,,,,to check,2027-01-02,
-ford-fiesta-g6,1.0 EcoBoost,,,,to check,2027-01-05,
-ford-fiesta-g6,1.6 TDCi,,,,to check,2027-01-02,
-ford-flex-g1,3.5 V6,,,,to check,2027-01-02,
-ford-flex-g1,3.5 EcoBoost,,,,to check,2027-01-02,
-ford-focus-g1,1.4,,,,to check,2027-01-02,
-ford-focus-g1,1.6,,,,to check,2027-01-02,
-ford-focus-g1,2.0 Zetec,,,,to check,2027-01-02,
-ford-focus-g1,1.8 TDCi,,,,to check,2027-01-02,
-ford-focus-g2,1.4,,,,to check,2027-01-02,
-ford-focus-g2,1.6,,,,to check,2027-01-02,
-ford-focus-g2,2.0,,,,to check,2027-01-02,
-ford-focus-g2,2.5 Turbo ST,,,,to check,2027-01-02,
-ford-focus-g2,1.6 TDCi,,,,to check,2027-01-02,
-ford-focus-g2,2.0 TDCi,,,,to check,2027-01-02,
-ford-fusion-g1,2.3,,,,to check,2027-01-02,
-ford-fusion-g1,2.5,,,,to check,2027-01-02,
-ford-fusion-g1,3.0 V6,,,,to check,2027-01-02,
-ford-fusion-g1,3.5 V6 Sport,,,,to check,2027-01-02,
-ford-fusion-g1,2.5 Hybrid,,,,to check,2027-01-02,
-ford-galaxy-g1,2.0,,,,to check,2027-01-02,
-ford-galaxy-g1,2.3,,,,to check,2027-01-02,
-ford-galaxy-g1,2.8 VR6,,,,to check,2027-01-02,
-ford-galaxy-g1,1.9 TDI,,,,to check,2027-01-02,
-ford-galaxy-g2,2.0,,,,to check,2027-01-02,
-ford-galaxy-g2,2.0 EcoBoost,,,,to check,2027-01-02,
-ford-galaxy-g2,2.5 Turbo I5,,,,to check,2027-01-02,
-ford-galaxy-g2,2.0 TDCi,,,,to check,2027-01-02,
-ford-ka-g2,1.2 Fire,,,,to check,2027-01-02,
-ford-ka-g2,1.3 TDCi,,,,to check,2027-01-02,
-ford-kuga-g1,2.5 Turbo I5,,,,to check,2027-01-08,
-ford-kuga-g1,2.0 TDCi,,,,to check,2027-01-02,
-ford-mondeo-g2,1.8,,,,to check,2027-01-02,
-ford-mondeo-g2,2.0,,,,to check,2027-01-02,
-ford-mondeo-g2,2.5 ST200 V6,,,,to check,2027-01-02,
-ford-mondeo-g2,1.8 TD,,,,to check,2027-01-02,
-ford-mondeo-g4,1.6,,,,to check,2027-01-02,
-ford-mondeo-g4,2.0,,,,to check,2027-01-02,
-ford-mondeo-g4,2.0 EcoBoost,,,,to check,2027-01-02,
-ford-mondeo-g4,2.5 Turbo I5,,,,to check,2027-01-02,
-ford-mondeo-g4,2.0 TDCi,,,,to check,2027-01-02,
-ford-mustang-g4,3.8 V6,,,,to check,2027-01-02,
-ford-mustang-g4,4.6 V8,,,,to check,2027-01-02,
-ford-mustang-g4,4.6 Supercharged Cobra,,,,to check,2027-01-02,
-ford-mustang-g5,4.0 V6,,,,to check,2027-01-02,
-ford-mustang-g5,3.7 V6,,,,to check,2027-01-02,
-ford-mustang-g5,4.6 V8,,,,to check,2027-01-02,
-ford-mustang-g5,5.0 Coyote,,,,to check,2027-01-02,
-ford-mustang-g5,5.8 Supercharged Shelby GT500,,,,to check,2027-01-02,
-ford-puma-g1,1.4 Zetec,,,,to check,2027-01-02,
-ford-puma-g1,1.7 Zetec,,,,to check,2027-01-02,
-ford-puma-g1,1.7 Racing Puma,,,,to check,2027-01-02,
-ford-ranger-g3,2.3 Duratec,,,,to check,2027-01-02,
-ford-ranger-g3,2.5,,,,to check,2027-01-02,
-ford-ranger-g3,3.0 V6,,,,to check,2027-01-02,
-ford-ranger-g3,4.0 V6,,,,to check,2027-01-02,
-ford-s-max-g1,2.0,,,,to check,2027-01-02,
-ford-s-max-g1,2.0 EcoBoost,,,,to check,2027-01-02,
-ford-s-max-g1,2.5 Turbo I5,,,,to check,2027-01-02,
-ford-s-max-g1,2.0 TDCi,,,,to check,2027-01-02,
-ford-super-duty-g1,5.4 V8,,,,to check,2027-01-02,
-ford-super-duty-g1,6.8 V10,,,,to check,2027-01-02,
-ford-super-duty-g1,7.3 Power Stroke,,,,to check,2027-01-02,
-ford-super-duty-g1,6.0 Power Stroke,,,,to check,2027-01-02,
-ford-super-duty-g2,5.4 V8,,,,to check,2027-01-02,
-ford-super-duty-g2,6.2 V8,,,,to check,2027-01-02,
-ford-super-duty-g2,6.8 V10,,,,to check,2027-01-02,
-ford-super-duty-g2,6.4 Power Stroke,,,,to check,2027-01-02,
-ford-super-duty-g2,6.7 Power Stroke,,,,to check,2027-01-02,
-ford-territory-g1,4.0 I6,,,,to check,2027-01-02,
-ford-territory-g1,4.0 Turbo,,,,to check,2027-01-02,
-ford-territory-g1,2.7 V6 Diesel,,,,to check,2027-01-02,
-ford-transit-connect-g1,1.8 TDCi,,,,to check,2027-01-02,
-ford-transit-connect-g1,2.0,,,,to check,2027-01-02,
-ford-transit-connect-g1,2.5,,,,to check,2027-01-02,
-ford-transit-connect-g1,1.5 EcoBlue,,,,to check,2027-01-02,
-ford-transit-g3,2.0,,,,to check,2027-01-02,
-ford-transit-g3,2.9 V6,,,,to check,2027-01-04,
-ford-transit-g3,2.5 Diesel,,,,to check,2027-01-02,
-ford-transit-g3,2.5 Turbo Diesel,,,,to check,2027-01-02,
-ford-transit-g6,2.3,,,,to check,2027-01-02,
-ford-transit-g6,2.0 TDCi,,,,to check,2027-01-02,
-ford-transit-g6,2.4 TDCi,,,,to check,2027-01-02,
-ford-transit-g6,3.2 TDCi,,,,to check,2027-01-05,
-gmc-canyon-g1,2.8,,,,to check,2027-01-02,
-gmc-canyon-g1,3.5 I5,,,,to check,2027-01-02,
-gmc-canyon-g1,3.7 I5,,,,to check,2027-01-02,
-gmc-canyon-g1,5.3 V8,,,,to check,2027-01-02,
-gmc-safari-g1,2.5 I4,,,,to check,2027-01-02,
-gmc-safari-g1,4.3 V6,,,,to check,2027-01-04,
-gmc-sierra-g2,4.3 V6,,,,to check,2027-01-02,
-gmc-sierra-g2,4.8 V8,,,,to check,2027-01-02,
-gmc-sierra-g2,5.3 V8,,,,to check,2027-01-02,
-gmc-sierra-g2,6.0 V8,,,,to check,2027-01-02,
-gmc-sierra-g2,6.6 Duramax,,,,to check,2027-01-02,
-gmc-sierra-g3,4.3 V6,,,,to check,2027-01-02,
-gmc-sierra-g3,4.8 V8,,,,to check,2027-01-02,
-gmc-sierra-g3,5.3 V8,,,,to check,2027-01-02,
-gmc-sierra-g3,6.2 V8,,,,to check,2027-01-02,
-gmc-sierra-g3,6.6 Duramax,,,,to check,2027-01-02,
-gmc-yukon-g3,4.8 V8,,,,to check,2027-01-02,
-gmc-yukon-g3,5.3 V8,,,,to check,2027-01-02,
-gmc-yukon-g3,6.2 Denali V8,,,,to check,2027-01-02,
-gmc-yukon-g3,6.0 Hybrid V8,,,,to check,2027-01-02,
-holden-barina-g1,1.0 Suzuki I3,,,,to check,2027-01-04,
-holden-barina-g1,1.4,,,,to check,2027-01-02,
-holden-barina-g1,1.6,,,,to check,2027-01-02,
-holden-captiva-g1,2.4,,,,to check,2027-01-02,
-holden-captiva-g1,3.0 V6,,,,to check,2027-01-02,
-holden-captiva-g1,3.2 V6,,,,to check,2027-01-02,
-holden-captiva-g1,2.2 Diesel,,,,to check,2027-01-02,
-holden-colorado-g1,3.0 TD,,,,to check,2027-01-02,
-holden-colorado-g1,3.6 V6,,,,to check,2027-01-08,
-holden-commodore-g3,3.8 V6,,,,to check,2027-01-02,
-holden-commodore-g3,3.8 Supercharged V6,,,,to check,2027-01-02,
-holden-commodore-g3,3.6 Alloytec V6,,,,to check,2027-01-02,
-holden-commodore-g3,5.7 LS1 V8,,,,to check,2027-01-02,
-holden-commodore-g3,6.0 LS2 V8,,,,to check,2027-01-02,
-holden-commodore-g4,3.0 V6,,,,to check,2027-01-02,
-holden-commodore-g4,3.6 V6,,,,to check,2027-01-02,
-holden-commodore-g4,6.0 V8,,,,to check,2027-01-02,
-holden-commodore-g4,6.2 LS3 V8,,,,to check,2027-01-02,
-holden-cruze-g1,1.8,,,,to check,2027-01-02,
-holden-cruze-g1,1.4 Turbo,,,,to check,2027-01-02,
-holden-cruze-g1,1.6 Turbo,,,,to check,2027-01-02,
-holden-cruze-g1,2.0 Diesel,,,,to check,2027-01-02,
-holden-jackaroo-g2,3.2 V6,,,,to check,2027-01-02,
-holden-jackaroo-g2,3.5 V6,,,,to check,2027-01-02,
-holden-jackaroo-g2,3.0 TD,,,,to check,2027-01-02,
-holden-rodeo-g1,2.6,,,,to check,2027-01-02,
-holden-rodeo-g1,3.2 V6,,,,to check,2027-01-04,
-holden-rodeo-g1,2.8 TD,,,,to check,2027-01-02,
-holden-statesman-caprice-g2,3.8 V6,,,,to check,2027-01-02,
-holden-statesman-caprice-g2,3.6 V6,,,,to check,2027-01-02,
-holden-statesman-caprice-g2,5.7 LS1 V8,,,,to check,2027-01-02,
-holden-statesman-caprice-g2,6.0 LS2 V8,,,,to check,2027-01-02,
-holden-statesman-caprice-g3,3.6 V6,,,,to check,2027-01-02,
-holden-statesman-caprice-g3,6.0 V8,,,,to check,2027-01-02,
-holden-ute-g2,3.6 V6,,,,to check,2027-01-02,
-holden-ute-g2,6.0 V8,,,,to check,2027-01-02,
-holden-ute-g2,6.2 LS3 V8,,,,to check,2027-01-02,
-honda-accord-g6,2.3 F23,,,,to check,2027-01-02,
-honda-accord-g6,3.0 J30 V6,,,,to check,2027-01-04,
-honda-accord-g8,2.4 K24,,,,to check,2027-01-02,
-honda-accord-g8,3.5 J35 V6,,,,to check,2027-01-02,
-honda-accord-g8,2.2 i-DTEC,,,,to check,2027-01-02,
-honda-civic-g6,1.6 D16,,,,to check,2027-01-02,
-honda-civic-g6,1.6 B16A VTEC,,,,to check,2027-01-02,
-honda-civic-g6,1.8 B18,,,,to check,2027-01-02,
-honda-civic-g8,1.8 R18,,,,to check,2027-01-02,
-honda-civic-g8,2.0 K20 Si,,,,to check,2027-01-02,
-honda-civic-g8,1.3 IMA Hybrid,,,,to check,2027-01-02,
-honda-civic-g8,2.2 i-CTDi,,,,to check,2027-01-02,
-honda-civic-type-r-g3,2.0 K20A,,,,to check,2027-01-02,
-honda-cr-v-g3,2.0,,,,to check,2027-01-02,
-honda-cr-v-g3,2.4,,,,to check,2027-01-02,
-honda-cr-v-g3,2.2 i-CTDi,,,,to check,2027-01-02,
 honda-crosstour-g1,2.4,,,,to check,2027-01-02,
 honda-crosstour-g1,3.5 V6,,,,to check,2027-01-02,
 honda-fit-jazz-g2,1.3,,,,to check,2027-01-02,

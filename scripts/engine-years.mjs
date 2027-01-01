@@ -12,6 +12,7 @@
  * against the source: an engine missing from our list makes a right answer wrong.
  */
 import fs from "node:fs";
+import { parseCsv, toCsv } from "./lib/csv.mjs";
 import { validateCar } from "./lib/curation.mjs";
 import { answersSquare, engineMatches, ENGINE_TYPES, MATCH, PAUSED_TYPES, VALUES } from "./grid-params.mjs";
 
@@ -21,24 +22,6 @@ const read = (f) => JSON.parse(fs.readFileSync(f, "utf8"));
 const now = new Date();
 const today = [now.getFullYear(), now.getMonth() + 1, now.getDate()].map((n) => String(n).padStart(2, "0")).join("-");
 
-export function parseCsv(text) {
-  const rows = [[""]];
-  let quoted = false;
-  for (let i = 0; i < text.length; i++) {
-    const ch = text[i], row = rows.at(-1);
-    if (quoted) {
-      if (ch !== '"') row[row.length - 1] += ch;
-      else if (text[i + 1] === '"') row[row.length - 1] += text[++i];
-      else quoted = false;
-    } else if (ch === '"') quoted = true;
-    else if (ch === ",") row.push("");
-    else if (ch === "\n") rows.push([""]);
-    else if (ch !== "\r") row[row.length - 1] += ch;
-  }
-  const [head, ...body] = rows.filter((r) => r.length > 1);
-  return body.map((r) => Object.fromEntries(head.map((h, i) => [h, r[i]])));
-}
-const cell = (v) => (/[",\n]/.test(v ?? "") ? `"${v.replaceAll('"', '""')}"` : (v ?? ""));
 const key = (r) => `${r.car}|${r.engine}`;
 
 // Upcoming squares that cross a decade with an engine clue, soonest first.
@@ -79,7 +62,7 @@ function save(cars, rows) {
   for (const r of kept) if (r["next board date affected"] && (first.get(r.car) ?? "9") > r["next board date affected"]) first.set(r.car, r["next board date affected"]);
   const open = new Set(kept.filter((r) => r.status === "to check").map((r) => r.car));
   kept.sort((a, b) => open.has(a.car) - open.has(b.car) || (first.get(a.car) ?? "9").localeCompare(first.get(b.car) ?? "9") || a.car.localeCompare(b.car));
-  fs.writeFileSync(TRACKER, [HEAD, ...kept.map((r) => HEAD.map((h) => r[h]))].map((r) => r.map(cell).join(",")).join("\n") + "\n");
+  fs.writeFileSync(TRACKER, toCsv(HEAD, kept));
   if (fs.existsSync(DOC)) {
     const count = (s) => kept.filter((r) => r.status === s);
     const lines = ["| Status | Cars | Engines |", "|---|---|---|", ...["fixed", "confirmed", "no change needed", "can't confirm", "to check"].map((s) => `| ${s} | ${new Set(count(s).map((r) => r.car)).size} | ${count(s).length} |`),
