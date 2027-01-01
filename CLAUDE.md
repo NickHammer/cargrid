@@ -133,7 +133,9 @@ boards still use these types, so they stay in `MATCH`.
 Engine data does not need a source link. **Never match the import to our cars by
 id**: our `mercedes-benz-s-class-g4` is its `-g5`. Match make, model and years.
 An engine that belongs to a version with its own record (911 GT3, Golf GTI)
-stays off the base car.
+stays off the base car, and so does one from a version left out on purpose
+(AMG, OPC, SVR). `docs/IMPORT-REVIEW.md` says which; read it before widening a
+car's power or engines.
 
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.

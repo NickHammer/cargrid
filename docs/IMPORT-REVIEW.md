@@ -2005,3 +2005,20 @@ Ten of the 35 parked cars found a correct photo (3,782 cars live, 25 still parke
 - `saleen-s1-g1`: only a race-liveried car. `saleen-s351-g1`: only convertibles, or coupes not named as S351.
 - `hennessey-exorcist-g1`: bonnet open and a tent pole across the car in both photos. Its years are also wrong: launched 2017, final edition announced October 2023.
 - `pontiac-tempest-g3`, `lincoln-continental-g6`: only two-doors. `datsun-810-g1`: only a wagon.
+
+## Power ranges against the import, 2027-01-01
+
+139 cars had a narrower power range than the import. 99 have a note above, and
+nearly all of those are performance versions left off on purpose. **Read those
+notes before widening a car**: a batch that day put AMG and V12 engines back on
+eight of them and had to be reversed.
+
+Of the 40 with no note, 18 were corrected (Wikipedia, or a manufacturer or spec
+source where it was silent), as were the S-Type g2 and Optima g3, whose notes
+were about other things. The rest stay as they are: performance versions
+(Caliber SRT-4, HHR SS, Taurus SHO, G8/Solstice/Torrent GXP, F430 Scuderia, Juke
+and Patrol Nismo, XKR, Agera R/RS) or figures not confirmed (Maverick 82 hp,
+Bronco 205 hp, Maxima diesel 80 hp, Impreza 89 hp, first RAV4 178 hp).
+
+Also checked: the Oldsmobile Bravada g3 and
+Isuzu i-Series never had a V8.

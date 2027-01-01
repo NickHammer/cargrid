@@ -9133,8 +9133,7 @@
       "2010s"
     ],
     "engine_layouts": [
-      "V8",
-      "V12"
+      "V8"
     ],
     "body_style": "Coupe",
     "also_body_styles": [
@@ -9145,11 +9144,10 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 380,
-    "power_output_hp_max": 565,
+    "power_output_hp_max": 430,
     "power_output_ranges": [
       "301-400",
-      "401-500",
-      "501-600"
+      "401-500"
     ],
     "transmission": [
       "Manual",
@@ -9168,12 +9166,6 @@
         "displacement_cc": 4735,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.9 V12",
-        "cylinders": 12,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 5935
       }
     ],
     "engine_position": "Front-engine"
@@ -9194,8 +9186,7 @@
       "2020s"
     ],
     "engine_layouts": [
-      "V8",
-      "V12"
+      "V8"
     ],
     "body_style": "Coupe",
     "also_body_styles": [
@@ -9205,10 +9196,9 @@
       "RWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 470,
-    "power_output_hp_max": 690,
+    "power_output_hp_min": 503,
+    "power_output_hp_max": 671,
     "power_output_ranges": [
-      "401-500",
       "501-600",
       "601-700"
     ],
@@ -9230,12 +9220,6 @@
         "displacement_cc": 3982,
         "cylinders": 8,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "5.2 V12 Twin-turbo",
-        "cylinders": 12,
-        "aspiration": "Turbocharged",
-        "displacement_cc": 5204
       }
     ]
   },
@@ -10259,12 +10243,6 @@
       {
         "name": "1.6 TDI",
         "displacement_cc": 1598,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "S1 2.0 TFSI",
-        "displacement_cc": 1984,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       }
@@ -12573,12 +12551,6 @@
         "displacement_cc": 2771,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "S2 2.2 20V Turbo",
-        "displacement_cc": 2226,
-        "cylinders": 5,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -39003,9 +38975,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 185,
-    "power_output_hp_max": 185,
+    "power_output_hp_max": 264,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -39395,12 +39368,6 @@
         "displacement_cc": 2384,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 Turbo SS",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -42219,10 +42186,11 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 200,
-    "power_output_hp_max": 285,
+    "power_output_hp_max": 345,
     "power_output_ranges": [
       "101-200",
-      "201-300"
+      "201-300",
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -43209,9 +43177,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 180,
-    "power_output_hp_max": 200,
+    "power_output_hp_max": 255,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -43633,7 +43602,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 270,
-    "power_output_hp_max": 395,
+    "power_output_hp_max": 302,
     "power_output_ranges": [
       "201-300",
       "301-400"
@@ -43661,12 +43630,6 @@
         "cylinders": 8,
         "aspiration": "Naturally aspirated",
         "displacement_cc": 5328
-      },
-      {
-        "name": "6.0 SS V8",
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 5967
       }
     ]
   },
@@ -54886,12 +54849,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.4 Turbo SRT-4",
-        "displacement_cc": 2360,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.0 VW Diesel",
         "displacement_cc": 1968,
         "cylinders": 4,
@@ -56761,7 +56718,7 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 175,
-    "power_output_hp_max": 245,
+    "power_output_hp_max": 250,
     "power_output_ranges": [
       "101-200",
       "201-300"
@@ -68616,7 +68573,7 @@
       "AWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 130,
+    "power_output_hp_min": 127,
     "power_output_hp_max": 200,
     "power_output_ranges": [
       "101-200"
@@ -73442,9 +73399,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 262,
-    "power_output_hp_max": 262,
+    "power_output_hp_max": 365,
     "power_output_ranges": [
-      "201-300"
+      "201-300",
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -73499,9 +73457,10 @@
       "FWD"
     ],
     "car_class": "Hatchback",
-    "power_output_hp_min": 107,
+    "power_output_hp_min": 74,
     "power_output_hp_max": 130,
     "power_output_ranges": [
+      "0-100",
       "101-200"
     ],
     "transmission": [
@@ -76546,12 +76505,6 @@
         "displacement_cc": 4951,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.2 Supercharged GTD",
-        "displacement_cc": 5163,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -78226,12 +78179,6 @@
       {
         "name": "3.8 V6",
         "displacement_cc": 3797,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.0 SHO Yamaha V6",
-        "displacement_cc": 2986,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
       }
@@ -85382,12 +85329,6 @@
         "name": "3.0 J30 V6",
         "displacement_cc": 2997,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.2 H22 Type R",
-        "displacement_cc": 2157,
-        "cylinders": 4,
         "aspiration": "Naturally aspirated"
       }
     ]
@@ -101453,10 +101394,11 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 148,
-    "power_output_hp_max": 296,
+    "power_output_hp_max": 305,
     "power_output_ranges": [
       "101-200",
-      "201-300"
+      "201-300",
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -101670,8 +101612,7 @@
     "engine_layouts": [
       "Inline-4",
       "V6",
-      "Inline-6",
-      "V8"
+      "Inline-6"
     ],
     "body_style": "SUV",
     "drivetrain": [
@@ -101680,13 +101621,11 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 161,
-    "power_output_hp_max": 567,
+    "power_output_hp_max": 398,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500",
-      "501-600"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -101728,12 +101667,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "5.0 Supercharged SVR V8",
-        "cylinders": 8,
-        "aspiration": "Supercharged",
-        "displacement_cc": 5000
-      },
-      {
         "name": "3.0 Ingenium I6 MHEV",
         "displacement_cc": 2996,
         "cylinders": 6,
@@ -101772,12 +101705,11 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 296,
-    "power_output_hp_max": 567,
+    "power_output_hp_max": 488,
     "power_output_ranges": [
       "201-300",
       "301-400",
-      "401-500",
-      "501-600"
+      "401-500"
     ],
     "transmission": [
       "Automatic",
@@ -102155,7 +102087,7 @@
       "RWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 240,
+    "power_output_hp_min": 207,
     "power_output_hp_max": 281,
     "power_output_ranges": [
       "201-300"
@@ -102164,7 +102096,8 @@
       "Automatic"
     ],
     "fuel_type": [
-      "Gasoline"
+      "Gasoline",
+      "Diesel"
     ],
     "pop_culture": null,
     "price_at_launch_usd": 42500,
@@ -102183,12 +102116,6 @@
         "displacement_cc": 3996,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "4.2 Supercharged R V8",
-        "displacement_cc": 4196,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       },
       {
         "name": "2.7 TDV6",
@@ -102343,8 +102270,7 @@
     ],
     "engine_layouts": [
       "Inline-4",
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -102353,13 +102279,11 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 161,
-    "power_output_hp_max": 592,
+    "power_output_hp_max": 375,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500",
-      "501-600"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -102392,12 +102316,6 @@
         "displacement_cc": 1999,
         "cylinders": 4,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "5.0 Supercharged Project 8 V8",
-        "cylinders": 8,
-        "aspiration": "Supercharged",
-        "displacement_cc": 5000
       }
     ]
   },
@@ -102431,13 +102349,12 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 161,
-    "power_output_hp_max": 542,
+    "power_output_hp_max": 464,
     "power_output_ranges": [
       "101-200",
       "201-300",
       "301-400",
-      "401-500",
-      "501-600"
+      "401-500"
     ],
     "transmission": [
       "Automatic"
@@ -102463,12 +102380,6 @@
         "displacement_cc": 5000,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.0 Supercharged XFR-S V8",
-        "displacement_cc": 5000,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       },
       {
         "name": "3.0 TDV6",
@@ -103056,7 +102967,7 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 237,
-    "power_output_hp_max": 567,
+    "power_output_hp_max": 503,
     "power_output_ranges": [
       "201-300",
       "301-400",
@@ -103095,7 +103006,7 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "5.0 Supercharged XJR575 V8",
+        "name": "5.0 Supercharged V8",
         "displacement_cc": 5000,
         "cylinders": 8,
         "aspiration": "Supercharged"
@@ -103333,9 +103244,10 @@
     ],
     "car_class": "Coupe",
     "power_output_hp_min": 296,
-    "power_output_hp_max": 296,
+    "power_output_hp_max": 380,
     "power_output_ranges": [
-      "201-300"
+      "201-300",
+      "301-400"
     ],
     "transmission": [
       "Automatic"
@@ -103359,12 +103271,6 @@
         "displacement_cc": 5000,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "5.0 Supercharged XKR V8",
-        "displacement_cc": 5000,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
       }
     ],
     "engine_position": "Front-engine"
@@ -106849,12 +106755,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "1.6 Turbo GT",
-        "displacement_cc": 1591,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.6 CRDi",
         "displacement_cc": 1582,
         "cylinders": 4,
@@ -106919,12 +106819,6 @@
       {
         "name": "1.5 Turbo",
         "displacement_cc": 1482,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "1.6 Turbo GT",
-        "displacement_cc": 1591,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       },
@@ -107275,12 +107169,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "1.6 Turbo Koup",
-        "displacement_cc": 1591,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.6 CRDi",
         "displacement_cc": 1582,
         "cylinders": 4,
@@ -107348,12 +107236,6 @@
         "displacement_cc": 1999,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "1.6 Turbo GT",
-        "displacement_cc": 1591,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -107470,12 +107352,6 @@
         "displacement_cc": 2497,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.5 Turbo GT",
-        "displacement_cc": 2497,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       },
       {
         "name": "2.0 Hybrid",
@@ -107691,23 +107567,27 @@
       "2020s"
     ],
     "engine_layouts": [
-      "Inline-4"
+      "Inline-4",
+      "Electric"
     ],
     "body_style": "SUV",
     "drivetrain": [
       "FWD"
     ],
     "car_class": "SUV",
-    "power_output_hp_min": 139,
-    "power_output_hp_max": 139,
+    "power_output_hp_min": 134,
+    "power_output_hp_max": 201,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Automatic"
     ],
     "fuel_type": [
-      "Hybrid"
+      "Hybrid",
+      "Plug-in Hybrid",
+      "Electric"
     ],
     "pop_culture": null,
     "price_at_launch_usd": null,
@@ -107809,9 +107689,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 134,
-    "power_output_hp_max": 178,
+    "power_output_hp_max": 274,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -115558,14 +115439,13 @@
     ],
     "car_class": "Off-Road",
     "power_output_hp_min": 196,
-    "power_output_hp_max": 626,
+    "power_output_hp_max": 518,
     "power_output_ranges": [
       "101-200",
       "201-300",
       "301-400",
       "401-500",
-      "501-600",
-      "601-700"
+      "501-600"
     ],
     "transmission": [
       "Automatic"
@@ -115610,12 +115490,6 @@
         "cylinders": 8,
         "aspiration": "Supercharged",
         "displacement_cc": 5000
-      },
-      {
-        "name": "4.4 Twin-turbo Octa V8",
-        "cylinders": 8,
-        "aspiration": "Turbocharged",
-        "displacement_cc": 4395
       }
     ]
   },
@@ -124652,9 +124526,10 @@
       "RWD"
     ],
     "car_class": "Coupe",
-    "power_output_hp_min": 405,
-    "power_output_hp_max": 405,
+    "power_output_hp_min": 399,
+    "power_output_hp_max": 454,
     "power_output_ranges": [
+      "301-400",
       "401-500"
     ],
     "transmission": [
@@ -133805,21 +133680,9 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.3-16 Cosworth",
-        "displacement_cc": 2299,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
-      },
-      {
         "name": "2.6 I6",
         "displacement_cc": 2599,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.5-16 Evolution II",
-        "displacement_cc": 2463,
-        "cylinders": 4,
         "aspiration": "Naturally aspirated"
       },
       {
@@ -134357,12 +134220,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "A 35 AMG 2.0 Turbo",
-        "displacement_cc": 1991,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "A 250 e PHEV",
         "displacement_cc": 1332,
         "cylinders": 4,
@@ -134666,8 +134523,7 @@
       "Inline-4",
       "Inline-5",
       "Inline-6",
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Sedan",
     "also_body_styles": [
@@ -134678,12 +134534,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 74,
-    "power_output_hp_max": 302,
+    "power_output_hp_max": 194,
     "power_output_ranges": [
       "0-100",
-      "101-200",
-      "201-300",
-      "301-400"
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -134734,12 +134588,6 @@
         "displacement_cc": 2497,
         "cylinders": 5,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "C 43 AMG 4.3 V8",
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 4266
       }
     ]
   },
@@ -134760,8 +134608,7 @@
     "engine_layouts": [
       "Inline-4",
       "Inline-5",
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Sedan",
     "also_body_styles": [
@@ -134774,12 +134621,11 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 94,
-    "power_output_hp_max": 362,
+    "power_output_hp_max": 268,
     "power_output_ranges": [
       "0-100",
       "101-200",
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -134820,12 +134666,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "C 32 AMG Supercharged V6",
-        "displacement_cc": 3199,
-        "cylinders": 6,
-        "aspiration": "Supercharged"
-      },
-      {
         "name": "2.2 CDI",
         "displacement_cc": 2148,
         "cylinders": 4,
@@ -134836,12 +134676,6 @@
         "displacement_cc": 2987,
         "cylinders": 6,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "C 55 AMG V8",
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 5439
       }
     ]
   },
@@ -134993,12 +134827,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "C 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "C 350 e PHEV",
         "displacement_cc": 1991,
         "cylinders": 4,
@@ -135074,12 +134902,6 @@
       {
         "name": "2.0 Turbo MHEV",
         "displacement_cc": 1999,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "C 43 AMG 2.0 Turbo",
-        "displacement_cc": 1991,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       },
@@ -135223,18 +135045,6 @@
         "displacement_cc": 5513,
         "cylinders": 12,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "CL 55 AMG Supercharged V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
-        "name": "CL 65 AMG Twin-turbo V12",
-        "displacement_cc": 5980,
-        "cylinders": 12,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -135297,18 +135107,6 @@
       {
         "name": "5.5 Twin-turbo V12",
         "displacement_cc": 5513,
-        "cylinders": 12,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "CL 63 AMG V8",
-        "displacement_cc": 6208,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "CL 65 AMG Twin-turbo V12",
-        "displacement_cc": 5980,
         "cylinders": 12,
         "aspiration": "Turbocharged"
       }
@@ -135446,12 +135244,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "CLA 35 AMG 2.0 Turbo",
-        "displacement_cc": 1991,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "CLA 250 e PHEV",
         "displacement_cc": 1332,
         "cylinders": 4,
@@ -135582,12 +135374,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "CLE 53 AMG",
-        "displacement_cc": 2999,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.0 Diesel",
         "displacement_cc": 1993,
         "cylinders": 4,
@@ -135663,12 +135449,6 @@
       {
         "name": "4.3 V8",
         "displacement_cc": 4266,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "CLK 55 AMG V8",
-        "displacement_cc": 5439,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
@@ -135755,18 +135535,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "CLK 55 AMG V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "CLK 63 AMG V8",
-        "displacement_cc": 6208,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
         "name": "2.7 CDI I5",
         "displacement_cc": 2685,
         "cylinders": 5,
@@ -135838,18 +135606,6 @@
       {
         "name": "5.5 V8",
         "displacement_cc": 5461,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "CLS 55 AMG Supercharged V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
-        "name": "CLS 63 AMG V8",
-        "displacement_cc": 6208,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       },
@@ -135929,12 +135685,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "CLS 63 AMG Twin-turbo V8",
-        "displacement_cc": 5461,
-        "cylinders": 8,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.1 CDI",
         "displacement_cc": 2143,
         "cylinders": 4,
@@ -136001,12 +135751,6 @@
       },
       {
         "name": "3.0 Turbo I6 MHEV",
-        "displacement_cc": 2999,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "CLS 53 AMG",
         "displacement_cc": 2999,
         "cylinders": 6,
         "aspiration": "Turbocharged"
@@ -136148,12 +135892,6 @@
         "name": "3.2 I6",
         "displacement_cc": 3199,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "E 500 V8",
-        "displacement_cc": 4973,
-        "cylinders": 8,
         "aspiration": "Naturally aspirated"
       },
       {
@@ -136550,18 +136288,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "E 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "E 53 AMG",
-        "displacement_cc": 2999,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "E 300 e PHEV",
         "displacement_cc": 1991,
         "cylinders": 4,
@@ -136631,12 +136357,6 @@
       },
       {
         "name": "3.0 Turbo I6 MHEV",
-        "displacement_cc": 2999,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "E 53 AMG Hybrid PHEV",
         "displacement_cc": 2999,
         "cylinders": 6,
         "aspiration": "Turbocharged"
@@ -137158,8 +136878,7 @@
       "Inline-5",
       "Inline-6",
       "V6",
-      "V8",
-      "V12"
+      "V8"
     ],
     "body_style": "SUV",
     "also_body_styles": [
@@ -137170,15 +136889,13 @@
     ],
     "car_class": "Off-Road",
     "power_output_hp_min": 93,
-    "power_output_hp_max": 621,
+    "power_output_hp_max": 416,
     "power_output_ranges": [
       "0-100",
       "101-200",
       "201-300",
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700"
+      "401-500"
     ],
     "transmission": [
       "Manual",
@@ -137219,12 +136936,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "G 55 AMG Supercharged V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
         "name": "3.0 Turbodiesel I6",
         "displacement_cc": 2996,
         "cylinders": 6,
@@ -137235,12 +136946,6 @@
         "displacement_cc": 2987,
         "cylinders": 6,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "G 65 AMG Twin-turbo V12",
-        "cylinders": 12,
-        "aspiration": "Turbocharged",
-        "displacement_cc": 5980
       }
     ]
   },
@@ -137442,12 +137147,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "GL 63 AMG Twin-turbo V8",
-        "displacement_cc": 5461,
-        "cylinders": 8,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "3.0 BlueTEC V6",
         "displacement_cc": 2987,
         "cylinders": 6,
@@ -137507,12 +137206,6 @@
       },
       {
         "name": "2.0 Turbo",
-        "displacement_cc": 1991,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "GLA 45 AMG",
         "displacement_cc": 1991,
         "cylinders": 4,
         "aspiration": "Turbocharged"
@@ -137588,12 +137281,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "GLA 45 S AMG",
-        "displacement_cc": 1991,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "GLA 250 e PHEV",
         "displacement_cc": 1332,
         "cylinders": 4,
@@ -137663,12 +137350,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "GLB 35 AMG",
-        "displacement_cc": 1991,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.0 Diesel",
         "displacement_cc": 1950,
         "cylinders": 4,
@@ -137727,12 +137408,6 @@
         "name": "2.0 Turbo",
         "displacement_cc": 1991,
         "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "GLC 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
         "aspiration": "Turbocharged"
       },
       {
@@ -137803,12 +137478,6 @@
       {
         "name": "2.0 Turbo MHEV",
         "displacement_cc": 1999,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "GLC 43 AMG 2.0 Turbo",
-        "displacement_cc": 1991,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       },
@@ -137914,12 +137583,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "GLE 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "3.0 Diesel V6",
         "displacement_cc": 2987,
         "cylinders": 6,
@@ -137973,12 +137636,6 @@
     "powertrains": [
       {
         "name": "3.0 Turbo I6 MHEV",
-        "displacement_cc": 2999,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "GLE 53 AMG",
         "displacement_cc": 2999,
         "cylinders": 6,
         "aspiration": "Turbocharged"
@@ -138065,12 +137722,6 @@
         "name": "4.0 Twin-turbo V8 MHEV",
         "displacement_cc": 3982,
         "cylinders": 8,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "GLE 53 AMG",
-        "displacement_cc": 2999,
-        "cylinders": 6,
         "aspiration": "Turbocharged"
       },
       {
@@ -138320,12 +137971,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "ML 55 AMG V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
         "name": "2.7 CDI I5",
         "displacement_cc": 2685,
         "cylinders": 5,
@@ -138501,12 +138146,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "GLE 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "GLE 500 e PHEV",
         "displacement_cc": 2996,
         "cylinders": 6,
@@ -138659,12 +138298,6 @@
       {
         "name": "5.5 V8",
         "displacement_cc": 5461,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "R 63 AMG V8",
-        "displacement_cc": 6208,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
       },
@@ -139017,18 +138650,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "S 55 AMG Supercharged V8",
-        "displacement_cc": 5439,
-        "cylinders": 8,
-        "aspiration": "Supercharged"
-      },
-      {
-        "name": "S 65 AMG Twin-turbo V12",
-        "displacement_cc": 5980,
-        "cylinders": 12,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "3.2 CDI",
         "displacement_cc": 3222,
         "cylinders": 6,
@@ -139118,12 +138739,6 @@
       {
         "name": "5.5 Twin-turbo V12",
         "displacement_cc": 5513,
-        "cylinders": 12,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "S 65 AMG Twin-turbo V12",
-        "displacement_cc": 5980,
         "cylinders": 12,
         "aspiration": "Turbocharged"
       },
@@ -139228,12 +138843,6 @@
       },
       {
         "name": "S 600 Twin-turbo V12",
-        "displacement_cc": 5980,
-        "cylinders": 12,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "S 65 AMG Twin-turbo V12",
         "displacement_cc": 5980,
         "cylinders": 12,
         "aspiration": "Turbocharged"
@@ -139608,8 +139217,7 @@
     ],
     "engine_layouts": [
       "V6",
-      "V8",
-      "V12"
+      "V8"
     ],
     "body_style": "Convertible",
     "drivetrain": [
@@ -139617,12 +139225,10 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 302,
-    "power_output_hp_max": 621,
+    "power_output_hp_max": 449,
     "power_output_ranges": [
       "301-400",
-      "401-500",
-      "501-600",
-      "601-700"
+      "401-500"
     ],
     "transmission": [
       "Automatic"
@@ -139653,12 +139259,6 @@
         "displacement_cc": 4663,
         "cylinders": 8,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "SL 65 AMG Twin-turbo V12",
-        "cylinders": 12,
-        "aspiration": "Turbocharged",
-        "displacement_cc": 5980
       }
     ]
   },
@@ -139850,12 +139450,6 @@
         "displacement_cc": 3199,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "SLK 32 AMG Supercharged V6",
-        "displacement_cc": 3199,
-        "cylinders": 6,
-        "aspiration": "Supercharged"
       }
     ]
   },
@@ -139876,8 +139470,7 @@
     ],
     "engine_layouts": [
       "Inline-4",
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Convertible",
     "drivetrain": [
@@ -139885,7 +139478,7 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 161,
-    "power_output_hp_max": 394,
+    "power_output_hp_max": 302,
     "power_output_ranges": [
       "101-200",
       "201-300",
@@ -139921,12 +139514,6 @@
         "displacement_cc": 3498,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "SLK 55 AMG V8",
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 5439
       }
     ]
   },
@@ -139947,8 +139534,7 @@
     ],
     "engine_layouts": [
       "Inline-4",
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Convertible",
     "drivetrain": [
@@ -139956,12 +139542,11 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 154,
-    "power_output_hp_max": 416,
+    "power_output_hp_max": 302,
     "power_output_ranges": [
       "101-200",
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -140005,22 +139590,10 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "SLC 43 AMG Twin-turbo V6",
-        "displacement_cc": 2996,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.1 CDI",
         "displacement_cc": 2143,
         "cylinders": 4,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "SLK 55 AMG V8",
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "displacement_cc": 5461
       }
     ]
   },
@@ -154388,12 +153961,6 @@
         "displacement_cc": 1235,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "0.93 Superturbo",
-        "displacement_cc": 930,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -164126,12 +163693,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.0 Turbo OPC",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.7 CDTI",
         "displacement_cc": 1686,
         "cylinders": 4,
@@ -164215,12 +163776,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.0 Turbo OPC",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.7 CDTI",
         "displacement_cc": 1686,
         "cylinders": 4,
@@ -164298,12 +163853,6 @@
       {
         "name": "1.6 Turbo",
         "displacement_cc": 1598,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "2.0 Turbo OPC",
-        "displacement_cc": 1998,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       },
@@ -165109,12 +164658,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "1.6 Turbo OPC",
-        "displacement_cc": 1598,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.3 CDTI",
         "displacement_cc": 1248,
         "cylinders": 4,
@@ -165193,12 +164736,6 @@
       {
         "name": "1.4 Turbo",
         "displacement_cc": 1364,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "1.6 Turbo OPC",
-        "displacement_cc": 1598,
         "cylinders": 4,
         "aspiration": "Turbocharged"
       },
@@ -165895,12 +165432,6 @@
         "aspiration": "Turbocharged"
       },
       {
-        "name": "2.8 Turbo V6 OPC",
-        "displacement_cc": 2792,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.0 CDTI",
         "displacement_cc": 1956,
         "cylinders": 4,
@@ -166176,12 +165707,6 @@
         "displacement_cc": 1584,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 GT/E",
-        "displacement_cc": 1979,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
       }
     ]
   },
@@ -166247,12 +165772,6 @@
       {
         "name": "1.3",
         "displacement_cc": 1297,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "1.8 GTE",
-        "displacement_cc": 1796,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
       },
@@ -166650,12 +166169,6 @@
         "displacement_cc": 1796,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "1.6 Turbo OPC",
-        "displacement_cc": 1598,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       },
       {
         "name": "1.3 CDTI",
@@ -167058,12 +166571,6 @@
         "displacement_cc": 2969,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.6 Twin-turbo Lotus Omega I6",
-        "displacement_cc": 3615,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       },
       {
         "name": "2.3 Turbodiesel",
@@ -167727,12 +167234,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.0 Turbo 4x4",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.5 V6",
         "displacement_cc": 2498,
         "cylinders": 6,
@@ -167927,12 +167428,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.8 Turbo V6 OPC",
-        "displacement_cc": 2792,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "1.9 CDTI",
         "displacement_cc": 1910,
         "cylinders": 4,
@@ -168010,12 +167505,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "2.0 Turbo OPC",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.0 DTI",
         "displacement_cc": 1995,
         "cylinders": 4,
@@ -168089,12 +167578,6 @@
         "displacement_cc": 2198,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 Turbo OPC",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       },
       {
         "name": "1.7 CDTI",
@@ -175770,12 +175253,6 @@
         "displacement_cc": 5967,
         "cylinders": 8,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "6.2 LS3 V8 GXP",
-        "displacement_cc": 6162,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated"
       }
     ]
   },
@@ -177461,12 +176938,6 @@
         "displacement_cc": 2384,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 Turbo Ecotec GXP",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       }
     ],
     "engine_position": "Front-engine"
@@ -178137,12 +177608,6 @@
       {
         "name": "3.4 V6",
         "displacement_cc": 3350,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.6 V6 GXP",
-        "displacement_cc": 3564,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
       }
@@ -178828,18 +178293,6 @@
         "displacement_cc": 3600,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.3 Turbo Flat-6",
-        "displacement_cc": 3299,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "3.6 Turbo Flat-6",
-        "displacement_cc": 3600,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -178892,12 +178345,6 @@
         "displacement_cc": 3600,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.6 Twin-turbo Flat-6",
-        "displacement_cc": 3600,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -178958,12 +178405,6 @@
         "displacement_cc": 3596,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.6 Twin-turbo Flat-6",
-        "displacement_cc": 3600,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -179024,18 +178465,6 @@
         "displacement_cc": 3824,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.6 Twin-turbo Flat-6",
-        "displacement_cc": 3600,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "3.8 Twin-turbo Flat-6",
-        "displacement_cc": 3800,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -179101,12 +178530,6 @@
         "displacement_cc": 2981,
         "cylinders": 6,
         "aspiration": "Turbocharged"
-      },
-      {
-        "name": "3.8 Twin-turbo Flat-6",
-        "displacement_cc": 3800,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -179167,12 +178590,6 @@
       {
         "name": "3.6 T-Hybrid Flat-6",
         "displacement_cc": 3591,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
-        "name": "3.7 Twin-turbo Flat-6",
-        "displacement_cc": 3745,
         "cylinders": 6,
         "aspiration": "Turbocharged"
       }
@@ -191988,12 +191405,6 @@
         "displacement_cc": 2384,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 Turbo Red Line",
-        "displacement_cc": 1998,
-        "cylinders": 4,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -197224,9 +196635,10 @@
     ],
     "car_class": "Pickup Truck",
     "power_output_hp_min": 165,
-    "power_output_hp_max": 165,
+    "power_output_hp_max": 210,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -197392,10 +196804,11 @@
       "RWD"
     ],
     "car_class": "Sports Car",
-    "power_output_hp_min": 200,
-    "power_output_hp_max": 200,
+    "power_output_hp_min": 197,
+    "power_output_hp_max": 205,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -197816,9 +197229,10 @@
     ],
     "car_class": "SUV",
     "power_output_hp_min": 165,
-    "power_output_hp_max": 165,
+    "power_output_hp_max": 247,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -198708,10 +198122,11 @@
       "AWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 130,
-    "power_output_hp_max": 160,
+    "power_output_hp_min": 101,
+    "power_output_hp_max": 217,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -205338,10 +204753,11 @@
       "FWD"
     ],
     "car_class": "Sedan",
-    "power_output_hp_min": 92,
-    "power_output_hp_max": 92,
+    "power_output_hp_min": 73,
+    "power_output_hp_max": 158,
     "power_output_ranges": [
-      "0-100"
+      "0-100",
+      "101-200"
     ],
     "transmission": [
       "Automatic",
@@ -212715,9 +212131,10 @@
     ],
     "car_class": "Minivan",
     "power_output_hp_min": 194,
-    "power_output_hp_max": 194,
+    "power_output_hp_max": 210,
     "power_output_ranges": [
-      "101-200"
+      "101-200",
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -213572,6 +212989,7 @@
       "2020s"
     ],
     "power_output_ranges": [
+      "101-200",
       "201-300",
       "301-400"
     ],
@@ -213583,7 +213001,7 @@
       "Inline-4",
       "Inline-6"
     ],
-    "power_output_hp_min": 255,
+    "power_output_hp_min": 194,
     "power_output_hp_max": 382,
     "engine_position": "Front-engine",
     "powertrains": [
@@ -216265,12 +215683,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "1.8 GTE",
-        "displacement_cc": 1796,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
-      },
-      {
         "name": "1.6 Diesel",
         "displacement_cc": 1598,
         "cylinders": 4,
@@ -216509,12 +215921,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "3.6 Twin-turbo Lotus Omega I6",
-        "displacement_cc": 3615,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
-      },
-      {
         "name": "2.3 Turbodiesel",
         "displacement_cc": 2260,
         "cylinders": 4,
@@ -216642,12 +216048,6 @@
       {
         "name": "1.3",
         "displacement_cc": 1256,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.3 HS 16V",
-        "displacement_cc": 2279,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
       }
