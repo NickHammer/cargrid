@@ -17,6 +17,7 @@ import {
 import { canonicalMakeName } from "./make-names.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
+import { versionClash, versionPairs } from "./lib/versions.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
 import { weekDates } from "../src/lib/date.ts";
@@ -758,4 +759,32 @@ test("the full-size GM vans had no 4-cylinder before 2017", () => {
     const answers = (decade) => answersSquare(cars.find((c) => c.id === id), { type: "cylinder_count", value: "4" }, { type: "decade", value: decade });
     assert.deepEqual(["1990s", "2000s", "2010s", "2020s"].map(answers), [false, false, true, true], id);
   }
+});
+
+test("a regular car never carries its performance version's engine", () => {
+  const allowed = JSON.parse(fs.readFileSync(new URL("../data/curation/shared-power.json", import.meta.url), "utf8"));
+  const clashes = new Map();
+  for (const [car, version] of versionPairs(cars)) {
+    const why = versionClash(car, version);
+    if (why) clashes.set(`${car.id}|${version.id}`, why);
+  }
+  const fresh = [...clashes].filter(([k]) => !allowed[k]).map(([k, why]) => `${k}: ${why}`);
+  assert.deepEqual(fresh, [], "trim the regular car, or explain the shared figure in data/curation/shared-power.json");
+  assert.deepEqual(Object.keys(allowed).filter((k) => !clashes.has(k)), [], "no longer needed in shared-power.json");
+
+  // The check itself has to notice a version's engine coming back.
+  const taurus = { ...cars.find((c) => c.id === "ford-taurus-g6") }, sho = cars.find((c) => c.id === "ford-taurus-sho-g4");
+  assert.ok(versionPairs([taurus, sho]).length && !versionClash(taurus, sho));
+  assert.ok(versionClash({ ...taurus, power_output_hp_max: 365 }, sho));
+  assert.ok(versionClash({ ...taurus, powertrains: [{ name: "3.5 EcoBoost SHO" }] }, sho));
+});
+
+test("typing a performance version or its nickname finds it first", () => {
+  const first = (q) => searchNameplates(q)[0]?.key;
+  for (const name of ["Volkswagen Golf GTI", "Volkswagen Golf R", "Alfa Romeo Giulia Quadrifoglio", "Ford Taurus SHO"]) {
+    assert.equal(first(name), name);
+    assert.equal(first(name.replace(/^(Volkswagen|Alfa Romeo|Ford) /, "")), name);
+  }
+  for (const [nick, name] of Object.entries({ CLS63: "Mercedes-AMG CLS 63", JCW: "MINI John Cooper Works", TBSS: "Chevrolet Trailblazer SS", "TrailBlazer SS": "Chevrolet Trailblazer SS", SHO: "Ford Taurus SHO", "500E": "Mercedes-Benz 500 E", "190E Cosworth": "Mercedes-Benz 190 E 2.3-16", "F430 Scuderia": "Ferrari 430 Scuderia", "F-Type SVR": "Jaguar F-TYPE R", Plaid: "Tesla Model S Plaid", "SRT-4": "Dodge Caliber SRT4" }))
+    assert.ok(searchNameplates(nick).slice(0, 3).some((n) => n.key === name), `${nick} -> ${searchNameplates(nick).slice(0, 3).map((n) => n.key)}`);
 });

@@ -2022,3 +2022,31 @@ Bronco 205 hp, Maxima diesel 80 hp, Impreza 89 hp, first RAV4 178 hp).
 
 Also checked: the Oldsmobile Bravada g3 and
 Isuzu i-Series never had a V8.
+
+## Regular cars trimmed, 2027-01-01
+
+Each of these carried the power or engine of a performance version that has its
+own entry. `versionClash` in `scripts/lib/versions.mjs` now fails the tests if
+that happens again; allowed matches are in `data/curation/shared-power.json`.
+
+| Car | Top power | Removed |
+|---|---|---|
+| Volkswagen Golf 1974–1983 | 110 → 78 hp | 101-200 hp |
+| Volkswagen Golf 1983–1992 | 207 → 100 hp | 101-200 hp, 201-300 hp, 1.8 G60 Supercharged |
+| Volkswagen Golf 2003–2009 | 227 → 170 hp | 201-300 hp |
+| Volkswagen Golf 2008–2013 | 232 → 170 hp | 201-300 hp |
+| Volkswagen Golf 2012–2020 | 306 → 202 hp | 301-400 hp |
+| Alfa Romeo Giulia 2016–now | 533 → 276 hp | 301-400 hp, 401-500 hp, 501-600 hp, V6 |
+| Ford Taurus 1992–1995 | 220 → 140 hp | 201-300 hp, 3.2 SHO V6, Manual |
+| Ford Taurus 1996–1999 | 235 → 200 hp | 201-300 hp, 3.4 SHO V8, V8 |
+| Ford Taurus 2010–2019 | 365 → 288 hp | 301-400 hp, 3.5 EcoBoost SHO |
+| Ford Fiesta 2008–2017 | 197 → 138 hp | no clue changes |
+| Peugeot 205 1983–1998 | 128 → 101 hp | no clue changes |
+| Renault Clio 1990–1998 | 148 → 135 hp | 2.0 Williams |
+| Ford Bronco 2021–now | 418 → 330 hp | 401-500 hp |
+| Porsche 911 1974–1989 | 228 → 228 hp | 3.3 Turbo (930) Flat-6 |
+| Porsche Boxster 2012–2016 | 370 → 325 hp | 3.8 Spyder Flat-6 |
+| Porsche Cayman 2013–2016 | 380 → 335 hp | 3.8 GT4 Flat-6 |
+
+Still open: the 2017–23 Fiesta keeps the ST 1.5 because that ST has no entry of
+its own yet. Hellcat, GT500, ZL1, Trackhawk, EV6 GT and Escalade-V have none either.

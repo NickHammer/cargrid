@@ -3746,8 +3746,7 @@
       "2020s"
     ],
     "engine_layouts": [
-      "Inline-4",
-      "V6"
+      "Inline-4"
     ],
     "body_style": "Sedan",
     "drivetrain": [
@@ -3756,13 +3755,10 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 134,
-    "power_output_hp_max": 533,
+    "power_output_hp_max": 276,
     "power_output_ranges": [
       "101-200",
-      "201-300",
-      "301-400",
-      "401-500",
-      "501-600"
+      "201-300"
     ],
     "transmission": [
       "Manual",
@@ -3830,7 +3826,16 @@
     "pop_culture": null,
     "price_at_launch_usd": 73595,
     "manufacturer_still_active": true,
-    "image_url": "/cars/alfa-romeo-giulia-quadrifoglio-g1.webp"
+    "image_url": "/cars/alfa-romeo-giulia-quadrifoglio-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.9 Twin-turbo V6",
+        "displacement_cc": 2891,
+        "cylinders": 6,
+        "aspiration": "Turbocharged"
+      }
+    ]
   },
   {
     "id": "alfa-romeo-giulia-sprint-gta-g1",
@@ -67244,11 +67249,10 @@
     ],
     "car_class": "Off-Road",
     "power_output_hp_min": 275,
-    "power_output_hp_max": 418,
+    "power_output_hp_max": 330,
     "power_output_ranges": [
       "201-300",
-      "301-400",
-      "401-500"
+      "301-400"
     ],
     "transmission": [
       "Manual",
@@ -73504,7 +73508,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 59,
-    "power_output_hp_max": 197,
+    "power_output_hp_max": 138,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -78538,13 +78542,11 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 140,
-    "power_output_hp_max": 220,
+    "power_output_hp_max": 140,
     "power_output_ranges": [
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
-      "Manual",
       "Automatic"
     ],
     "fuel_type": [
@@ -78567,12 +78569,6 @@
         "displacement_cc": 3797,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.2 SHO V6",
-        "displacement_cc": 3191,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
       }
     ]
   },
@@ -78592,8 +78588,7 @@
       "1990s"
     ],
     "engine_layouts": [
-      "V6",
-      "V8"
+      "V6"
     ],
     "body_style": "Sedan",
     "also_body_styles": [
@@ -78604,10 +78599,9 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 145,
-    "power_output_hp_max": 235,
+    "power_output_hp_max": 200,
     "power_output_ranges": [
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Automatic"
@@ -78631,12 +78625,6 @@
         "name": "3.0 Duratec V6",
         "displacement_cc": 2967,
         "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.4 SHO V8",
-        "displacement_cc": 3392,
-        "cylinders": 8,
         "aspiration": "Naturally aspirated"
       }
     ]
@@ -78774,10 +78762,9 @@
     ],
     "car_class": "Sedan",
     "power_output_hp_min": 231,
-    "power_output_hp_max": 365,
+    "power_output_hp_max": 288,
     "power_output_ranges": [
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Automatic"
@@ -78802,12 +78789,6 @@
         "displacement_cc": 3496,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.5 EcoBoost SHO",
-        "displacement_cc": 3496,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -170085,7 +170066,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 44,
-    "power_output_hp_max": 128,
+    "power_output_hp_max": 101,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -179854,12 +179835,6 @@
         "displacement_cc": 3164,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.3 Turbo (930) Flat-6",
-        "displacement_cc": 3299,
-        "cylinders": 6,
-        "aspiration": "Turbocharged"
       }
     ]
   },
@@ -181688,7 +181663,7 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 261,
-    "power_output_hp_max": 370,
+    "power_output_hp_max": 325,
     "power_output_ranges": [
       "201-300",
       "301-400"
@@ -181715,12 +181690,6 @@
       {
         "name": "3.4 Flat-6",
         "displacement_cc": 3436,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.8 Spyder Flat-6",
-        "displacement_cc": 3800,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
       }
@@ -182408,7 +182377,7 @@
     ],
     "car_class": "Sports Car",
     "power_output_hp_min": 271,
-    "power_output_hp_max": 380,
+    "power_output_hp_max": 335,
     "power_output_ranges": [
       "201-300",
       "301-400"
@@ -182435,12 +182404,6 @@
       {
         "name": "3.4 Flat-6",
         "displacement_cc": 3436,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "3.8 GT4 Flat-6",
-        "displacement_cc": 3800,
         "cylinders": 6,
         "aspiration": "Naturally aspirated"
       }
@@ -185063,7 +185026,7 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 54,
-    "power_output_hp_max": 148,
+    "power_output_hp_max": 135,
     "power_output_ranges": [
       "0-100",
       "101-200"
@@ -185097,12 +185060,6 @@
       {
         "name": "1.8 16V",
         "displacement_cc": 1764,
-        "cylinders": 4,
-        "aspiration": "Naturally aspirated"
-      },
-      {
-        "name": "2.0 Williams",
-        "displacement_cc": 1998,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
       },
@@ -219997,10 +219954,9 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 49,
-    "power_output_hp_max": 110,
+    "power_output_hp_max": 78,
     "power_output_ranges": [
-      "0-100",
-      "101-200"
+      "0-100"
     ],
     "transmission": [
       "Manual",
@@ -220067,11 +220023,9 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 54,
-    "power_output_hp_max": 207,
+    "power_output_hp_max": 100,
     "power_output_ranges": [
-      "0-100",
-      "101-200",
-      "201-300"
+      "0-100"
     ],
     "transmission": [
       "Manual",
@@ -220100,12 +220054,6 @@
         "aspiration": "Naturally aspirated"
       },
       {
-        "name": "1.8 G60 Supercharged",
-        "displacement_cc": 1781,
-        "cylinders": 4,
-        "aspiration": "Supercharged"
-      },
-      {
         "name": "1.6 Diesel",
         "displacement_cc": 1588,
         "cylinders": 4,
@@ -220116,6 +220064,12 @@
         "displacement_cc": 1588,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      },
+      {
+        "name": "1.8",
+        "displacement_cc": 1781,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated"
       }
     ]
   },
@@ -220326,11 +220280,10 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 79,
-    "power_output_hp_max": 227,
+    "power_output_hp_max": 170,
     "power_output_ranges": [
       "0-100",
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -220408,11 +220361,10 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 79,
-    "power_output_hp_max": 232,
+    "power_output_hp_max": 170,
     "power_output_ranges": [
       "0-100",
-      "101-200",
-      "201-300"
+      "101-200"
     ],
     "transmission": [
       "Manual",
@@ -220496,12 +220448,11 @@
     ],
     "car_class": "Hatchback",
     "power_output_hp_min": 84,
-    "power_output_hp_max": 306,
+    "power_output_hp_max": 202,
     "power_output_ranges": [
       "0-100",
       "101-200",
-      "201-300",
-      "301-400"
+      "201-300"
     ],
     "transmission": [
       "Manual",
