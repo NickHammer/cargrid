@@ -246,6 +246,14 @@ lancia-kappa-g1,2.0 Turbo I5,,,https://en.wikipedia.org/wiki/Lancia_Kappa,can't 
 lancia-kappa-g1,2.4 I5,,,https://en.wikipedia.org/wiki/Lancia_Kappa,can't confirm,2027-01-02,Wikipedia (English and German) lists the engines without years.
 lancia-kappa-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Lancia_Kappa,can't confirm,2027-01-02,Wikipedia (English and German) lists the engines without years.
 lancia-kappa-g1,2.4 JTD I5,,,https://en.wikipedia.org/wiki/Lancia_Kappa,can't confirm,2027-01-02,Wikipedia (English and German) lists the engines without years.
+land-rover-90-110-defender-g1,2.5,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,can't confirm,2027-01-02,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,3.5 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,can't confirm,2027-01-04,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,3.9 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,can't confirm,2027-01-04,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,2.5 200Tdi,1990,1994,https://en.wikipedia.org/wiki/Land_Rover_Defender,confirmed,,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,2.4 TDCi,2007,2011,https://en.wikipedia.org/wiki/Land_Rover_Defender,confirmed,,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,2.2 TDCi,2012,2016,https://en.wikipedia.org/wiki/Land_Rover_Defender,confirmed,,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,2.5 300Tdi,1994,2006,https://en.wikipedia.org/wiki/Land_Rover_Defender,confirmed,,No end years found for the 2.5 petrol and the V8s.
+land-rover-90-110-defender-g1,2.5 Td5,1998,2007,https://en.wikipedia.org/wiki/Land_Rover_Defender,fixed,2027-02-12,No end years found for the 2.5 petrol and the V8s.
 land-rover-discovery-4-lr4-g4,5.0 V8,,,https://de.wikipedia.org/wiki/Land_Rover_Discovery,can't confirm,2027-01-02,
 land-rover-discovery-4-lr4-g4,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Land_Rover_Discovery,can't confirm,2027-01-02,
 land-rover-discovery-4-lr4-g4,3.0 TDV6,2009,2016,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
@@ -260,12 +268,31 @@ lexus-rx-g3,3.5 Hybrid V6,2009,2015,https://en.wikipedia.org/wiki/Lexus_RX,confi
 lincoln-mkz-g1,3.0 V6,2006,2006,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
 lincoln-mkz-g1,3.5 V6,2007,2012,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
 lincoln-mkz-g1,2.5 Hybrid,2011,2012,https://en.wikipedia.org/wiki/Lincoln_MKZ,fixed,2027-01-02,
+lotus-elise-g2,1.8 Rover K-Series,,,https://en.wikipedia.org/wiki/Lotus_Elise,can't confirm,2027-01-02,The article lists these engines without years for each.
+lotus-elise-g2,1.8 Toyota 2ZZ,,,https://en.wikipedia.org/wiki/Lotus_Elise,can't confirm,2027-01-02,The article lists these engines without years for each.
+lotus-elise-g2,1.8 Supercharged 2ZZ,,,https://en.wikipedia.org/wiki/Lotus_Elise,can't confirm,2027-01-02,The article lists these engines without years for each.
 lotus-esprit-g3,2.2 Turbo,1993,1999,https://en.wikipedia.org/wiki/Lotus_Esprit,fixed,2027-01-02,The article gives the V8's start as 1994 in one table and 1996 in the text; both are the 1990s.
 lotus-esprit-g3,3.5 Twin-turbo V8,1996,2004,https://en.wikipedia.org/wiki/Lotus_Esprit,confirmed,,The article gives the V8's start as 1994 in one table and 1996 in the text; both are the 1990s.
 lotus-evora-g1,3.5 Toyota V6,,,https://en.wikipedia.org/wiki/Lotus_Evora,can't confirm,2027-01-02,
 lotus-evora-g1,3.5 Supercharged V6,2010,2021,https://en.wikipedia.org/wiki/Lotus_Evora,confirmed,,
+mazda-b-series-g1,1.5,1961,1971,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,2.0,1979,1987,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,2.2,1987,2006,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,2.6,1986,2006,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,3.0 Ford V6,,,https://en.wikipedia.org/wiki/Mazda_B_series,can't confirm,2027-01-02,No years found for the Ford V6s.
+mazda-b-series-g1,4.0 Ford V6,,,https://en.wikipedia.org/wiki/Mazda_B_series,can't confirm,2027-01-02,No years found for the Ford V6s.
+mazda-b-series-g1,2.2 Diesel,1982,1989,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,2.5 Turbodiesel,1989,2006,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,1.6,1971,1977,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-b-series-g1,1.8,1970,1979,https://en.wikipedia.org/wiki/Mazda_B_series,confirmed,,No years found for the Ford V6s.
+mazda-mazda5-premacy-g1,1.8,,,https://en.wikipedia.org/wiki/Mazda_Premacy,can't confirm,2027-01-02,The article lists these engines without years for each.
+mazda-mazda5-premacy-g1,2.0,,,https://en.wikipedia.org/wiki/Mazda_Premacy,can't confirm,2027-01-02,The article lists these engines without years for each.
+mazda-mazda5-premacy-g1,2.3,,,https://en.wikipedia.org/wiki/Mazda_Premacy,can't confirm,2027-01-02,The article lists these engines without years for each.
+mazda-mazda5-premacy-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mazda_Premacy,can't confirm,2027-01-02,The article lists these engines without years for each.
 mazda-millenia-g1,2.5 V6,,,https://en.wikipedia.org/wiki/Mazda_Millenia,can't confirm,2027-01-02,The article does not give years per engine.
 mazda-millenia-g1,2.3 Miller-cycle Supercharged V6,,,https://en.wikipedia.org/wiki/Mazda_Millenia,can't confirm,2027-01-02,The article does not give years per engine.
+mazda-mpv-g3,2.3,,,https://en.wikipedia.org/wiki/Mazda_MPV,can't confirm,2027-01-02,The article lists these engines without years for each.
+mazda-mpv-g3,2.3 Turbo,,,https://en.wikipedia.org/wiki/Mazda_MPV,can't confirm,2027-01-02,The article lists these engines without years for each.
 mazda-tribute-g2,2.3,2007,2008,https://en.wikipedia.org/wiki/Mazda_Tribute,confirmed,,The hybrid's years are not in the article.
 mazda-tribute-g2,2.5,2008,2011,https://en.wikipedia.org/wiki/Mazda_Tribute,confirmed,,The hybrid's years are not in the article.
 mazda-tribute-g2,3.0 V6,2007,2011,https://en.wikipedia.org/wiki/Mazda_Tribute,confirmed,,The hybrid's years are not in the article.
@@ -309,6 +336,101 @@ mercedes-benz-viano-v-class-g2,3.0 CDI V6,2006,2014,https://de.wikipedia.org/wik
 mercedes-benz-viano-v-class-g2,2.2 CDI,2003,2010,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_639,confirmed,,
 mercedes-benz-viano-v-class-g2,3.2 V6,2003,2008,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_639,confirmed,,
 mercedes-benz-viano-v-class-g2,3.7 V6,2004,2008,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_639,confirmed,,
+mercury-mariner-g1,2.3,,,https://en.wikipedia.org/wiki/Mercury_Mariner,can't confirm,2027-01-02,The article does not say which model year the 2.5 replaced the 2.3.
+mercury-mariner-g1,2.5,,,https://en.wikipedia.org/wiki/Mercury_Mariner,can't confirm,2027-01-02,The article does not say which model year the 2.5 replaced the 2.3.
+mercury-mariner-g1,3.0 V6,2005,2011,https://en.wikipedia.org/wiki/Mercury_Mariner,confirmed,,The article does not say which model year the 2.5 replaced the 2.3.
+mercury-mariner-g1,2.3 Hybrid,,,https://en.wikipedia.org/wiki/Mercury_Mariner,can't confirm,2027-01-02,The article does not say which model year the 2.5 replaced the 2.3.
+mercury-mariner-g1,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Mercury_Mariner,can't confirm,2027-01-02,The article does not say which model year the 2.5 replaced the 2.3.
+mg-mg7-g1,1.8 Turbo,,,https://en.wikipedia.org/wiki/MG_7,can't confirm,2027-01-02,The article lists these engines without years for each.
+mg-mg7-g1,2.5 KV6,,,https://en.wikipedia.org/wiki/MG_7,can't confirm,2027-01-08,The article lists these engines without years for each.
+mini-convertible-g2,1.6,2009,2015,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,The diesel's start year is not in the article.
+mini-convertible-g2,1.6 Turbo,2009,2015,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,The diesel's start year is not in the article.
+mini-convertible-g2,1.6 Diesel,,,https://en.wikipedia.org/wiki/Mini_Hatch,can't confirm,2027-01-02,The diesel's start year is not in the article.
+mini-cooper-hatch-g2,1.4,,,https://en.wikipedia.org/wiki/Mini_Hatch,can't confirm,2027-01-02,No years found for the 1.4.
+mini-cooper-hatch-g2,1.6,2006,2013,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,No years found for the 1.4.
+mini-cooper-hatch-g2,1.6 Turbo,2006,2013,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,No years found for the 1.4.
+mini-cooper-hatch-g2,1.6 Diesel,2007,2013,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,No years found for the 1.4.
+mini-cooper-hatch-g2,2.0 Diesel,2011,2013,https://en.wikipedia.org/wiki/Mini_Hatch,confirmed,,No years found for the 1.4.
+mitsubishi-colt-2002-g10,1.1,,,https://de.wikipedia.org/wiki/Mitsubishi_Colt,can't confirm,2027-01-05,The article lists these engines without years for each.
+mitsubishi-colt-2002-g10,1.3,,,https://de.wikipedia.org/wiki/Mitsubishi_Colt,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-colt-2002-g10,1.5,,,https://de.wikipedia.org/wiki/Mitsubishi_Colt,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-colt-2002-g10,1.5 Turbo CZT,,,https://de.wikipedia.org/wiki/Mitsubishi_Colt,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-colt-2002-g10,1.5 Diesel,,,https://de.wikipedia.org/wiki/Mitsubishi_Colt,can't confirm,2027-01-05,The article lists these engines without years for each.
+mitsubishi-delica-d-5-g1,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,can't confirm,2027-01-02,No end years found for the petrol engines.
+mitsubishi-delica-d-5-g1,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,can't confirm,2027-01-02,No end years found for the petrol engines.
+mitsubishi-delica-d-5-g1,2.2 Diesel,2012,now,https://en.wikipedia.org/wiki/Mitsubishi_Delica,confirmed,,No end years found for the petrol engines.
+mitsubishi-diamante-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-diamante-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-diamante-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g8,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g8,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g8,2.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g8,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g8,2.5 Twin-turbo V6 VR-4,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-galant-g9,2.4,2004,2012,https://en.wikipedia.org/wiki/Mitsubishi_Galant,confirmed,,No end year found for the V6.
+mitsubishi-galant-g9,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,can't confirm,2027-01-02,No end year found for the V6.
+mitsubishi-l200-triton-g3,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-l200-triton-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-04,The article lists these engines without years for each.
+mitsubishi-l200-triton-g3,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-l200-triton-g3,2.8 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-l200-triton-g4,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-l200-triton-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-08,The article lists these engines without years for each.
+mitsubishi-l200-triton-g4,2.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-l200-triton-g4,3.2 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,2.0 Turbo Ralliart,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,1.8 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-g8,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-mirage-g6,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Mirage,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-mirage-g6,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Mirage,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-mirage-g6,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Mirage,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-mirage-g6,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_Mirage,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-lancer-mirage-g6,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Mirage,can't confirm,2027-01-02,The article lists these engines without years for each.
+mitsubishi-outlander-g2,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,can't confirm,2027-01-02,No start year found for the 2.0 petrol.
+mitsubishi-outlander-g2,2.4,2005,2012,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,confirmed,,No start year found for the 2.0 petrol.
+mitsubishi-outlander-g2,3.0 V6,2006,2012,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,confirmed,,No start year found for the 2.0 petrol.
+mitsubishi-outlander-g2,2.0 Diesel,2007,2010,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,confirmed,,No start year found for the 2.0 petrol.
+mitsubishi-outlander-g2,2.2 Diesel,2007,2012,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,confirmed,,No start year found for the 2.0 petrol.
+mitsubishi-outlander-g2,2.3 Diesel,2010,2012,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,confirmed,,No start year found for the 2.0 petrol.
+mitsubishi-pajero-io-pinin-g1,1.6,,,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Pinin,can't confirm,2027-01-02,The 1.6 and the Japanese 1.8 are not dated.
+mitsubishi-pajero-io-pinin-g1,1.8,,,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Pinin,can't confirm,2027-01-02,The 1.6 and the Japanese 1.8 are not dated.
+mitsubishi-pajero-io-pinin-g1,2.0,1999,2006,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Pinin,confirmed,,The 1.6 and the Japanese 1.8 are not dated.
+mitsubishi-pajero-montero-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,can't confirm,2027-01-02,Start of the 3.8 and end of the 3.0 are not in the article.
+mitsubishi-pajero-montero-g3,3.5 V6,1999,2006,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,confirmed,,Start of the 3.8 and end of the 3.0 are not in the article.
+mitsubishi-pajero-montero-g3,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,can't confirm,2027-01-02,Start of the 3.8 and end of the 3.0 are not in the article.
+mitsubishi-pajero-montero-g3,3.2 DI-D,1999,2006,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,confirmed,,Start of the 3.8 and end of the 3.0 are not in the article.
+mitsubishi-pajero-sport-montero-sport-g1,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Challenger,can't confirm,2027-01-02,Only the 3.0 V6 is described as sold throughout.
+mitsubishi-pajero-sport-montero-sport-g1,3.0 V6,1996,2008,https://en.wikipedia.org/wiki/Mitsubishi_Challenger,confirmed,,Only the 3.0 V6 is described as sold throughout.
+mitsubishi-pajero-sport-montero-sport-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Challenger,can't confirm,2027-01-04,Only the 3.0 V6 is described as sold throughout.
+mitsubishi-pajero-sport-montero-sport-g1,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Challenger,can't confirm,2027-01-02,Only the 3.0 V6 is described as sold throughout.
+mitsubishi-pajero-sport-montero-sport-g1,2.8 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Challenger,can't confirm,2027-01-02,Only the 3.0 V6 is described as sold throughout.
+mitsubishi-pajero-sport-montero-sport-g2,3.0 V6,2008,2015,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,confirmed,,No end year found for the 3.2.
+mitsubishi-pajero-sport-montero-sport-g2,2.5 Diesel,2008,2015,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,confirmed,,No end year found for the 3.2.
+mitsubishi-pajero-sport-montero-sport-g2,3.2 DI-D,,,https://de.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,can't confirm,2027-01-02,No end year found for the 3.2.
+nissan-altima-g4,2.5 QR25DE,2006,2012,https://en.wikipedia.org/wiki/Nissan_Altima,confirmed,,The hybrid's years are not in the article.
+nissan-altima-g4,3.5 VQ35DE V6,2006,2012,https://en.wikipedia.org/wiki/Nissan_Altima,confirmed,,The hybrid's years are not in the article.
+nissan-altima-g4,2.5 Hybrid (Toyota),,,https://en.wikipedia.org/wiki/Nissan_Altima,can't confirm,2027-01-02,The hybrid's years are not in the article.
+nissan-elgrand-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-elgrand-g1,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-elgrand-g1,3.2 Turbodiesel,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-frontier-g2,2.5 QR25DE,,,https://en.wikipedia.org/wiki/Nissan_VQ_engine,can't confirm,2027-01-02,No end year found for the 2.5.
+nissan-frontier-g2,4.0 VQ40DE V6,2004,2019,https://en.wikipedia.org/wiki/Nissan_VQ_engine,confirmed,,No end year found for the 2.5.
+nissan-frontier-g2,3.8 VQ38DD V6,2020,2021,https://en.wikipedia.org/wiki/Nissan_VQ_engine,confirmed,,No end year found for the 2.5.
+nissan-maxima-g5,2.0 VQ20DE V6,,,https://en.wikipedia.org/wiki/Nissan_Maxima,can't confirm,2027-01-02,3.5 came with the 2002 model year. The 2.0 is not dated.
+nissan-maxima-g5,3.0 VQ30DE V6,1999,2001,https://en.wikipedia.org/wiki/Nissan_Maxima,confirmed,,3.5 came with the 2002 model year. The 2.0 is not dated.
+nissan-maxima-g5,3.5 VQ35DE V6,2001,2003,https://en.wikipedia.org/wiki/Nissan_Maxima,confirmed,,3.5 came with the 2002 model year. The 2.0 is not dated.
+nissan-micra-march-g3,1.0 CR10DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-micra-march-g3,1.2 CR12DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-micra-march-g3,1.4 CR14DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-micra-march-g3,1.6 HR16DE 160SR,,,https://en.wikipedia.org/wiki/Nissan_Micra,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-micra-march-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_Micra,can't confirm,2027-01-02,The article lists these engines without years for each.
+nissan-navara-g1,2.5 dCi,2005,2015,https://de.wikipedia.org/wiki/Nissan_Navara,confirmed,,The petrol V6 is not dated.
+nissan-navara-g1,3.0 V6 dCi,2010,2015,https://de.wikipedia.org/wiki/Nissan_Navara,confirmed,,The petrol V6 is not dated.
+nissan-navara-g1,4.0 VQ40DE V6,,,https://de.wikipedia.org/wiki/Nissan_Navara,can't confirm,2027-01-02,The petrol V6 is not dated.
 nissan-nv200-g1,1.6 HR16DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,2.0 MR20DE,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
 nissan-nv200-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_NV200,fixed,2027-01-02,e-NV200 shown in production form in 2014; Barcelona plant closed in 2021.
@@ -607,6 +729,13 @@ mercedes-benz-sl-g4,2.8 V6,1998,2001,https://de.wikipedia.org/wiki/Mercedes-Benz
 infiniti-ex35-qx50-g1,3.5 VQ35HR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,no change needed,,Diesel from 2010.
 infiniti-ex35-qx50-g1,3.7 VQ37VHR V6,,,https://en.wikipedia.org/wiki/Infiniti_QX50,no change needed,,Diesel from 2010.
 infiniti-ex35-qx50-g1,3.0 Diesel V6,2010,2017,https://en.wikipedia.org/wiki/Infiniti_QX50,fixed,2027-05-11,Diesel from 2010.
+nissan-cube-g3,1.5 HR15DE,2008,2019,https://de.wikipedia.org/wiki/Nissan_Cube,confirmed,,
+nissan-cube-g3,1.8 MR18DE,2009,2014,https://de.wikipedia.org/wiki/Nissan_Cube,confirmed,,
+nissan-cube-g3,1.6,2010,2011,https://de.wikipedia.org/wiki/Nissan_Cube,confirmed,,
+nissan-cube-g3,1.5 dCi,2010,2011,https://de.wikipedia.org/wiki/Nissan_Cube,fixed,2027-05-11,
+nissan-murano-g2,3.5 VQ35DE V6,2007,2014,https://en.wikipedia.org/wiki/Nissan_Murano,confirmed,,
+nissan-murano-g2,2.5 QR25DE,2007,2014,https://en.wikipedia.org/wiki/Nissan_Murano,confirmed,,
+nissan-murano-g2,2.5 dCi Diesel,2010,2014,https://en.wikipedia.org/wiki/Nissan_Murano,fixed,2027-05-11,
 audi-a2-g1,1.4,,,https://en.wikipedia.org/wiki/Audi_A2,no change needed,,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.6 FSI,2002,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-05-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
 audi-a2-g1,1.4 TDI,2000,2005,https://en.wikipedia.org/wiki/Audi_A2,fixed,2027-06-25,"Launched with the 1.4 petrol only; diesels from 2000, FSI from 2002."
@@ -655,6 +784,17 @@ infiniti-qx4-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,n
 infiniti-qx4-g1,3.5 VQ35DE V6,2000,2002,https://en.wikipedia.org/wiki/Nissan_Pathfinder,fixed,2027-06-07,240 hp V6 came in 2000.
 chevrolet-suburban-g3,3.5 216 I6,1947,1953,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,,
 chevrolet-suburban-g3,3.9 235 I6,1954,1955,https://en.wikipedia.org/wiki/Chevrolet_Stovebolt_engine,confirmed,2027-06-18,
+morgan-4-4-g1,1.1 Coventry Climax,1936,1939,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,2027-06-18,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.6 Ford Kent,1968,1982,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,2027-06-18,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.6 Ford Sigma,2009,2018,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,2027-06-18,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.3 Standard Special,1939,1950,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.2 Ford side-valve,1955,1960,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.0 Ford Anglia,1960,1961,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.3 Ford Classic,1961,1963,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.5 Ford Cortina,1963,1968,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.6 Ford CVH,1982,1993,https://en.wikipedia.org/wiki/Morgan_4/4,confirmed,,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.8 Ford Zetec,1993,2006,https://en.wikipedia.org/wiki/Morgan_4/4,fixed,2027-06-18,"Built 1936-39, 1946-50 and from 1955."
+morgan-4-4-g1,1.8 Ford Duratec,2006,2009,https://en.wikipedia.org/wiki/Morgan_4/4,fixed,2027-06-18,"Built 1936-39, 1946-50 and from 1955."
 hyundai-accent-g2,1.3,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.5,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
@@ -1619,6 +1759,22 @@ mercedes-benz-cls-g1,5.0 V8,2004,2006,https://de.wikipedia.org/wiki/Mercedes-Ben
 mercedes-benz-cls-g1,5.5 V8,2006,2010,https://de.wikipedia.org/wiki/Mercedes-Benz_C_219,confirmed,,
 mercedes-benz-cls-g1,3.0 CDI V6,2004,2010,https://de.wikipedia.org/wiki/Mercedes-Benz_C_219,confirmed,,
 mercedes-benz-cls-g1,3.0 V6,2008,2010,https://de.wikipedia.org/wiki/Mercedes-Benz_C_219,confirmed,,
+mercedes-benz-e-class-estate-g1,2.0,1996,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.0 Kompressor,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.3,1996,1998,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.4 V6,1997,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.6 V6,2000,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.8 V6,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,3.2 V6,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,4.2 V8,1996,1997,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,4.3 V8,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.2 CDI,1998,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.5 Diesel I5,1996,1998,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.5 Turbodiesel I5,1997,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.7 CDI I5,1999,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,2.9 Turbodiesel I5,1996,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,3.0 Turbodiesel I6,1997,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
+mercedes-benz-e-class-estate-g1,3.2 CDI,1999,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
 mercedes-benz-e-class-g2,2.0,1995,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
 mercedes-benz-e-class-g2,2.3,1995,1998,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
 mercedes-benz-e-class-g2,2.8 V6,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
@@ -1686,9 +1842,22 @@ mercury-capri-mk1-g1,2.8 V6,1974,1978,https://en.wikipedia.org/wiki/Mercury_Capr
 mercury-cougar-g8,2.0 Zetec,1999,2002,https://en.wikipedia.org/wiki/Mercury_Cougar,confirmed,,
 mercury-cougar-g8,2.5 Duratec V6,1999,2002,https://en.wikipedia.org/wiki/Mercury_Cougar,confirmed,,
 mercury-grand-marquis-g4,4.6 Modular V8,1998,2011,https://en.wikipedia.org/wiki/Mercury_Grand_Marquis,confirmed,,
+mercury-mountaineer-g1,4.0 SOHC V6,1998,2001,https://en.wikipedia.org/wiki/Mercury_Mountaineer,confirmed,,
+mercury-mountaineer-g1,5.0 V8,1997,2001,https://en.wikipedia.org/wiki/Mercury_Mountaineer,confirmed,,
+mercury-mountaineer-g3,4.0 SOHC V6,2006,2010,https://en.wikipedia.org/wiki/Mercury_Mountaineer,confirmed,,
+mercury-mountaineer-g3,4.6 3V V8,2006,2010,https://en.wikipedia.org/wiki/Mercury_Mountaineer,confirmed,,
+mercury-mystique-g1,2.0 Zetec,1995,2000,https://en.wikipedia.org/wiki/Mercury_Mystique,confirmed,,
+mercury-mystique-g1,2.5 Duratec V6,1995,2000,https://en.wikipedia.org/wiki/Mercury_Mystique,confirmed,,
 mg-mg3-2008-g1,1.4,2008,2011,https://en.wikipedia.org/wiki/MG3_(automobile),confirmed,,
+mini-clubman-g1,1.6,2007,2014,https://de.wikipedia.org/wiki/Mini_Clubman,confirmed,,
+mini-clubman-g1,1.6 Turbo,2007,2014,https://de.wikipedia.org/wiki/Mini_Clubman,confirmed,,
+mini-clubman-g1,1.6 Diesel,2007,2014,https://de.wikipedia.org/wiki/Mini_Clubman,confirmed,,
+mini-clubman-g1,1.4,2009,2010,https://de.wikipedia.org/wiki/Mini_Clubman,confirmed,,
+mini-clubman-g1,2.0 Diesel,2011,2014,https://de.wikipedia.org/wiki/Mini_Clubman,confirmed,,
 mini-john-cooper-works-gp-g1,1.6 Supercharged,2006,2006,https://en.wikipedia.org/wiki/Tritec_engine,confirmed,,
 mini-john-cooper-works-gp-g2,1.6 Turbo,2012,2014,https://en.wikipedia.org/wiki/Prince_engine,confirmed,,
+mitsubishi-3000gt-gto-g1,3.0 V6,1990,2000,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,confirmed,,
+mitsubishi-3000gt-gto-g1,3.0 Twin-turbo V6,1990,2000,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,confirmed,,
 mitsubishi-colt-1000-g2,1.0,1963,1966,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
 mitsubishi-colt-1000-g2,1.1,1966,1968,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
 mitsubishi-colt-1000-g2,1.2,1968,1970,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
@@ -1697,6 +1866,11 @@ mitsubishi-colt-1100f-g3,1.0,1966,1969,https://en.wikipedia.org/wiki/Mitsubishi_
 mitsubishi-colt-1100f-g3,1.1,1968,1971,https://en.wikipedia.org/wiki/Mitsubishi_Colt_800,confirmed,,
 mitsubishi-colt-1500-g4,1.5,1965,1970,https://en.wikipedia.org/wiki/Mitsubishi_Colt_1000,confirmed,,
 mitsubishi-colt-600-g1,0.6,1962,1965,https://en.wikipedia.org/wiki/Mitsubishi_Colt_600,confirmed,,
+mitsubishi-eclipse-g4,2.4,2006,2012,https://en.wikipedia.org/wiki/Mitsubishi_Eclipse,confirmed,,
+mitsubishi-eclipse-g4,3.8 V6,2006,2012,https://en.wikipedia.org/wiki/Mitsubishi_Eclipse,confirmed,,
+mitsubishi-fto-g1,1.8,1994,2000,https://en.wikipedia.org/wiki/Mitsubishi_FTO,confirmed,,
+mitsubishi-fto-g1,2.0 V6,1994,2000,https://en.wikipedia.org/wiki/Mitsubishi_FTO,confirmed,,
+mitsubishi-lancer-evolution-x-g1,2.0 Turbo 4B11T,2007,2016,https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution,confirmed,,
 mitsubishi-mirage-g2,1.2,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.3,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.5,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
@@ -1704,6 +1878,22 @@ mitsubishi-mirage-g2,1.6,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lanc
 mitsubishi-mirage-g2,1.6 Turbo,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.8,1985,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
 mitsubishi-mirage-g2,1.8 Diesel,1983,1987,https://de.wikipedia.org/wiki/Mitsubishi_Lancer,confirmed,,
+mitsubishi-pajero-montero-g4,3.0 V6,2006,2021,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,confirmed,,
+mitsubishi-pajero-montero-g4,3.8 V6,2006,2021,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,confirmed,,
+mitsubishi-pajero-montero-g4,3.2 DI-D,2006,2021,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,confirmed,,
+mitsubishi-space-star-g1,1.3,1998,2005,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+mitsubishi-space-star-g1,1.6,1998,2005,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+mitsubishi-space-star-g1,1.8 GDI,1998,2002,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+mitsubishi-space-star-g1,1.9 DI-D,2001,2005,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+mitsubishi-space-star-g1,1.8 MPI,2002,2005,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+mitsubishi-space-star-g1,1.9 TD,1998,2001,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,confirmed,,
+morgan-plus-8-g1,3.5 Rover V8,1968,1990,https://en.wikipedia.org/wiki/Morgan_Plus_8,confirmed,,
+morgan-plus-8-g1,3.9 Rover V8,1990,2004,https://en.wikipedia.org/wiki/Morgan_Plus_8,confirmed,,
+morgan-plus-8-g1,4.6 Rover V8,1996,2004,https://en.wikipedia.org/wiki/Morgan_Plus_8,confirmed,,
+nissan-almera-g1,1.4 GA14,1995,2000,https://de.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-almera-g1,1.6 GA16,1995,2000,https://de.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-almera-g1,2.0 SR20DE GTi,1996,2000,https://de.wikipedia.org/wiki/Nissan_Almera,confirmed,,
+nissan-almera-g1,2.0 Diesel,1995,2000,https://de.wikipedia.org/wiki/Nissan_Almera,confirmed,,
 nissan-almera-n17-g3,1.2 HR12DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
 nissan-almera-n17-g3,1.5 HR15DE,2011,2019,https://en.wikipedia.org/wiki/Nissan_Almera,confirmed,,
 nissan-almera-n18-g4,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Nissan_HR_engine,confirmed,,"The 1.6 car is its own entry, the Nissan Versa."
@@ -1722,6 +1912,25 @@ nissan-cherry-n12-g4,1.3 E13,1982,1986,https://en.wikipedia.org/wiki/Nissan_E_en
 nissan-cherry-n12-g4,1.5 E15,1982,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
 nissan-cherry-n12-g4,1.5 Turbo,1983,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
 nissan-cherry-n12-g4,1.7 Diesel,1983,1986,https://en.wikipedia.org/wiki/Nissan_E_engine,confirmed,,No output found for the plain 1.5.
+nissan-elgrand-g2,2.5 VQ25DE V6,2004,2010,https://en.wikipedia.org/wiki/Nissan_Elgrand,confirmed,,
+nissan-elgrand-g2,3.5 VQ35DE V6,2002,2010,https://en.wikipedia.org/wiki/Nissan_Elgrand,confirmed,,
+nissan-frontier-g1,2.4 KA24DE,1997,2004,https://en.wikipedia.org/wiki/Nissan_Navara,confirmed,,
+nissan-frontier-g1,3.3 VG33E V6,1999,2004,https://en.wikipedia.org/wiki/Nissan_Navara,confirmed,,
+nissan-frontier-g1,3.3 Supercharged V6,2001,2004,https://en.wikipedia.org/wiki/Nissan_Navara,confirmed,,
+nissan-micra-march-g2,1.0 CG10DE,1992,2002,https://de.wikipedia.org/wiki/Nissan_Micra,confirmed,,
+nissan-micra-march-g2,1.3 CG13DE,1992,2000,https://de.wikipedia.org/wiki/Nissan_Micra,confirmed,,
+nissan-micra-march-g2,1.5 Diesel,1998,2002,https://de.wikipedia.org/wiki/Nissan_Micra,confirmed,,
+nissan-micra-march-g2,1.4 CGA3DE,2000,2002,https://de.wikipedia.org/wiki/Nissan_Micra,confirmed,,
+nissan-note-g1,1.4 CR14DE,2006,2013,https://de.wikipedia.org/wiki/Nissan_Note,confirmed,,
+nissan-note-g1,1.6 HR16DE,2006,2013,https://de.wikipedia.org/wiki/Nissan_Note,confirmed,,
+nissan-note-g1,1.5 dCi,2006,2013,https://de.wikipedia.org/wiki/Nissan_Note,confirmed,,
+nissan-note-g1,1.5 HR15DE,2005,2013,https://de.wikipedia.org/wiki/Nissan_Note,confirmed,,
+nissan-pathfinder-g2,3.3 VG33E V6,1995,2000,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
+nissan-pathfinder-g2,3.5 VQ35DE V6,2000,2004,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
+nissan-pathfinder-g2,2.4,1995,2000,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
+nissan-pathfinder-g2,2.7 Turbodiesel,1995,1999,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
+nissan-pathfinder-g2,3.2 Turbodiesel,1996,1999,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
+nissan-pathfinder-g2,3.0 Turbodiesel,1999,2002,https://de.wikipedia.org/wiki/Nissan_Pathfinder,confirmed,,
 nissan-silvia-g1,1.6 R16,1965,1968,https://en.wikipedia.org/wiki/Nissan_Silvia,confirmed,,
 opel-diplomat-g2,2.8 I6,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
 opel-diplomat-g2,5.4 V8,1969,1977,https://de.wikipedia.org/wiki/Opel_Diplomat,confirmed,,
@@ -1835,190 +2044,6 @@ vauxhall-victor-g4,3.3 I6,1968,1972,https://en.wikipedia.org/wiki/Vauxhall_Slant
 vauxhall-victor-g5,1.8 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
 vauxhall-victor-g5,2.3 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
 vauxhall-victor-g5,3.3 I6,1972,1976,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
-land-rover-90-110-defender-g1,2.5,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-02,
-land-rover-90-110-defender-g1,3.5 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-04,
-land-rover-90-110-defender-g1,3.9 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-04,
-land-rover-90-110-defender-g1,2.5 200Tdi,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-02,
-land-rover-90-110-defender-g1,2.4 TDCi,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-02,
-land-rover-90-110-defender-g1,2.2 TDCi,,,https://en.wikipedia.org/wiki/Land_Rover_Defender,to check,2027-01-02,
-lotus-elise-g2,1.8 Rover K-Series,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-02,
-lotus-elise-g2,1.8 Toyota 2ZZ,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-02,
-lotus-elise-g2,1.8 Supercharged 2ZZ,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-02,
-mazda-b-series-g1,1.5,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,2.0,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,2.2,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,2.6,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,3.0 Ford V6,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,4.0 Ford V6,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-b-series-g1,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Mazda_B_series,to check,2027-01-02,
-mazda-mazda5-premacy-g1,1.8,,,https://en.wikipedia.org/wiki/Mazda_Premacy,to check,2027-01-02,
-mazda-mazda5-premacy-g1,2.0,,,https://en.wikipedia.org/wiki/Mazda_Premacy,to check,2027-01-02,
-mazda-mazda5-premacy-g1,2.3,,,https://en.wikipedia.org/wiki/Mazda_Premacy,to check,2027-01-02,
-mazda-mazda5-premacy-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mazda_Premacy,to check,2027-01-02,
-mazda-mpv-g3,2.3,,,https://en.wikipedia.org/wiki/Mazda_MPV,to check,2027-01-02,
-mazda-mpv-g3,2.3 Turbo,,,https://en.wikipedia.org/wiki/Mazda_MPV,to check,2027-01-02,
-mercedes-benz-e-class-estate-g1,(none listed),,,https://en.wikipedia.org/wiki/Mercedes-Benz_E-Class,to check,2027-01-02,
-mercedes-benz-e-class-estate-g1,2.0,1996,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.0 Kompressor,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.3,1996,1998,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.4 V6,1997,2000,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.6 V6,2000,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.8 V6,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,3.2 V6,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,4.2 V8,1996,1997,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,4.3 V8,1997,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.2 CDI,1998,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.5 Diesel I5,1996,1998,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.5 Turbodiesel I5,1997,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.7 CDI I5,1999,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,2.9 Turbodiesel I5,1996,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,3.0 Turbodiesel I6,1997,1999,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercedes-benz-e-class-estate-g1,3.2 CDI,1999,2002,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_210,confirmed,,
-mercury-mariner-g1,2.3,,,https://en.wikipedia.org/wiki/Mercury_Mariner,to check,2027-01-02,
-mercury-mariner-g1,2.5,,,https://en.wikipedia.org/wiki/Mercury_Mariner,to check,2027-01-02,
-mercury-mariner-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Mercury_Mariner,to check,2027-01-02,
-mercury-mariner-g1,2.3 Hybrid,,,https://en.wikipedia.org/wiki/Mercury_Mariner,to check,2027-01-02,
-mercury-mariner-g1,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Mercury_Mariner,to check,2027-01-02,
-mercury-mountaineer-g1,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Mercury_Mountaineer,to check,2027-01-02,
-mercury-mountaineer-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Mercury_Mountaineer,to check,2027-01-02,
-mercury-mountaineer-g3,4.0 SOHC V6,,,https://en.wikipedia.org/wiki/Mercury_Mountaineer,to check,2027-01-02,
-mercury-mountaineer-g3,4.6 3V V8,,,https://en.wikipedia.org/wiki/Mercury_Mountaineer,to check,2027-01-02,
-mercury-mystique-g1,2.0 Zetec,,,https://en.wikipedia.org/wiki/Ford_Contour,to check,2027-01-02,
-mercury-mystique-g1,2.5 Duratec V6,,,https://en.wikipedia.org/wiki/Ford_Contour,to check,2027-01-04,
-mg-mg7-g1,1.8 Turbo,,,https://en.wikipedia.org/wiki/MG7,to check,2027-01-02,
-mg-mg7-g1,2.5 KV6,,,https://en.wikipedia.org/wiki/MG7,to check,2027-01-08,
-mini-clubman-g1,1.6,,,https://en.wikipedia.org/wiki/Clubman,to check,2027-01-02,
-mini-clubman-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Clubman,to check,2027-01-02,
-mini-clubman-g1,1.6 Diesel,,,https://en.wikipedia.org/wiki/Clubman,to check,2027-01-02,
-mini-convertible-g2,1.6,,,https://en.wikipedia.org/wiki/Mini_Hatch,to check,2027-01-02,
-mini-convertible-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Mini_Hatch,to check,2027-01-02,
-mini-convertible-g2,1.6 Diesel,,,https://en.wikipedia.org/wiki/Mini_Hatch,to check,2027-01-02,
-mini-cooper-hatch-g2,1.4,,,https://en.wikipedia.org/wiki/Mini,to check,2027-01-02,
-mini-cooper-hatch-g2,1.6,,,https://en.wikipedia.org/wiki/Mini,to check,2027-01-02,
-mini-cooper-hatch-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Mini,to check,2027-01-02,
-mini-cooper-hatch-g2,1.6 Diesel,,,https://en.wikipedia.org/wiki/Mini,to check,2027-01-02,
-mitsubishi-3000gt-gto-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,to check,2027-01-02,
-mitsubishi-3000gt-gto-g1,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Mitsubishi_3000GT,to check,2027-01-02,
-mitsubishi-colt-2002-g10,1.1,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
-mitsubishi-colt-2002-g10,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-2002-g10,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-2002-g10,1.5 Turbo CZT,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-02,
-mitsubishi-colt-2002-g10,1.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Colt,to check,2027-01-05,
-mitsubishi-delica-d-5-g1,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
-mitsubishi-delica-d-5-g1,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
-mitsubishi-delica-d-5-g1,2.2 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Delica,to check,2027-01-02,
-mitsubishi-diamante-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,to check,2027-01-02,
-mitsubishi-diamante-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,to check,2027-01-02,
-mitsubishi-diamante-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Diamante,to check,2027-01-02,
-mitsubishi-eclipse-g4,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Eclipse,to check,2027-01-02,
-mitsubishi-eclipse-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Eclipse,to check,2027-01-02,
-mitsubishi-fto-g1,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_FTO,to check,2027-01-02,
-mitsubishi-fto-g1,2.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_FTO,to check,2027-01-04,
-mitsubishi-galant-g8,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g8,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g8,2.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g8,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g8,2.5 Twin-turbo V6 VR-4,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g9,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-galant-g9,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Galant,to check,2027-01-02,
-mitsubishi-l200-triton-g3,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-l200-triton-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-04,
-mitsubishi-l200-triton-g3,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-l200-triton-g3,2.8 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-l200-triton-g4,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-l200-triton-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-08,
-mitsubishi-l200-triton-g4,2.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-l200-triton-g4,3.2 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Triton,to check,2027-01-02,
-mitsubishi-lancer-evolution-x-g1,2.0 Turbo 4B11T,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer_Evolution_X,to check,2027-01-02,
-mitsubishi-lancer-g8,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,2.0 Turbo Ralliart,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,1.8 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-g8,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-mirage-g6,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-mirage-g6,1.5,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-mirage-g6,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-mirage-g6,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-lancer-mirage-g6,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Lancer,to check,2027-01-02,
-mitsubishi-outlander-g2,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,to check,2027-01-02,
-mitsubishi-outlander-g2,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,to check,2027-01-02,
-mitsubishi-outlander-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,to check,2027-01-02,
-mitsubishi-outlander-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,to check,2027-01-02,
-mitsubishi-outlander-g2,2.2 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Outlander,to check,2027-01-02,
-mitsubishi-pajero-io-pinin-g1,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_iO,to check,2027-01-02,
-mitsubishi-pajero-io-pinin-g1,1.8,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_iO,to check,2027-01-02,
-mitsubishi-pajero-io-pinin-g1,2.0,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_iO,to check,2027-01-02,
-mitsubishi-pajero-montero-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g3,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g3,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g3,3.2 DI-D,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g4,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g4,3.8 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-montero-g4,3.2 DI-D,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g1,2.4,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-04,
-mitsubishi-pajero-sport-montero-sport-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-04,
-mitsubishi-pajero-sport-montero-sport-g1,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g1,2.8 Turbodiesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g2,3.0 V6,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g2,2.5 Diesel,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-pajero-sport-montero-sport-g2,3.2 DI-D,,,https://en.wikipedia.org/wiki/Mitsubishi_Pajero_Sport,to check,2027-01-02,
-mitsubishi-space-star-g1,1.3,,,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,to check,2027-01-02,
-mitsubishi-space-star-g1,1.6,,,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,to check,2027-01-02,
-mitsubishi-space-star-g1,1.8 GDI,,,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,to check,2027-01-02,
-mitsubishi-space-star-g1,1.9 DI-D,,,https://en.wikipedia.org/wiki/Mitsubishi_Space_Star,to check,2027-01-02,
-morgan-4-4-g1,1.1 Coventry Climax,,,https://en.wikipedia.org/wiki/Morgan_4%2F4,to check,2027-01-02,
-morgan-4-4-g1,1.6 Ford Kent,,,https://en.wikipedia.org/wiki/Morgan_4%2F4,to check,2027-01-02,
-morgan-4-4-g1,1.6 Ford Sigma,,,https://en.wikipedia.org/wiki/Morgan_4%2F4,to check,2027-01-02,
-morgan-plus-8-g1,3.5 Rover V8,,,https://en.wikipedia.org/wiki/Morgan_Plus_8,to check,2027-01-02,
-morgan-plus-8-g1,3.9 Rover V8,,,https://en.wikipedia.org/wiki/Morgan_Plus_8,to check,2027-01-02,
-morgan-plus-8-g1,4.6 Rover V8,,,https://en.wikipedia.org/wiki/Morgan_Plus_8,to check,2027-01-02,
-nissan-almera-g1,1.4 GA14,,,https://en.wikipedia.org/wiki/Nissan_Almera,to check,2027-01-02,
-nissan-almera-g1,1.6 GA16,,,https://en.wikipedia.org/wiki/Nissan_Almera,to check,2027-01-02,
-nissan-almera-g1,2.0 SR20DE GTi,,,https://en.wikipedia.org/wiki/Nissan_Almera,to check,2027-01-02,
-nissan-almera-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Nissan_Almera,to check,2027-01-02,
-nissan-altima-g4,2.5 QR25DE,,,https://en.wikipedia.org/wiki/Nissan_Altima,to check,2027-01-02,
-nissan-altima-g4,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Altima,to check,2027-01-02,
-nissan-altima-g4,2.5 Hybrid (Toyota),,,https://en.wikipedia.org/wiki/Nissan_Altima,to check,2027-01-02,
-nissan-cube-g3,1.5 HR15DE,,,https://en.wikipedia.org/wiki/Nissan_Cube,to check,2027-01-02,
-nissan-cube-g3,1.8 MR18DE,,,https://en.wikipedia.org/wiki/Nissan_Cube,to check,2027-01-02,
-nissan-elgrand-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,to check,2027-01-02,
-nissan-elgrand-g1,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,to check,2027-01-02,
-nissan-elgrand-g1,3.2 Turbodiesel,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,to check,2027-01-02,
-nissan-elgrand-g2,2.5 VQ25DE V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,to check,2027-01-02,
-nissan-elgrand-g2,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Elgrand,to check,2027-01-02,
-nissan-frontier-g1,2.4 KA24DE,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-frontier-g1,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-frontier-g1,3.3 Supercharged V6,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-frontier-g2,2.5 QR25DE,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-frontier-g2,4.0 VQ40DE V6,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-frontier-g2,3.8 VQ38DD V6,,,https://en.wikipedia.org/wiki/Nissan_Frontier,to check,2027-01-02,
-nissan-maxima-g5,2.0 VQ20DE V6,,,https://en.wikipedia.org/wiki/Nissan_Maxima,to check,2027-01-02,
-nissan-maxima-g5,3.0 VQ30DE V6,,,https://en.wikipedia.org/wiki/Nissan_Maxima,to check,2027-01-02,
-nissan-maxima-g5,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Maxima,to check,2027-01-02,
-nissan-micra-march-g2,1.0 CG10DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g2,1.3 CG13DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g2,1.5 Diesel,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g3,1.0 CR10DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g3,1.2 CR12DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g3,1.4 CR14DE,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g3,1.6 HR16DE 160SR,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-micra-march-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_Micra,to check,2027-01-02,
-nissan-murano-g2,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Murano,to check,2027-01-02,
-nissan-murano-g2,2.5 QR25DE,,,https://en.wikipedia.org/wiki/Nissan_Murano,to check,2027-01-02,
-nissan-murano-g2,2.5 dCi Diesel,,,https://en.wikipedia.org/wiki/Nissan_Murano,to check,2027-01-02,
-nissan-navara-g1,2.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_Navara,to check,2027-01-02,
-nissan-navara-g1,3.0 V6 dCi,,,https://en.wikipedia.org/wiki/Nissan_Navara,to check,2027-01-02,
-nissan-navara-g1,4.0 VQ40DE V6,,,https://en.wikipedia.org/wiki/Nissan_Navara,to check,2027-01-02,
-nissan-note-g1,1.4 CR14DE,,,https://en.wikipedia.org/wiki/Nissan_Note,to check,2027-01-02,
-nissan-note-g1,1.6 HR16DE,,,https://en.wikipedia.org/wiki/Nissan_Note,to check,2027-01-02,
-nissan-note-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_Note,to check,2027-01-02,
-nissan-pathfinder-g2,3.3 VG33E V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
-nissan-pathfinder-g2,3.5 VQ35DE V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
 nissan-pathfinder-g3,4.0 VQ40DE V6,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
 nissan-pathfinder-g3,5.6 VK56DE V8,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,
 nissan-pathfinder-g3,2.5 dCi,,,https://en.wikipedia.org/wiki/Nissan_Pathfinder,to check,2027-01-02,

@@ -52,7 +52,7 @@ function save(cars, rows) {
     const car = byId.get(r.car);
     if (!car) continue;
     const engine = car.powertrains?.find((p) => p.name === r.engine);
-    if (!engine && r.engine !== "(none listed)") continue;
+    if (!engine && (r.engine !== "(none listed)" || car.powertrains?.length)) continue;
     const p = engine ?? { name: r.engine };
     r["start year"] = p.start === undefined ? "" : String(p.start);
     r["end year"] = p.start === undefined ? "" : p.end === null ? "now" : String(p.end);

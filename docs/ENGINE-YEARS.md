@@ -68,11 +68,11 @@ cars that were in the game before this rule. Never add to it.
 <!-- progress -->
 | Status | Cars | Engines |
 |---|---|---|
-| fixed | 109 | 197 |
-| confirmed | 297 | 857 |
+| fixed | 113 | 202 |
+| confirmed | 333 | 964 |
 | no change needed | 203 | 612 |
-| can't confirm | 66 | 186 |
-| to check | 1151 | 3868 |
+| can't confirm | 95 | 267 |
+| to check | 1101 | 3700 |
 
-546 of 1697 cars done. A car can have engines in more than one row of this table.
+596 of 1697 cars done. A car can have engines in more than one row of this table.
 <!-- /progress -->
