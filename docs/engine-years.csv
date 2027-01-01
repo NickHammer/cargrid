@@ -964,21 +964,93 @@ kia-optima-k5-g4,2.0,2015,2020,https://de.wikipedia.org/wiki/Kia_Optima,confirme
 kia-picanto-g3,1.0,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
 kia-picanto-g3,1.0 Turbo,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
 kia-picanto-g3,1.25,,,https://de.wikipedia.org/wiki/Kia_Picanto,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-sedona-carnival-g3,3.3 V6,,,https://en.wikipedia.org/wiki/Kia_Carnival,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-sedona-carnival-g3,2.2 CRDi,,,https://en.wikipedia.org/wiki/Kia_Carnival,can't confirm,2027-01-04,The article lists these engines without years for each.
+kia-sportage-g4,2.0,,,https://de.wikipedia.org/wiki/Kia_Sportage,can't confirm,2027-01-04,The American engines are not in the article's table.
+kia-sportage-g4,2.4,,,https://de.wikipedia.org/wiki/Kia_Sportage,can't confirm,2027-01-04,The American engines are not in the article's table.
+kia-sportage-g4,1.6 Turbo,2016,2021,https://de.wikipedia.org/wiki/Kia_Sportage,confirmed,,The American engines are not in the article's table.
+kia-sportage-g4,2.0 Turbo,,,https://de.wikipedia.org/wiki/Kia_Sportage,can't confirm,2027-01-04,The American engines are not in the article's table.
+kia-sportage-g4,1.6 CRDi,2018,2021,https://de.wikipedia.org/wiki/Kia_Sportage,confirmed,,The American engines are not in the article's table.
+kia-sportage-g4,2.0 CRDi,2016,2021,https://de.wikipedia.org/wiki/Kia_Sportage,confirmed,,The American engines are not in the article's table.
+kia-sportage-g4,1.6,2016,2021,https://de.wikipedia.org/wiki/Kia_Sportage,confirmed,,The American engines are not in the article's table.
+kia-sportage-g4,1.7 CRDi,2016,2018,https://de.wikipedia.org/wiki/Kia_Sportage,confirmed,,The American engines are not in the article's table.
+lada-granta-g1,1.6,,,https://en.wikipedia.org/wiki/Lada_Granta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lada-largus-g1,1.6,,,https://en.wikipedia.org/wiki/Lada_Largus,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-g1,1.3,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-g1,1.5,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-g1,1.6 HF Turbo,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-g1,2.0 HF 4WD Turbo,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-hf-integrale-g1,2.0 Turbo 8V,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-delta-hf-integrale-g1,2.0 Turbo 16V,,,https://en.wikipedia.org/wiki/Lancia_Delta,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-ypsilon-g3,1.2,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-ypsilon-g3,0.9 TwinAir,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-ypsilon-g3,1.0 Mild Hybrid,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,can't confirm,2027-01-04,The article lists these engines without years for each.
+lancia-ypsilon-g3,1.3 Multijet,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,can't confirm,2027-01-04,The article lists these engines without years for each.
+land-rover-discovery-g5,2.0 Ingenium,2017,2021,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-discovery-g5,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Land_Rover_Discovery,can't confirm,2027-01-04,The petrol V6's end year is for Germany only.
+land-rover-discovery-g5,3.0 Ingenium I6 MHEV,2020,now,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-discovery-g5,3.0 TDV6,2017,2020,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-discovery-g5,2.0 Diesel,2017,2020,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-discovery-g5,3.0 Ingenium Diesel I6,2020,now,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,The petrol V6's end year is for Germany only.
 land-rover-freelander-g1,1.8 K-Series,1997,2006,https://de.wikipedia.org/wiki/Land_Rover_Freelander,confirmed,,
 land-rover-freelander-g1,2.5 KV6,,,https://de.wikipedia.org/wiki/Land_Rover_Freelander,can't confirm,2027-01-04,
 land-rover-freelander-g1,2.0 Td4,2000,2006,https://de.wikipedia.org/wiki/Land_Rover_Freelander,confirmed,,
 land-rover-freelander-g1,2.0 Di,1997,2000,https://de.wikipedia.org/wiki/Land_Rover_Freelander,confirmed,,
+land-rover-range-rover-g4,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Range_Rover,can't confirm,2027-01-04,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,5.0 Supercharged V8,2012,2021,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,3.0 TDV6,2012,2020,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,4.4 SDV8,2012,2020,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,P400e PHEV,2018,2021,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,3.0 P400 I6,2019,2021,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-g4,3.0 Diesel I6,2020,2021,https://de.wikipedia.org/wiki/Range_Rover,confirmed,,The petrol V6 is not in the article's table.
+land-rover-range-rover-sport-g2,3.0 Supercharged V6,,,https://de.wikipedia.org/wiki/Range_Rover_Sport,can't confirm,2027-01-04,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,3.0 TDV6,2013,2020,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,P400e PHEV,2018,2022,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,5.0 Supercharged V8,2013,2022,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,2.0 Si4,2018,2021,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,3.0 P400 I6,2019,2022,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,2.0 SD4,2017,2018,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,4.4 SDV8,2014,2020,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
+land-rover-range-rover-sport-g2,3.0 Diesel I6,2020,2022,https://de.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,The petrol V6's end year is for Germany only.
 land-rover-range-rover-velar-g1,2.0 Ingenium,,,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,2027-01-04,Plug-in and inline-6 from 09/2020.
 land-rover-range-rover-velar-g1,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,2027-01-04,Plug-in and inline-6 from 09/2020.
 land-rover-range-rover-velar-g1,5.0 Supercharged SVAutobiography V8,,,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,2027-01-04,Plug-in and inline-6 from 09/2020.
 land-rover-range-rover-velar-g1,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,2027-01-11,Plug-in and inline-6 from 09/2020.
 land-rover-range-rover-velar-g1,P400e PHEV,2020,now,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,2027-04-16,Plug-in and inline-6 from 09/2020.
 land-rover-range-rover-velar-g1,3.0 Ingenium I6 MHEV,2020,now,https://en.wikipedia.org/wiki/Range_Rover_Velar,fixed,,Plug-in and inline-6 from 09/2020.
+lexus-gs-g4,2.0 Turbo,2016,2020,https://de.wikipedia.org/wiki/Lexus_GS,confirmed,,The hybrids' end years are for Germany only.
+lexus-gs-g4,3.5 V6,2012,2020,https://de.wikipedia.org/wiki/Lexus_GS,confirmed,,The hybrids' end years are for Germany only.
+lexus-gs-g4,3.5 Hybrid V6,,,https://de.wikipedia.org/wiki/Lexus_GS,can't confirm,2027-01-04,The hybrids' end years are for Germany only.
+lexus-gs-g4,5.0 GS F V8,2016,2020,https://de.wikipedia.org/wiki/Lexus_GS,confirmed,,The hybrids' end years are for Germany only.
+lexus-gs-g4,2.5 V6,2012,2013,https://de.wikipedia.org/wiki/Lexus_GS,confirmed,,The hybrids' end years are for Germany only.
 lexus-is-g3,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,2.5 V6,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-04,IS 500 V8 2021–2025.
 lexus-is-g3,5.0 IS 500 V8,2021,2025,https://en.wikipedia.org/wiki/Lexus_IS,fixed,2027-01-22,IS 500 V8 2021–2025.
+lexus-ls-g5,3.5 Twin-turbo V35A V6,,,https://en.wikipedia.org/wiki/Lexus_LS,can't confirm,2027-01-04,The article lists these engines without years for each.
+lexus-ls-g5,3.5 Multi-Stage Hybrid V6,,,https://en.wikipedia.org/wiki/Lexus_LS,can't confirm,2027-01-04,The article lists these engines without years for each.
+lotus-elise-g3,1.6 Toyota,2011,2018,https://en.wikipedia.org/wiki/Lotus_Elise,confirmed,,The 1.8s' years are not all given.
+lotus-elise-g3,1.8 Toyota,,,https://en.wikipedia.org/wiki/Lotus_Elise,can't confirm,2027-01-04,The 1.8s' years are not all given.
+lotus-elise-g3,1.8 Supercharged,,,https://en.wikipedia.org/wiki/Lotus_Elise,can't confirm,2027-01-04,The 1.8s' years are not all given.
+lotus-esprit-g2,2.2,,,https://en.wikipedia.org/wiki/Lotus_Esprit,can't confirm,2027-01-04,The article lists these engines without years for each.
+lotus-esprit-g2,2.2 Turbo SE,,,https://en.wikipedia.org/wiki/Lotus_Esprit,can't confirm,2027-01-04,The article lists these engines without years for each.
+mazda-3-g4,1.5,,,https://de.wikipedia.org/wiki/Mazda3,can't confirm,2027-01-04,The article covers Germany only.
+mazda-3-g4,2.0,2019,now,https://de.wikipedia.org/wiki/Mazda3,confirmed,,The article covers Germany only.
+mazda-3-g4,2.5,,,https://de.wikipedia.org/wiki/Mazda3,can't confirm,2027-01-04,The article covers Germany only.
+mazda-3-g4,2.5 Turbo,,,https://de.wikipedia.org/wiki/Mazda3,can't confirm,2027-01-04,The article covers Germany only.
+mazda-3-g4,2.0 Skyactiv-X,2019,now,https://de.wikipedia.org/wiki/Mazda3,confirmed,,The article covers Germany only.
+mazda-3-g4,1.8 Diesel,,,https://de.wikipedia.org/wiki/Mazda3,can't confirm,2027-01-04,The article covers Germany only.
+mazda-323-protege-g7,1.3,,,https://en.wikipedia.org/wiki/Mazda_Familia,can't confirm,2027-01-04,The petrol engines' years are not all given.
+mazda-323-protege-g7,1.6,,,https://en.wikipedia.org/wiki/Mazda_Familia,can't confirm,2027-01-04,The petrol engines' years are not all given.
+mazda-323-protege-g7,1.8,,,https://en.wikipedia.org/wiki/Mazda_Familia,can't confirm,2027-01-04,The petrol engines' years are not all given.
+mazda-323-protege-g7,1.8 Turbo,,,https://en.wikipedia.org/wiki/Mazda_Familia,can't confirm,2027-01-04,The petrol engines' years are not all given.
+mazda-323-protege-g7,1.7 Diesel,1989,1994,https://en.wikipedia.org/wiki/Mazda_Familia,confirmed,,The petrol engines' years are not all given.
+mazda-626-g3,1.8,,,https://de.wikipedia.org/wiki/Mazda_626,can't confirm,2027-01-04,
+mazda-626-g3,2.0,1988,1992,https://de.wikipedia.org/wiki/Mazda_626,confirmed,,
+mazda-626-g3,2.2,1988,1992,https://de.wikipedia.org/wiki/Mazda_626,confirmed,,
+mazda-626-g3,2.2 Turbo,1988,1991,https://de.wikipedia.org/wiki/Mazda_626,confirmed,,
+mazda-626-g3,2.0 Diesel,1988,1991,https://de.wikipedia.org/wiki/Mazda_626,confirmed,,
 isuzu-d-max-g1,2.5 TD,2002,2005,https://en.wikipedia.org/wiki/Isuzu_D-Max,fixed,2027-01-05,"Common-rail engines from late 2004, all over 100 hp."
 isuzu-d-max-g1,3.0 TD,2004,2012,https://en.wikipedia.org/wiki/Isuzu_D-Max,confirmed,,"Common-rail engines from late 2004, all over 100 hp."
 isuzu-d-max-g1,2.5 4JK1-TC,2005,2011,https://en.wikipedia.org/wiki/Isuzu_D-Max,confirmed,,"Common-rail engines from late 2004, all over 100 hp."
@@ -1081,6 +1153,11 @@ hyundai-grandeur-g6,2.2 CRDi,2016,2018,https://en.wikipedia.org/wiki/Hyundai_Gra
 kia-carens-g3,1.6 GDI,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,2.0 GDI,2013,2022,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,1.7 CRDi,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-01-11,
+kia-rio-g4,1.2,2017,2023,https://de.wikipedia.org/wiki/Kia_Rio,confirmed,,
+kia-rio-g4,1.0 Turbo,2017,2023,https://de.wikipedia.org/wiki/Kia_Rio,confirmed,,
+kia-rio-g4,1.6,2017,2023,https://de.wikipedia.org/wiki/Kia_Rio,confirmed,,
+kia-rio-g4,1.4 CRDi,2017,2018,https://de.wikipedia.org/wiki/Kia_Rio,fixed,2027-01-11,
+kia-rio-g4,1.4,2017,2022,https://de.wikipedia.org/wiki/Kia_Rio,confirmed,,
 ram-1500-g4,3.7 PowerTech V6,2009,2012,https://en.wikipedia.org/wiki/Ram_1500_(DS),fixed,2027-02-13,
 ram-1500-g4,4.7 PowerTech V8,2009,2013,https://en.wikipedia.org/wiki/Ram_1500_(DS),confirmed,,
 ram-1500-g4,5.7 Hemi V8,2009,2024,https://en.wikipedia.org/wiki/Ram_1500_(DS),confirmed,,
@@ -1158,6 +1235,14 @@ mercedes-benz-m-class-g1,4.0 CDI V8,2001,2005,https://de.wikipedia.org/wiki/Merc
 chevrolet-monza-2019-g2,1.0 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.3 Turbo,2019,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,,
 chevrolet-monza-2019-g2,1.5,2021,now,https://en.wikipedia.org/wiki/Chevrolet_Monza_(China),confirmed,2027-01-21,
+maserati-ghibli-g3,2.0 Turbo MHEV,2020,2024,https://de.wikipedia.org/wiki/Maserati_Ghibli_III,fixed,2027-01-21,
+maserati-ghibli-g3,3.0 Twin-turbo V6,2013,2024,https://de.wikipedia.org/wiki/Maserati_Ghibli_III,confirmed,,
+maserati-ghibli-g3,3.8 Trofeo Twin-turbo V8,2020,2023,https://de.wikipedia.org/wiki/Maserati_Ghibli_III,fixed,2027-01-22,
+maserati-ghibli-g3,3.0 Diesel V6,2013,2020,https://de.wikipedia.org/wiki/Maserati_Ghibli_III,confirmed,,
+maserati-levante-g1,2.0 Turbo MHEV,2021,2024,https://de.wikipedia.org/wiki/Maserati_Levante,fixed,2027-01-21,
+maserati-levante-g1,3.0 Twin-turbo V6,2016,2024,https://de.wikipedia.org/wiki/Maserati_Levante,confirmed,,
+maserati-levante-g1,3.8 Twin-turbo V8,2019,2023,https://de.wikipedia.org/wiki/Maserati_Levante,confirmed,,
+maserati-levante-g1,3.0 Diesel V6,2016,2020,https://de.wikipedia.org/wiki/Maserati_Levante,confirmed,,
 bentley-flying-spur-g3,4.0 V8 Twin-turbo,2020,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,fixed,2027-01-22,
 bentley-flying-spur-g3,6.0 W12 Twin-turbo,2019,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,confirmed,,
 bentley-flying-spur-g3,2.9 V6 PHEV,2021,2024,https://de.wikipedia.org/wiki/Bentley_Flying_Spur,fixed,2027-01-22,
@@ -1354,6 +1439,8 @@ gmc-s-15-jimmy-jimmy-g1,2.8 V6,1983,1989,https://en.wikipedia.org/wiki/Chevrolet
 gmc-s-15-jimmy-jimmy-g1,4.3 V6,1988,1994,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,confirmed,,
 gmc-s-15-jimmy-jimmy-g1,2.0 I4,1983,1984,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
 gmc-s-15-jimmy-jimmy-g1,2.5 Iron Duke,1985,1988,https://en.wikipedia.org/wiki/Chevrolet_S-10_Blazer,fixed,2027-03-15,
+lincoln-mark-vii-g1,5.0 V8,1984,1992,https://en.wikipedia.org/wiki/Lincoln_Mark_VII,confirmed,,
+lincoln-mark-vii-g1,2.4 BMW Turbo Diesel I6,1984,1985,https://en.wikipedia.org/wiki/Lincoln_Mark_VII,fixed,2027-03-15,
 fiat-tipo-g2,1.4,2015,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),confirmed,,
 fiat-tipo-g2,1.0 FireFly Turbo,2021,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-03-16,
 fiat-tipo-g2,1.5 Hybrid,2022,2026,https://en.wikipedia.org/wiki/Fiat_Tipo_(2015),fixed,2027-04-21,
@@ -1368,10 +1455,23 @@ hyundai-matrix-g1,1.5 CRDi VGT,2005,2010,https://de.wikipedia.org/wiki/Hyundai_M
 jaguar-e-pace-g1,2.0 Turbo,2018,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,confirmed,,
 jaguar-e-pace-g1,2.0 Diesel,2018,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,confirmed,,
 jaguar-e-pace-g1,1.5 P300e PHEV,2020,2024,https://de.wikipedia.org/wiki/Jaguar_E-Pace,fixed,2027-03-16,
+land-rover-discovery-sport-g1,2.0 Si4 Turbo,2015,2019,https://de.wikipedia.org/wiki/Land_Rover_Discovery_Sport,confirmed,,
+land-rover-discovery-sport-g1,2.0 Ingenium,2019,2024,https://de.wikipedia.org/wiki/Land_Rover_Discovery_Sport,confirmed,,
+land-rover-discovery-sport-g1,1.5 P300e PHEV,2020,2026,https://de.wikipedia.org/wiki/Land_Rover_Discovery_Sport,fixed,2027-03-16,
+land-rover-discovery-sport-g1,2.0 Diesel,2015,2026,https://de.wikipedia.org/wiki/Land_Rover_Discovery_Sport,confirmed,,
+land-rover-discovery-sport-g1,2.2 Diesel,2014,2015,https://de.wikipedia.org/wiki/Land_Rover_Discovery_Sport,confirmed,,
+land-rover-range-rover-evoque-g2,2.0 Ingenium,2019,2024,https://de.wikipedia.org/wiki/Range_Rover_Evoque,confirmed,,
+land-rover-range-rover-evoque-g2,1.5 P300e PHEV,2020,now,https://de.wikipedia.org/wiki/Range_Rover_Evoque,fixed,2027-03-16,
+land-rover-range-rover-evoque-g2,2.0 Diesel,2019,now,https://de.wikipedia.org/wiki/Range_Rover_Evoque,confirmed,,
+land-rover-range-rover-evoque-g2,1.5 P160,2020,now,https://de.wikipedia.org/wiki/Range_Rover_Evoque,fixed,2027-03-16,
 jaguar-xjs-g1,3.6 AJ6,1983,1991,https://en.wikipedia.org/wiki/Jaguar_XJS,fixed,2027-03-26,
 jaguar-xjs-g1,4.0 AJ16,1991,1996,https://en.wikipedia.org/wiki/Jaguar_XJS,fixed,2027-03-26,
 jaguar-xjs-g1,5.3 V12,1975,1992,https://en.wikipedia.org/wiki/Jaguar_XJS,confirmed,,
 jaguar-xjs-g1,6.0 V12,1992,1996,https://en.wikipedia.org/wiki/Jaguar_XJS,confirmed,,
+land-rover-range-rover-g1,3.5 V8,1970,1988,https://en.wikipedia.org/wiki/Range_Rover_Classic,confirmed,,The first diesels (1986) were 2.4 litres.
+land-rover-range-rover-g1,3.9 V8,1989,1996,https://en.wikipedia.org/wiki/Range_Rover_Classic,confirmed,,The first diesels (1986) were 2.4 litres.
+land-rover-range-rover-g1,4.2 V8,1992,1996,https://en.wikipedia.org/wiki/Range_Rover_Classic,confirmed,,The first diesels (1986) were 2.4 litres.
+land-rover-range-rover-g1,2.5 TD,1986,1996,https://en.wikipedia.org/wiki/Range_Rover_Classic,fixed,2027-03-26,The first diesels (1986) were 2.4 litres.
 opel-rekord-g6,1.5 CIH,1966,1970,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,1.7 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
 opel-rekord-g6,1.9 CIH,1966,1971,https://en.wikipedia.org/wiki/Opel_Rekord_Series_C,confirmed,,
@@ -3002,13 +3102,57 @@ kia-carens-g4,Carens EV,2025,now,https://en.wikipedia.org/wiki/Kia_Carens,confir
 kia-k900-k9-g2,3.3 Twin-turbo V6,2018,2026,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
 kia-k900-k9-g2,3.8 V6,2018,2026,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
 kia-k900-k9-g2,5.0 V8,2018,2021,https://en.wikipedia.org/wiki/Kia_K9,confirmed,,
+kia-seltos-g1,1.5,2019,now,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,2.0,2020,now,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,1.6 Turbo,2019,now,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,1.5 CRDi,2019,now,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,1.4 Turbo,2019,2023,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,1.5 Turbo,2023,now,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
+kia-seltos-g1,1.6 CRDi,2019,2022,https://de.wikipedia.org/wiki/Kia_Seltos,confirmed,,
 kia-sephia-1997-g2,1.5,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
 kia-sephia-1997-g2,1.6,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
 kia-sephia-1997-g2,1.8,1997,2003,https://www.kbb.com/kia/sephia/2001/specs,confirmed,,Engines from Wikipedia. No output found for the 1.5 and 1.6.
+kia-sorento-g3,2.4,2014,2020,https://de.wikipedia.org/wiki/Kia_Sorento,confirmed,,
+kia-sorento-g3,2.0 Turbo,2015,2020,https://de.wikipedia.org/wiki/Kia_Sorento,confirmed,,
+kia-sorento-g3,3.3 V6,2014,2020,https://de.wikipedia.org/wiki/Kia_Sorento,confirmed,,
+kia-sorento-g3,2.2 CRDi,2014,2020,https://de.wikipedia.org/wiki/Kia_Sorento,confirmed,,
+kia-sorento-g3,3.5 V6,2018,2020,https://de.wikipedia.org/wiki/Kia_Sorento,confirmed,,
 kia-soul-g1,1.6,2008,2013,https://en.wikipedia.org/wiki/Kia_Soul,confirmed,,
 kia-soul-g1,2.0,2008,2013,https://en.wikipedia.org/wiki/Kia_Soul,confirmed,,
 kia-soul-g1,1.6 CRDi,2008,2013,https://en.wikipedia.org/wiki/Kia_Soul,confirmed,,
+kia-soul-g3,2.0,2019,2025,https://de.wikipedia.org/wiki/Kia_Soul,confirmed,,
+kia-soul-g3,1.6 Turbo,2019,2025,https://de.wikipedia.org/wiki/Kia_Soul,confirmed,,
+kia-soul-g3,1.6,2019,2025,https://de.wikipedia.org/wiki/Kia_Soul,confirmed,,
+kia-stinger-g1,2.0 Turbo,2017,2023,https://en.wikipedia.org/wiki/Kia_Stinger,confirmed,,
+kia-stinger-g1,2.5 Turbo,2020,2023,https://en.wikipedia.org/wiki/Kia_Stinger,confirmed,,
+kia-stinger-g1,3.3 Twin-turbo V6,2017,2023,https://en.wikipedia.org/wiki/Kia_Stinger,confirmed,,
+kia-stinger-g1,2.2 CRDi,2017,2020,https://en.wikipedia.org/wiki/Kia_Stinger,confirmed,,
+kia-stonic-g1,1.0 Turbo,2017,now,https://de.wikipedia.org/wiki/Kia_Stonic,confirmed,,
+kia-stonic-g1,1.25,2017,2020,https://de.wikipedia.org/wiki/Kia_Stonic,confirmed,,
+kia-stonic-g1,1.4,2017,2019,https://de.wikipedia.org/wiki/Kia_Stonic,confirmed,,
+kia-stonic-g1,1.6 CRDi,2017,2020,https://de.wikipedia.org/wiki/Kia_Stonic,confirmed,,
+kia-stonic-g1,1.2,2020,2025,https://de.wikipedia.org/wiki/Kia_Stonic,confirmed,,
+kia-xceed-g1,1.0 Turbo,2019,now,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
+kia-xceed-g1,1.5 Turbo,2021,2025,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
+kia-xceed-g1,1.6 Turbo,2019,now,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
+kia-xceed-g1,1.6 CRDi,2019,2023,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
+kia-xceed-g1,1.6 PHEV,2020,2024,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
+kia-xceed-g1,1.4 Turbo,2019,2021,https://de.wikipedia.org/wiki/Kia_XCeed,confirmed,,
 lada-priora-g1,1.6,2007,2018,https://de.wikipedia.org/wiki/Lada_Priora,confirmed,,
+lamborghini-aventador-g1,6.5 V12,2011,2022,https://en.wikipedia.org/wiki/Lamborghini_Aventador,confirmed,,
+lamborghini-countach-g1,3.9 V12,1974,1982,https://en.wikipedia.org/wiki/Lamborghini_Countach,confirmed,,
+lamborghini-countach-g1,4.8 V12,1982,1985,https://en.wikipedia.org/wiki/Lamborghini_Countach,confirmed,,
+lamborghini-countach-g1,5.2 Quattrovalvole V12,1985,1990,https://en.wikipedia.org/wiki/Lamborghini_Countach,confirmed,,
+lamborghini-diablo-g1,5.7 V12,1990,2000,https://en.wikipedia.org/wiki/Lamborghini_Diablo,confirmed,,
+lamborghini-diablo-g1,6.0 V12,1999,2001,https://en.wikipedia.org/wiki/Lamborghini_Diablo,confirmed,,
+lamborghini-huracan-g1,5.2 V10,2014,2024,https://en.wikipedia.org/wiki/Lamborghini_Huracán,confirmed,,
+lamborghini-urus-g1,4.0 Twin-turbo V8,2018,now,https://de.wikipedia.org/wiki/Lamborghini_Urus,confirmed,,
+lamborghini-urus-g1,4.0 Twin-turbo V8 PHEV SE,2024,now,https://de.wikipedia.org/wiki/Lamborghini_Urus,confirmed,,
+lancia-dedra-g1,1.6,1989,1999,https://de.wikipedia.org/wiki/Lancia_Dedra,confirmed,,
+lancia-dedra-g1,2.0 Turbo,1990,1994,https://de.wikipedia.org/wiki/Lancia_Dedra,confirmed,,
+lancia-dedra-g1,1.9 TD,1989,1999,https://de.wikipedia.org/wiki/Lancia_Dedra,confirmed,,
+lancia-dedra-g1,1.8,1989,1999,https://de.wikipedia.org/wiki/Lancia_Dedra,confirmed,,
+lancia-dedra-g1,2.0,1989,1997,https://de.wikipedia.org/wiki/Lancia_Dedra,confirmed,,
 lancia-lybra-g1,1.6,1999,2003,https://de.wikipedia.org/wiki/Lancia_Lybra,confirmed,,
 lancia-lybra-g1,1.8,1999,2004,https://de.wikipedia.org/wiki/Lancia_Lybra,confirmed,,
 lancia-lybra-g1,2.0 I5,1999,2004,https://de.wikipedia.org/wiki/Lancia_Lybra,confirmed,,
@@ -3017,9 +3161,18 @@ lancia-lybra-g1,2.4 JTD I5,1999,2004,https://de.wikipedia.org/wiki/Lancia_Lybra,
 lancia-musa-g1,1.4,2004,2012,https://en.wikipedia.org/wiki/Lancia_Musa,confirmed,,
 lancia-musa-g1,1.3 Multijet,2004,2012,https://en.wikipedia.org/wiki/Lancia_Musa,confirmed,,
 lancia-musa-g1,1.9 Multijet,2004,2008,https://en.wikipedia.org/wiki/Lancia_Musa,confirmed,,
+lancia-thema-g1,2.0,1985,1994,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
+lancia-thema-g1,2.0 Turbo,1985,1994,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
+lancia-thema-g1,2.8 PRV V6,1985,1992,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
+lancia-thema-g1,2.9 Thema 8.32 Ferrari V8,1987,1992,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
+lancia-thema-g1,2.5 TD,1985,1994,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
+lancia-thema-g1,3.0 V6,1992,1994,https://en.wikipedia.org/wiki/Lancia_Thema,confirmed,,
 lancia-ypsilon-g2,1.2,2003,2011,https://en.wikipedia.org/wiki/Lancia_Ypsilon,confirmed,,
 lancia-ypsilon-g2,1.4,2003,2011,https://en.wikipedia.org/wiki/Lancia_Ypsilon,confirmed,,
 lancia-ypsilon-g2,1.3 Multijet,2003,2011,https://en.wikipedia.org/wiki/Lancia_Ypsilon,confirmed,,
+land-rover-discovery-g1,3.5 V8,1989,1994,https://en.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
+land-rover-discovery-g1,3.9 V8,1994,1998,https://en.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
+land-rover-discovery-g1,2.5 Tdi,1989,1998,https://en.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
 land-rover-discovery-g2,4.0 V8,1998,2004,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
 land-rover-discovery-g2,4.6 V8,2003,2004,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
 land-rover-discovery-g2,2.5 Td5,1998,2004,https://de.wikipedia.org/wiki/Land_Rover_Discovery,confirmed,,
@@ -3038,6 +3191,10 @@ land-rover-range-rover-sport-g1,5.0 V8,2009,2013,https://en.wikipedia.org/wiki/R
 land-rover-range-rover-sport-g1,3.6 TDV8,2006,2013,https://en.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,
 land-rover-range-rover-sport-svr-g1,5.0 Supercharged V8,2014,2022,https://en.wikipedia.org/wiki/Range_Rover_Sport,confirmed,,
 lexus-es-g3,3.0 1MZ-FE V6,1996,2001,https://en.wikipedia.org/wiki/Lexus_ES,confirmed,,
+lexus-es-g7,2.5,2018,2025,https://de.wikipedia.org/wiki/Lexus_ES,confirmed,,
+lexus-es-g7,3.5 V6,2018,2025,https://de.wikipedia.org/wiki/Lexus_ES,confirmed,,
+lexus-es-g7,2.5 Hybrid,2018,2025,https://de.wikipedia.org/wiki/Lexus_ES,confirmed,,
+lexus-es-g7,2.0,2018,2025,https://de.wikipedia.org/wiki/Lexus_ES,confirmed,,
 lexus-gs-g2,3.0 2JZ-GE I6,1997,2005,https://en.wikipedia.org/wiki/Lexus_GS,confirmed,,
 lexus-gs-g2,3.0 2JZ-GTE Twin-turbo I6,1997,2005,https://en.wikipedia.org/wiki/Lexus_GS,confirmed,,
 lexus-gs-g2,4.3 3UZ-FE V8,2000,2005,https://en.wikipedia.org/wiki/Lexus_GS,confirmed,,
@@ -3047,19 +3204,48 @@ lexus-is-g1,3.0 2JZ-GE I6,2000,2005,https://en.wikipedia.org/wiki/Lexus_IS,confi
 lexus-is-g2,2.5 V6,2005,2013,https://en.wikipedia.org/wiki/Lexus_IS,confirmed,,
 lexus-is-g2,3.5 V6,2005,2013,https://en.wikipedia.org/wiki/Lexus_IS,confirmed,,
 lexus-is-g2,2.2 D-4D,2005,2012,https://en.wikipedia.org/wiki/Lexus_IS,confirmed,,
+lexus-lc-g1,5.0 2UR-GSE V8,2017,now,https://de.wikipedia.org/wiki/Lexus_LC,confirmed,,
+lexus-lc-g1,3.5 Multi-Stage Hybrid V6,2017,now,https://de.wikipedia.org/wiki/Lexus_LC,confirmed,,
+lexus-nx-g1,2.0,2014,2021,https://de.wikipedia.org/wiki/Lexus_NX,confirmed,,
+lexus-nx-g1,2.0 Turbo,2014,2021,https://de.wikipedia.org/wiki/Lexus_NX,confirmed,,
+lexus-nx-g1,2.5 Hybrid,2014,2021,https://de.wikipedia.org/wiki/Lexus_NX,confirmed,,
+lexus-rc-g1,2.0 Turbo,2015,now,https://en.wikipedia.org/wiki/Lexus_RC,confirmed,,
+lexus-rc-g1,3.5 V6,2014,now,https://en.wikipedia.org/wiki/Lexus_RC,confirmed,,
+lexus-rc-g1,2.5 Hybrid,2014,now,https://en.wikipedia.org/wiki/Lexus_RC,confirmed,,
+lexus-rx-g4,2.0 Turbo,2015,2022,https://en.wikipedia.org/wiki/Lexus_RX,confirmed,,
+lexus-rx-g4,3.5 V6,2015,2022,https://en.wikipedia.org/wiki/Lexus_RX,confirmed,,
+lexus-rx-g4,3.5 Hybrid V6,2015,2022,https://en.wikipedia.org/wiki/Lexus_RX,confirmed,,
 lexus-sc-g1,3.0 2JZ-GE I6,1992,2000,https://en.wikipedia.org/wiki/Lexus_SC,confirmed,,
 lexus-sc-g1,4.0 1UZ-FE V8,1991,2000,https://en.wikipedia.org/wiki/Lexus_SC,confirmed,,
+lexus-ux-g1,2.0,2019,2023,https://de.wikipedia.org/wiki/Lexus_UX,confirmed,,
+lexus-ux-g1,2.0 Hybrid,2019,now,https://de.wikipedia.org/wiki/Lexus_UX,confirmed,,
 lincoln-mks-g1,3.7 V6,2009,2016,https://en.wikipedia.org/wiki/Lincoln_MKS,confirmed,,
 lincoln-mks-g1,3.5 EcoBoost V6,2010,2016,https://en.wikipedia.org/wiki/Lincoln_MKS,confirmed,,
 lincoln-mkx-g1,3.5 V6,2007,2010,https://en.wikipedia.org/wiki/Lincoln_MKX,confirmed,,
 lincoln-mkx-g1,3.7 V6,2011,2015,https://en.wikipedia.org/wiki/Lincoln_MKX,confirmed,,
+lincoln-mkz-g2,2.0 EcoBoost,2013,2020,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
+lincoln-mkz-g2,3.7 V6,2013,2016,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
+lincoln-mkz-g2,3.0 Twin-turbo V6,2017,2020,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
+lincoln-mkz-g2,2.0 Hybrid,2013,2020,https://en.wikipedia.org/wiki/Lincoln_MKZ,confirmed,,
+lincoln-nautilus-g1,2.0 EcoBoost,2019,2023,https://en.wikipedia.org/wiki/Lincoln_Nautilus,confirmed,,
+lincoln-nautilus-g1,2.7 EcoBoost V6,2019,2023,https://en.wikipedia.org/wiki/Lincoln_Nautilus,confirmed,,
 lincoln-town-car-g3,4.6 SOHC V8,1998,2011,https://en.wikipedia.org/wiki/Lincoln_Town_Car,confirmed,,
 lotus-europa-s-g1,2.0 Turbo,2006,2010,https://en.wikipedia.org/wiki/Lotus_Europa_S,confirmed,,
 lotus-exige-g2,1.8 Toyota 2ZZ,2004,2011,https://en.wikipedia.org/wiki/Lotus_Exige,confirmed,,
 lotus-exige-g2,1.8 Supercharged 2ZZ,2005,2011,https://en.wikipedia.org/wiki/Lotus_Exige,confirmed,,
+lotus-exige-g3,3.5 Supercharged V6,2012,2021,https://en.wikipedia.org/wiki/Lotus_Exige,confirmed,,
+maserati-biturbo-g1,2.0 Twin-turbo V6,1981,1992,https://en.wikipedia.org/wiki/Maserati_Biturbo,confirmed,,
+maserati-biturbo-g1,2.5 Twin-turbo V6,1983,1988,https://en.wikipedia.org/wiki/Maserati_Biturbo,confirmed,,
+maserati-biturbo-g1,2.8 Twin-turbo V6,1987,1991,https://en.wikipedia.org/wiki/Maserati_Biturbo,confirmed,,
 maserati-quattroporte-g4,2.0 Twin-turbo V6,1994,1998,https://en.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
 maserati-quattroporte-g4,2.8 Twin-turbo V6,1994,2001,https://en.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
 maserati-quattroporte-g4,3.2 Twin-turbo V8,1996,2001,https://en.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
+maserati-quattroporte-g6,3.0 Twin-turbo V6,2013,2023,https://de.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
+maserati-quattroporte-g6,3.8 Twin-turbo V8,2013,2023,https://de.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
+maserati-quattroporte-g6,3.0 Diesel V6,2014,2020,https://de.wikipedia.org/wiki/Maserati_Quattroporte,confirmed,,
+maybach-mercedes-maybach-s-class-g1,4.7 Twin-turbo V8,2015,2017,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_222,confirmed,,
+maybach-mercedes-maybach-s-class-g1,4.0 Twin-turbo V8,2017,2020,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_222,confirmed,,
+maybach-mercedes-maybach-s-class-g1,6.0 Twin-turbo V12,2015,2020,https://de.wikipedia.org/wiki/Mercedes-Benz_Baureihe_222,confirmed,,
 mazda-323-familia-g1,0.8,1963,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
 mazda-323-familia-g1,1.0 SOHC,1965,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
 mazda-323-familia-g1,1.0 OHV,1967,1967,https://ja.wikipedia.org/wiki/マツダ・ファミリア,confirmed,,No output found for the 1.0 engines.
@@ -4008,166 +4194,6 @@ volvo-v70-g3,2.0 D,2007,2010,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D3/D4 I5,2010,2015,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.0 D2/D4,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
 volvo-v70-g3,2.5 T5 AWD,2013,2016,https://de.wikipedia.org/wiki/Volvo_V70,confirmed,,
-kia-rio-g4,1.2,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
-kia-rio-g4,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
-kia-rio-g4,1.6,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
-kia-rio-g4,1.4 CRDi,,,https://en.wikipedia.org/wiki/Kia_Rio,to check,2027-01-04,
-kia-sedona-carnival-g3,3.3 V6,,,https://en.wikipedia.org/wiki/Kia_Carnival,to check,2027-01-04,
-kia-sedona-carnival-g3,2.2 CRDi,,,https://en.wikipedia.org/wiki/Kia_Carnival,to check,2027-01-04,
-kia-seltos-g1,1.5,,,https://en.wikipedia.org/wiki/Kia_Seltos,to check,2027-01-04,
-kia-seltos-g1,2.0,,,https://en.wikipedia.org/wiki/Kia_Seltos,to check,2027-01-04,
-kia-seltos-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Kia_Seltos,to check,2027-01-04,
-kia-seltos-g1,1.5 CRDi,,,https://en.wikipedia.org/wiki/Kia_Seltos,to check,2027-01-04,
-kia-sorento-g3,2.4,,,https://en.wikipedia.org/wiki/Kia_Sorento,to check,2027-01-04,
-kia-sorento-g3,2.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Sorento,to check,2027-01-04,
-kia-sorento-g3,3.3 V6,,,https://en.wikipedia.org/wiki/Kia_Sorento,to check,2027-01-04,
-kia-sorento-g3,2.2 CRDi,,,https://en.wikipedia.org/wiki/Kia_Sorento,to check,2027-01-04,
-kia-soul-g3,2.0,,,https://en.wikipedia.org/wiki/Kia_Soul,to check,2027-01-04,
-kia-soul-g3,1.6 Turbo,,,https://en.wikipedia.org/wiki/Kia_Soul,to check,2027-01-04,
-kia-sportage-g4,2.0,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-sportage-g4,2.4,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-sportage-g4,1.6 Turbo,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-sportage-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-sportage-g4,1.6 CRDi,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-sportage-g4,2.0 CRDi,,,https://en.wikipedia.org/wiki/Kia_Sportage,to check,2027-01-04,
-kia-stinger-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Stinger,to check,2027-01-04,
-kia-stinger-g1,2.5 Turbo,,,https://en.wikipedia.org/wiki/Kia_Stinger,to check,2027-01-04,
-kia-stinger-g1,3.3 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Kia_Stinger,to check,2027-01-04,
-kia-stinger-g1,2.2 CRDi,,,https://en.wikipedia.org/wiki/Kia_Stinger,to check,2027-01-04,
-kia-stonic-g1,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Stonic,to check,2027-01-04,
-kia-stonic-g1,1.25,,,https://en.wikipedia.org/wiki/Kia_Stonic,to check,2027-01-04,
-kia-stonic-g1,1.4,,,https://en.wikipedia.org/wiki/Kia_Stonic,to check,2027-01-04,
-kia-stonic-g1,1.6 CRDi,,,https://en.wikipedia.org/wiki/Kia_Stonic,to check,2027-01-04,
-kia-xceed-g1,1.0 Turbo,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-xceed-g1,1.5 Turbo,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-xceed-g1,1.6 Turbo,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-xceed-g1,1.6 CRDi,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-kia-xceed-g1,1.6 PHEV,,,https://en.wikipedia.org/wiki/Kia_Ceed,to check,2027-01-04,
-lada-granta-g1,1.6,,,https://en.wikipedia.org/wiki/Lada_Granta,to check,2027-01-04,
-lada-largus-g1,1.6,,,https://en.wikipedia.org/wiki/Lada_Largus,to check,2027-01-04,
-lamborghini-aventador-g1,6.5 V12,,,https://en.wikipedia.org/wiki/Lamborghini_Aventador,to check,2027-01-04,
-lamborghini-countach-g1,3.9 V12,,,https://en.wikipedia.org/wiki/Lamborghini_Countach,to check,2027-01-04,
-lamborghini-countach-g1,4.8 V12,,,https://en.wikipedia.org/wiki/Lamborghini_Countach,to check,2027-01-04,
-lamborghini-countach-g1,5.2 Quattrovalvole V12,,,https://en.wikipedia.org/wiki/Lamborghini_Countach,to check,2027-01-04,
-lamborghini-diablo-g1,5.7 V12,,,https://en.wikipedia.org/wiki/Lamborghini_Diablo,to check,2027-01-04,
-lamborghini-diablo-g1,6.0 V12,,,https://en.wikipedia.org/wiki/Lamborghini_Diablo,to check,2027-01-04,
-lamborghini-huracan-g1,5.2 V10,,,https://en.wikipedia.org/wiki/Lamborghini_Hurac%C3%A1n,to check,2027-01-04,
-lamborghini-urus-g1,4.0 Twin-turbo V8,,,https://en.wikipedia.org/wiki/Lamborghini_Urus,to check,2027-01-04,
-lamborghini-urus-g1,4.0 Twin-turbo V8 PHEV SE,,,https://en.wikipedia.org/wiki/Lamborghini_Urus,to check,2027-01-04,
-lancia-dedra-g1,1.6,,,https://en.wikipedia.org/wiki/Lancia_Dedra,to check,2027-01-04,
-lancia-dedra-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lancia_Dedra,to check,2027-01-04,
-lancia-dedra-g1,1.9 TD,,,https://en.wikipedia.org/wiki/Lancia_Dedra,to check,2027-01-04,
-lancia-delta-g1,1.3,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-delta-g1,1.5,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-delta-g1,1.6 HF Turbo,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-delta-g1,2.0 HF 4WD Turbo,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-delta-hf-integrale-g1,2.0 Turbo 8V,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-delta-hf-integrale-g1,2.0 Turbo 16V,,,https://en.wikipedia.org/wiki/Lancia_Delta,to check,2027-01-04,
-lancia-thema-g1,2.0,,,https://en.wikipedia.org/wiki/Lancia_Thema,to check,2027-01-04,
-lancia-thema-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lancia_Thema,to check,2027-01-04,
-lancia-thema-g1,2.8 PRV V6,,,https://en.wikipedia.org/wiki/Lancia_Thema,to check,2027-01-04,
-lancia-thema-g1,2.9 Thema 8.32 Ferrari V8,,,https://en.wikipedia.org/wiki/Lancia_Thema,to check,2027-01-04,
-lancia-thema-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Lancia_Thema,to check,2027-01-04,
-lancia-ypsilon-g3,1.2,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,to check,2027-01-04,
-lancia-ypsilon-g3,0.9 TwinAir,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,to check,2027-01-04,
-lancia-ypsilon-g3,1.0 Mild Hybrid,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,to check,2027-01-04,
-lancia-ypsilon-g3,1.3 Multijet,,,https://en.wikipedia.org/wiki/Lancia_Ypsilon,to check,2027-01-04,
-land-rover-discovery-g1,3.5 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g1,3.9 V8,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g1,2.5 Tdi,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g5,2.0 Ingenium,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g5,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g5,3.0 Ingenium I6 MHEV,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g5,3.0 TDV6,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-g5,2.0 Diesel,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery,to check,2027-01-04,
-land-rover-discovery-sport-g1,2.0 Si4 Turbo,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery_Sport,to check,2027-01-04,
-land-rover-discovery-sport-g1,2.0 Ingenium,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery_Sport,to check,2027-01-04,
-land-rover-discovery-sport-g1,1.5 P300e PHEV,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery_Sport,to check,2027-01-04,
-land-rover-discovery-sport-g1,2.0 Diesel,,,https://en.wikipedia.org/wiki/Land_Rover_Discovery_Sport,to check,2027-01-04,
-land-rover-range-rover-evoque-g2,2.0 Ingenium,,,https://en.wikipedia.org/wiki/Range_Rover_Evoque,to check,2027-01-04,
-land-rover-range-rover-evoque-g2,1.5 P300e PHEV,,,https://en.wikipedia.org/wiki/Range_Rover_Evoque,to check,2027-01-04,
-land-rover-range-rover-evoque-g2,2.0 Diesel,,,https://en.wikipedia.org/wiki/Range_Rover_Evoque,to check,2027-01-04,
-land-rover-range-rover-g1,3.5 V8,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g1,3.9 V8,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g1,4.2 V8,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g1,2.5 TD,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g4,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g4,5.0 Supercharged V8,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g4,3.0 TDV6,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g4,4.4 SDV8,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-g4,P400e PHEV,,,https://en.wikipedia.org/wiki/Range_Rover,to check,2027-01-04,
-land-rover-range-rover-sport-g2,3.0 Supercharged V6,,,https://en.wikipedia.org/wiki/Range_Rover_Sport,to check,2027-01-04,
-land-rover-range-rover-sport-g2,3.0 TDV6,,,https://en.wikipedia.org/wiki/Range_Rover_Sport,to check,2027-01-04,
-land-rover-range-rover-sport-g2,P400e PHEV,,,https://en.wikipedia.org/wiki/Range_Rover_Sport,to check,2027-01-04,
-lexus-es-g7,2.5,,,https://en.wikipedia.org/wiki/Lexus_ES,to check,2027-01-04,
-lexus-es-g7,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_ES,to check,2027-01-04,
-lexus-es-g7,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_ES,to check,2027-01-04,
-lexus-gs-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lexus_GS,to check,2027-01-04,
-lexus-gs-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_GS,to check,2027-01-04,
-lexus-gs-g4,3.5 Hybrid V6,,,https://en.wikipedia.org/wiki/Lexus_GS,to check,2027-01-04,
-lexus-gs-g4,5.0 GS F V8,,,https://en.wikipedia.org/wiki/Lexus_GS,to check,2027-01-04,
-lexus-lc-g1,5.0 2UR-GSE V8,,,https://en.wikipedia.org/wiki/Lexus_LC,to check,2027-01-04,
-lexus-lc-g1,3.5 Multi-Stage Hybrid V6,,,https://en.wikipedia.org/wiki/Lexus_LC,to check,2027-01-04,
-lexus-ls-g5,3.5 Twin-turbo V35A V6,,,https://en.wikipedia.org/wiki/Lexus_LS,to check,2027-01-04,
-lexus-ls-g5,3.5 Multi-Stage Hybrid V6,,,https://en.wikipedia.org/wiki/Lexus_LS,to check,2027-01-04,
-lexus-nx-g1,2.0,,,https://en.wikipedia.org/wiki/Lexus_NX,to check,2027-01-04,
-lexus-nx-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lexus_NX,to check,2027-01-04,
-lexus-nx-g1,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_NX,to check,2027-01-04,
-lexus-rc-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lexus_RC,to check,2027-01-04,
-lexus-rc-g1,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_RC,to check,2027-01-04,
-lexus-rc-g1,2.5 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_RC,to check,2027-01-04,
-lexus-rx-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Lexus_RX,to check,2027-01-04,
-lexus-rx-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Lexus_RX,to check,2027-01-04,
-lexus-rx-g4,3.5 Hybrid V6,,,https://en.wikipedia.org/wiki/Lexus_RX,to check,2027-01-04,
-lexus-ux-g1,2.0,,,https://en.wikipedia.org/wiki/Lexus_UX,to check,2027-01-04,
-lexus-ux-g1,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Lexus_UX,to check,2027-01-04,
-lincoln-mark-vii-g1,5.0 V8,,,https://en.wikipedia.org/wiki/Lincoln_Continental_Mark_VII,to check,2027-01-04,
-lincoln-mark-vii-g1,2.4 BMW Turbo Diesel I6,,,https://en.wikipedia.org/wiki/Lincoln_Continental_Mark_VII,to check,2027-01-04,
-lincoln-mkz-g2,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Lincoln_MKZ,to check,2027-01-04,
-lincoln-mkz-g2,3.7 V6,,,https://en.wikipedia.org/wiki/Lincoln_MKZ,to check,2027-01-04,
-lincoln-mkz-g2,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Lincoln_MKZ,to check,2027-01-04,
-lincoln-mkz-g2,2.0 Hybrid,,,https://en.wikipedia.org/wiki/Lincoln_MKZ,to check,2027-01-04,
-lincoln-nautilus-g1,2.0 EcoBoost,,,https://en.wikipedia.org/wiki/Lincoln_Nautilus,to check,2027-01-04,
-lincoln-nautilus-g1,2.7 EcoBoost V6,,,https://en.wikipedia.org/wiki/Lincoln_Nautilus,to check,2027-01-04,
-lotus-elise-g3,1.6 Toyota,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-04,
-lotus-elise-g3,1.8 Toyota,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-04,
-lotus-elise-g3,1.8 Supercharged,,,https://en.wikipedia.org/wiki/Lotus_Elise,to check,2027-01-04,
-lotus-esprit-g2,2.2,,,https://en.wikipedia.org/wiki/Lotus_Esprit,to check,2027-01-04,
-lotus-esprit-g2,2.2 Turbo SE,,,https://en.wikipedia.org/wiki/Lotus_Esprit,to check,2027-01-04,
-lotus-exige-g3,3.5 Supercharged V6,,,https://en.wikipedia.org/wiki/Lotus_Exige,to check,2027-01-04,
-maserati-biturbo-g1,2.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Biturbo,to check,2027-01-04,
-maserati-biturbo-g1,2.5 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Biturbo,to check,2027-01-04,
-maserati-biturbo-g1,2.8 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Biturbo,to check,2027-01-04,
-maserati-ghibli-g3,2.0 Turbo MHEV,,,https://en.wikipedia.org/wiki/Maserati_Ghibli,to check,2027-01-04,
-maserati-ghibli-g3,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Ghibli,to check,2027-01-04,
-maserati-ghibli-g3,3.8 Trofeo Twin-turbo V8,,,https://en.wikipedia.org/wiki/Maserati_Ghibli,to check,2027-01-04,
-maserati-ghibli-g3,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Maserati_Ghibli,to check,2027-01-04,
-maserati-levante-g1,2.0 Turbo MHEV,,,https://en.wikipedia.org/wiki/Maserati_Levante,to check,2027-01-04,
-maserati-levante-g1,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Levante,to check,2027-01-04,
-maserati-levante-g1,3.8 Twin-turbo V8,,,https://en.wikipedia.org/wiki/Maserati_Levante,to check,2027-01-04,
-maserati-levante-g1,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Maserati_Levante,to check,2027-01-04,
-maserati-quattroporte-g6,3.0 Twin-turbo V6,,,https://en.wikipedia.org/wiki/Maserati_Quattroporte,to check,2027-01-04,
-maserati-quattroporte-g6,3.8 Twin-turbo V8,,,https://en.wikipedia.org/wiki/Maserati_Quattroporte,to check,2027-01-04,
-maserati-quattroporte-g6,3.0 Diesel V6,,,https://en.wikipedia.org/wiki/Maserati_Quattroporte,to check,2027-01-04,
-maybach-mercedes-maybach-s-class-g1,4.7 Twin-turbo V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222),to check,2027-01-04,
-maybach-mercedes-maybach-s-class-g1,4.0 Twin-turbo V8,,,https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222),to check,2027-01-04,
-maybach-mercedes-maybach-s-class-g1,6.0 Twin-turbo V12,,,https://en.wikipedia.org/wiki/Mercedes-Benz_S-Class_(W222),to check,2027-01-04,
-mazda-3-g4,1.5,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-3-g4,2.0,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-3-g4,2.5,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-3-g4,2.5 Turbo,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-3-g4,2.0 Skyactiv-X,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-3-g4,1.8 Diesel,,,https://en.wikipedia.org/wiki/Mazda3,to check,2027-01-04,
-mazda-323-protege-g7,1.3,,,https://en.wikipedia.org/wiki/Mazda_Familia,to check,2027-01-04,
-mazda-323-protege-g7,1.6,,,https://en.wikipedia.org/wiki/Mazda_Familia,to check,2027-01-04,
-mazda-323-protege-g7,1.8,,,https://en.wikipedia.org/wiki/Mazda_Familia,to check,2027-01-04,
-mazda-323-protege-g7,1.8 Turbo,,,https://en.wikipedia.org/wiki/Mazda_Familia,to check,2027-01-04,
-mazda-323-protege-g7,1.7 Diesel,,,https://en.wikipedia.org/wiki/Mazda_Familia,to check,2027-01-04,
-mazda-626-g3,1.8,,,https://en.wikipedia.org/wiki/Mazda_Capella,to check,2027-01-04,
-mazda-626-g3,2.0,,,https://en.wikipedia.org/wiki/Mazda_Capella,to check,2027-01-04,
-mazda-626-g3,2.2,,,https://en.wikipedia.org/wiki/Mazda_Capella,to check,2027-01-04,
-mazda-626-g3,2.2 Turbo,,,https://en.wikipedia.org/wiki/Mazda_Capella,to check,2027-01-04,
-mazda-626-g3,2.0 Diesel,,,https://en.wikipedia.org/wiki/Mazda_Capella,to check,2027-01-04,
 mazda-929-g1,2.0,,,https://en.wikipedia.org/wiki/Mazda_929,to check,2027-01-04,
 mazda-929-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Mazda_929,to check,2027-01-04,
 mazda-cx-3-g1,1.5,,,https://en.wikipedia.org/wiki/Mazda_CX-3,to check,2027-01-04,
