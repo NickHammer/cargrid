@@ -40506,6 +40506,16 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Challenger_SRT_Demon_170,_orange,_front_right_side,_Golden_Super_Cruise_2026-10-03.jpg",
     "verified": true
   },
+  "mercedes-benz-190-e-2-3-16-g1": {
+    "file": "/cars/mercedes-benz-190-e-2-3-16-g1.webp",
+    "article": "Commons file: 1989 Mercedes 190 E 2.5-16 (53562306999).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Kieran White from Manchester, England",
+    "source": "https://commons.wikimedia.org/wiki/File:1989_Mercedes_190_E_2.5-16_(53562306999).jpg",
+    "verified": true
+  },
   "mercedes-amg-cls-63-g1": {
     "file": "/cars/mercedes-amg-cls-63-g1.webp",
     "article": "Commons file: Mercedes-Benz C219 CLS 63 AMG Iridiumsilber Facelift.jpg",
@@ -40524,6 +40534,16 @@
     "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "artist": "Tokumeigakarinoaoshima",
     "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C218_CLS_63_AMG_front.jpg",
+    "verified": true
+  },
+  "mercedes-benz-500-e-g1": {
+    "file": "/cars/mercedes-benz-500-e-g1.webp",
+    "article": "Commons file: Mercedes-Benz 500 E (W124, 1992) (52129089601).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_500_E_(W124,_1992)_(52129089601).jpg",
     "verified": true
   },
   "mercedes-amg-gla-45-g1": {
@@ -40554,6 +40574,36 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "MrWalkr",
     "source": "https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_SLK_55_AMG_BS_O24.jpg",
+    "verified": true
+  },
+  "mercedes-amg-slk-55-g2": {
+    "file": "/cars/mercedes-amg-slk-55-g2.webp",
+    "article": "Commons file: 2015 Mercedes SLK 55 AMG Auto 2.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Calreyn88",
+    "source": "https://commons.wikimedia.org/wiki/File:2015_Mercedes_SLK_55_AMG_Auto_2.jpg",
+    "verified": true
+  },
+  "pontiac-g8-gxp-g1": {
+    "file": "/cars/pontiac-g8-gxp-g1.webp",
+    "article": "Commons file: Pontiac G8 GXP (2009) (53803388900).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Charles from Port Chester, New York",
+    "source": "https://commons.wikimedia.org/wiki/File:Pontiac_G8_GXP_(2009)_(53803388900).jpg",
+    "verified": true
+  },
+  "pontiac-solstice-gxp-g1": {
+    "file": "/cars/pontiac-solstice-gxp-g1.webp",
+    "article": "Commons file: 2007 Pontiac Solstice GXP, front left, 08-27-2023.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:2007_Pontiac_Solstice_GXP,_front_left,_08-27-2023.jpg",
     "verified": true
   }
 }

@@ -133833,6 +133833,82 @@
     ]
   },
   {
+    "id": "mercedes-benz-190-e-2-3-16-g1",
+    "make": "Mercedes-Benz",
+    "model": "190 E 2.3-16",
+    "generation": 1,
+    "brands": [
+      "Mercedes-Benz"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1984,
+    "production_end": 1993,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 168,
+    "power_output_hp_max": 232,
+    "power_output_ranges": [
+      "101-200",
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-benz-190-e-2-3-16-g1.webp",
+    "aliases": [
+      "190E Cosworth",
+      "190 E Cosworth",
+      "190 E 2.5-16",
+      "190E 2.3-16",
+      "190 E Evolution II",
+      "190E Evo II"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.3-16",
+        "displacement_cc": 2299,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          168,
+          182
+        ],
+        "start": 1984,
+        "end": 1988
+      },
+      {
+        "name": "2.5-16",
+        "displacement_cc": 2498,
+        "cylinders": 4,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          192,
+          232
+        ],
+        "start": 1988,
+        "end": 1993
+      }
+    ]
+  },
+  {
     "id": "mercedes-benz-190-sl-g1",
     "make": "Mercedes-Benz",
     "model": "190 SL",
@@ -136620,6 +136696,62 @@
         "displacement_cc": 1993,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-benz-500-e-g1",
+    "make": "Mercedes-Benz",
+    "model": "500 E",
+    "generation": 1,
+    "brands": [
+      "Mercedes-Benz"
+    ],
+    "country_of_origin": "German",
+    "production_start": 1991,
+    "production_end": 1995,
+    "decades": [
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 322,
+    "power_output_hp_max": 322,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-benz-500-e-g1.webp",
+    "aliases": [
+      "500E",
+      "E500",
+      "E 500"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.0 V8 M119",
+        "displacement_cc": 4973,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          322,
+          322
+        ]
       }
     ]
   },
@@ -140006,6 +140138,61 @@
         "hp": [
           355,
           394
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mercedes-amg-slk-55-g2",
+    "make": "Mercedes-AMG",
+    "model": "SLK 55",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2012,
+    "production_end": 2015,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 416,
+    "power_output_hp_max": 416,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-slk-55-g2.webp",
+    "aliases": [
+      "SLK55",
+      "SLK 55 AMG"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.5 V8 M152",
+        "displacement_cc": 5461,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          416,
+          416
         ]
       }
     ]
@@ -175677,6 +175864,58 @@
     ]
   },
   {
+    "id": "pontiac-g8-gxp-g1",
+    "make": "Pontiac",
+    "model": "G8 GXP",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2009,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 415,
+    "power_output_hp_max": 415,
+    "power_output_ranges": [
+      "401-500"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-g8-gxp-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 LS3 V8",
+        "displacement_cc": 6162,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          415,
+          415
+        ]
+      }
+    ]
+  },
+  {
     "id": "pontiac-grand-am-g1",
     "make": "Pontiac",
     "model": "Grand Am",
@@ -177361,6 +177600,61 @@
       }
     ],
     "engine_position": "Front-engine"
+  },
+  {
+    "id": "pontiac-solstice-gxp-g1",
+    "make": "Pontiac",
+    "model": "Solstice GXP",
+    "generation": 1,
+    "brands": [
+      "Pontiac"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "also_body_styles": [
+      "Coupe"
+    ],
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 260,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/pontiac-solstice-gxp-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo LNF",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          260,
+          260
+        ]
+      }
+    ]
   },
   {
     "id": "pontiac-star-chief-g1",
