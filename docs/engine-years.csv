@@ -442,7 +442,7 @@ nissan-pathfinder-g3,3.0 V6 dCi,2010,2012,https://en.wikipedia.org/wiki/Nissan_P
 nissan-patrol-g5,4.5 TB45E,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-04,Undated engines are listed from 1997 or later with no end year.
 nissan-patrol-g5,4.8 TB48DE,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-02,Undated engines are listed from 1997 or later with no end year.
 nissan-patrol-g5,2.8 Turbodiesel,1997,2000,https://de.wikipedia.org/wiki/Nissan_Patrol,confirmed,,Undated engines are listed from 1997 or later with no end year.
-nissan-patrol-g5,3.0 Turbodiesel,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-07,Undated engines are listed from 1997 or later with no end year.
+nissan-patrol-g5,3.0 Turbodiesel,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-02,Undated engines are listed from 1997 or later with no end year.
 nissan-patrol-g5,4.2 Diesel,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-11,Undated engines are listed from 1997 or later with no end year.
 nissan-patrol-g5,4.2 Turbodiesel,,,https://de.wikipedia.org/wiki/Nissan_Patrol,can't confirm,2027-01-11,Undated engines are listed from 1997 or later with no end year.
 nissan-primera-g2,1.6 GA16DE,,,https://en.wikipedia.org/wiki/Nissan_Primera,can't confirm,2027-01-02,The article lists these engines without years for each.
@@ -481,10 +481,80 @@ peugeot-5008-g1,1.6 HDi,2009,2016,https://en.wikipedia.org/wiki/Peugeot_5008,con
 peugeot-5008-g1,2.0 HDi,2009,2016,https://en.wikipedia.org/wiki/Peugeot_5008,confirmed,,The HYbrid4 is listed without years.
 peugeot-5008-g1,2.0 HYbrid4 diesel hybrid,,,https://en.wikipedia.org/wiki/Peugeot_5008,can't confirm,2027-01-02,The HYbrid4 is listed without years.
 peugeot-5008-g1,1.2 PureTech,2014,2016,https://en.wikipedia.org/wiki/Peugeot_5008,fixed,2027-07-26,The HYbrid4 is listed without years.
+renault-19-g1,1.4,,,https://de.wikipedia.org/wiki/Renault_19,can't confirm,2027-01-02,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.7,,,https://de.wikipedia.org/wiki/Renault_19,can't confirm,2027-01-02,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.8 16V,1990,1997,https://de.wikipedia.org/wiki/Renault_19,confirmed,,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.9 Diesel,,,https://de.wikipedia.org/wiki/Renault_19,can't confirm,2027-01-02,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.9 Turbodiesel,1990,1995,https://de.wikipedia.org/wiki/Renault_19,confirmed,,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.2,1992,1995,https://de.wikipedia.org/wiki/Renault_19,confirmed,,The article's years are for Europe; the car was built elsewhere until 2000.
+renault-19-g1,1.8,1992,1997,https://de.wikipedia.org/wiki/Renault_19,confirmed,,The article's years are for Europe; the car was built elsewhere until 2000.
 renault-kangoo-g2,1.6,,,https://en.wikipedia.org/wiki/Renault_Kangoo,fixed,2027-01-02,Electric van 2011–2021.
 renault-kangoo-g2,1.2 TCe,,,https://en.wikipedia.org/wiki/Renault_Kangoo,fixed,2027-01-02,Electric van 2011–2021.
 renault-kangoo-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Kangoo,fixed,2027-01-02,Electric van 2011–2021.
 renault-kangoo-g2,Z.E.,2011,2021,https://en.wikipedia.org/wiki/Renault_Kangoo,fixed,2027-03-05,Electric van 2011–2021.
+renault-koleos-g1,2.5,,,https://en.wikipedia.org/wiki/Renault_Koleos,can't confirm,2027-01-02,The article lists these engines without years for each.
+renault-koleos-g1,2.0 dCi,,,https://en.wikipedia.org/wiki/Renault_Koleos,can't confirm,2027-01-02,The article lists these engines without years for each.
+renault-modus-g1,1.2,2004,2012,https://de.wikipedia.org/wiki/Renault_Modus,confirmed,,
+renault-modus-g1,1.4,,,https://de.wikipedia.org/wiki/Renault_Modus,can't confirm,2027-01-02,
+renault-modus-g1,1.6,2004,2012,https://de.wikipedia.org/wiki/Renault_Modus,confirmed,,
+renault-modus-g1,1.5 dCi,2004,2012,https://de.wikipedia.org/wiki/Renault_Modus,confirmed,,
+saab-9-5-g2,1.6 Turbo,2010,2011,https://en.wikipedia.org/wiki/Saab_9-5,confirmed,,"The other engines start with the car, whose start the article gives as 2010."
+saab-9-5-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-5,can't confirm,2027-01-02,"The other engines start with the car, whose start the article gives as 2010."
+saab-9-5-g2,2.8 Turbo V6,,,https://en.wikipedia.org/wiki/Saab_9-5,can't confirm,2027-01-02,"The other engines start with the car, whose start the article gives as 2010."
+saab-9-5-g2,2.0 TiD,,,https://en.wikipedia.org/wiki/Saab_9-5,can't confirm,2027-01-02,"The other engines start with the car, whose start the article gives as 2010."
+subaru-exiga-g1,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-exiga-g1,2.0 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-exiga-g1,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-forester-g3,2.0 Boxer,2008,2013,https://en.wikipedia.org/wiki/Subaru_Forester,confirmed,,The 2.5 engines are listed without years.
+subaru-forester-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,can't confirm,2027-01-02,The 2.5 engines are listed without years.
+subaru-forester-g3,2.5 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,can't confirm,2027-01-02,The 2.5 engines are listed without years.
+subaru-forester-g3,2.0 Boxer Diesel,2008,2013,https://en.wikipedia.org/wiki/Subaru_Forester,confirmed,,The 2.5 engines are listed without years.
+subaru-impreza-g1,1.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g1,1.6 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g1,1.8 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g1,2.2 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g1,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g1,2.0 WRX Turbo,,,https://en.wikipedia.org/wiki/Subaru_Impreza_(first_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-impreza-g3,1.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,can't confirm,2027-01-02,The petrol engines are listed without years.
+subaru-impreza-g3,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,can't confirm,2027-01-02,The petrol engines are listed without years.
+subaru-impreza-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,can't confirm,2027-01-02,The petrol engines are listed without years.
+subaru-impreza-g3,2.5 WRX Turbo,,,https://en.wikipedia.org/wiki/Subaru_Impreza,can't confirm,2027-01-02,The petrol engines are listed without years.
+subaru-impreza-g3,2.0 Boxer Diesel,2009,2011,https://en.wikipedia.org/wiki/Subaru_Impreza,confirmed,,The petrol engines are listed without years.
+subaru-legacy-g3,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(third_generation),can't confirm,2027-01-02,The other engines are listed without full years.
+subaru-legacy-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(third_generation),can't confirm,2027-01-02,The other engines are listed without full years.
+subaru-legacy-g3,3.0 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(third_generation),can't confirm,2027-01-02,The other engines are listed without full years.
+subaru-legacy-g3,2.0 Twin-turbo Boxer,1998,2003,https://en.wikipedia.org/wiki/Subaru_Legacy_(third_generation),confirmed,,The other engines are listed without full years.
+subaru-legacy-g5,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-legacy-g5,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-legacy-g5,3.6 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-legacy-g5,2.5 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-legacy-g5,2.0 DIT Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-legacy-g5,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Legacy_(fifth_generation),can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-outback-g2,2.5 Boxer,1999,2004,https://en.wikipedia.org/wiki/Subaru_Outback,confirmed,,The 3.0 start year is not given.
+subaru-outback-g2,3.0 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Outback,can't confirm,2027-01-02,The 3.0 start year is not given.
+subaru-outback-g4,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Outback,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-outback-g4,3.6 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Outback,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-outback-g4,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Outback,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-wrx-sti-g3,2.0 Turbo EJ207,,,https://en.wikipedia.org/wiki/Subaru_WRX,can't confirm,2027-01-02,The article lists these engines without years for each.
+subaru-wrx-sti-g3,2.5 Turbo EJ257,,,https://en.wikipedia.org/wiki/Subaru_WRX,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-grand-vitara-g2,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-grand-vitara-g2,2.0,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-grand-vitara-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,can't confirm,2027-01-04,The article lists these engines without years for each.
+suzuki-grand-vitara-g2,2.0 Turbodiesel,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-grand-vitara-g3,1.6,2005,2015,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,confirmed,,The 2.0's years are given for Germany only.
+suzuki-grand-vitara-g3,2.0,,,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,can't confirm,2027-01-02,The 2.0's years are given for Germany only.
+suzuki-grand-vitara-g3,2.4,2008,2015,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,confirmed,,The 2.0's years are given for Germany only.
+suzuki-grand-vitara-g3,2.7 V6,2005,2008,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,confirmed,,The 2.0's years are given for Germany only.
+suzuki-grand-vitara-g3,3.2 V6,2008,2012,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,confirmed,,The 2.0's years are given for Germany only.
+suzuki-grand-vitara-g3,1.9 DDiS,2005,2015,https://de.wikipedia.org/wiki/Suzuki_Grand_Vitara,confirmed,,The 2.0's years are given for Germany only.
+suzuki-swift-g2,1.0,,,https://en.wikipedia.org/wiki/Suzuki_Cultus,can't confirm,2027-01-04,The article lists these engines without years for each.
+suzuki-swift-g2,1.3,,,https://en.wikipedia.org/wiki/Suzuki_Cultus,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-swift-g2,1.3 GTi,,,https://en.wikipedia.org/wiki/Suzuki_Cultus,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-swift-g2,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Cultus,can't confirm,2027-01-02,The article lists these engines without years for each.
+suzuki-swift-g4,1.3,2004,2010,https://en.wikipedia.org/wiki/Suzuki_Swift,confirmed,,The Sport and the diesel are listed without full years.
+suzuki-swift-g4,1.5,2004,2010,https://en.wikipedia.org/wiki/Suzuki_Swift,confirmed,,The Sport and the diesel are listed without full years.
+suzuki-swift-g4,1.6 Sport,,,https://en.wikipedia.org/wiki/Suzuki_Swift,can't confirm,2027-01-02,The Sport and the diesel are listed without full years.
+suzuki-swift-g4,1.3 DDiS,,,https://en.wikipedia.org/wiki/Suzuki_Swift,can't confirm,2027-01-02,The Sport and the diesel are listed without full years.
 volkswagen-new-beetle-g1,1.4,,,https://en.wikipedia.org/wiki/Volkswagen_New_Beetle,fixed,2027-01-02,RSi V6 2000–2003; 2.5 5-cylinder from 2006.
 volkswagen-new-beetle-g1,1.6,,,https://en.wikipedia.org/wiki/Volkswagen_New_Beetle,fixed,2027-01-02,RSi V6 2000–2003; 2.5 5-cylinder from 2006.
 volkswagen-new-beetle-g1,2.0,,,https://en.wikipedia.org/wiki/Volkswagen_New_Beetle,fixed,2027-01-02,RSi V6 2000–2003; 2.5 5-cylinder from 2006.
@@ -567,6 +637,14 @@ ford-econoline-e-series-g4,6.0 Power Stroke,2004,2010,https://en.wikipedia.org/w
 kia-carens-g3,1.6 GDI,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,2.0 GDI,2013,2022,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,,
 kia-carens-g3,1.7 CRDi,2013,2018,https://de.wikipedia.org/wiki/Kia_Carens,confirmed,2027-01-11,
+ram-1500-g4,3.7 PowerTech V6,2009,2012,https://en.wikipedia.org/wiki/Ram_1500_(DS),fixed,2027-02-13,
+ram-1500-g4,4.7 PowerTech V8,2009,2013,https://en.wikipedia.org/wiki/Ram_1500_(DS),confirmed,,
+ram-1500-g4,5.7 Hemi V8,2009,2024,https://en.wikipedia.org/wiki/Ram_1500_(DS),confirmed,,
+ram-1500-g4,3.6 Pentastar V6,2013,2024,https://en.wikipedia.org/wiki/Ram_1500_(DS),confirmed,,
+ram-1500-g4,3.0 EcoDiesel V6,2014,2019,https://en.wikipedia.org/wiki/Ram_1500_(DS),fixed,2027-01-11,
+suzuki-jimny-g3,0.66 Turbo,1998,2018,https://en.wikipedia.org/wiki/Suzuki_Jimny,confirmed,,
+suzuki-jimny-g3,1.3,1998,2018,https://en.wikipedia.org/wiki/Suzuki_Jimny,confirmed,,
+suzuki-jimny-g3,1.5 DDiS,2004,2009,https://en.wikipedia.org/wiki/Suzuki_Jimny,fixed,2027-01-11,
 citroen-c6-g1,3.0 V6,2005,2009,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,fixed,2027-01-12,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.2 HDi,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
 citroen-c6-g1,2.7 HDi V6,,,https://en.wikipedia.org/wiki/Citro%C3%ABn_C6,no change needed,,Petrol V6 dropped in February 2009; diesel only after that.
@@ -651,6 +729,12 @@ peugeot-807-g1,2.2,2002,2005,https://de.wikipedia.org/wiki/Peugeot_807,confirmed
 peugeot-807-g1,3.0 V6,2002,2005,https://de.wikipedia.org/wiki/Peugeot_807,fixed,2027-01-22,
 peugeot-807-g1,2.0 HDi,2002,2014,https://de.wikipedia.org/wiki/Peugeot_807,confirmed,,
 peugeot-807-g1,2.2 HDi,2002,2010,https://de.wikipedia.org/wiki/Peugeot_807,confirmed,,
+saab-9-5-g1,2.0 Turbo,1997,2010,https://de.wikipedia.org/wiki/Saab_9-5,confirmed,,
+saab-9-5-g1,2.3 Turbo,1997,2010,https://de.wikipedia.org/wiki/Saab_9-5,confirmed,,
+saab-9-5-g1,3.0 Turbo V6,1998,2003,https://de.wikipedia.org/wiki/Saab_9-5,fixed,2027-01-22,
+saab-9-5-g1,2.2 TiD,2002,2005,https://de.wikipedia.org/wiki/Saab_9-5,fixed,2027-06-27,
+saab-9-5-g1,3.0 TiD V6,2001,2005,https://de.wikipedia.org/wiki/Saab_9-5,fixed,2027-01-22,
+saab-9-5-g1,1.9 TiD,2005,2010,https://de.wikipedia.org/wiki/Saab_9-5,fixed,2027-06-27,
 chevrolet-c-k-g4,4.3 V6,1988,1998,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),fixed,2027-02-01,V6 ended in 1998; the 1999–2000 trucks were V8 only.
 chevrolet-c-k-g4,5.7 350 V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
 chevrolet-c-k-g4,7.4 454 V8,,,https://en.wikipedia.org/wiki/Chevrolet_C%2FK_(fourth_generation),no change needed,,V6 ended in 1998; the 1999–2000 trucks were V8 only.
@@ -866,6 +950,14 @@ hyundai-accent-g2,1.3,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change n
 hyundai-accent-g2,1.5,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.6,,,https://de.wikipedia.org/wiki/Hyundai_Accent,no change needed,,3-cylinder diesel from 2003.
 hyundai-accent-g2,1.5 CRDi,2003,2005,https://de.wikipedia.org/wiki/Hyundai_Accent,fixed,2027-06-25,3-cylinder diesel from 2003.
+skoda-fabia-g1,1.0,1999,2000,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+skoda-fabia-g1,1.2,2002,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,fixed,2027-06-25,
+skoda-fabia-g1,1.4,1999,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+skoda-fabia-g1,2.0,1999,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+skoda-fabia-g1,1.4 TDI,2003,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,fixed,2027-06-25,
+skoda-fabia-g1,1.9 TDI RS,2003,2006,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+skoda-fabia-g1,1.9 SDI,1999,2005,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
+skoda-fabia-g1,1.9 TDI,1999,2007,https://de.wikipedia.org/wiki/Škoda_Fabia_I,confirmed,,
 chevrolet-silverado-g1,4.3 V6,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,4.8 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
 chevrolet-silverado-g1,5.3 V8,,,https://en.wikipedia.org/wiki/Chevrolet_Silverado_(first_generation),no change needed,,Nothing over 300 hp and no diesel before 2001. Diesel added to the truck's fuels.
@@ -2241,13 +2333,183 @@ porsche-cayenne-g1,4.5 Twin-turbo V8,2002,2007,https://en.wikipedia.org/wiki/Por
 porsche-cayman-g1,2.7 Flat-6,2006,2008,https://en.wikipedia.org/wiki/Porsche_987,confirmed,,
 porsche-cayman-g1,2.9 Flat-6,2008,2012,https://en.wikipedia.org/wiki/Porsche_987,confirmed,,
 porsche-cayman-g1,3.4 Flat-6,2005,2012,https://en.wikipedia.org/wiki/Porsche_987,confirmed,,
+renault-clio-g2,1.2,1998,2012,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g2,1.4,1998,2005,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g2,1.6,1998,2005,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g2,2.0 RS,2000,2005,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g2,1.5 dCi,2001,2012,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g2,1.9 Diesel,1998,2001,https://de.wikipedia.org/wiki/Renault_Clio_II,confirmed,,
+renault-clio-g3,1.2,2005,2014,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,1.2 TCe Turbo,2007,2012,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,1.4,2005,2012,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,1.6,2005,2013,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,2.0 RS,2006,2012,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,1.5 dCi,2005,2013,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-clio-g3,2.0,2006,2008,https://de.wikipedia.org/wiki/Renault_Clio_III,confirmed,,
+renault-espace-g3,2.0,1996,2002,https://de.wikipedia.org/wiki/Renault_Espace_III,confirmed,,
+renault-espace-g3,3.0 V6,1996,2002,https://de.wikipedia.org/wiki/Renault_Espace_III,confirmed,,
+renault-espace-g3,1.9 dTi,1999,2002,https://de.wikipedia.org/wiki/Renault_Espace_III,confirmed,,
+renault-espace-g3,2.2 dCi,2000,2002,https://de.wikipedia.org/wiki/Renault_Espace_III,confirmed,,
+renault-espace-g3,2.2 dT,1996,2000,https://de.wikipedia.org/wiki/Renault_Espace_III,confirmed,,
+renault-espace-g4,2.0,2002,2008,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,2.0 Turbo,2002,2013,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,3.5 V6,2002,2010,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,1.9 dCi,2002,2006,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,2.2 dCi,2002,2007,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,3.0 V6 dCi,2002,2010,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-espace-g4,2.0 dCi,2006,2014,https://de.wikipedia.org/wiki/Renault_Espace_IV,confirmed,,
+renault-fluence-g1,1.6,2009,2016,https://de.wikipedia.org/wiki/Renault_Fluence,confirmed,,Launched in 2009; the German table starts with German sales in 2010.
+renault-fluence-g1,2.0,2009,2016,https://de.wikipedia.org/wiki/Renault_Fluence,confirmed,,Launched in 2009; the German table starts with German sales in 2010.
+renault-fluence-g1,1.5 dCi,2009,2016,https://de.wikipedia.org/wiki/Renault_Fluence,confirmed,,Launched in 2009; the German table starts with German sales in 2010.
+renault-kangoo-g1,1.2,1997,2005,https://de.wikipedia.org/wiki/Renault_Kangoo,confirmed,,
+renault-kangoo-g1,1.4,1997,2001,https://de.wikipedia.org/wiki/Renault_Kangoo,confirmed,,
+renault-kangoo-g1,1.6,2001,2007,https://de.wikipedia.org/wiki/Renault_Kangoo,confirmed,,
+renault-kangoo-g1,1.5 dCi,2002,2007,https://de.wikipedia.org/wiki/Renault_Kangoo,confirmed,,
+renault-kangoo-g1,1.9 Diesel,1997,2003,https://de.wikipedia.org/wiki/Renault_Kangoo,confirmed,,
 renault-kaptur-g1,1.6,2016,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
 renault-kaptur-g1,2.0,2016,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
 renault-kaptur-g1,1.3 Turbo,2020,2023,https://en.wikipedia.org/wiki/Renault_Captur,confirmed,,Engines sold only in India are not listed; their years are not sourced.
+renault-laguna-g1,1.8,1994,2001,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,2.0,1994,2001,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,3.0 V6,1994,2001,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,1.9 dTi,1998,2001,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,2.2 Turbodiesel,1998,2000,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,1.6,1998,2001,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g1,2.2 Diesel,1994,1998,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,2.0,2007,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,2.0 Turbo,2007,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,3.5 V6,2008,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,1.5 dCi,2007,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,2.0 dCi,2007,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,3.0 V6 dCi,2008,2015,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-laguna-g3,1.6,2007,2010,https://en.wikipedia.org/wiki/Renault_Laguna,confirmed,,
+renault-megane-g1,1.4,1995,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,1.6,1995,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,2.0,1995,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,2.0 16V,1995,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,1.9 Diesel,1996,2000,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,1.9 dCi,2001,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,1.9 dTi,1997,2001,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g1,1.8,2001,2002,https://de.wikipedia.org/wiki/Renault_Mégane_I,confirmed,,
+renault-megane-g3,1.6,2008,2016,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,1.2 TCe,2012,2016,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,1.4 TCe,2009,2013,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,2.0,2009,2016,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,2.0 TCe,2009,2013,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,1.5 dCi,2008,2016,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,1.9 dCi,2008,2012,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,1.6 dCi,2012,2016,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-megane-g3,2.0 dCi,2009,2015,https://de.wikipedia.org/wiki/Renault_Mégane_III,confirmed,,
+renault-safrane-g1,2.0,1992,2000,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,2.2,1992,1996,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,3.0 PRV V6,1992,1999,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,3.0 V6 Biturbo,1993,1996,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,2.5 Turbodiesel,1992,1996,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,2.5 20V,1996,2000,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,3.0 V6 24V,1999,2000,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,2.2 dT,1996,2000,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-safrane-g1,2.1 dT,1993,1996,https://de.wikipedia.org/wiki/Renault_Safrane,confirmed,,
+renault-scenic-g1,1.4,1996,2003,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,1.6,1996,2003,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,2.0,1996,2003,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,1.9 dTi,1997,2000,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,1.9 dCi,2000,2003,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,1.8,2001,2003,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g1,1.9 Diesel,1996,2000,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.6,2009,2015,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.2 TCe,2012,2016,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.4 TCe,2009,2016,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,2.0,2009,2015,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.5 dCi,2009,2016,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.9 dCi,2009,2011,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,2.0 dCi,2009,2015,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-scenic-g3,1.6 dCi,2011,2016,https://de.wikipedia.org/wiki/Renault_Scénic,confirmed,,
+renault-twingo-g2,1.2,2007,2014,https://de.wikipedia.org/wiki/Renault_Twingo,confirmed,,
+renault-twingo-g2,1.2 TCe,2007,2013,https://de.wikipedia.org/wiki/Renault_Twingo,confirmed,,
+renault-twingo-g2,1.6 RS,2008,2013,https://de.wikipedia.org/wiki/Renault_Twingo,confirmed,,
+renault-twingo-g2,1.5 dCi,2007,2014,https://de.wikipedia.org/wiki/Renault_Twingo,confirmed,,
+saab-9-3-g1,2.0,1998,2000,https://en.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g1,2.0 Turbo,1998,2003,https://en.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g1,2.3 Turbo Viggen,1999,2002,https://en.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g1,2.2 TiD,1998,2002,https://en.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,1.8,2004,2009,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,2.0 Turbo,2002,2014,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,2.8 Turbo V6,2005,2011,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,1.9 TiD,2004,2011,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,1.9 TTiD,2007,2011,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saab-9-3-g2,2.2 TiD,2002,2004,https://de.wikipedia.org/wiki/Saab_9-3,confirmed,,
+saleen-s281-g1,4.6 Modular V8,1996,2004,https://en.wikipedia.org/wiki/Saleen_S281,confirmed,,
+saleen-s281-g1,4.6 Supercharged V8,1999,2004,https://en.wikipedia.org/wiki/Saleen_S281,confirmed,,
+saturn-vue-g2,2.4 Ecotec,2008,2010,https://en.wikipedia.org/wiki/Saturn_Vue,confirmed,,
+saturn-vue-g2,3.5 V6,2008,2010,https://en.wikipedia.org/wiki/Saturn_Vue,confirmed,,
+saturn-vue-g2,3.6 V6,2008,2010,https://en.wikipedia.org/wiki/Saturn_Vue,confirmed,,
+saturn-vue-g2,2.4 Green Line Hybrid,2008,2010,https://en.wikipedia.org/wiki/Saturn_Vue,confirmed,,
+skoda-fabia-g2,1.2,2007,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.4,2007,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.2 TSI,2010,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.4 TSI RS,2010,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.6 TDI,2010,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.6,2007,2010,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.4 TDI,2007,2010,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.9 TDI,2007,2010,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-fabia-g2,1.2 TDI,2010,2014,https://de.wikipedia.org/wiki/Škoda_Fabia_II,confirmed,,
+skoda-felicia-g1,1.3,1994,2001,https://de.wikipedia.org/wiki/Škoda_Felicia,confirmed,,
+skoda-felicia-g1,1.6,1995,2001,https://de.wikipedia.org/wiki/Škoda_Felicia,confirmed,,
+skoda-felicia-g1,1.9 Diesel,1996,2001,https://de.wikipedia.org/wiki/Škoda_Felicia,confirmed,,
+skoda-octavia-g1,1.4,1999,2010,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,1.6,1996,2010,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,2.0,1999,2004,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,1.8 Turbo RS,2000,2006,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,1.9 TDI,1996,2010,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,1.8,1996,1999,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g1,1.8 Turbo,1998,2010,https://de.wikipedia.org/wiki/Škoda_Octavia_I,confirmed,,
+skoda-octavia-g2,1.4,2004,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.6 FSI,2004,2008,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.4 TSI,2008,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.8 TSI,2007,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,2.0 TFSI RS,2005,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.9 TDI,2004,2010,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,2.0 TDI,2004,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.6 MPI,2004,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.2 TSI,2010,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,2.0 FSI,2004,2008,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-octavia-g2,1.6 TDI,2009,2013,https://de.wikipedia.org/wiki/Škoda_Octavia_II,confirmed,,
+skoda-roomster-g1,1.2,2006,2015,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.4,2006,2015,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.6,2006,2010,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.2 TSI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.4 TDI,2006,2010,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.6 TDI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.9 TDI,2006,2010,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-roomster-g1,1.2 TDI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Roomster,confirmed,,
+skoda-superb-g2,1.4 TSI,2008,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,1.8 TSI,2008,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,2.0 TSI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,3.6 VR6,2008,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,1.6 TDI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,2.0 TDI,2008,2015,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-superb-g2,1.9 TDI,2008,2010,https://de.wikipedia.org/wiki/Škoda_Superb_II,confirmed,,
+skoda-yeti-g1,1.2 TSI,2009,2017,https://de.wikipedia.org/wiki/Škoda_Yeti,confirmed,,
+skoda-yeti-g1,1.4 TSI,2010,2017,https://de.wikipedia.org/wiki/Škoda_Yeti,confirmed,,
+skoda-yeti-g1,1.8 TSI,2009,2015,https://de.wikipedia.org/wiki/Škoda_Yeti,confirmed,,
+skoda-yeti-g1,1.6 TDI,2010,2015,https://de.wikipedia.org/wiki/Škoda_Yeti,confirmed,,
+skoda-yeti-g1,2.0 TDI,2009,2017,https://de.wikipedia.org/wiki/Škoda_Yeti,confirmed,,
 studebaker-champion-1942-g2,2.8 I6,1942,1946,https://macsmotorcitygarage.com/studebakers-forgotten-year-1946/,confirmed,,
 studebaker-commander-1937-g2,3.7 I6,1937,1942,https://blog.consumerguide.com/1938-studebaker-state-commander/,confirmed,,Output is the 1938 figure.
 studebaker-president-1934-g2,4.1 Straight-8,1934,1940,https://www.conceptcarz.com/s17060/studebaker-president.aspx,confirmed,,
 studebaker-president-1941-g3,4.1 Straight-8,1941,1942,https://curbsideclassic.com/curbside-classics-american/curbside-classic-1941-studebaker-president-skyway-cruising-sedan-the-ex-president-2,confirmed,,
+subaru-forester-g1,2.0 Boxer,1997,2002,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
+subaru-forester-g1,2.5 Boxer,1997,2002,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
+subaru-forester-g1,2.0 Turbo Boxer,1997,2002,https://de.wikipedia.org/wiki/Subaru_Forester,confirmed,,
+suzuki-baleno-g1,1.3,1995,2002,https://de.wikipedia.org/wiki/Suzuki_Baleno,confirmed,,
+suzuki-baleno-g1,1.6,1995,2002,https://de.wikipedia.org/wiki/Suzuki_Baleno,confirmed,,
+suzuki-baleno-g1,1.8,1996,2002,https://de.wikipedia.org/wiki/Suzuki_Baleno,confirmed,,
+suzuki-baleno-g1,1.9 Turbodiesel,1998,2002,https://de.wikipedia.org/wiki/Suzuki_Baleno,confirmed,,
+suzuki-equator-g1,2.5,2009,2012,https://en.wikipedia.org/wiki/Suzuki_Equator,confirmed,,
+suzuki-equator-g1,4.0 V6,2009,2012,https://en.wikipedia.org/wiki/Suzuki_Equator,confirmed,,
+suzuki-splash-g1,1.0,2008,2015,https://de.wikipedia.org/wiki/Suzuki_Splash,confirmed,,
+suzuki-splash-g1,1.2,2008,2015,https://de.wikipedia.org/wiki/Suzuki_Splash,confirmed,,
+suzuki-splash-g1,1.3 DDiS,2008,2010,https://de.wikipedia.org/wiki/Suzuki_Splash,confirmed,,
 toyota-chaser-x30-g1,1.8 3T-U / 13T-U,1977,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x30-g1,2.0 18R-U,1977,1978,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
 toyota-chaser-x30-g1,2.0 21R-U,1978,1980,https://ja.wikipedia.org/wiki/トヨタ・チェイサー,confirmed,,
@@ -2301,227 +2563,6 @@ vauxhall-victor-g4,3.3 I6,1968,1972,https://en.wikipedia.org/wiki/Vauxhall_Slant
 vauxhall-victor-g5,1.8 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
 vauxhall-victor-g5,2.3 Slant-4,1972,1978,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
 vauxhall-victor-g5,3.3 I6,1972,1976,https://en.wikipedia.org/wiki/Vauxhall_Slant-4_engine,confirmed,,
-ram-1500-g4,(none listed),,,https://en.wikipedia.org/wiki/Ram_pickup,to check,2027-01-02,
-renault-19-g1,1.4,,,https://en.wikipedia.org/wiki/Renault_19,to check,2027-01-02,
-renault-19-g1,1.7,,,https://en.wikipedia.org/wiki/Renault_19,to check,2027-01-02,
-renault-19-g1,1.8 16V,,,https://en.wikipedia.org/wiki/Renault_19,to check,2027-01-02,
-renault-19-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Renault_19,to check,2027-01-02,
-renault-19-g1,1.9 Turbodiesel,,,https://en.wikipedia.org/wiki/Renault_19,to check,2027-01-02,
-renault-clio-g2,1.2,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g2,1.4,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g2,1.6,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g2,2.0 RS,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,1.2,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,1.2 TCe Turbo,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,1.4,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,1.6,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,2.0 RS,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-clio-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Clio,to check,2027-01-02,
-renault-espace-g3,2.0,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g3,3.0 V6,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-04,
-renault-espace-g3,1.9 dTi,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g3,2.2 dCi,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,2.0,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,2.0 Turbo,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,3.5 V6,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,1.9 dCi,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,2.2 dCi,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-espace-g4,3.0 V6 dCi,,,https://en.wikipedia.org/wiki/Renault_Espace,to check,2027-01-02,
-renault-fluence-g1,1.6,,,https://en.wikipedia.org/wiki/Renault_Fluence,to check,2027-01-02,
-renault-fluence-g1,2.0,,,https://en.wikipedia.org/wiki/Renault_Fluence,to check,2027-01-02,
-renault-fluence-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Fluence,to check,2027-01-02,
-renault-kangoo-g1,1.2,,,https://en.wikipedia.org/wiki/Renault_Kangoo,to check,2027-01-02,
-renault-kangoo-g1,1.4,,,https://en.wikipedia.org/wiki/Renault_Kangoo,to check,2027-01-02,
-renault-kangoo-g1,1.6,,,https://en.wikipedia.org/wiki/Renault_Kangoo,to check,2027-01-02,
-renault-kangoo-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Kangoo,to check,2027-01-02,
-renault-kangoo-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Renault_Kangoo,to check,2027-01-02,
-renault-koleos-g1,2.5,,,https://en.wikipedia.org/wiki/Renault_Koleos,to check,2027-01-02,
-renault-koleos-g1,2.0 dCi,,,https://en.wikipedia.org/wiki/Renault_Koleos,to check,2027-01-02,
-renault-laguna-g1,1.8,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g1,2.0,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g1,3.0 V6,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-04,
-renault-laguna-g1,1.9 dTi,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g1,2.2 Turbodiesel,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,2.0,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,2.0 Turbo,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,3.5 V6,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,2.0 dCi,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-laguna-g3,3.0 V6 dCi,,,https://en.wikipedia.org/wiki/Renault_Laguna,to check,2027-01-02,
-renault-megane-g1,1.4,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g1,1.6,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g1,2.0,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g1,2.0 16V,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g1,1.9 dCi,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,1.6,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,1.2 TCe,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,1.4 TCe,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,2.0,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,2.0 TCe,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-megane-g3,1.9 dCi,,,https://en.wikipedia.org/wiki/Renault_M%C3%A9gane,to check,2027-01-02,
-renault-modus-g1,1.2,,,https://en.wikipedia.org/wiki/Renault_Modus,to check,2027-01-02,
-renault-modus-g1,1.4,,,https://en.wikipedia.org/wiki/Renault_Modus,to check,2027-01-02,
-renault-modus-g1,1.6,,,https://en.wikipedia.org/wiki/Renault_Modus,to check,2027-01-02,
-renault-modus-g1,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Modus,to check,2027-01-02,
-renault-safrane-g1,2.0,,,https://en.wikipedia.org/wiki/Renault_Safrane,to check,2027-01-02,
-renault-safrane-g1,2.2,,,https://en.wikipedia.org/wiki/Renault_Safrane,to check,2027-01-02,
-renault-safrane-g1,3.0 PRV V6,,,https://en.wikipedia.org/wiki/Renault_Safrane,to check,2027-01-02,
-renault-safrane-g1,3.0 V6 Biturbo,,,https://en.wikipedia.org/wiki/Renault_Safrane,to check,2027-01-02,
-renault-safrane-g1,2.5 Turbodiesel,,,https://en.wikipedia.org/wiki/Renault_Safrane,to check,2027-01-02,
-renault-scenic-g1,1.4,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g1,1.6,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g1,2.0,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g1,1.9 dTi,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g1,1.9 dCi,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,1.6,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,1.2 TCe,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,1.4 TCe,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,2.0,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,1.9 dCi,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-scenic-g3,2.0 dCi,,,https://en.wikipedia.org/wiki/Renault_Sc%C3%A9nic,to check,2027-01-02,
-renault-twingo-g2,1.2,,,https://en.wikipedia.org/wiki/Renault_Twingo,to check,2027-01-02,
-renault-twingo-g2,1.2 TCe,,,https://en.wikipedia.org/wiki/Renault_Twingo,to check,2027-01-02,
-renault-twingo-g2,1.6 RS,,,https://en.wikipedia.org/wiki/Renault_Twingo,to check,2027-01-02,
-renault-twingo-g2,1.5 dCi,,,https://en.wikipedia.org/wiki/Renault_Twingo,to check,2027-01-02,
-saab-9-3-g1,2.0,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g1,2.3 Turbo Viggen,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g1,2.2 TiD,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g2,1.8,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g2,2.8 Turbo V6,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g2,1.9 TiD,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-3-g2,1.9 TTiD,,,https://en.wikipedia.org/wiki/Saab_9-3,to check,2027-01-02,
-saab-9-5-g1,2.0 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g1,2.3 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g1,3.0 Turbo V6,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g1,2.2 TiD,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g1,3.0 TiD V6,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g2,1.6 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g2,2.0 Turbo,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g2,2.8 Turbo V6,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saab-9-5-g2,2.0 TiD,,,https://en.wikipedia.org/wiki/Saab_9-5,to check,2027-01-02,
-saleen-s281-g1,4.6 Modular V8,,,https://en.wikipedia.org/wiki/Saleen_S281,to check,2027-01-02,
-saleen-s281-g1,4.6 Supercharged V8,,,https://en.wikipedia.org/wiki/Saleen_S281,to check,2027-01-02,
-saturn-vue-g2,2.4 Ecotec,,,https://en.wikipedia.org/wiki/Saturn_Vue,to check,2027-01-02,
-saturn-vue-g2,3.5 V6,,,https://en.wikipedia.org/wiki/Saturn_Vue,to check,2027-01-02,
-saturn-vue-g2,3.6 V6,,,https://en.wikipedia.org/wiki/Saturn_Vue,to check,2027-01-02,
-saturn-vue-g2,2.4 Green Line Hybrid,,,https://en.wikipedia.org/wiki/Saturn_Vue,to check,2027-01-02,
-skoda-fabia-g1,1.0,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g1,1.2,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-04,
-skoda-fabia-g1,1.4,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g1,2.0,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g1,1.4 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-04,
-skoda-fabia-g1,1.9 TDI RS,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g2,1.2,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-05,
-skoda-fabia-g2,1.4,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g2,1.2 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g2,1.4 TSI RS,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-fabia-g2,1.6 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Fabia,to check,2027-01-02,
-skoda-felicia-g1,1.3,,,https://en.wikipedia.org/wiki/%C5%A0koda_Felicia,to check,2027-01-02,
-skoda-felicia-g1,1.6,,,https://en.wikipedia.org/wiki/%C5%A0koda_Felicia,to check,2027-01-02,
-skoda-felicia-g1,1.9 Diesel,,,https://en.wikipedia.org/wiki/%C5%A0koda_Felicia,to check,2027-01-02,
-skoda-octavia-g1,1.4,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g1,1.6,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g1,2.0,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g1,1.8 Turbo RS,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g1,1.9 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,1.4,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,1.6 FSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,1.4 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,1.8 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,2.0 TFSI RS,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,1.9 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-octavia-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Octavia,to check,2027-01-02,
-skoda-roomster-g1,1.2,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-05,
-skoda-roomster-g1,1.4,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-02,
-skoda-roomster-g1,1.6,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-02,
-skoda-roomster-g1,1.2 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-02,
-skoda-roomster-g1,1.4 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-05,
-skoda-roomster-g1,1.6 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Roomster,to check,2027-01-02,
-skoda-superb-g2,1.4 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-superb-g2,1.8 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-superb-g2,2.0 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-superb-g2,3.6 VR6,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-superb-g2,1.6 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-superb-g2,2.0 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Superb,to check,2027-01-02,
-skoda-yeti-g1,1.2 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Yeti,to check,2027-01-02,
-skoda-yeti-g1,1.4 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Yeti,to check,2027-01-02,
-skoda-yeti-g1,1.8 TSI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Yeti,to check,2027-01-02,
-skoda-yeti-g1,1.6 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Yeti,to check,2027-01-02,
-skoda-yeti-g1,2.0 TDI,,,https://en.wikipedia.org/wiki/%C5%A0koda_Yeti,to check,2027-01-02,
-subaru-exiga-g1,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,to check,2027-01-02,
-subaru-exiga-g1,2.0 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,to check,2027-01-02,
-subaru-exiga-g1,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Exiga,to check,2027-01-02,
-subaru-forester-g1,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g1,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g1,2.0 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g3,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g3,2.5 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-forester-g3,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Forester,to check,2027-01-02,
-subaru-impreza-g1,1.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g1,1.6 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g1,1.8 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g1,2.2 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g1,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g1,2.0 WRX Turbo,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g3,1.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g3,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g3,2.5 WRX Turbo,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-impreza-g3,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Impreza,to check,2027-01-02,
-subaru-legacy-g3,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g3,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g3,3.0 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g3,2.0 Twin-turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,2.0 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,3.6 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,2.5 Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,2.0 DIT Turbo Boxer,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-legacy-g5,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Legacy,to check,2027-01-02,
-subaru-outback-g2,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Outback,to check,2027-01-02,
-subaru-outback-g2,3.0 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Outback,to check,2027-01-02,
-subaru-outback-g4,2.5 Boxer,,,https://en.wikipedia.org/wiki/Subaru_Outback,to check,2027-01-02,
-subaru-outback-g4,3.6 Boxer-6,,,https://en.wikipedia.org/wiki/Subaru_Outback,to check,2027-01-02,
-subaru-outback-g4,2.0 Boxer Diesel,,,https://en.wikipedia.org/wiki/Subaru_Outback,to check,2027-01-02,
-subaru-wrx-sti-g3,2.0 Turbo EJ207,,,https://en.wikipedia.org/wiki/Subaru_WRX_STI,to check,2027-01-02,
-subaru-wrx-sti-g3,2.5 Turbo EJ257,,,https://en.wikipedia.org/wiki/Subaru_WRX_STI,to check,2027-01-02,
-suzuki-baleno-g1,1.3,,,https://en.wikipedia.org/wiki/Suzuki_Baleno,to check,2027-01-02,
-suzuki-baleno-g1,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Baleno,to check,2027-01-02,
-suzuki-baleno-g1,1.8,,,https://en.wikipedia.org/wiki/Suzuki_Baleno,to check,2027-01-02,
-suzuki-baleno-g1,1.9 Turbodiesel,,,https://en.wikipedia.org/wiki/Suzuki_Baleno,to check,2027-01-02,
-suzuki-equator-g1,2.5,,,https://en.wikipedia.org/wiki/Suzuki_Equator,to check,2027-01-02,
-suzuki-equator-g1,4.0 V6,,,https://en.wikipedia.org/wiki/Suzuki_Equator,to check,2027-01-02,
-suzuki-grand-vitara-g2,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g2,2.0,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g2,2.5 V6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-04,
-suzuki-grand-vitara-g2,2.0 Turbodiesel,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,2.0,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,2.4,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,2.7 V6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,3.2 V6,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-grand-vitara-g3,1.9 DDiS,,,https://en.wikipedia.org/wiki/Suzuki_Vitara,to check,2027-01-02,
-suzuki-jimny-g3,0.66 Turbo,,,https://en.wikipedia.org/wiki/Suzuki_Jimny,to check,2027-01-04,
-suzuki-jimny-g3,1.3,,,https://en.wikipedia.org/wiki/Suzuki_Jimny,to check,2027-01-02,
-suzuki-jimny-g3,1.5 DDiS,,,https://en.wikipedia.org/wiki/Suzuki_Jimny,to check,2027-01-02,
-suzuki-splash-g1,1.0,,,https://en.wikipedia.org/wiki/Suzuki_Splash,to check,2027-01-05,
-suzuki-splash-g1,1.2,,,https://en.wikipedia.org/wiki/Suzuki_Splash,to check,2027-01-02,
-suzuki-splash-g1,1.3 DDiS,,,https://en.wikipedia.org/wiki/Suzuki_Splash,to check,2027-01-02,
-suzuki-swift-g2,1.0,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-04,
-suzuki-swift-g2,1.3,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g2,1.3 GTi,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g2,1.6,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g4,1.3,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g4,1.5,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g4,1.6 Sport,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
-suzuki-swift-g4,1.3 DDiS,,,https://en.wikipedia.org/wiki/Suzuki_Swift,to check,2027-01-02,
 suzuki-sx4-g1,1.5,,,https://en.wikipedia.org/wiki/Suzuki_SX4,to check,2027-01-02,
 suzuki-sx4-g1,1.6,,,https://en.wikipedia.org/wiki/Suzuki_SX4,to check,2027-01-02,
 suzuki-sx4-g1,2.0,,,https://en.wikipedia.org/wiki/Suzuki_SX4,to check,2027-01-02,
