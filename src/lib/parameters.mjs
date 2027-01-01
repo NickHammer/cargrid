@@ -404,7 +404,7 @@ export const PAUSED_TYPES = new Set(["displacement", "aspiration", "engine_posit
  * @returns {boolean | undefined}
  */
 function engineMatches(engine, type, value) {
-  const { layout, cylinders, fuel, displacement_cc, aspiration } = engine;
+  const { layout, cylinders, fuel, displacement_cc, aspiration, hp } = engine;
   switch (type) {
     case "engine_layout":
       if (layout) return layout === value;
@@ -420,6 +420,11 @@ function engineMatches(engine, type, value) {
       return displacement_cc ? displacementValues({ powertrains: [engine] }).includes(value) : undefined;
     case "aspiration":
       return aspiration ? aspiration === value : undefined;
+    case "power_output": {
+      if (!hp) return undefined;
+      const [low, high] = value.endsWith("+") ? [1001, Infinity] : value.split("-").map(Number);
+      return hp[0] <= high && hp[1] >= low;
+    }
     default:
       return undefined;
   }
@@ -432,12 +437,10 @@ const soldIn = (engine, decade) =>
 const ENGINE_TYPES = new Set(["engine_layout", "cylinder_count", "fuel_type", "displacement", "aspiration", "power_output"]);
 
 /**
- * Was the engine behind this clue on sale in this decade? Only says no when the
- * data proves it: an engine without years, or without the fact the clue asks
- * about, leaves the answer at yes.
- *
- * Power works on the span of the engines sold that decade, because a car's own
- * power range is a span too. It needs `hp` on every engine.
+ * Was the engine behind this clue on sale in this decade? One single engine has
+ * to match the clue AND have been sold then. Only says no when the data proves
+ * it: an engine without years, or without the fact the clue asks about, leaves
+ * the answer at yes. See docs/ENGINE-YEARS.md.
  *
  * @param {import('./types').Car} car
  * @param {import('./types').ParameterType} type
@@ -449,13 +452,6 @@ function engineSoldInDecade(car, type, value, decadeValue) {
   const engines = car.powertrains ?? [];
   if (!engines.some((p) => p.start !== undefined)) return true;
   const decade = parseInt(decadeValue, 10);
-  if (type === "power_output") {
-    if (engines.some((p) => !p.hp)) return true;
-    const sold = engines.flatMap((p) => (p.hp && soldIn(p, decade) ? p.hp : []));
-    if (!sold.length) return true;
-    const [low, high] = value.endsWith("+") ? [1001, Infinity] : value.split("-").map(Number);
-    return Math.min(...sold) <= high && Math.max(...sold) >= low;
-  }
   // Every engine that could be the one asked about. None means the engine list
   // is missing it, which proves nothing.
   const possible = engines.filter((p) => engineMatches(p, type, value) !== false);

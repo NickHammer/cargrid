@@ -746,7 +746,7 @@ test("an engine with years only answers the decades it was sold in", () => {
   assert.equal(ok([v8, i4], "fuel_type", "Diesel", "2000s"), true);
   assert.equal(ok([{ ...v8, fuel: "Gasoline" }, i4], "fuel_type", "Diesel", "2000s"), false);
   assert.equal(ok(undefined, "cylinder_count", "4", "1990s"), true);
-  // Power is the span of the engines on sale that decade.
+  // Power needs one engine with that output on sale that decade, not a span.
   const weak = { name: "a", hp: [150, 250] }, strong = { name: "b", hp: [390, 400], start: 2015, end: null };
   assert.equal(ok([weak, strong], "power_output", "301-400", "2000s"), false);
   assert.equal(ok([weak, strong], "power_output", "301-400", "2010s"), true);
