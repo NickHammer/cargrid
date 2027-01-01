@@ -40505,5 +40505,55 @@
     "artist": "Xnatedawgx",
     "source": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Challenger_SRT_Demon_170,_orange,_front_right_side,_Golden_Super_Cruise_2026-10-03.jpg",
     "verified": true
+  },
+  "mercedes-amg-cls-63-g1": {
+    "file": "/cars/mercedes-amg-cls-63-g1.webp",
+    "article": "Commons file: Mercedes-Benz C219 CLS 63 AMG Iridiumsilber Facelift.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Thomas doerfer",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C219_CLS_63_AMG_Iridiumsilber_Facelift.jpg",
+    "verified": true
+  },
+  "mercedes-amg-cls-63-g2": {
+    "file": "/cars/mercedes-amg-cls-63-g2.webp",
+    "article": "Commons file: Mercedes-Benz C218 CLS 63 AMG front.jpg",
+    "matched": "pinned",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "artist": "Tokumeigakarinoaoshima",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_C218_CLS_63_AMG_front.jpg",
+    "verified": true
+  },
+  "mercedes-amg-gla-45-g1": {
+    "file": "/cars/mercedes-amg-gla-45-g1.webp",
+    "article": "Commons file: Mercedes-Benz GLA X156 45 AMG 01 China 2016-04-17.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Navigator84",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-Benz_GLA_X156_45_AMG_01_China_2016-04-17.jpg",
+    "verified": true
+  },
+  "mercedes-amg-gla-45-g2": {
+    "file": "/cars/mercedes-amg-gla-45-g2.webp",
+    "article": "Commons file: Mercedes-AMG GLA 45 S 4MATIC+ (H247) 1X7A5827.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Alexander Migl",
+    "source": "https://commons.wikimedia.org/wiki/File:Mercedes-AMG_GLA_45_S_4MATIC%2B_(H247)_1X7A5827.jpg",
+    "verified": true
+  },
+  "mercedes-amg-slk-55-g1": {
+    "file": "/cars/mercedes-amg-slk-55-g1.webp",
+    "article": "Commons file: 2010 Mercedes-Benz SLK 55 AMG BS O24.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MrWalkr",
+    "source": "https://commons.wikimedia.org/wiki/File:2010_Mercedes-Benz_SLK_55_AMG_BS_O24.jpg",
+    "verified": true
   }
 }

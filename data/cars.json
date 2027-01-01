@@ -135903,6 +135903,121 @@
     ]
   },
   {
+    "id": "mercedes-amg-cls-63-g1",
+    "make": "Mercedes-AMG",
+    "model": "CLS 63",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2006,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 507,
+    "power_output_hp_max": 507,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-cls-63-g1.webp",
+    "aliases": [
+      "CLS63",
+      "CLS 63 AMG"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.2 V8 M156",
+        "displacement_cc": 6208,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          507,
+          507
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mercedes-amg-cls-63-g2",
+    "make": "Mercedes-AMG",
+    "model": "CLS 63",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2011,
+    "production_end": 2018,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Sedan",
+    "also_body_styles": [
+      "Wagon"
+    ],
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 518,
+    "power_output_hp_max": 577,
+    "power_output_ranges": [
+      "501-600"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-cls-63-g2.webp",
+    "aliases": [
+      "CLS63",
+      "CLS 63 AMG"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.5 Twin-turbo V8 M157",
+        "displacement_cc": 5461,
+        "cylinders": 8,
+        "aspiration": "Turbocharged",
+        "hp": [
+          518,
+          577
+        ]
+      }
+    ]
+  },
+  {
     "id": "mercedes-benz-e-class-estate-g1",
     "make": "Mercedes-Benz",
     "model": "E-Class Estate",
@@ -137424,6 +137539,115 @@
         "displacement_cc": 1950,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-amg-gla-45-g1",
+    "make": "Mercedes-AMG",
+    "model": "GLA 45",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2014,
+    "production_end": 2019,
+    "decades": [
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 376,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-gla-45-g1.webp",
+    "aliases": [
+      "GLA45"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo M133",
+        "displacement_cc": 1991,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          355,
+          376
+        ]
+      }
+    ]
+  },
+  {
+    "id": "mercedes-amg-gla-45-g2",
+    "make": "Mercedes-AMG",
+    "model": "GLA 45",
+    "generation": 2,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2020,
+    "production_end": 2024,
+    "decades": [
+      "2020s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 382,
+    "power_output_hp_max": 416,
+    "power_output_ranges": [
+      "301-400",
+      "401-500"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-gla-45-g2.webp",
+    "aliases": [
+      "GLA45"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo M139",
+        "displacement_cc": 1991,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          382,
+          416
+        ]
       }
     ]
   },
@@ -139727,6 +139951,62 @@
         "displacement_cc": 2143,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-amg-slk-55-g1",
+    "make": "Mercedes-AMG",
+    "model": "SLK 55",
+    "generation": 1,
+    "brands": [
+      "Mercedes-AMG"
+    ],
+    "country_of_origin": "German",
+    "production_start": 2004,
+    "production_end": 2011,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 355,
+    "power_output_hp_max": 394,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/mercedes-amg-slk-55-g1.webp",
+    "aliases": [
+      "SLK55",
+      "SLK 55 AMG"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "5.4 V8 M113",
+        "displacement_cc": 5439,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          355,
+          394
+        ]
       }
     ]
   },
