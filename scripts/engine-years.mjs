@@ -14,6 +14,7 @@
 import fs from "node:fs";
 import { parseCsv, toCsv } from "./lib/csv.mjs";
 import { validateCar } from "./lib/curation.mjs";
+import { pagesFor, wikiUrl } from "./lib/wiki-cars.mjs";
 import { answersSquare, engineMatches, ENGINE_TYPES, MATCH, PAUSED_TYPES, VALUES } from "./grid-params.mjs";
 
 const CARS = "data/cars.json", TRACKER = "docs/engine-years.csv", DOC = "docs/ENGINE-YEARS.md";
@@ -56,6 +57,8 @@ function save(cars, rows) {
     r["start year"] = p.start === undefined ? "" : String(p.start);
     r["end year"] = p.start === undefined ? "" : p.end === null ? "now" : String(p.end);
     r["next board date affected"] = r.status === "no change needed" ? "" : nextBoard(car, p, p.start === undefined);
+    // A row nobody has checked yet still links the article to start from.
+    if (!r["source link"]) r["source link"] = (pagesFor(car).main[0] && wikiUrl(pagesFor(car).main[0])) ?? "";
     kept.push(r);
   }
   const first = new Map();

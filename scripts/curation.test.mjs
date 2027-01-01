@@ -822,3 +822,9 @@ test("a new car with more than one engine has years and a source for each", () =
   // The list of exempt cars was fixed on 2027-01-01 and may only shrink.
   assert.ok(legacy.size <= 2858, "never add a car to engine-years-legacy.json");
 });
+
+test("every car has a row and a source link in the car tracker", () => {
+  const rows = new Map(parseCsv(fs.readFileSync(new URL("../docs/car-tracker.csv", import.meta.url), "utf8")).map((r) => [r.car, r]));
+  const wrong = cars.filter((c) => !/^https:\/\//.test(rows.get(c.id)?.["source link"] ?? "")).map((c) => c.id);
+  assert.deepEqual(wrong, [], "run node scripts/car-tracker.mjs fetch");
+});

@@ -47126,7 +47126,9 @@
         "name": "2.0",
         "displacement_cc": 1996,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1995,
+        "end": 1998
       },
       {
         "name": "2.5 V6",
@@ -55564,7 +55566,9 @@
         "name": "2.0",
         "displacement_cc": 1996,
         "cylinders": 4,
-        "aspiration": "Naturally aspirated"
+        "aspiration": "Naturally aspirated",
+        "start": 1995,
+        "end": 1999
       },
       {
         "name": "2.5 V6",

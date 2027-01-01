@@ -4,7 +4,10 @@ import fs from "node:fs";
 export const CACHE = "node_modules/.cache/wiki/";
 const HEADERS = { headers: { "User-Agent": "CarGridCuration/1.0 (https://cargrid.fun)" } };
 const file = (title) => CACHE + encodeURIComponent(title).slice(0, 200) + ".txt";
-const json = (f, d) => (fs.existsSync(CACHE + f) ? JSON.parse(fs.readFileSync(CACHE + f, "utf8")) : d);
+// Articles that do not carry our own name for the car. Checked by hand.
+export const TITLES = JSON.parse(fs.readFileSync("data/curation/wiki-titles.json", "utf8"));
+let saved;
+const json = (f, d) => (saved ??= fs.existsSync(CACHE + f) ? JSON.parse(fs.readFileSync(CACHE + f, "utf8")) : d);
 export const page = (title) => (fs.existsSync(file(title)) ? fs.readFileSync(file(title), "utf8") : "");
 export const wikiUrl = (title, anchor) => `https://en.wikipedia.org/wiki/${encodeURIComponent(title.replaceAll(" ", "_")).replaceAll("%2C", ",")}${anchor ? "#" + encodeURIComponent(anchor.replaceAll(" ", "_")) : ""}`;
 
@@ -40,9 +43,9 @@ const links = (text) => [...text.matchAll(/\{\{\s*(?:main|see also|further|main 
 
 /** The pages to read for a car: its own article first, then the ones that article points to. */
 export function pagesFor(car) {
-  const index = json("_index.json", {}), other = json("_alt.json", {});
+  const index = json("_index.json", {});
   const names = [...new Set([`${car.make} ${car.model}`, car.nameplate].filter(Boolean))];
-  const main = [...new Set(names.map((n) => index[n] ?? other[n]).filter(Boolean))];
+  const main = [...new Set(names.map((n) => index[TITLES[n] ?? n]).filter(Boolean))];
   return { main, all: [...new Set([...main, ...main.flatMap((t) => links(page(t)).map((l) => index[l]).filter(Boolean))])] };
 }
 export const linkedTitles = (title) => links(page(title));

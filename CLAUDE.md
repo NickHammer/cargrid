@@ -300,6 +300,9 @@ node scripts/derive-fields.mjs
   clue and have been sold in that decade. Use `answersSquare(car, a, b)` for any
   square, never two `MATCH` calls. `docs/engine-years.csv` tracks which cars have
   been checked; carry on with `node scripts/engine-years.mjs next 50`.
+- **Every car and field is tracked against Wikipedia: read `docs/CAR-TRACKER.md`.**
+  `docs/missing-generations.csv` comes first, then `docs/car-tracker.csv`. "differs"
+  means look, not fix. Rebuild with `node scripts/car-tracker.mjs`.
 - **Any new car with more than one engine must have `start` and `end` years for
   every engine, and a source in the tracker, before it goes live.** A test fails
   without them. Never add a car to `data/curation/engine-years-legacy.json`.
