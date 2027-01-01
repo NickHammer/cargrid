@@ -40506,6 +40506,46 @@
     "source": "https://commons.wikimedia.org/wiki/File:2023_Dodge_Challenger_SRT_Demon_170,_orange,_front_right_side,_Golden_Super_Cruise_2026-10-03.jpg",
     "verified": true
   },
+  "chevrolet-hhr-ss-g1": {
+    "file": "/cars/chevrolet-hhr-ss-g1.webp",
+    "article": "Commons file: 2008 Chevrolet HHR SS in Black, Front Left, 08-13-2022.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Elise240SX",
+    "source": "https://commons.wikimedia.org/wiki/File:2008_Chevrolet_HHR_SS_in_Black,_Front_Left,_08-13-2022.jpg",
+    "verified": true
+  },
+  "chevrolet-trailblazer-ss-g1": {
+    "file": "/cars/chevrolet-trailblazer-ss-g1.webp",
+    "article": "Commons file: Chevrolet TrailBlazer SS -- 12-05-2011.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:Chevrolet_TrailBlazer_SS_--_12-05-2011.jpg",
+    "verified": true
+  },
+  "dodge-caliber-srt4-g1": {
+    "file": "/cars/dodge-caliber-srt4-g1.webp",
+    "article": "Commons file: Dodge Caliber SRT4.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "artist": "Thomas doerfer",
+    "source": "https://commons.wikimedia.org/wiki/File:Dodge_Caliber_SRT4.JPG",
+    "verified": true
+  },
+  "ford-taurus-sho-g1": {
+    "file": "/cars/ford-taurus-sho-g1.webp",
+    "article": "Commons file: 1st Ford Taurus SHO -- 10-03-2009.jpg",
+    "matched": "pinned",
+    "license": "Public domain",
+    "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "artist": "IFCAR",
+    "source": "https://commons.wikimedia.org/wiki/File:1st_Ford_Taurus_SHO_--_10-03-2009.jpg",
+    "verified": true
+  },
   "mercedes-benz-190-e-2-3-16-g1": {
     "file": "/cars/mercedes-benz-190-e-2-3-16-g1.webp",
     "article": "Commons file: 1989 Mercedes 190 E 2.5-16 (53562306999).jpg",
@@ -40604,6 +40644,16 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "MercurySable99",
     "source": "https://commons.wikimedia.org/wiki/File:2007_Pontiac_Solstice_GXP,_front_left,_08-27-2023.jpg",
+    "verified": true
+  },
+  "saturn-sky-red-line-g1": {
+    "file": "/cars/saturn-sky-red-line-g1.webp",
+    "article": "Commons file: 2009 Saturn Sky Redline.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "Reedred",
+    "source": "https://commons.wikimedia.org/wiki/File:2009_Saturn_Sky_Redline.jpg",
     "verified": true
   }
 }

@@ -39376,6 +39376,59 @@
     ]
   },
   {
+    "id": "chevrolet-hhr-ss-g1",
+    "make": "Chevrolet",
+    "model": "HHR SS",
+    "generation": 1,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2010,
+    "decades": [
+      "2000s",
+      "2010s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Wagon",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Wagon",
+    "power_output_hp_min": 235,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-hhr-ss-g1.webp",
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo LNF",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          235,
+          260
+        ]
+      }
+    ]
+  },
+  {
     "id": "chevrolet-impala-g1",
     "make": "Chevrolet",
     "model": "Impala",
@@ -43746,6 +43799,61 @@
         "displacement_cc": 1341,
         "cylinders": 3,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-trailblazer-ss-g1",
+    "make": "Chevrolet",
+    "model": "Trailblazer SS",
+    "generation": 1,
+    "brands": [
+      "Chevrolet"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "V8"
+    ],
+    "body_style": "SUV",
+    "drivetrain": [
+      "RWD",
+      "AWD"
+    ],
+    "car_class": "SUV",
+    "power_output_hp_min": 390,
+    "power_output_hp_max": 395,
+    "power_output_ranges": [
+      "301-400"
+    ],
+    "transmission": [
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/chevrolet-trailblazer-ss-g1.webp",
+    "aliases": [
+      "TBSS"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "6.0 LS2 V8",
+        "displacement_cc": 5967,
+        "cylinders": 8,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          390,
+          395
+        ]
       }
     ]
   },
@@ -54857,6 +54965,62 @@
         "displacement_cc": 1968,
         "cylinders": 4,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "dodge-caliber-srt4-g1",
+    "make": "Dodge",
+    "model": "Caliber SRT4",
+    "generation": 1,
+    "brands": [
+      "Dodge"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2007,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Hatchback",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Hot Hatch",
+    "power_output_hp_min": 285,
+    "power_output_hp_max": 285,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/dodge-caliber-srt4-g1.webp",
+    "aliases": [
+      "Caliber SRT-4",
+      "SRT4",
+      "SRT-4"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.4 Turbo",
+        "displacement_cc": 2360,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          285,
+          285
+        ]
       }
     ]
   },
@@ -78525,6 +78689,61 @@
         "displacement_cc": 3496,
         "cylinders": 6,
         "aspiration": "Turbocharged"
+      }
+    ]
+  },
+  {
+    "id": "ford-taurus-sho-g1",
+    "make": "Ford",
+    "model": "Taurus SHO",
+    "generation": 1,
+    "brands": [
+      "Ford"
+    ],
+    "country_of_origin": "American",
+    "production_start": 1988,
+    "production_end": 1991,
+    "decades": [
+      "1980s",
+      "1990s"
+    ],
+    "engine_layouts": [
+      "V6"
+    ],
+    "body_style": "Sedan",
+    "drivetrain": [
+      "FWD"
+    ],
+    "car_class": "Sedan",
+    "power_output_hp_min": 220,
+    "power_output_hp_max": 220,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": true,
+    "image_url": "/cars/ford-taurus-sho-g1.webp",
+    "aliases": [
+      "SHO"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "3.0 Yamaha V6",
+        "displacement_cc": 2986,
+        "cylinders": 6,
+        "aspiration": "Naturally aspirated",
+        "hp": [
+          220,
+          220
+        ]
       }
     ]
   },
@@ -192126,6 +192345,61 @@
         "displacement_cc": 2384,
         "cylinders": 4,
         "aspiration": "Naturally aspirated"
+      }
+    ]
+  },
+  {
+    "id": "saturn-sky-red-line-g1",
+    "make": "Saturn",
+    "model": "Sky Red Line",
+    "generation": 1,
+    "brands": [
+      "Saturn"
+    ],
+    "country_of_origin": "American",
+    "production_start": 2006,
+    "production_end": 2009,
+    "decades": [
+      "2000s"
+    ],
+    "engine_layouts": [
+      "Inline-4"
+    ],
+    "body_style": "Convertible",
+    "drivetrain": [
+      "RWD"
+    ],
+    "car_class": "Sports Car",
+    "power_output_hp_min": 260,
+    "power_output_hp_max": 260,
+    "power_output_ranges": [
+      "201-300"
+    ],
+    "transmission": [
+      "Manual",
+      "Automatic"
+    ],
+    "fuel_type": [
+      "Gasoline"
+    ],
+    "pop_culture": null,
+    "price_at_launch_usd": null,
+    "manufacturer_still_active": false,
+    "image_url": "/cars/saturn-sky-red-line-g1.webp",
+    "aliases": [
+      "Sky Redline"
+    ],
+    "engine_position": "Front-engine",
+    "powertrains": [
+      {
+        "name": "2.0 Turbo LNF",
+        "displacement_cc": 1998,
+        "cylinders": 4,
+        "aspiration": "Turbocharged",
+        "hp": [
+          260,
+          260
+        ]
       }
     ]
   },
