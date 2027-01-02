@@ -11,7 +11,7 @@ on 2026-10-22; what follows is what was decided and what is still open.
 - **ford-maverick-g1** — now the 1970–77 compact, replacing the 2022 pickup. Launch price $1,995; 170/200 I6 and 302 V8, 105–210 hp gross; body and class both Sedan (Ford sold it as a 2-door and 4-door sedan, never a coupe).
 - **dodge-dart-g4** — now the 1967–76 Dart (was the 2013–16 compact). Renumbered to generation 4, which is what that car actually is; the ID moved from `dodge-dart-g1`. 101–300 hp gross, classed Muscle Car on the GTS/Swinger 340 identity.
 - **rolls-royce-phantom-g1** — kept as the 2003 BMW-era Phantom VII. 453 hp, 2003–2016 confirmed.
-- **aston-martin-vantage-g1** — kept as the 2005 standalone V8 Vantage; 380 hp, 2005–2017 confirmed.
+- **aston-martin-vantage-2005-g2** — kept as the 2005 standalone V8 Vantage; 380 hp, 2005–2017 confirmed.
 - **ford-f-150-g1** — kept at 1975–79. The F-150 nameplate began mid-way through the sixth-generation F-Series, so generation numbering here follows the *nameplate*, not the F-Series platform. F-250/F-350 stay dated to their 1953 naming for the same reason.
 - **mercedes-benz-e-class-g1** — kept as the W124 (1984). The "E-Class" name arrived with the 1993 facelift, but the W124 is universally read as the first E-Class.
 - **bmw-m5-g1** — confirmed E28 (1984–88), 256 hp US / 286 hp EU.

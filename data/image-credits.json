@@ -1066,8 +1066,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:2018_McLaren_720S_V8_S-A_4.0.jpg",
     "verified": true
   },
-  "aston-martin-vantage-g1": {
-    "file": "/cars/aston-martin-vantage-g1.webp",
+  "aston-martin-vantage-2005-g2": {
+    "file": "/cars/aston-martin-vantage-2005-g2.webp",
     "article": "Aston Martin Vantage (2005)",
     "matched": "generation-article",
     "license": "CC BY-SA 3.0",
@@ -1802,8 +1802,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Geneva_MotorShow_2013_-_Aston_Martin_Vanquish.jpg",
     "verified": true
   },
-  "aston-martin-vantage-g2": {
-    "file": "/cars/aston-martin-vantage-g2.webp",
+  "aston-martin-vantage-2018-g3": {
+    "file": "/cars/aston-martin-vantage-2018-g3.webp",
     "article": "Commons file: 2019 Aston Martin Vantage, front left view (Greenwich 2018).jpg",
     "matched": "pinned",
     "license": "CC BY-SA 3.0",
@@ -19163,17 +19163,16 @@
   },
   "lincoln-continental-g6": {
     "file": "/cars/lincoln-continental-g6.webp",
-    "article": "Commons search: Lincoln Continental 1981",
-    "matched": "search",
-    "license": "CC BY 2.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-    "artist": "Greg Gjerdingen from Willmar, USA",
-    "source": "https://commons.wikimedia.org/wiki/File:1981_Lincoln_Continental_Mark_VI_(20026750578).jpg",
+    "article": "Commons file: 1980 Lincoln Continental Coupe, front right (Hershey 2019).jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "Mr.choppers",
+    "source": "https://commons.wikimedia.org/wiki/File:1980_Lincoln_Continental_Coupe,_front_right_(Hershey_2019).jpg",
     "rejectedFiles": [
-      "https://commons.wikimedia.org/wiki/File:1980_Lincoln_Continental_Coupe,_front_right_(Hershey_2019).jpg",
       "https://commons.wikimedia.org/wiki/File:1981_Lincoln_Continental_Mark_VI_(20026750578).jpg"
     ],
-    "rejected": true
+    "verified": true
   },
   "lincoln-continental-g7": {
     "file": "/cars/lincoln-continental-g7.webp",
@@ -42654,6 +42653,36 @@
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "artist": "CZmarlin  — Christopher Ziemnowicz, a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you!",
     "source": "https://commons.wikimedia.org/wiki/File:1985_Chrysler_LeBaron_Town_%26_Country_convertible_at_AACA_2019_Hershey_meet_1of5_-_front_right.jpg",
+    "verified": true
+  },
+  "chrysler-town-and-country-wagon-1978-g8": {
+    "file": "/cars/chrysler-town-and-country-wagon-1978-g8.webp",
+    "article": "Commons file: 1978 Chrysler LeBaron Town & Country Wagon, front left.jpg",
+    "matched": "pinned",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "artist": "MercurySable99",
+    "source": "https://commons.wikimedia.org/wiki/File:1978_Chrysler_LeBaron_Town_%26_Country_Wagon,_front_left.jpg",
+    "verified": true
+  },
+  "hsv-grange-g1": {
+    "file": "/cars/hsv-grange-g1.webp",
+    "article": "Commons file: HSV VS Grange.JPG",
+    "matched": "pinned",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "artist": "GTHO",
+    "source": "https://commons.wikimedia.org/wiki/File:HSV_VS_Grange.JPG",
+    "verified": true
+  },
+  "aston-martin-vantage-1972-g1": {
+    "file": "/cars/aston-martin-vantage-1972-g1.webp",
+    "article": "Commons file: Aston-Martin Vantage (1973) (34328531642).jpg",
+    "matched": "pinned",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "artist": "Andrew Bone from Weymouth, England",
+    "source": "https://commons.wikimedia.org/wiki/File:Aston-Martin_Vantage_(1973)_(34328531642).jpg",
     "verified": true
   }
 }

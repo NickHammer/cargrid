@@ -904,8 +904,8 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `aston-martin-dbs-g3`: 770 Ultimate makes 770 PS (759 hp), same 100 hp band. Wikipedia: Aston Martin DBS Superleggera.
 - `aston-martin-dbx-g1`: China-only 435 PS (429 hp) straight-six added. DBX707 and DBX S (697-717 hp) left out as a separate performance version. Wikipedia: Aston Martin DBX.
 - `aston-martin-vanquish-g2`: Vanquish S makes 603 PS (595 hp), same band. Wikipedia: Aston Martin Vanquish.
-- `aston-martin-vantage-g1`: V8 Vantage went from 380 to 420 hp in 2008, 430 hp in the S. V12 Vantage (510-565 hp) left out as a different machine. Wikipedia: Aston Martin Vantage (2005).
-- `aston-martin-vantage-g2`: Wikipedia (Aston Martin Vantage (2018)) has one generation, 2018-present: the 2024 facelift makes 665 PS (656 hp) and the Vantage S 680 PS (671 hp). A 7-speed manual was offered. V12 Vantage left out.
+- `aston-martin-vantage-2005-g2`: V8 Vantage went from 380 to 420 hp in 2008, 430 hp in the S. V12 Vantage (510-565 hp) left out as a different machine. Wikipedia: Aston Martin Vantage (2005).
+- `aston-martin-vantage-2018-g3`: Wikipedia (Aston Martin Vantage (2018)) has one generation, 2018-present: the 2024 facelift makes 665 PS (656 hp) and the Vantage S 680 PS (671 hp). A 7-speed manual was offered. V12 Vantage left out.
 - `lamborghini-aventador-g1`: Aventador S 740 PS (730 hp), SV, SVJ and Ultimae up to 780 PS (769 hp), all in the band the S already reaches. Wikipedia: Lamborghini Aventador.
 - `lamborghini-countach-g1`: 1974-1978 is only the LP400; the later LP400 S, LP500 S, 5000 QV and 25th Anniversary have no record. Built to 1990; 350 PS (345 hp) LP400 S to 335 kW (449 hp) QV. Wikipedia: Lamborghini Countach.
 - `lamborghini-gallardo-g1`: 500 PS (493 hp) at launch, 560 PS (552 hp) LP 560-4, 570 PS (562 hp) LP 570-4; LP 550-2 was rear-wheel drive. Wikipedia: Lamborghini Gallardo.

@@ -129,7 +129,7 @@ const PINNED_FILES = {
   // by reading Commons filenames for a chassis code where one exists.
   "aston-martin-db11-g1": "2017 Aston Martin DB11 V12 coupé, Lightning Silver, front right.jpg",
   "aston-martin-vanquish-g2": "Geneva MotorShow 2013 - Aston Martin Vanquish.jpg",
-  "aston-martin-vantage-g2": "2019 Aston Martin Vantage, front left view (Greenwich 2018).jpg",
+  "aston-martin-vantage-2018-g3": "2019 Aston Martin Vantage, front left view (Greenwich 2018).jpg",
   // Round 2 landed on an interior shot of the steering wheel: a Commons
   // filename naming the model and engine says nothing about what is in frame.
   "ferrari-458-g1": "2011 Ferrari 458 Italia DCT S-A 4.5 Front.jpg",
@@ -350,7 +350,7 @@ const OVERRIDES = {
   "mercedes-benz-e-class-g1": ["Mercedes-Benz W124"],
   "mercedes-benz-s-class-g1": ["Mercedes-Benz W116"],
   "mercedes-benz-g-class-g1": ["Mercedes-Benz G-Class"],
-  "aston-martin-vantage-g1": ["Aston Martin V8 Vantage (2005)"],
+  "aston-martin-vantage-2005-g2": ["Aston Martin V8 Vantage (2005)"],
   "mazda-rx-7-g1": ["Mazda RX-7 (FB)"],
   "acura-nsx-g1": ["Honda NSX (first generation)"],
   "rolls-royce-phantom-g1": ["Rolls-Royce Phantom VII"],

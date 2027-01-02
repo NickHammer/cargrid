@@ -452,84 +452,6 @@
     ]
   },
   {
-    "id": "chrysler-town-and-country-wagon-1978-g8",
-    "make": "Chrysler",
-    "model": "Town & Country (wagon)",
-    "generation": 8,
-    "brands": [
-      "Chrysler"
-    ],
-    "country_of_origin": "American",
-    "production_start": 1978,
-    "production_end": 1981,
-    "decades": [
-      "1970s",
-      "1980s"
-    ],
-    "engine_layouts": [
-      "Inline-6",
-      "V8"
-    ],
-    "body_style": "Wagon",
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Wagon",
-    "power_output_hp_min": 100,
-    "power_output_hp_max": 195,
-    "power_output_ranges": [
-      "0-100",
-      "101-200"
-    ],
-    "transmission": [
-      "Automatic"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": null,
-    "manufacturer_still_active": true,
-    "image_url": "",
-    "engine_position": "Front-engine",
-    "powertrains": [
-      {
-        "name": "3.7 Slant-6",
-        "displacement_cc": 3687,
-        "cylinders": 6,
-        "aspiration": "Naturally aspirated",
-        "layout": "Inline-6",
-        "fuel": "Gasoline",
-        "start": 1978,
-        "end": 1981
-      },
-      {
-        "name": "5.2 318 V8",
-        "displacement_cc": 5211,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "layout": "V8",
-        "fuel": "Gasoline",
-        "hp": [
-          135,
-          135
-        ],
-        "start": 1978,
-        "end": 1981
-      },
-      {
-        "name": "5.9 360 V8",
-        "displacement_cc": 5898,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "layout": "V8",
-        "fuel": "Gasoline",
-        "start": 1978,
-        "end": 1981
-      }
-    ]
-  },
-  {
     "id": "datsun-810-g1",
     "make": "Datsun",
     "model": "810",
@@ -972,76 +894,6 @@
     "image_url": ""
   },
   {
-    "id": "hsv-grange-g1",
-    "make": "HSV",
-    "model": "Grange",
-    "generation": 1,
-    "brands": [
-      "HSV",
-      "Holden"
-    ],
-    "country_of_origin": "Australian",
-    "production_start": 1996,
-    "production_end": 1999,
-    "decades": [
-      "1990s"
-    ],
-    "engine_layouts": [
-      "V8"
-    ],
-    "body_style": "Sedan",
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Sedan",
-    "power_output_hp_min": 248,
-    "power_output_hp_max": 288,
-    "power_output_ranges": [
-      "201-300"
-    ],
-    "transmission": [
-      "Automatic"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": null,
-    "manufacturer_still_active": false,
-    "image_url": "",
-    "engine_position": "Front-engine",
-    "powertrains": [
-      {
-        "name": "5.0 V8",
-        "displacement_cc": 4987,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "layout": "V8",
-        "fuel": "Gasoline",
-        "hp": [
-          248,
-          248
-        ],
-        "start": 1996,
-        "end": 1999
-      },
-      {
-        "name": "5.7 Stroker V8",
-        "displacement_cc": 5737,
-        "cylinders": 8,
-        "aspiration": "Naturally aspirated",
-        "layout": "V8",
-        "fuel": "Gasoline",
-        "hp": [
-          288,
-          288
-        ],
-        "start": 1996,
-        "end": 1999
-      }
-    ]
-  },
-  {
     "id": "hsv-gtsr-w1-g1",
     "make": "HSV",
     "model": "GTSR W1",
@@ -1119,44 +971,6 @@
     "pop_culture": null,
     "price_at_launch_usd": null,
     "manufacturer_still_active": false,
-    "image_url": ""
-  },
-  {
-    "id": "lincoln-continental-g6",
-    "make": "Lincoln",
-    "model": "Continental",
-    "generation": 6,
-    "brands": [
-      "Lincoln"
-    ],
-    "country_of_origin": "American",
-    "production_start": 1980,
-    "production_end": 1981,
-    "decades": [
-      "1980s"
-    ],
-    "engine_layouts": [
-      "V8"
-    ],
-    "body_style": "Sedan",
-    "drivetrain": [
-      "RWD"
-    ],
-    "car_class": "Sedan",
-    "power_output_hp_min": 129,
-    "power_output_hp_max": 140,
-    "power_output_ranges": [
-      "101-200"
-    ],
-    "transmission": [
-      "Automatic"
-    ],
-    "fuel_type": [
-      "Gasoline"
-    ],
-    "pop_culture": null,
-    "price_at_launch_usd": null,
-    "manufacturer_still_active": true,
     "image_url": ""
   },
   {
