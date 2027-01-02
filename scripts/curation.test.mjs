@@ -3,6 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import {
   MATCH,
+  answersSquare,
   VALUES,
   labelFor,
   nameplateKey,
@@ -11,14 +12,26 @@ import {
   hasDistinctSolution,
   countNameplates,
   matchRank,
+  foldText,
 } from "./grid-params.mjs";
+import { canonicalMakeName } from "./make-names.mjs";
 import { prepareBatch, validateCar, coverage, validateSchedule } from "./lib/curation.mjs";
 import { reviewImageLicense } from "./lib/image-license.mjs";
+import { parseCsv } from "./lib/csv.mjs";
+import { versionClash, versionPairs } from "./lib/versions.mjs";
 import { searchNameplates } from "../src/lib/cars.ts";
 import { collectModels, explainMiss, recordPlay } from "../src/lib/activity.ts";
 import { weekDates } from "../src/lib/date.ts";
 import { applyGuess, boardPhase, extraCount, isGameOver, solvedCount, usedNameplateKeys } from "../src/lib/game.ts";
 import { nichePoints, nicheTotal, rarestFind } from "../src/lib/niche.ts";
+
+test("searching a brand lists every one of its cars", () => {
+  for (const make of ["Porsche", "Ford"]) {
+    const found = new Set(searchNameplates(make).map((np) => np.key));
+    const missing = cars.filter((c) => c.make === make).map((c) => c.nameplate ?? `${c.make} ${c.model}`).filter((n) => !found.has(n));
+    assert.deepEqual([...new Set(missing)], []);
+  }
+});
 
 test("every nameplate has exactly one niche tier", () => {
   const read = f => JSON.parse(fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8"));
@@ -33,6 +46,7 @@ test("every nameplate has exactly one niche tier", () => {
 
 // Different cars that only borrow a famous name, so their points stand alone.
 const OWN_CAR = new Set([
+  "Toyota Celica Camry",
   "Ford Bronco Sport",
   "Ford Mustang Mach-E",
   "Ford Transit Connect",
@@ -440,7 +454,7 @@ const schedule = JSON.parse(
 ).grids;
 
 const answersTo = (row, col) =>
-  cars.filter((c) => MATCH[row.type](c, row.value) && MATCH[col.type](c, col.value));
+  cars.filter((c) => answersSquare(c, row, col));
 
 const eachSquare = (visit) => {
   for (const grid of schedule) {
@@ -562,7 +576,7 @@ test("category support counts nameplates, not records", () => {
  * the 2020 one — the fix is to rename one, not to merge them.
  */
 test("one car is one nameplate: no make has two names for the same model", () => {
-  const norm = (s) => s.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const norm = (s) => foldText(s).replace(/[^a-z0-9]/g, "");
   // The slash is part of the name here: a DB2/4 is a different car from a DB2.
   const ONE_NAME = new Set(["DB2/4"]);
   // Here the dash is the name: the 1955 Saab 93 and the 1998 9-3 are different
@@ -617,6 +631,15 @@ test("generations are unique within a nameplate", () => {
     }
   }
   assert.deepEqual(dupes, []);
+});
+
+test("a renamed car's old id still finds it, and is never used again", () => {
+  const renamed = JSON.parse(fs.readFileSync("data/renamed-ids.json", "utf8"));
+  const ids = new Set(cars.map((c) => c.id));
+  for (const [old, current] of Object.entries(renamed)) {
+    assert.ok(ids.has(current), `${old} points at ${current}, which does not exist`);
+    assert.ok(!ids.has(old), `${old} was renamed; saved boards would show the wrong car`);
+  }
 });
 
 /**
@@ -674,4 +697,159 @@ test("a car is found under its other badge, but not by that brand alone", () => 
 test("a nameplate override names a car that exists without it", () => {
   const own = new Set(cars.filter((c) => !c.nameplate).map(nameplateKey));
   for (const c of cars) if (c.nameplate) assert.ok(own.has(c.nameplate), `${c.id}: ${c.nameplate}`);
+});
+
+// Three answers per square says nothing about the correct cars being refused.
+// On 2026-12-31 engine size was on live boards with data for 39 cars of 3,783.
+test("every clue on a new board has data for nearly every car", () => {
+  const cars = JSON.parse(fs.readFileSync(new URL("../data/cars.json", import.meta.url), "utf8"));
+  const { grids } = JSON.parse(fs.readFileSync(new URL("../data/grids.json", import.meta.url), "utf8"));
+  const used = new Set(grids.filter((g) => g.date >= "2027-01-01").flatMap((g) => [...g.rows, ...g.columns].map((p) => p.type)));
+  // Blank on purpose for some cars: electric and rotary engines have no
+  // cylinders, and an independent brand has no parent group.
+  for (const type of ["cylinder_count", "parent_group"]) used.delete(type);
+  for (const type of used) {
+    const share = cars.filter((c) => VALUES[type](c).length).length / cars.length;
+    assert.ok(share >= 0.95, `${type} is filled in for only ${Math.round(share * 100)}% of cars`);
+  }
+});
+
+test("broad clues accept the narrower kind, never the reverse", () => {
+  const car = { drivetrain: ["4WD"], transmission: ["CVT"], fuel_type: ["Plug-in Hybrid"], car_class: "Hypercar", body_style: "Coupe" };
+  assert.ok(MATCH.drivetrain(car, "AWD") && MATCH.drivetrain({ drivetrain: ["AWD"] }, "4WD"));
+  assert.ok(MATCH.transmission(car, "Automatic") && MATCH.fuel_type(car, "Hybrid") && MATCH.car_class(car, "Supercar"));
+  assert.ok(!MATCH.transmission({ transmission: ["Automatic"] }, "CVT") && !MATCH.fuel_type({ fuel_type: ["Hybrid"] }, "Plug-in Hybrid"));
+  assert.ok(!MATCH.car_class({ car_class: "Supercar", body_style: "Coupe" }, "Hypercar") && !MATCH.drivetrain({ drivetrain: ["RWD"] }, "AWD"));
+});
+
+test("search ignores accents", () => {
+  assert.equal(searchNameplates("citroen c3")[0]?.key, "Citroën C3");
+  assert.ok(searchNameplates("megane rs").some((np) => np.key === "Renault Mégane RS"));
+});
+
+// "GMC Sierra" stayed in the dropdown after its 2007-on trucks were merged into
+// the Silverado, so it was refused for the 2010s and 2020s.
+test("a name merged into its twin is merged completely or not at all", () => {
+  const read = (f) => fs.readFileSync(new URL("../data/" + f, import.meta.url), "utf8");
+  const source = new Map(JSON.parse(read("incoming/cargrid-cars.json")).map((c) => [c.id, c]));
+  const merged = [...read("curation/rebadge-merges.txt").matchAll(/^\S+ <= (.+?) {2}\[/gm)].flatMap((m) => m[1].split(", "));
+  const plates = groupByNameplate(cars);
+  const partial = merged.filter((id) => {
+    const from = source.get(id);
+    const live = plates.get(nameplateKey({ ...from, make: canonicalMakeName(from.make) }));
+    return live && !live.some((c) => c.production_start <= from.production_start + 1 && (c.production_end ?? 9999) >= (from.production_end ?? 9999) - 1);
+  });
+  assert.deepEqual(partial, [], "restore these, or remove the rest of the name");
+});
+
+test("the 1971 Demon and the modern one are both offered, and each answers its own years", () => {
+  const found = searchNameplates("dodge demon");
+  assert.deepEqual(found.map((np) => np.key).sort(), ["Dodge Challenger SRT Demon", "Dodge Demon"]);
+  const modern = found.find((np) => np.key === "Dodge Challenger SRT Demon");
+  const years = new Set(modern.cars.flatMap((c) => c.decades));
+  assert.deepEqual([...years].sort(), ["2010s", "2020s"]);
+});
+
+test("an engine with years only answers the decades it was sold in", () => {
+  const car = { decades: ["1990s", "2000s", "2010s"], engine_layouts: ["V8", "Inline-4"], fuel_type: ["Gasoline", "Diesel"], power_output_ranges: ["101-200", "201-300", "301-400"] };
+  const v8 = { name: "V8", cylinders: 8 }, i4 = { name: "I4", cylinders: 4, fuel: "Diesel", start: 2017, end: 2022 };
+  const ok = (powertrains, type, value, decade) => {
+    const a = { type, value }, b = { type: "decade", value: decade }, c = { ...car, powertrains };
+    assert.equal(answersSquare(c, a, b), answersSquare(c, b, a));
+    return answersSquare(c, a, b);
+  };
+  assert.deepEqual(["1990s", "2000s", "2010s"].map((d) => ok([v8, i4], "cylinder_count", "4", d)), [false, false, true]);
+  assert.equal(ok([v8, i4], "engine_layout", "Inline-4", "2000s"), false);
+  assert.equal(ok([v8, i4], "engine_layout", "V8", "2000s"), true);
+  // No years, or an engine that might be the one asked about: as before.
+  assert.equal(ok([v8, { name: "I4", cylinders: 4 }], "cylinder_count", "4", "1990s"), true);
+  assert.equal(ok([v8, i4], "fuel_type", "Diesel", "2000s"), true);
+  assert.equal(ok([{ ...v8, fuel: "Gasoline" }, i4], "fuel_type", "Diesel", "2000s"), false);
+  assert.equal(ok(undefined, "cylinder_count", "4", "1990s"), true);
+  // Power needs one engine with that output on sale that decade, not a span.
+  const weak = { name: "a", hp: [150, 250] }, strong = { name: "b", hp: [390, 400], start: 2015, end: null };
+  assert.equal(ok([weak, strong], "power_output", "301-400", "2000s"), false);
+  assert.equal(ok([weak, strong], "power_output", "301-400", "2010s"), true);
+  assert.equal(ok([{ name: "a" }, strong], "power_output", "301-400", "2000s"), true);
+});
+
+test("the full-size GM vans had no 4-cylinder before 2017", () => {
+  for (const id of ["chevrolet-express-g1", "gmc-savana-g1"]) {
+    const answers = (decade) => answersSquare(cars.find((c) => c.id === id), { type: "cylinder_count", value: "4" }, { type: "decade", value: decade });
+    assert.deepEqual(["1990s", "2000s", "2010s", "2020s"].map(answers), [false, false, true, true], id);
+  }
+});
+
+test("a regular car never carries its performance version's engine", () => {
+  const allowed = JSON.parse(fs.readFileSync(new URL("../data/curation/shared-power.json", import.meta.url), "utf8"));
+  const clashes = new Map();
+  for (const [car, version] of versionPairs(cars)) {
+    const why = versionClash(car, version);
+    if (why) clashes.set(`${car.id}|${version.id}`, why);
+  }
+  const fresh = [...clashes].filter(([k]) => !allowed[k]).map(([k, why]) => `${k}: ${why}`);
+  assert.deepEqual(fresh, [], "trim the regular car, or explain the shared figure in data/curation/shared-power.json");
+  assert.deepEqual(Object.keys(allowed).filter((k) => !clashes.has(k)), [], "no longer needed in shared-power.json");
+
+  // The check itself has to notice a version's engine coming back.
+  const taurus = { ...cars.find((c) => c.id === "ford-taurus-g6") }, sho = cars.find((c) => c.id === "ford-taurus-sho-g4");
+  assert.ok(versionPairs([taurus, sho]).length && !versionClash(taurus, sho));
+  assert.ok(versionClash({ ...taurus, power_output_hp_max: 365 }, sho));
+  assert.ok(versionClash({ ...taurus, powertrains: [{ name: "3.5 EcoBoost SHO" }] }, sho));
+});
+
+test("typing a performance version or its nickname finds it first", () => {
+  const first = (q) => searchNameplates(q)[0]?.key;
+  for (const name of ["Volkswagen Golf GTI", "Volkswagen Golf R", "Alfa Romeo Giulia Quadrifoglio", "Ford Taurus SHO"]) {
+    assert.equal(first(name), name);
+    assert.equal(first(name.replace(/^(Volkswagen|Alfa Romeo|Ford) /, "")), name);
+  }
+  for (const [nick, name] of Object.entries({ CLS63: "Mercedes-AMG CLS 63", JCW: "MINI John Cooper Works", TBSS: "Chevrolet Trailblazer SS", "TrailBlazer SS": "Chevrolet Trailblazer SS", SHO: "Ford Taurus SHO", "500E": "Mercedes-Benz 500 E", "190E Cosworth": "Mercedes-Benz 190 E 2.3-16", "F430 Scuderia": "Ferrari 430 Scuderia", "F-Type SVR": "Jaguar F-TYPE R", Plaid: "Tesla Model S Plaid", "SRT-4": "Dodge Caliber SRT4" }))
+    assert.ok(searchNameplates(nick).slice(0, 3).some((n) => n.key === name), `${nick} -> ${searchNameplates(nick).slice(0, 3).map((n) => n.key)}`);
+});
+
+const tracker = parseCsv(fs.readFileSync(new URL("../docs/engine-years.csv", import.meta.url), "utf8"));
+
+test("the engine-year tracker matches the cars, and every year has a source", () => {
+  const byId = new Map(cars.map((c) => [c.id, c]));
+  const wrong = [], rows = new Set();
+  for (const r of tracker) {
+    const at = `${r.car} / ${r.engine}`, p = byId.get(r.car)?.powertrains?.find((p) => p.name === r.engine);
+    rows.add(at);
+    if (!["to check", "confirmed", "fixed", "no change needed", "can't confirm"].includes(r.status)) wrong.push(`${at}: status ${r.status}`);
+    if (!byId.has(r.car) || (!p && r.engine !== "(none listed)")) { wrong.push(`${at}: not in cars.json`); continue; }
+    const years = p?.start === undefined ? "," : `${p.start},${p.end ?? "now"}`;
+    if (`${r["start year"]},${r["end year"]}` !== years) wrong.push(`${at}: years differ from cars.json`);
+    if (p?.start !== undefined && !/^https:\/\//.test(r["source link"])) wrong.push(`${at}: no source`);
+  }
+  for (const c of cars) for (const p of c.powertrains ?? []) if (p.start !== undefined && !rows.has(`${c.id} / ${p.name}`)) wrong.push(`${c.id} / ${p.name}: not in the tracker`);
+  assert.deepEqual(wrong, [], "run node scripts/engine-years.mjs sync");
+});
+
+test("a new car with more than one engine has years and a source for each", () => {
+  const legacy = new Set(JSON.parse(fs.readFileSync(new URL("../data/curation/engine-years-legacy.json", import.meta.url), "utf8")));
+  const sourced = new Set(tracker.filter((r) => /^https:\/\//.test(r["source link"])).map((r) => `${r.car}|${r.engine}`));
+  const problems = (car) => {
+    const engines = car.powertrains ?? [];
+    if (legacy.has(car.id) || engines.length === 1) return [];
+    if (!engines.length) return [`${car.id}: no engines listed`];
+    return engines.filter((p) => p.start === undefined || !sourced.has(`${car.id}|${p.name}`)).map((p) => `${car.id}: ${p.name} needs years and a source`);
+  };
+  assert.deepEqual(cars.flatMap(problems), [], "see docs/ENGINE-YEARS.md");
+  assert.equal(problems({ id: "new-car-g1", powertrains: [{ name: "a" }, { name: "b", start: 2000, end: 2001 }] }).length, 2);
+  // The list of exempt cars was fixed on 2027-01-01 and may only shrink.
+  assert.ok(legacy.size <= 2858, "never add a car to engine-years-legacy.json");
+});
+
+test("every car has a row and a source link in the car tracker", () => {
+  const rows = new Map(parseCsv(fs.readFileSync(new URL("../docs/car-tracker.csv", import.meta.url), "utf8")).map((r) => [r.car, r]));
+  const wrong = cars.filter((c) => !/^https:\/\//.test(rows.get(c.id)?.["source link"] ?? "")).map((c) => c.id);
+  assert.deepEqual(wrong, [], "run node scripts/car-tracker.mjs fetch");
+});
+
+test("a plug-in hybrid engine may not be labelled as plain gasoline", () => {
+  const car = structuredClone(cars.find((c) => c.powertrains?.some((p) => /PHEV/.test(p.name) && p.fuel === "Plug-in Hybrid") && c.fuel_type.includes("Gasoline")));
+  assert.deepEqual(validateCar(car), []);
+  car.powertrains.find((p) => /PHEV/.test(p.name)).fuel = "Gasoline";
+  assert.ok(validateCar(car).some((e) => e.startsWith("plug-in hybrid labelled")));
 });

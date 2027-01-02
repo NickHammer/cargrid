@@ -1,9 +1,10 @@
 import type { Car, Nameplate } from "./types";
-import { groupByNameplate, matchRank } from "./nameplates.mjs";
+import { foldText, groupByNameplate, matchRank } from "./nameplates.mjs";
 // The import attribute is required by Node, which the Next build also accepts.
 // Without it this module can only be loaded by the bundler, and the search the
 // whole dropdown depends on cannot be exercised by a test.
 import carsData from "../../data/cars.json" with { type: "json" };
+import renamedIds from "../../data/renamed-ids.json" with { type: "json" };
 
 export const allCars: Car[] = carsData as Car[];
 
@@ -28,7 +29,7 @@ export const allNameplates: Nameplate[] = [...groupByNameplate(allCars)].map(
  */
 function searchText(np: Nameplate): string {
   const names = [np.key, ...np.cars.flatMap((car) => car.aliases ?? [])];
-  return [...names, ...names.map((n) => n.replace(/\s+/g, ""))].join(" ").toLowerCase();
+  return foldText([...names, ...names.map((n) => n.replace(/\s+/g, ""))].join(" "));
 }
 
 /**
@@ -40,67 +41,58 @@ function searchText(np: Nameplate): string {
 function badgeNames(np: Nameplate): string[] {
   const models = new Set([np.model, ...np.cars.flatMap((car) => car.aliases ?? [])]);
   const badges = new Set(np.cars.flatMap((car) => car.brands).filter((b) => b !== np.make));
-  return [...badges].flatMap((b) => [...models].map((m) => `${b} ${m}`.toLowerCase()));
+  return [...badges].flatMap((b) => [...models].map((m) => foldText(`${b} ${m}`)));
 }
 
 const searchIndex = allNameplates.map((np) => ({
   np,
   text: searchText(np),
   badges: badgeNames(np),
-  otherBrands: [...new Set(np.cars.flatMap((car) => car.brands))].map((b) => `${b.toLowerCase()} `),
+  otherBrands: [...new Set(np.cars.flatMap((car) => car.brands))].map((b) => `${foldText(b)} `),
 }));
 
-const MAX_RESULTS = 10;
+const byName = new Intl.Collator("en", { numeric: true });
 
 /**
- * Up to ten nameplates matching the query — one row per make+model, never one
- * per generation.
+ * Every nameplate matching the query, one row per make+model and never one per
+ * generation. There is no cap: typing "porsche" lists every Porsche, and the
+ * dropdown scrolls.
  *
- * The de-duplication is the point, not a tidy-up. While results were records,
- * the cap was applied *after* filtering, so a nameplate with more generations
- * than the cap swallowed the whole list: typing "civic" returned ten Honda
- * Civics and typing "skyline" ten Nissan Skylines, pushing every other match
- * out of the dropdown. That got worse with every generation added, and 2,664
- * records are still staged.
+ * `exclude` holds the nameplates already on the board.
  *
- * `exclude` holds the nameplates already on the board, and is applied *before*
- * the cap for the same reason: filtering afterwards would let up to nine used
- * answers eat nine of the ten slots.
- *
- * Results are ranked rather than taken in catalog order, because a nameplate
- * could otherwise be buried under its own variants: typing the exact words
- * "Mitsubishi Lancer" put the Lancer ninth, below seven Lancer Evolutions and
- * a Lancer EX. Short model names had it worse — "ES", "CT", "Z" and "3" are
- * substrings of dozens of other names, so the car actually called that did not
- * make the ten at all.
+ * Results are ranked, because a nameplate could otherwise be buried under its
+ * own variants: typing the exact words "Mitsubishi Lancer" put the Lancer
+ * below seven Lancer Evolutions. Short model names had it worse: "ES", "CT",
+ * "Z" and "3" are substrings of dozens of other names.
  */
 export function searchNameplates(query: string, exclude?: ReadonlySet<string>): Nameplate[] {
-  const q = query.toLowerCase().trim();
+  const q = foldText(query).trim();
   if (q.length < 2) return [];
-  const hits: { np: Nameplate; rank: number; order: number }[] = [];
-  searchIndex.forEach((entry, order) => {
+  const hits: { np: Nameplate; rank: number }[] = [];
+  searchIndex.forEach((entry) => {
     if (exclude?.has(entry.np.key)) return;
     if (entry.text.includes(q)) {
       hits.push({
         np: entry.np,
         rank: matchRank(entry.np.key, entry.np.model, entry.text, q),
-        order,
       });
       return;
     }
     // Only once some of the model is typed. Brand is a live grid parameter, so
     // "acura" alone must not list every Honda that counts as one.
     if (!entry.otherBrands.some((b) => q.startsWith(b) && q.length > b.length)) return;
-    if (entry.badges.includes(q)) hits.push({ np: entry.np, rank: 4, order });
-    else if (entry.badges.some((b) => b.startsWith(q))) hits.push({ np: entry.np, rank: 3, order });
+    if (entry.badges.includes(q)) hits.push({ np: entry.np, rank: 4 });
+    else if (entry.badges.some((b) => b.startsWith(q))) hits.push({ np: entry.np, rank: 3 });
   });
-  // Ties keep catalog order, so the list is stable between keystrokes.
-  hits.sort((a, b) => b.rank - a.rank || a.order - b.order);
-  return hits.slice(0, MAX_RESULTS).map((hit) => hit.np);
+  // Ties are alphabetical, so a whole brand can be scanned. Numbers sort by size.
+  hits.sort((a, b) => b.rank - a.rank || byName.compare(a.np.key, b.np.key));
+  return hits.map((hit) => hit.np);
 }
 
+/** Saved boards keep the id a car had that day, so an old id still finds it. */
 export function getCarById(id: string): Car | undefined {
-  return allCars.find((car) => car.id === id);
+  const current = (renamedIds as Record<string, string>)[id] ?? id;
+  return allCars.find((car) => car.id === current);
 }
 
 /**

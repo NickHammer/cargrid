@@ -55,6 +55,13 @@ Use free sources for distinct jobs:
 
 ## Evidence and approval
 
+**Cars do not need a source link for their engine data** (rule dropped
+2027-01-01). `engine_position` and `powertrains` in `cars.json` mostly come from
+the original import, which was written from memory, like the horsepower and
+layouts. Wikipedia is for checking them. `engine-data-todo.json` lists the cars
+with no engine data or a known gap. The evidence below is only for batches sent
+through `publish-curation.mjs`.
+
 Create a batch with `schemaVersion: 1`, a unique `id`, and `records`.
 Statuses are `candidate`, `needs-review`, `approved` and `rejected`. Only approved
 records can publish. Each approved record needs:

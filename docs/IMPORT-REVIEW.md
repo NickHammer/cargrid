@@ -78,7 +78,9 @@ bottleneck that forced Region and Parent Group into existence.
       Also removes 8 files from `public/cars/` and 8 credit entries.
       Reversible later from `data/incoming/models-by-generation.json`, which still
       lists BYD 32, Geely 25, Great Wall 23, Xiaomi 3.
-- [x] **D2 · Strip `engine_position` and `powertrains` → YES.** Imported
+- [x] **D2 · Strip `engine_position` and `powertrains` → YES. REVERSED
+      2027-01-01:** the source-link rule was dropped and the data brought in.
+      Original decision: Imported
       records carry neither. Costs 4 of 211 categories. Add back per-brand with
       citations later.
 - [x] **D3 · Leave the 257 overlapping records untouched → YES.** Import only
@@ -443,7 +445,6 @@ generation come back.
 ## 4. What I am not doing without being asked
 
 - Touching any of the 257 existing records (D3).
-- Adding `engine_position` or `powertrains` without a citation (D2).
 - Re-pointing `image_url` at a file that does not exist.
 - Importing the Chinese brands the log removed, or re-removing our BYD records.
 
@@ -774,7 +775,7 @@ catalog already does for Jackaroo/Trooper: C-Zero, iOn, Jackaroo g2, Tracker, Ro
 - `chevrolet-bel-air-g1`: Sedan -> Coupe (1950-52 was a two-door hardtop only)
 - `ford-mustang-g7`: top figure 815 -> 500 hp; 815 is the GTD, a separate machine
 - `isuzu-i-series-g1`: V8 removed, top figure 300 -> 242 hp
-- `chrysler-town-and-country-wagon-g1`: 1980s front-drive four-cylinder added,
+- `chrysler-town-and-country-wagon-1951-g3`: 1980s front-drive four-cylinder added,
   floor 115 -> 84 hp
 - `renault-megane-rs-g3` (already live) was a copy of g4, with g4's photo. Now the
   2009-2016 car, 247-271 hp per the staged import record, with its own photo
@@ -845,7 +846,7 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 **Still unsure**
 
 - `audi-e-tron-gt-g1`: The 2024 facelift (S e-tron GT, stronger base car) is not in the Wikipedia article, so the true ceiling of the non-RS car may be above 523 hp.
-- `audi-s4-g1`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
+- `audi-s4-b5-g2`: Numbered g1, but an earlier Audi S4 existed on the 100 C4 (1991-94). Not in the batch or the game.
 - `audi-rs-5-g2`: Ends 2025 while a5-g2 and s5-g2 end 2024; not confirmed.
 - `audi-80-g3`: Inline-5 kept: the European table lists only four-cylinder 80s; five-cylinder 80s are believed North American only.
 
@@ -903,8 +904,8 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `aston-martin-dbs-g3`: 770 Ultimate makes 770 PS (759 hp), same 100 hp band. Wikipedia: Aston Martin DBS Superleggera.
 - `aston-martin-dbx-g1`: China-only 435 PS (429 hp) straight-six added. DBX707 and DBX S (697-717 hp) left out as a separate performance version. Wikipedia: Aston Martin DBX.
 - `aston-martin-vanquish-g2`: Vanquish S makes 603 PS (595 hp), same band. Wikipedia: Aston Martin Vanquish.
-- `aston-martin-vantage-g1`: V8 Vantage went from 380 to 420 hp in 2008, 430 hp in the S. V12 Vantage (510-565 hp) left out as a different machine. Wikipedia: Aston Martin Vantage (2005).
-- `aston-martin-vantage-g2`: Wikipedia (Aston Martin Vantage (2018)) has one generation, 2018-present: the 2024 facelift makes 665 PS (656 hp) and the Vantage S 680 PS (671 hp). A 7-speed manual was offered. V12 Vantage left out.
+- `aston-martin-vantage-2005-g2`: V8 Vantage went from 380 to 420 hp in 2008, 430 hp in the S. V12 Vantage (510-565 hp) left out as a different machine. Wikipedia: Aston Martin Vantage (2005).
+- `aston-martin-vantage-2018-g3`: Wikipedia (Aston Martin Vantage (2018)) has one generation, 2018-present: the 2024 facelift makes 665 PS (656 hp) and the Vantage S 680 PS (671 hp). A 7-speed manual was offered. V12 Vantage left out.
 - `lamborghini-aventador-g1`: Aventador S 740 PS (730 hp), SV, SVJ and Ultimae up to 780 PS (769 hp), all in the band the S already reaches. Wikipedia: Lamborghini Aventador.
 - `lamborghini-countach-g1`: 1974-1978 is only the LP400; the later LP400 S, LP500 S, 5000 QV and 25th Anniversary have no record. Built to 1990; 350 PS (345 hp) LP400 S to 335 kW (449 hp) QV. Wikipedia: Lamborghini Countach.
 - `lamborghini-gallardo-g1`: 500 PS (493 hp) at launch, 560 PS (552 hp) LP 560-4, 570 PS (562 hp) LP 570-4; LP 550-2 was rear-wheel drive. Wikipedia: Lamborghini Gallardo.
@@ -967,7 +968,7 @@ Type 2 (Transporter) g3 (alias Vanagon). Each was one car under two names.
 - `acura-tlx-g2`: Record used model years; production years are 2020-2025 (Wikipedia: Acura TLX).
 - `acura-tsx-g1`: Record used model years; production years are 2003-2008 (Wikipedia: Acura TSX).
 - `acura-tsx-g2`: Record used model years; production years are 2008-2014 (Wikipedia: Acura TSX).
-- `acura-vigor-g1`: Record used model years; production years are 1991-1994 (Wikipedia: Honda Vigor).
+- `acura-vigor-1991-g3`: Record used model years; production years are 1991-1994 (Wikipedia: Honda Vigor).
 - `acura-zdx-g1`: Record used model years; production years are 2009-2013 (Wikipedia: Acura ZDX).
 - `acura-zdx-g2`: Weakest version (A-Spec RWD) is 358 hp, not 340 (Wikipedia: Acura ZDX).
 - `datsun-200sx-g1`: Record used model years; production years are 1976-1979 (Wikipedia: Nissan Silvia; exported as the 200SX from 1976).
@@ -1100,7 +1101,7 @@ joining generations whose badge changed: Integra g5, and AMG GT g1.
 - `gmc-hummer-ev-suv-g1`: Name contains the body style, see the pickup. 570 hp minimum not confirmed.
 - `mercury-comet-g1`: A few 1966-67 Comets had a 427 of 410/425 hp; left out as very limited.
 - `plymouth-plaza-g1`: 230 hp maximum not confirmed.
-- `plymouth-voyager-g3`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
+- `plymouth-voyager-1996-g4`: No AWD listed, though its live twin dodge-caravan-g3 has it. Not confirmed for the Voyager.
 
 **`dodge-coronet-super-bee-g1` removed** as a second copy of `dodge-super-bee-g1`.
 
@@ -1515,8 +1516,8 @@ first and Y60 generations are missing.
 - `opel-grandland-g1`: Diesels made 118 hp. Sold as Grandland X until the facelift. Wikipedia: Opel Grandland
 - `opel-insignia-g1`: 2.0 CDTI came with 110 PS; 321 hp was the OPC/VXR, base V6 made 260 PS. Wikipedia: Opel Insignia
 - `opel-insignia-g2`: The 2020 1.5 diesel is a three-cylinder. Wikipedia: Opel Insignia
-- `opel-kadett-g1`: Strongest Kadett A engine made 48 PS. Wikipedia: Opel Kadett A
-- `opel-kadett-g3`: 113 hp was the GT/E coupe; saloons top out at the 75 PS 1.6S. Wikipedia: Opel Kadett C
+- `opel-kadett-a-g2`: Strongest Kadett A engine made 48 PS. Wikipedia: Opel Kadett A
+- `opel-kadett-c-g4`: 113 hp was the GT/E coupe; saloons top out at the 75 PS 1.6S. Wikipedia: Opel Kadett C
 - `opel-kapitan-g1`: One record covered eight generations and 32 years. Narrowed to the first (1938-1940, 2.5 six, 3-speed manual). 54 hp is the record's own floor and matches the 55 PS Wikipedia gives for the same engine in 1948. Wikipedia: Opel Kapitän
 - `opel-manta-g2`: 142 hp was the Manta 400 / i240; ordinary range tops out at 110 PS. Wikipedia: Opel Manta
 - `opel-meriva-g1`: 178 hp was the OPC/VXR; base range tops out at 125 PS. Wikipedia: Opel Meriva
@@ -1544,7 +1545,7 @@ first and Y60 generations are missing.
 - `saab-96-g1`: 1977-1980 V4 made 68 PS. Wikipedia: Saab 96
 - `saab-sonett-g2`: The V4 version ran to 1969. Wikipedia: Saab Sonett
 - `vauxhall-astra-g1`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona Guessed as one car with the later Astras.
-- `opel-kadett-g4`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona
+- `opel-kadett-d-g5`: 113 hp was the GTE hot hatch; next is the 1.6S, whose 90 PS is given in the Ascona C article (same engine). Wikipedia: Opel Kadett, Opel Ascona
 - `vauxhall-belmont-g1`: Saloon-only car classed as a hatchback. Wikipedia: Vauxhall Belmont
 - `vauxhall-carlton-g2`: 372 hp is the Lotus Carlton, which has its own record; GSi 3000 24v made 204 PS. Wikipedia: Opel Omega
 - `vauxhall-chevette-g1`: 135 bhp was the 2300 HS homologation car. Low-output export version made 49.5 bhp; 56 is the record's own figure for the standard 1256 engine. Wikipedia: Vauxhall Chevette
@@ -1565,8 +1566,8 @@ first and Y60 generations are missing.
 **Still unsure**
 
 - `opel-olympia-g1`: Photo is the two-door with the cloth roof closed (record says Sedan). The only sedan photo, "1936 Opel Olympia 4 cylinder.jpg", has a different grille and may be another Opel.
-- `opel-kadett-g1`: Wikipedia counts a 1936-1940 Kadett first, so the 1962 car is strictly the second. Numbering left alone.
-- `opel-kadett-g5`: 148 hp is the GSi 16V; kept because the bucket is the same either way.
+- `opel-kadett-a-g2`: Wikipedia counts a 1936-1940 Kadett first, so the 1962 car is strictly the second. Numbering left alone.
+- `opel-kadett-e-g6`: 148 hp is the GSi 16V; kept because the bucket is the same either way.
 - `opel-gt-g1`: 59-89 hp are DIN figures; Wikipedia gives 67 and 102 hp SAE gross, which would add the 101-200 bucket.
 - `vauxhall-viva-g2`: 104 hp is the Viva GT 2.0. No sourced figure for the next engine down, so left.
 - `vauxhall-belmont-g1`: 148 hp looks like the Kadett GSi 16V, which may never have been a Belmont. Not confirmed.
@@ -2004,3 +2005,48 @@ Ten of the 35 parked cars found a correct photo (3,782 cars live, 25 still parke
 - `saleen-s1-g1`: only a race-liveried car. `saleen-s351-g1`: only convertibles, or coupes not named as S351.
 - `hennessey-exorcist-g1`: bonnet open and a tent pole across the car in both photos. Its years are also wrong: launched 2017, final edition announced October 2023.
 - `pontiac-tempest-g3`, `lincoln-continental-g6`: only two-doors. `datsun-810-g1`: only a wagon.
+
+## Power ranges against the import, 2027-01-01
+
+139 cars had a narrower power range than the import. 99 have a note above, and
+nearly all of those are performance versions left off on purpose. **Read those
+notes before widening a car**: a batch that day put AMG and V12 engines back on
+eight of them and had to be reversed.
+
+Of the 40 with no note, 18 were corrected (Wikipedia, or a manufacturer or spec
+source where it was silent), as were the S-Type g2 and Optima g3, whose notes
+were about other things. The rest stay as they are: performance versions
+(Caliber SRT-4, HHR SS, Taurus SHO, G8/Solstice/Torrent GXP, F430 Scuderia, Juke
+and Patrol Nismo, XKR, Agera R/RS) or figures not confirmed (Maverick 82 hp,
+Bronco 205 hp, Maxima diesel 80 hp, Impreza 89 hp, first RAV4 178 hp).
+
+Also checked: the Oldsmobile Bravada g3 and
+Isuzu i-Series never had a V8.
+
+## Regular cars trimmed, 2027-01-01
+
+Each of these carried the power or engine of a performance version that has its
+own entry. `versionClash` in `scripts/lib/versions.mjs` now fails the tests if
+that happens again; allowed matches are in `data/curation/shared-power.json`.
+
+| Car | Top power | Removed |
+|---|---|---|
+| Volkswagen Golf 1974–1983 | 110 → 78 hp | 101-200 hp |
+| Volkswagen Golf 1983–1992 | 207 → 100 hp | 101-200 hp, 201-300 hp, 1.8 G60 Supercharged |
+| Volkswagen Golf 2003–2009 | 227 → 170 hp | 201-300 hp |
+| Volkswagen Golf 2008–2013 | 232 → 170 hp | 201-300 hp |
+| Volkswagen Golf 2012–2020 | 306 → 202 hp | 301-400 hp |
+| Alfa Romeo Giulia 2016–now | 533 → 276 hp | 301-400 hp, 401-500 hp, 501-600 hp, V6 |
+| Ford Taurus 1992–1995 | 220 → 140 hp | 201-300 hp, 3.2 SHO V6, Manual |
+| Ford Taurus 1996–1999 | 235 → 200 hp | 201-300 hp, 3.4 SHO V8, V8 |
+| Ford Taurus 2010–2019 | 365 → 288 hp | 301-400 hp, 3.5 EcoBoost SHO |
+| Ford Fiesta 2008–2017 | 197 → 138 hp | no clue changes |
+| Peugeot 205 1983–1998 | 128 → 101 hp | no clue changes |
+| Renault Clio 1990–1998 | 148 → 135 hp | 2.0 Williams |
+| Ford Bronco 2021–now | 418 → 330 hp | 401-500 hp |
+| Porsche 911 1974–1989 | 228 → 228 hp | 3.3 Turbo (930) Flat-6 |
+| Porsche Boxster 2012–2016 | 370 → 325 hp | 3.8 Spyder Flat-6 |
+| Porsche Cayman 2013–2016 | 380 → 335 hp | 3.8 GT4 Flat-6 |
+
+Still open: the 2017–23 Fiesta keeps the ST 1.5 because that ST has no entry of
+its own yet. Hellcat, GT500, ZL1, Trackhawk, EV6 GT and Escalade-V have none either.

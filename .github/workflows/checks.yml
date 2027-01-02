@@ -8,11 +8,6 @@
 # first sign of trouble is a player two years out meeting a square with no
 # answer. 45 squares in the current schedule sit at exactly the 3-answer
 # minimum, which is one careless edit away from broken.
-#
-# validate-cars.mjs is deliberately NOT here yet: it exits non-zero on 57
-# pre-existing provenance warnings, so adding it today would mean a permanent
-# red X that everyone learns to ignore. `npm run data:validate:cars` runs it
-# locally; it joins this list once those are triaged.
 
 name: checks
 
@@ -51,6 +46,9 @@ jobs:
 
       - name: Curation tests
         run: npm run data:test
+
+      - name: Car data
+        run: npm run data:validate:cars
 
       # The point of the whole file: every scheduled grid still solvable, and
       # at least 90 days of schedule left to deploy.

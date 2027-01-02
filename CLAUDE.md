@@ -122,6 +122,21 @@ purely additive: narrowing a window removes answers. Narrowing Geely to
 modern Volvo clears 100 hp. Always run `validate-grids.mjs` after touching the
 table, and regenerate from tomorrow if anything fails.
 
+**Displacement, Aspiration and Engine Position are paused** (`PAUSED_TYPES`,
+2026-12-31). They ran on data for 31 to 46 cars, so boards refused hundreds of
+correct cars; a player reported it. On 2027-01-01 the import's engine data was
+brought in, covering 95% of non-electric cars. It lists 4–5 typical engines per
+car and was written from memory, so **check it for missing and wrong engines
+before unpausing**. `data/curation/engine-data-todo.json` is the work list. Past
+boards still use these types, so they stay in `MATCH`.
+
+Engine data does not need a source link. **Never match the import to our cars by
+id**: our `mercedes-benz-s-class-g4` is its `-g5`. Match make, model and years.
+An engine that belongs to a version with its own record (911 GT3, Golf GTI)
+stays off the base car, and so does one from a version left out on purpose
+(AMG, OPC, SVR). `docs/IMPORT-REVIEW.md` says which; read it before widening a
+car's power or engines.
+
 ### Parameter Design Rules
 - Brand CAN appear on both row and column axes — rebadged cars can satisfy two brand parameters simultaneously; a car record supports multiple brands.
 - Car Class definitions are kept as strict as possible; each car has an explicit, curated class tag — not inferred.
@@ -133,6 +148,7 @@ table, and regenerate from tomorrow if anything fails.
 - \* **Why separate, despite Make + Model guessing:** folding makes a record claim capability no ordinary example of that car had. While the Demon was folded in, `dodge-challenger-g3` spanned 250–1025 hp, so "Dodge Challenger" was accepted as a correct answer to a **1000+ hp** square. Separating makes the Demon right and the base car wrong, which is the better puzzle, and the autocomplete disambiguates by name, because a performance variant is curated as its own *model* and so is its own nameplate. Engine *options* on one model are not variants and stay folded — a 1970 Challenger could be ordered with a straight-six or a 426 Hemi, which is why `dodge-challenger-g1` legitimately reads 145–425 hp.
 - This says *span*, not *launch day*. An engine added mid-generation counts; an engine from the next generation does not. The dataset has always worked this way — `subaru-impreza-g1` reads 110–240 hp for 1992–2000, a range no 1992 car could reach — and the earlier "launch specs only" wording contradicted it.
 - IDs always include the generation suffix (`-g1`, `-g2`, etc.) even if only one generation exists in the dataset.
+- **Changing a car's ID needs a line in `data/renamed-ids.json`** (old → new). Players' saved boards hold the old ID. Never give an old ID to another car. When an earlier generation is added and its number is taken, move the later ones up and use a new slug (`audi-s4-g1` became `audi-s4-b5-g2`).
 - Decades, Engine Layout, Drivetrain, Transmission, and Fuel Type are **multi-value** — a car qualifies for all options it was offered with at release.
 - Power Output uses **100hp buckets**: `0-100`, `101-200`, `201-300`, `301-400`, `401-500`, `501-600`, `601-700`, `701-800`, `801-900`, `901-1000`, `1000+`. A car with multiple engine options spans multiple buckets.
 
@@ -166,6 +182,9 @@ answer a gamble: Camaro 2/4, Challenger 1/2, Charger 1/3, Mustang 2/4. It also
 got worse with every record added: because the 10-result cap was applied *after*
 filtering, "civic" and "skyline" filled all ten dropdown slots with one car and
 pushed every other match out.
+
+The cap is gone (2027-01-01): the dropdown lists every match, alphabetically within
+a rank, and scrolls. Typing a brand must show all of its cars; a test checks it.
 
 **Do not re-add generation or year disambiguation to the dropdown.** Years hand
 over `Decade`. Generation numbers are the compromise that was tried and was
@@ -235,6 +254,11 @@ interface Car {
   price_at_launch_usd: number | null;
   manufacturer_still_active: boolean;
   image_url: string;                // one canonical image per car entry
+  powertrains?: {                   // typical engines, see docs/ENGINE-YEARS.md
+    name: string; displacement_cc?: number; cylinders?: number; aspiration?: string;
+    layout?: string; fuel?: string; hp?: [number, number];
+    start?: number; end?: number | null;  // years sold in this car; null = still on sale
+  }[];
 }
 ```
 
@@ -247,11 +271,11 @@ interface Car {
 | Decade | `car.decades.includes(param)` |
 | Engine Layout | `car.engine_layouts.includes(param)` |
 | Body Style | `car.body_style === param` or `car.also_body_styles?.includes(param)` |
-| Drivetrain | `car.drivetrain.includes(param)` |
-| Car Class | `car.car_class === param`; Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck also accept any car with that body style |
+| Drivetrain | `car.drivetrain.includes(param)`; AWD and 4WD answer each other |
+| Car Class | `car.car_class === param`; Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck also accept any car with that body style; Supercar also accepts Hypercar |
 | Power Output | `car.power_output_ranges.includes(param)` |
-| Transmission | `car.transmission.includes(param)` |
-| Fuel Type | `car.fuel_type.includes(param)` |
+| Transmission | `car.transmission.includes(param)`; Automatic also accepts CVT |
+| Fuel Type | `car.fuel_type.includes(param)`; Hybrid also accepts Plug-in Hybrid |
 | Manufacturer Still Active | boolean match |
 
 ## Car Dataset
@@ -275,6 +299,26 @@ node scripts/derive-fields.mjs
 4. Run `derive-fields.mjs` to recompute `decades` and `power_output_ranges`
 
 ### Curation Rules
+- **Engine years: read `docs/ENGINE-YEARS.md` before touching `powertrains`.** When
+  a square pairs a decade with an engine clue, one single engine must match the
+  clue and have been sold in that decade. Use `answersSquare(car, a, b)` for any
+  square, never two `MATCH` calls. `docs/engine-years.csv` tracks which cars have
+  been checked; carry on with `node scripts/engine-years.mjs next 50`.
+- **Every car and field is tracked against Wikipedia: read `docs/CAR-TRACKER.md`.**
+  `docs/missing-generations.csv` comes first, then `docs/car-tracker.csv`. "differs"
+  means look, not fix. Rebuild with `node scripts/car-tracker.mjs`.
+- **Any new car with more than one engine must have `start` and `end` years for
+  every engine, and a source in the tracker, before it goes live.** A test fails
+  without them. Never add a car to `data/curation/engine-years-legacy.json`.
+- **Performance versions get their own entry. Never add their engines, power or
+  layouts to the regular car.** AMG, SVR, GXP, SS, SRT, JCW, OPC and the like are
+  separate cars. The full test is under "Parameter Design Rules". Before widening
+  any car's power or engines: search `docs/IMPORT-REVIEW.md` for its id and
+  follow what is written there; if the missing engine belongs to a performance
+  version, add that version as its own car, with its own production years. This
+  was missed on 2027-01-01 and 15 cars had to be reversed. A test
+  (`scripts/lib/versions.mjs`) now fails when a regular car reaches its version's
+  power; a shared figure needs a reason in `data/curation/shared-power.json`.
 - HP figures pre-1972 are gross ratings (engine on stand); post-1972 are net (SAE). Use whichever figure is commonly cited in enthusiast references for consistency.
 - `body_style` is a single value — pick the primary/most iconic body for that model (e.g., Mustang → Coupe, not Fastback or Convertible)
 - `also_body_styles` lists other bodies **that same generation** was sold in, and counts as a correct answer. Filled in 2026-12-30: Convertible (515 records), Wagon (551), Coupe (397), Hatchback (267), Sedan (225). `ALSO_BODY_STYLES` in `scripts/lib/curation.mjs` rejects any other style until the whole catalog has been checked for it, because a half-filled style accepts some cars and refuses others for no reason a player can see. Set it on every new record. Coupe means a two-door coupe or hardtop, not a two-door sedan, a "coupe utility" pickup or a folding hardtop. Hatchback includes sports coupes known for a rear hatch (Supra, 350Z, Fox Mustang, Corvette C4–C7). Sedan, Hatchback, Coupe, Wagon, SUV and Pickup Truck are also *classes*, and boards show both under the same label, so a car with one of those bodies answers the class too: a Mustang answers a Coupe class square, a Wrangler an SUV one. `car_class` itself stays strict. Leave it off when the open version is its own entry (Cayman/Boxster, Mini Cooper/Convertible, GranTurismo/GranCabrio), when it was a targa, a prototype or a one-off, and when a Wikipedia fact box lists it for the nameplate but not that generation (Mustang II, 1970–81 Camaro).
@@ -526,7 +570,7 @@ npm run build      # writes out/ (~736 pages, ~27 MB incl. images)
 
 ### Checks run automatically
 
-`.github/workflows/checks.yml` runs lint, the curation tests, the grid schedule
+`.github/workflows/checks.yml` runs lint, the curation tests, the car data check, the grid schedule
 check and the build on every push and pull request to `main` and `dev`.
 
 It exists because **Netlify only runs `npm run build`, which is `next build`**.
@@ -537,10 +581,8 @@ drops the `SUV x Honda` square on 2026-10-23 from 3 answers to 2, and
 `data:validate:grids` catches it and exits 1. 45 squares in the schedule sit at
 exactly the 3-answer minimum, so this is one careless edit away at all times.
 
-`validate-cars.mjs` is deliberately **not** in the workflow yet — it exits
-non-zero on 57 pre-existing provenance warnings, and a check that is always red
-is a check everyone ignores. It runs locally as `npm run data:validate:cars`,
-and joins the workflow once those are triaged.
+`validate-cars.mjs` runs there too, since 2027-01-01.
+
 - `trailingSlash` matters: without it the export emits both `archive/<date>.html`
   and a directory `archive/<date>/` holding RSC payloads, and static hosts
   disagree about which wins. Every route is `<path>/index.html` instead.

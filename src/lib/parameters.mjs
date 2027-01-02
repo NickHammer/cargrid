@@ -20,11 +20,11 @@ export const MATCH = {
   decade: (c, v) => c.decades.includes(v),
   engine_layout: (c, v) => c.engine_layouts.includes(v),
   body_style: (c, v) => bodyStyleValues(c).includes(v),
-  drivetrain: (c, v) => c.drivetrain.includes(v),
+  drivetrain: (c, v) => drivetrainValues(c).includes(v),
   car_class: (c, v) => carClassValues(c).includes(v),
   power_output: (c, v) => c.power_output_ranges.includes(v),
-  transmission: (c, v) => c.transmission.includes(v),
-  fuel_type: (c, v) => c.fuel_type.includes(v),
+  transmission: (c, v) => transmissionValues(c).includes(v),
+  fuel_type: (c, v) => fuelTypeValues(c).includes(v),
   manufacturer_still_active: (c, v) => String(c.manufacturer_still_active) === v,
   aspiration: (c, v) => powertrainValues(c).includes(v),
   engine_position: (c, v) => c.engine_position === v,
@@ -51,13 +51,44 @@ const BODY_CLASSES = ["Sedan", "Hatchback", "Coupe", "Wagon", "SUV", "Pickup Tru
 /**
  * The curated class, plus any body style that is also a class. A player sees
  * only the word "Coupe" and cannot tell which kind a board means, so a car that
- * answers the body style has to answer the class too.
+ * answers the body style has to answer the class too. A hypercar is also a
+ * supercar, but not the other way round.
  *
  * @param {import('./types').Car} car
  * @returns {string[]}
  */
 function carClassValues(car) {
-  return [...new Set([car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))])];
+  const values = [car.car_class, ...bodyStyleValues(car).filter((v) => BODY_CLASSES.includes(v))];
+  return withImplied(values, { Hypercar: ["Supercar"] });
+}
+
+/**
+ * Adds the broader words a value also counts as. The records keep the exact
+ * word; only the clue is generous, so a Prius (CVT) answers "Automatic" while
+ * an ordinary automatic still does not answer "CVT".
+ *
+ * @param {string[]} values
+ * @param {Record<string, string[]>} implied
+ * @returns {string[]}
+ */
+function withImplied(values, implied) {
+  return [...new Set(values.flatMap((v) => [v, ...(implied[v] ?? [])]))];
+}
+
+/** Carmakers use AWD and 4WD loosely, so each answers the other.
+ * @param {import('./types').Car} car */
+function drivetrainValues(car) {
+  return withImplied(car.drivetrain, { AWD: ["4WD"], "4WD": ["AWD"] });
+}
+
+/** @param {import('./types').Car} car */
+function transmissionValues(car) {
+  return withImplied(car.transmission, { CVT: ["Automatic"] });
+}
+
+/** @param {import('./types').Car} car */
+function fuelTypeValues(car) {
+  return withImplied(car.fuel_type, { "Plug-in Hybrid": ["Hybrid"] });
 }
 
 /** @type {Record<import('./types').ParameterType, (car: import('./types').Car) => string[]>} */
@@ -67,11 +98,11 @@ export const VALUES = {
   decade: (c) => c.decades,
   engine_layout: (c) => c.engine_layouts,
   body_style: bodyStyleValues,
-  drivetrain: (c) => c.drivetrain,
+  drivetrain: drivetrainValues,
   car_class: carClassValues,
   power_output: (c) => c.power_output_ranges,
-  transmission: (c) => c.transmission,
-  fuel_type: (c) => c.fuel_type,
+  transmission: transmissionValues,
+  fuel_type: fuelTypeValues,
   manufacturer_still_active: (c) => [String(c.manufacturer_still_active)],
   aspiration: powertrainValues,
   engine_position: (c) => c.engine_position ? [c.engine_position] : [],
@@ -110,6 +141,7 @@ const REGION_BY_COUNTRY = {
   Russian: "European",
   Swedish: "European",
   Chinese: "Asian",
+  Indian: "Asian",
   Japanese: "Asian",
   "South Korean": "Asian",
   Vietnamese: "Asian",
@@ -260,6 +292,7 @@ const PARENT_GROUP_SPANS = {
     { group: "Ford Motor Company", from: 1999, to: 2010 },
     { group: "Geely", from: 2010 },
   ],
+  Tata: [{ group: "Tata Motors" }],
   Jaguar: [
     { group: "Ford Motor Company", from: 1989, to: 2008 },
     { group: "Tata Motors", from: 2008 },
@@ -315,14 +348,22 @@ export function displacementValues(car) {
   ).map((b) => b.value);
 }
 
+/**
+ * "Inline-4" -> 4. Undefined for layouts without cylinders, such as Electric.
+ *
+ * @param {string} layout
+ * @returns {number | undefined}
+ */
+function cylindersOf(layout) {
+  if (layout === "Single-cylinder") return 1;
+  const match = /^(?:V|W|Inline-|Flat-)(\d+)$/.exec(layout);
+  return match ? Number(match[1]) : undefined;
+}
+
 /** Existing engine layouts encode piston counts. Electric and Rotary have none.
  * @param {import('./types').Car} car */
 export function cylinderValues(car) {
-  const counts = car.engine_layouts.flatMap((layout) => {
-    if (layout === "Single-cylinder") return [1];
-    const match = /^(?:V|W|Inline-|Flat-)(\d+)$/.exec(layout);
-    return match ? [Number(match[1])] : [];
-  });
+  const counts = car.engine_layouts.flatMap((layout) => cylindersOf(layout) ?? []);
   for (const p of car.powertrains ?? []) if (p.cylinders) counts.push(p.cylinders);
   return [...new Set(counts)].sort((a, b) => a - b).map(String);
 }
@@ -346,6 +387,94 @@ export const IDENTITY_TYPES = new Set([
 ]);
 
 export const PARAMETER_TYPES = Object.keys(MATCH);
+
+/**
+ * Clues that may not be put on new boards, because almost no car has the data
+ * (31 to 46 of 3,783 on 2026-12-31), so correct answers were refused. They stay
+ * in MATCH because a few past boards use them. Fill in the data before removing
+ * one from this list.
+ */
+export const PAUSED_TYPES = new Set(["displacement", "aspiration", "engine_position"]);
+
+/**
+ * Does this one engine satisfy an engine clue? `undefined` when the engine does
+ * not record what the clue asks about.
+ *
+ * @param {import('./types').Powertrain} engine
+ * @param {import('./types').ParameterType} type
+ * @param {string} value
+ * @returns {boolean | undefined}
+ */
+export function engineMatches(engine, type, value) {
+  const { layout, cylinders, fuel, displacement_cc, aspiration, hp } = engine;
+  switch (type) {
+    case "engine_layout":
+      if (layout) return layout === value;
+      // A V8 cannot be the engine behind "Inline-4", even with no layout stored.
+      return cylinders && cylindersOf(value) !== cylinders ? false : undefined;
+    case "cylinder_count":
+      if (cylinders) return String(cylinders) === value;
+      return layout ? String(cylindersOf(layout)) === value : undefined;
+    case "fuel_type":
+      if (!fuel && cylinders && value === "Electric") return false;
+      return fuel ? withImplied([fuel], { "Plug-in Hybrid": ["Hybrid"] }).includes(value) : undefined;
+    case "displacement":
+      return displacement_cc ? displacementValues({ powertrains: [engine] }).includes(value) : undefined;
+    case "aspiration":
+      return aspiration ? aspiration === value : undefined;
+    case "power_output": {
+      if (!hp) return undefined;
+      const [low, high] = value.endsWith("+") ? [1001, Infinity] : value.split("-").map(Number);
+      return hp[0] <= high && hp[1] >= low;
+    }
+    default:
+      return undefined;
+  }
+}
+
+/** @param {import('./types').Powertrain} engine @param {number} decade */
+const soldIn = (engine, decade) =>
+  engine.start === undefined || (engine.start <= decade + 9 && (engine.end ?? Infinity) >= decade);
+
+export const ENGINE_TYPES = new Set(["engine_layout", "cylinder_count", "fuel_type", "displacement", "aspiration", "power_output"]);
+
+/**
+ * Was the engine behind this clue on sale in this decade? One single engine has
+ * to match the clue AND have been sold then. Only says no when the data proves
+ * it: an engine without years, or without the fact the clue asks about, leaves
+ * the answer at yes. See docs/ENGINE-YEARS.md.
+ *
+ * @param {import('./types').Car} car
+ * @param {import('./types').ParameterType} type
+ * @param {string} value
+ * @param {string} decadeValue "2000s"
+ * @returns {boolean}
+ */
+function engineSoldInDecade(car, type, value, decadeValue) {
+  const engines = car.powertrains ?? [];
+  if (!engines.some((p) => p.start !== undefined)) return true;
+  const decade = parseInt(decadeValue, 10);
+  // Every engine that could be the one asked about. None means the engine list
+  // is missing it, which proves nothing.
+  const possible = engines.filter((p) => engineMatches(p, type, value) !== false);
+  return !possible.length || possible.some((p) => soldIn(p, decade));
+}
+
+/**
+ * Does one car answer a square? Use this rather than two MATCH calls: a decade
+ * crossed with an engine clue also has to agree on when the engine was sold.
+ *
+ * @param {import('./types').Car} car
+ * @param {Pick<import('./types').GridParameter, "type" | "value">} a
+ * @param {Pick<import('./types').GridParameter, "type" | "value">} b
+ * @returns {boolean}
+ */
+export function answersSquare(car, a, b) {
+  if (!MATCH[a.type](car, a.value) || !MATCH[b.type](car, b.value)) return false;
+  if (a.type === "decade" && ENGINE_TYPES.has(b.type)) return engineSoldInDecade(car, b.type, b.value, a.value);
+  if (b.type === "decade" && ENGINE_TYPES.has(a.type)) return engineSoldInDecade(car, a.type, a.value, b.value);
+  return true;
+}
 
 /** Human-facing axis label for a parameter value. */
 export function labelFor(type, value) {

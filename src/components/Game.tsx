@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, useMemo, useCallback, useEffect } from "react";
+import { useState, useMemo, useCallback } from "react";
 import Link from "next/link";
 import SiteFooter from "@/components/SiteFooter";
 import ShareResult from "@/components/ShareResult";
@@ -57,21 +57,6 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
   );
   const [selectedCell, setSelectedCell] = useState<{ row: number; col: number } | null>(null);
   const [lastResult, setLastResult] = useState<"correct" | "incorrect" | null>(null);
-
-  // "Not quite — try another car" used to sit there until the player picked a
-  // different square, and while it was up it pushed the guess input down and
-  // took the results list with it, off the bottom of the window. It says one
-  // thing and has said it within a few seconds.
-  // `guessesUsed` is in the deps, not decoration: two wrong guesses in a row
-  // leave `lastResult` on "incorrect" the whole time, so without a value that
-  // actually changes the effect would not re-run and the second notice would
-  // inherit whatever was left of the first one's 3.5s.
-  const guessesUsed = (state?.guessesUsed ?? 0) + (state?.extraGuesses ?? 0);
-  useEffect(() => {
-    if (lastResult !== "incorrect") return;
-    const t = setTimeout(() => setLastResult(null), 3500);
-    return () => clearTimeout(t);
-  }, [lastResult, guessesUsed]);
 
   // Nameplate keys, not car ids: a nameplate is used up whole, so guessing
   // "Honda Civic" takes all eleven Civics off the board rather than leaving ten
@@ -403,10 +388,27 @@ export default function Game({ date: dateProp, isArchive = false }: Props) {
 
             <GuessInput onSelect={handleGuess} usedNameplates={usedNameplates} />
 
-            {/* Always there, so a wrong guess does not resize the modal. */}
+            {/* Always there, so a wrong guess does not resize the modal. Stays until
+                dismissed, the next guess, or another square. */}
             <div role="status" className="mt-3 flex min-h-14 items-center text-sm text-stop-400">
               {lastResult === "incorrect" && (
-                <p className="w-full rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2">{miss}</p>
+                <div className="flex w-full items-start justify-between gap-2 rounded-lg border border-stop-400/30 bg-stop-400/10 px-3 py-2">
+                  <p>{miss}</p>
+                  <button
+                    type="button"
+                    // Keeps the cursor in the search box, like the list rows.
+                    onMouseDown={(e) => e.preventDefault()}
+                    onClick={(e) => {
+                      // A key press (detail 0) would lose its place when this button goes.
+                      if (e.detail === 0) e.currentTarget.closest(".panel")?.querySelector("input")?.focus();
+                      setLastResult(null);
+                    }}
+                    className="-my-1 -mr-2 shrink-0 rounded-lg px-2 py-1 transition-opacity hover:opacity-70"
+                    aria-label="Dismiss message"
+                  >
+                    ✕
+                  </button>
+                </div>
               )}
             </div>
 
